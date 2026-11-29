@@ -2525,11 +2525,11 @@
     "posible_duplicado_de": [
       "a4d56171329f"
     ],
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29",
     "lat": 10.95257,
     "lon": -74.77918,
-    "confianza_ubicacion": "alta",
-    "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "57614e412e32",
@@ -2565,11 +2565,11 @@
     ],
     "estado": "publicado",
     "posible_duplicado_de": [],
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29",
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja",
-    "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "503df59b6b51",
@@ -2599,11 +2599,11 @@
     "posible_duplicado_de": [
       "97d00fc2ba0c"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "baja",
     "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "revisado_en": "2026-11-29",
+    "lat": 10.96659,
+    "lon": -74.79222,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "0f999b5d21e7",
@@ -2647,11 +2647,11 @@
     ],
     "estado": "publicado",
     "posible_duplicado_de": [],
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29",
     "lat": 10.93227,
     "lon": -74.82409,
-    "confianza_ubicacion": "alta",
-    "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "e3d1711b3b96",
@@ -2661,7 +2661,7 @@
       "desaparicion"
     ],
     "fecha": "2026-11-17",
-    "municipio": null,
+    "municipio": "Barranquilla",
     "barrio": null,
     "medios": [
       "Zona Cero"
@@ -2679,11 +2679,11 @@
     ],
     "estado": "descartado",
     "posible_duplicado_de": [],
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29",
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio",
-    "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "a4d56171329f",
@@ -2713,11 +2713,11 @@
     "posible_duplicado_de": [
       "6cad1a89756d"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "baja",
     "revisado_por": "servicessigeduca-sudo",
-    "revisado_en": "2026-11-29"
+    "revisado_en": "2026-11-29",
+    "lat": 10.92803,
+    "lon": -74.81595,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "87e28dc8cc03",
