@@ -2521,13 +2521,15 @@
         "nota": "ccbd7f9e576b05f497d04eee3b24614d6377901d"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "publicado",
     "posible_duplicado_de": [
       "a4d56171329f"
     ],
     "lat": 10.95257,
     "lon": -74.77918,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "57614e412e32",
@@ -2537,7 +2539,7 @@
       "homicidio"
     ],
     "fecha": "2026-11-18",
-    "municipio": null,
+    "municipio": "Galapa",
     "barrio": null,
     "medios": [
       "Diario La Libertad",
@@ -2561,11 +2563,13 @@
         "nota": "163da1d79315a19407424364a3d7a7056aa8ed10"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "503df59b6b51",
@@ -2575,8 +2579,8 @@
       "lesiones"
     ],
     "fecha": "2026-11-18",
-    "municipio": null,
-    "barrio": null,
+    "municipio": "Barranquilla",
+    "barrio": "Alfonso Lopez",
     "medios": [
       "Diario La Libertad"
     ],
@@ -2591,13 +2595,15 @@
         "nota": "f796e83a2d8d5c4eda43716d0f7d9fce2717b87f"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "publicado",
     "posible_duplicado_de": [
       "97d00fc2ba0c"
     ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "0f999b5d21e7",
@@ -2639,11 +2645,13 @@
         "nota": "4021b7a4dd9b0fe2d29d8bfac77a61153f3925ab"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "lat": 10.93227,
     "lon": -74.82409,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "e3d1711b3b96",
@@ -2653,7 +2661,7 @@
       "desaparicion"
     ],
     "fecha": "2026-11-17",
-    "municipio": "Barranquilla",
+    "municipio": null,
     "barrio": null,
     "medios": [
       "Zona Cero"
@@ -2669,11 +2677,13 @@
         "nota": "7ff253324ff790bb016a9297f343ac057b6aea3e"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio"
+    "confianza_ubicacion": "municipio",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "a4d56171329f",
@@ -2683,8 +2693,8 @@
       "lesiones"
     ],
     "fecha": "2026-11-17",
-    "municipio": null,
-    "barrio": null,
+    "municipio": "Barranquilla",
+    "barrio": "7 de Abril",
     "medios": [
       "Zona Cero"
     ],
@@ -2699,13 +2709,15 @@
         "nota": "4117bb520c98dd339164d10b512a4813150cd38d"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "publicado",
     "posible_duplicado_de": [
       "6cad1a89756d"
     ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "87e28dc8cc03",
