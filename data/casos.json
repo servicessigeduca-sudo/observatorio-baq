@@ -408,11 +408,13 @@
         "nota": "a0ca44cbccc33264eaa4c21b9b039702e1d545a5"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio"
+    "confianza_ubicacion": "municipio",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "7d1b58b41b70",
@@ -437,11 +439,13 @@
         "nota": "aa6ab23e7118afc165e33b6596f6fb1e02ced71d"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio"
+    "confianza_ubicacion": "municipio",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "66cf8e633c19",
@@ -474,11 +478,13 @@
         "nota": "e261502fd0f1d93dee5fb0b74f8ceb2c1d6f3b08"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": 10.9978,
     "lon": -74.79687,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "3d1734a149dd",
@@ -504,11 +510,13 @@
         "nota": "ff8211ad56bafd78272f21dd6f8ef92fbe9e29f0"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "3549ae5cfcd0",
@@ -533,13 +541,15 @@
         "nota": "374707c8c354c05710d5ebb5c85ae16c23a9b12f"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "descartado",
     "posible_duplicado_de": [
       "ac858d345ad3"
     ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "30752173dae2",
