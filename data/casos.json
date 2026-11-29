@@ -1,17 +1,83 @@
 [
   {
-    "caso_id": "955c8561f2ba",
+    "caso_id": "f2d0023f821d",
     "tipo": "homicidio",
     "tipos": [
       "homicidio"
     ],
     "fecha": "2026-11-28",
+    "municipio": "Soledad",
+    "barrio": "Cachimbero",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "c3fe29db5c3905d5f4a73647d937849b1c1a513e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-hombre-en-el-barrio-cachimbero-en-soledad",
+        "titular": "Asesinan a un hombre en el barrio Cachimbero, en Soledad",
+        "nota": "c3fe29db5c3905d5f4a73647d937849b1c1a513e"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3126bdc6dc16"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "e0c71426d5a2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_carros"
+    ],
+    "fecha": "2026-11-28",
     "municipio": "Barranquilla",
-    "barrio": "Chiquinquirá",
+    "barrio": null,
     "medios": [
       "Diario La Libertad"
     ],
     "notas": [
+      "8e7b0be49210a583d457bba25a07c55ce7f8725d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/28/50-anos-de-carcel-para-el-asesino-de-jack-ramirez-debera-responder-por-crimen-cometido-en-barranquilla/",
+        "titular": "50 años de cárcel para el asesino de Jack Ramírez: deberá responder por crimen cometido en Barranquilla - Diario La Libertad.",
+        "nota": "8e7b0be49210a583d457bba25a07c55ce7f8725d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "955c8561f2ba",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "5c16ed439b823ce7d22ffcaf44d1101b290db8b7",
+      "86713c36451dda68c7f31173a8d8782c7e6d78bf",
       "b23cf494240394e12ee03bea1257325a416f58e7"
     ],
     "fuentes": [
@@ -20,6 +86,18 @@
         "url": "https://diariolalibertad.com/2026/11/28/asesinan-a-una-persona-en-el-barrio-chiquinquira-de-barranquilla/",
         "titular": "Asesinan a una persona en el barrio Chiquinquirá de Barranquilla - Diario La Libertad.",
         "nota": "b23cf494240394e12ee03bea1257325a416f58e7"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-bala-hombres-que-consumian-cerveza-en-chiquinquira-un-muerto-y-otro-herido",
+        "titular": "Ataque a bala a hombres que consumían cerveza en Chiquinquirá: un muerto y otro herido",
+        "nota": "5c16ed439b823ce7d22ffcaf44d1101b290db8b7"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/ataque-sicarial-en-chiquinquira-barranquilla-asesinaron-a-un-joven-e-hirieron-a-otro-mientras-tomaban-cervezas/",
+        "titular": "Ataque sicarial en Chiquinquirá, Barranquilla: asesinaron a un joven e hirieron a otro mientras tomaban cervezas",
+        "nota": "86713c36451dda68c7f31173a8d8782c7e6d78bf"
       }
     ],
     "estado": "pendiente",
@@ -27,6 +105,160 @@
     "lat": 10.976,
     "lon": -74.78683,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "94e1b299ce43",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "1ae13cfa11e0309e622ac78b717130cb73d19bd2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicario-llego-hasta-una-estacion-de-mototaxistas-y-asesino-a-un-hombre-en-el-ferry-barranquilla/",
+        "titular": "Sicario llegó hasta una estación de mototaxistas y asesinó a un hombre en El Ferry, Barranquilla",
+        "nota": "1ae13cfa11e0309e622ac78b717130cb73d19bd2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.9459,
+    "lon": -74.76568,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "4708969964db",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": "Soledad",
+    "barrio": "Los Manantiales",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "735958fcd69111f517b6e14529aac5835309ea1c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/28/asesinan-a-una-persona-a-tiros-en-el-barrio-los-manantiales-de-soledad/",
+        "titular": "Asesinan a una persona a tiros en el barrio Los Manantiales de Soledad - Diario La Libertad.",
+        "nota": "735958fcd69111f517b6e14529aac5835309ea1c"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.90189,
+    "lon": -74.8113,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "42d45a751dbb",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": "Soledad",
+    "barrio": "El Manantial",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "0ebf9e3ea7c581baa81ec38f1e2bbac2186fce72"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/asesinan-a-joven-en-el-manantial-soledad-hace-una-semana-habian-matado-a-su-hermano/",
+        "titular": "Asesinan a joven en El Manantial, Soledad: hace una semana habían matado a su hermano",
+        "nota": "0ebf9e3ea7c581baa81ec38f1e2bbac2186fce72"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.9048,
+    "lon": -74.80722,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "2276ed62ddc0",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "19091f84cf4a1107e3bd0f2d97ad8306ae89d94a",
+      "e34e7ed7fc1b062bdfa64f41528634f58620a717"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/conductor-de-un-vehiculo-fue-baleado-en-el-barrio-carrizal",
+        "titular": "Conductor de un vehículo fue baleado en el barrio Carrizal",
+        "nota": "e34e7ed7fc1b062bdfa64f41528634f58620a717"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hombre-herido-mientras-conducia-un-vehiculo-en-carrizal-es-dragoneante-del-inpec",
+        "titular": "Hombre herido mientras conducía un vehículo en Carrizal es dragoneante del Inpec",
+        "nota": "19091f84cf4a1107e3bd0f2d97ad8306ae89d94a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "21d99c4b0eda",
+    "tipo": "desaparicion",
+    "tipos": [
+      "desaparicion"
+    ],
+    "fecha": "2026-11-28",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "e4c8b9a8b3fc8c8f48848afc60a66d6f50651cce"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/28/ubpd-alerta-por-recorte-presupuestal-buscan-a-138-900-desaparecidos-en-colombia/",
+        "titular": "UBPD alerta por recorte presupuestal: buscan a 138.900 desaparecidos en Colombia - Diario La Libertad.",
+        "nota": "e4c8b9a8b3fc8c8f48848afc60a66d6f50651cce"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "f3ea7e9aebc1",
@@ -89,18 +321,22 @@
   },
   {
     "caso_id": "3126bdc6dc16",
-    "tipo": "lesiones",
+    "tipo": "homicidio",
     "tipos": [
-      "lesiones"
+      "lesiones",
+      "homicidio"
     ],
     "fecha": "2026-11-27",
-    "municipio": null,
-    "barrio": null,
+    "municipio": "Soledad",
+    "barrio": "Villa",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
-      "a88dc9b3f28f5718480c4054e138dd5390d6569f"
+      "a88dc9b3f28f5718480c4054e138dd5390d6569f",
+      "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870",
+      "cf7b8e803f474b9fd01191a2774326ce3a491b52"
     ],
     "fuentes": [
       {
@@ -108,13 +344,27 @@
         "url": "https://zonacero.com/judiciales/balacera-entre-policias-y-presuntos-delincuentes-en-villa-sol-un-patrullero-herido",
         "titular": "Balacera entre policías y presuntos delincuentes en Villa Sol: un patrullero herido",
         "nota": "a88dc9b3f28f5718480c4054e138dd5390d6569f"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/28/hombre-fue-asesinado-a-tiros-en-el-barrio-villa-del-rey-en-soledad/",
+        "titular": "Hombre fue asesinado a tiros en el barrio Villa del Rey, en Soledad - Diario La Libertad.",
+        "nota": "cf7b8e803f474b9fd01191a2774326ce3a491b52"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicarios-asesinan-hombre-en-villa-del-rey-soledad",
+        "titular": "Sicarios asesinan a hombre en Villa del Rey, Soledad",
+        "nota": "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "f2d0023f821d"
+    ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "a4f5b38966b5",
@@ -3583,17 +3833,23 @@
     "tipo": "homicidio",
     "tipos": [
       "homicidio",
-      "lesiones"
+      "lesiones",
+      "amenazas"
     ],
     "fecha": "2026-11-12",
     "municipio": "Barranquilla",
-    "barrio": "San Roque",
+    "barrio": "Rebolo",
     "medios": [
       "Diario La Libertad",
-      "Emisora Atlántico"
+      "Emisora Atlántico",
+      "Impacto News",
+      "Zona Cero"
     ],
     "notas": [
+      "31389be3c64a627ac65e4c2d63c20abe80962113",
+      "83f6581ac92e44d540012f6f0da35b718c02c206",
       "8e8dd403baf590f126ad38d243b46a269502c9a0",
+      "9f8ed5559bfeba800f05b7de2176fd73130ee8b7",
       "babb6b4c29140dab49665c40c94334a00578829f"
     ],
     "fuentes": [
@@ -3608,12 +3864,30 @@
         "url": "https://diariolalibertad.com/2026/11/14/ataque-con-cinco-granadas-contra-estacion-de-policia-en-san-roque-dejo-dos-uniformados-heridos/",
         "titular": "Ataque con cinco granadas contra estación de Policía en San Roque dejó dos uniformados heridos - Diario La Libertad.",
         "nota": "8e8dd403baf590f126ad38d243b46a269502c9a0"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/habria-recibido-amenazas-la-pista-que-rodea-el-homicidio-de-jaminson-ramirez-en-rebolo-barranquilla/",
+        "titular": "“Habría recibido amenazas”: la pista que rodea el homicidio de Jaminson Ramírez en Rebolo, Barranquilla",
+        "nota": "83f6581ac92e44d540012f6f0da35b718c02c206"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-hombre-frente-su-vivienda-en-rebolo",
+        "titular": "Asesinan a un hombre frente a su vivienda, en Rebolo",
+        "nota": "31389be3c64a627ac65e4c2d63c20abe80962113"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/28/investigan-amenazas-previas-en-el-homicidio-de-un-hombre-de-31-anos-en-el-barrio-rebolo-b7arranquilla/",
+        "titular": "Investigan amenazas previas en el homicidio de un hombre de 31 años en el barrio Rebolo, B7arranquilla - Diario La Libertad.",
+        "nota": "9f8ed5559bfeba800f05b7de2176fd73130ee8b7"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": 10.97115,
-    "lon": -74.78022,
+    "lat": 10.96307,
+    "lon": -74.77469,
     "confianza_ubicacion": "alta"
   },
   {
