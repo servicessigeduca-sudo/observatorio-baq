@@ -15,6 +15,16 @@
     "lon": -74.79921,
     "nombre_osm": "Buenos Aires, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "cachimbero|Soledad": {
+    "lat": 10.91749,
+    "lon": -74.76108,
+    "nombre_osm": "Arroyo Cachimbero, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
+  },
+  "carrizal|Barranquilla": {
+    "lat": 10.93627,
+    "lon": -74.80766,
+    "nombre_osm": "Carrizal, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "centro|Soledad": {
     "lat": 10.90611,
     "lon": -74.77269,
@@ -246,5 +256,10 @@
     "lat": 10.9115,
     "lon": -74.79152,
     "nombre_osm": "Villa Soledad, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
+  },
+  "villa|Soledad": {
+    "lat": 10.92072,
+    "lon": -74.80399,
+    "nombre_osm": "Villa Estadio II, Soledad, Atlántico, RAP Caribe, Colombia"
   }
 }

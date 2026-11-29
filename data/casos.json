@@ -26,9 +26,9 @@
     "posible_duplicado_de": [
       "3126bdc6dc16"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.91749,
+    "lon": -74.76108,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "e0c71426d5a2",
@@ -227,9 +227,9 @@
     "estado": "pendiente",
     "posible_duplicado_de": [],
     "municipio_deducido": true,
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.93627,
+    "lon": -74.80766,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "21d99c4b0eda",
@@ -362,9 +362,9 @@
     "posible_duplicado_de": [
       "f2d0023f821d"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.92072,
+    "lon": -74.80399,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "a4f5b38966b5",
