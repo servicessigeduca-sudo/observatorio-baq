@@ -22,13 +22,15 @@
         "nota": "c3fe29db5c3905d5f4a73647d937849b1c1a513e"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "publicado",
     "posible_duplicado_de": [
       "3126bdc6dc16"
     ],
     "lat": 10.91749,
     "lon": -74.76108,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "e0c71426d5a2",
@@ -54,11 +56,14 @@
         "nota": "8e7b0be49210a583d457bba25a07c55ce7f8725d"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio"
+    "confianza_ubicacion": "municipio",
+    "motivo_descarte": "captura_o_judicial",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "955c8561f2ba",
@@ -100,11 +105,13 @@
         "nota": "86713c36451dda68c7f31173a8d8782c7e6d78bf"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "lat": 10.976,
     "lon": -74.78683,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "94e1b299ce43",
@@ -129,11 +136,13 @@
         "nota": "1ae13cfa11e0309e622ac78b717130cb73d19bd2"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "lat": 10.9459,
     "lon": -74.76568,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "4708969964db",
@@ -158,11 +167,13 @@
         "nota": "735958fcd69111f517b6e14529aac5835309ea1c"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "lat": 10.90189,
     "lon": -74.8113,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "42d45a751dbb",
@@ -188,11 +199,13 @@
         "nota": "0ebf9e3ea7c581baa81ec38f1e2bbac2186fce72"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": 10.9048,
     "lon": -74.80722,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "2276ed62ddc0",
@@ -224,12 +237,14 @@
         "nota": "19091f84cf4a1107e3bd0f2d97ad8306ae89d94a"
       }
     ],
-    "estado": "pendiente",
+    "estado": "publicado",
     "posible_duplicado_de": [],
     "municipio_deducido": true,
     "lat": 10.93627,
     "lon": -74.80766,
-    "confianza_ubicacion": "alta"
+    "confianza_ubicacion": "alta",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "21d99c4b0eda",
@@ -254,11 +269,13 @@
         "nota": "e4c8b9a8b3fc8c8f48848afc60a66d6f50651cce"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "f3ea7e9aebc1",
@@ -283,11 +300,14 @@
         "nota": "24c8bf4713db577598cab43201b239c1f5a21b6a"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "municipio"
+    "confianza_ubicacion": "municipio",
+    "motivo_descarte": "captura_o_judicial",
+    "revisado_por": "servicessigeduca-sudo",
+    "revisado_en": "2026-11-29"
   },
   {
     "caso_id": "4d32510d1aac",
