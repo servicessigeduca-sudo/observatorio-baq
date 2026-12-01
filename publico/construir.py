@@ -489,7 +489,8 @@ def _derivar_municipios(cm: list[dict], mes: str, oficial: dict, ultimo_oficial:
     if (len({c["ambito"] for c in derivados}) != len(MUNICIPIOS) or any(c["valor"] < 0 for c in derivados)
             or not amb or amb["medio"] not in medios_acum or sum(c["valor"] for c in derivados) != amb["valor"]):
         return base
-    return base + derivados
+    orden = lambda c: (cierres_mod.AMBITOS.index(c["ambito"]) if c["ambito"] in cierres_mod.AMBITOS else 99, not c["completo"])
+    return sorted(base + derivados, key=orden)
 
 
 def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=None, oficial=None) -> tuple[list[dict], dict]:

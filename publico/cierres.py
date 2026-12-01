@@ -156,7 +156,7 @@ def principal(cifras: list[dict], ambito: str) -> dict | None:
     grupos: dict[tuple, list[dict]] = defaultdict(list)
     for c in del_ambito:
         grupos[(c["valor"], c["delito"], c["hasta"])].append(c)
-    mejor = max(grupos.values(), key=lambda g: (any(c["revisado"] for c in g), len(g), max(c["fecha_publicacion"] for c in g)))
+    mejor = max(grupos.values(), key=lambda g: (any(c["revisado"] for c in g), any(c["completo"] for c in g), len(g), max(c["fecha_publicacion"] for c in g)))
     base = dict(mejor[0])
     base["medios"] = [{"medio": c["medio"], "url": c["url"]} for c in mejor]
     base["anio_anterior"] = next((c["anio_anterior"] for c in mejor if c.get("anio_anterior") is not None), None)
