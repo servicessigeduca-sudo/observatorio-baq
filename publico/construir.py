@@ -416,7 +416,8 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
         if not inicio_prensa or mes < _mes(inicio_prensa):
             pr = None  # antes de la recolección diaria, la prensa no se puede comparar
         fuente_principal = "registro" if reg is not None else ("oficial" if of is not None else "prensa")
-        cm = cierres.get(mes, [])
+        # Las cifras de medios solo se usan cuando el mes no tiene datos propios (Policía o base de homicidios).
+        cm = cierres.get(mes, []) if reg is None and of is None else []
         if reg is None and of is None and pr is None and not cm:
             continue
         principal = {"registro": reg, "oficial": of, "prensa": pr}[fuente_principal]
@@ -444,7 +445,7 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             frases.append(f"El barrio con más casos fue {top[0][0][0]} ({top[0][0][1]}), con {top[0][1]}.")
         if of is not None and reg is not None:
             frases.append(f"La Policía Nacional registró {of} en el mismo mes; la comparación entre fuentes está al final del informe.")
-        if cm and (incompleto or of is None):
+        if cm:
             f = cierres_mod.frase(nombre_mes(mes), cm)
             if f:
                 frases.append(f)

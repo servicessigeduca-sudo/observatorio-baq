@@ -10,7 +10,7 @@ Cada informe tiene siempre las mismas siete secciones, en el mismo orden. `pytho
 ## 1. Resumen
 Tres o cuatro frases en lenguaje claro, sin adjetivos que dramaticen ni minimicen:
 1. Cuántos casos hubo y según qué fuente.
-5. Si el mes aún no tiene datos completos, la cifra de cierre de prensa de mayor alcance, con el medio y «cifra de prensa, no oficial».
+5. Si el mes aún no tiene datos de la Policía ni de la base de homicidios, la cifra de cierre de prensa de mayor alcance, con el medio y «cifra de prensa, no oficial».
 2. Comparación con el mes anterior, solo si ambos meses están completos.
 3. Barrio con más casos, solo si tiene 3 o más.
 4. Cifra de la Policía del mismo mes, si ya está publicada.
@@ -21,10 +21,10 @@ Tarjetas: homicidios según el registro (con variación), según la Policía, se
 ## 3. Tarjetas del mes
 Una tarjeta por fuente, cada una con botón para compartirla como imagen (`compartir.js`): la cifra del mes, la variación frente al mes anterior y frente al mismo mes del año anterior.
 - **Policía (SIEDCO)** y **base de homicidios 2026**, cuando tienen el mes.
-- **Cifras de cierre de prensa:** una por ámbito (área metropolitana, Atlántico, Barranquilla, Soledad…). Si varios medios dan cifras distintas, sale la que más medios repiten. La tarjeta dice «Informado por ‹medio›» y «Cifra de prensa, no oficial». Si la cifra va hasta un día del mes, lo dice.
+- **Cifras de cierre de prensa:** solo en los meses que aún no tienen datos de la Policía ni de la base de homicidios. Una por ámbito (área metropolitana, Atlántico, Barranquilla, Soledad…). Si varios medios dan cifras distintas, sale la que más medios repiten. La tarjeta dice «Informado por ‹medio›» y «Cifra de prensa, no oficial». Si la cifra va hasta un día del mes, lo dice.
 - El mes anterior se compara con la cifra de prensa del mismo ámbito; si no hay, con la Policía. El año anterior sale de la Policía (o de la cifra que dé la misma nota, para el departamento). Cuando la comparación usa otra fuente, la tarjeta lo dice.
 
-Debajo, la lista de todas las cifras de cierre que publicaron los medios, con enlace.
+Debajo, en esos mismos meses, la lista de todas las cifras de cierre que publicaron los medios, con enlace.
 
 Las cifras salen de `data/cifras_prensa.json` (revisadas a mano) y de las notas del scraper con frases como «cerró octubre con 25 homicidios» (`publico/cierres.py`), que salen como «sin revisar» hasta que se copian al archivo.
 
