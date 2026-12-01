@@ -42,7 +42,7 @@
       var op={};for(var k in o._barras[2])op[k]=o._barras[2][k];if(vertical)op.alto=320;
       OBAQ.barrasMes(t,o._barras[0],o._barras[1],op);dest[i].innerHTML=t.innerHTML;t.remove()});
     var pie=document.createElement("div");pie.className="cap-pie";
-    pie.innerHTML="<span></span><b></b>";pie.firstChild.textContent=(bloque.getAttribute("data-fuente")||(C?C.fuente:""))+" Cifras provisionales.";pie.lastChild.textContent=sitio();
+    pie.innerHTML="<span></span><b></b>";var fte=bloque.getAttribute("data-fuente")||(C?C.fuente:"");pie.firstChild.textContent=fte+(/no oficial/.test(fte)?"":" Cifras provisionales.");pie.lastChild.textContent=sitio();
     caja.appendChild(pie);
     document.body.appendChild(caja);
     var ancho=1080;if(!vertical)[].forEach.call(caja.querySelectorAll(".tablewrap"),function(t){ancho=Math.max(ancho,t.scrollWidth+96)});

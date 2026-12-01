@@ -649,3 +649,28 @@ details.mas>summary:hover{text-decoration:underline}
   .t-ayuda{display:block;font-size:12.5px;color:var(--muted);text-align:center;margin:8px 0 0}
 }
 @media (max-width:640px) and (prefers-reduced-motion:reduce){.t-prog span i{transition:none}}
+
+/* Tarjetas del informe descargadas en vertical (1080 × 1350): ocupan todo el alto,
+   las barras van de lado a lado y el lugar y la fuente salen una sola vez. */
+.captura.vertical>.tcard{flex:1;display:flex;flex-direction:column;gap:0;min-height:0;border:0}
+.captura.vertical .tcard .t-amb,.captura.vertical .tcard .t-fte{display:none}
+.captura.vertical .tcard h3{font-size:44px;line-height:1.15;letter-spacing:-.01em;margin:6px 0 0}
+.captura.vertical .tcard .t-cab{align-items:center;margin-top:12px}
+.captura.vertical .tcard .t-num{font-size:220px;line-height:.95;letter-spacing:-.04em;display:flex;flex-direction:column}
+.captura.vertical .tcard .t-num small{font-size:40px;font-weight:700;color:var(--ink);margin:4px 0 0 6px;letter-spacing:-.01em}
+.captura.vertical .tcard .t-pct{margin:0;padding:22px 28px;border-radius:24px;background:var(--band)}
+.captura.vertical .tcard .t-pct b{font-size:96px;letter-spacing:-.03em}
+.captura.vertical .tcard .t-pct small{font-size:30px;color:var(--ink)}
+.captura.vertical .tcard .t-etqs{margin-top:20px;gap:12px}
+.captura.vertical .tcard .etq{font-size:22px;padding:8px 16px;border-radius:999px}
+.captura.vertical .tcard .t-barras{flex:1;height:auto;min-height:340px;gap:36px;margin-top:36px;padding-bottom:52px}
+.captura.vertical .tcard .tb{max-width:none}
+.captura.vertical .tcard .tb-v{font-size:40px;font-weight:800;margin-bottom:10px}
+.captura.vertical .tcard .tb-b{max-height:calc(100% - 56px);border-radius:14px 14px 0 0}
+.captura.vertical .tcard .tb-l{font-size:28px;bottom:-46px}
+.captura.vertical .tcard .t-var{font-size:30px;gap:12px 22px;margin-top:30px;line-height:1.3}
+.captura.vertical .tcard .t-var b{font-weight:800}
+.captura.vertical .cap-pie{font-size:22px;line-height:1.4;margin-top:36px;padding-top:20px}
+.captura.vertical .cap-pie span{color:var(--ink)}
+.captura.vertical .tcard .tb{height:auto;align-self:stretch}
+.captura.vertical .tcard .t-var span{color:var(--ink)}
