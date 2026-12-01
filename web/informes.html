@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261201a">
+<link rel="stylesheet" href="estilos.css?v=20261201b">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -121,6 +121,23 @@
     var f=v.fuente&&v.fuente!==fuenteTarjeta?(v.fuente==="prensa"?", prensa":v.fuente.indexOf("Policía")===0?", Policía":", "+esc(v.fuente)):"";
     return '<b class="'+cl+'">'+txt+"</b><span>frente a "+esc(O.mes(v.mes))+" ("+O.num(v.valor)+f+")</span>";
   }
+  // Porcentaje destacado: frente al año anterior si existe, si no frente al mes anterior.
+  function pct(t){
+    var v=t.vs_anio||t.vs_mes;if(!v||v.pct==null)return "";
+    var cl=v.dif>0?"up":(v.dif<0?"dn":""),fl=v.dif>0?"▲":(v.dif<0?"▼":"=");
+    return '<p class="t-pct '+cl+'"><b>'+fl+" "+Math.abs(v.pct)+' %</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
+  }
+  // Barras: mismo mes del año anterior, mes anterior y el mes del informe, con su valor encima.
+  function barras(t,periodo){
+    var b=[];
+    if(t.vs_anio)b.push({mes:t.vs_anio.mes,v:t.vs_anio.valor});
+    if(t.vs_mes)b.push({mes:t.vs_mes.mes,v:t.vs_mes.valor});
+    if(!b.length)return "";
+    b.push({mes:periodo,v:t.valor,actual:true,parcial:!!t.parcial});
+    var mx=Math.max.apply(null,b.map(function(x){return x.v}).concat([1]));
+    return '<div class="t-barras" role="img" aria-label="'+esc(b.map(function(x){return O.mes(x.mes)+": "+x.v}).join(", "))+'">'+b.map(function(x){
+      return '<div class="tb'+(x.actual?" actual":"")+(x.parcial?" parcial":"")+'" title="'+esc(O.mes(x.mes)+": "+O.num(x.v))+'"><span class="tb-v">'+O.num(x.v)+'</span><span class="tb-b" style="height:'+Math.max(2,100*x.v/mx).toFixed(1)+'%"></span><span class="tb-l">'+esc(O.mes(x.mes,true))+"</span></div>"}).join("")+"</div>";
+  }
   function tarjetas(d){
     var ts=d.tarjetas||[],sec=$("s-tarjetas");sec.hidden=!ts.length;if(!ts.length)return;
     var mes=O.mes(d.periodo);
@@ -129,8 +146,9 @@
       var medios=prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
       return '<article class="tcard'+(prensa?" prensa":"")+'" data-contexto="'+esc(t.ambito+" · "+mes)+'" data-fuente="'+esc((prensa?t.fuente:"Fuente: "+t.fuente)+".")+'">'+
         '<p class="t-amb">'+esc(t.ambito)+" · "+esc(mes)+"</p><h3>"+esc(t.titulo)+"</h3>"+
-        '<p class="t-num">'+O.num(t.valor)+"<small>"+esc(t.unidad)+"</small></p>"+
+        '<div class="t-cab"><p class="t-num">'+O.num(t.valor)+"<small>"+esc(t.unidad)+"</small></p>"+pct(t)+"</div>"+
         '<div class="t-etqs">'+(t.parcial?'<span class="etq inc">'+esc(t.parcial)+"</span>":"")+(prensa?'<span class="etq">Cifra de prensa, no oficial'+(t.revisado===false?" · sin revisar":"")+"</span>":"")+"</div>"+
+        barras(t,d.periodo)+
         '<div class="t-var">'+comparar(t.vs_mes,"Mes anterior",fte)+comparar(t.vs_anio,"Año anterior",fte)+"</div>"+
         '<p class="t-fte">'+medios+"</p></article>"}).join("");
     [].forEach.call($("tarjetas").querySelectorAll(".tcard"),function(c){OBAQ.compartible&&OBAQ.compartible(c)});
