@@ -370,9 +370,10 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
                     "valor": c["valor"], "fuente": "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
                     "medios": c["medios"], "revisado": c["revisado"],
                     "parcial": hasta or (None if c["completo"] else "Cifra parcial"),
-                    "vs_mes": (_variacion(c["valor"], p["valor"], ant, fuente="prensa") if p and p["delito"] == c["delito"]
-                               else _variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)") if c["delito"] == "homicidio" else None),
-                    "vs_anio": anio_previo(c["valor"], ambito, c.get("anio_anterior")) if c["delito"] == "homicidio" else None})
+                    # Primero nuestros datos (Policía); si no cubren el ámbito, la cifra de prensa del mes anterior.
+                    "vs_mes": (_variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)")
+                               or (_variacion(c["valor"], p["valor"], ant, fuente="prensa") if p else None)),
+                    "vs_anio": anio_previo(c["valor"], ambito, c.get("anio_anterior"))})
     if pr is not None and not out:
         out.append({"tipo": "prensa", "titulo": "Homicidios en las noticias", "ambito": "Área metropolitana", "unidad": "homicidios",
                     "valor": pr, "fuente": "Conteo del observatorio en la prensa local", "medios": [],
@@ -416,7 +417,8 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
         if not inicio_prensa or mes < _mes(inicio_prensa):
             pr = None  # antes de la recolección diaria, la prensa no se puede comparar
         fuente_principal = "registro" if reg is not None else ("oficial" if of is not None else "prensa")
-        cm = cierres.get(mes, [])
+        # Las cifras de medios solo se usan cuando el mes no tiene datos propios (Policía o base de homicidios).
+        cm = cierres.get(mes, []) if reg is None and of is None else []
         if reg is None and of is None and pr is None and not cm:
             continue
         principal = {"registro": reg, "oficial": of, "prensa": pr}[fuente_principal]
@@ -444,7 +446,7 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             frases.append(f"El barrio con más casos fue {top[0][0][0]} ({top[0][0][1]}), con {top[0][1]}.")
         if of is not None and reg is not None:
             frases.append(f"La Policía Nacional registró {of} en el mismo mes; la comparación entre fuentes está al final del informe.")
-        if cm and (incompleto or of is None):
+        if cm:
             f = cierres_mod.frase(nombre_mes(mes), cm)
             if f:
                 frases.append(f)
