@@ -616,8 +616,8 @@ details.mas>summary:hover{text-decoration:underline}
 .cierres-lista li{margin:4px 0}
 .cierres-lista a{color:var(--ink);font-weight:600}
 .tcard .t-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.tcard .t-pct{margin:0 0 6px;text-align:right;line-height:1.1}
-.tcard .t-pct b{display:block;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.tcard .t-pct{flex-shrink:0;margin:0 0 6px;text-align:right;line-height:1.1}
+.tcard .t-pct b{display:block;white-space:nowrap;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
 .tcard .t-pct small{font-size:12.5px;color:var(--muted);font-weight:600}
 .tcard .t-pct.up b{color:var(--hot)}.tcard .t-pct.dn b{color:var(--primary)}
 .tcard .t-barras{display:flex;align-items:flex-end;gap:14px;height:128px;margin:10px 0 4px;padding-bottom:20px;border-bottom:1px solid var(--line);position:relative}

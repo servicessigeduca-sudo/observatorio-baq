@@ -13,7 +13,10 @@
     return lib;
   }
   function contexto(b){var C=window.OBAQ&&OBAQ.captura;return b.getAttribute("data-contexto")||(C?C.contexto():"")}
-  function sitio(){var p=location.pathname.replace(/[^/]*$/,"");return (location.host+p).replace(/\/$/,"")}
+  // Dirección que va en el pie de cada imagen. Vacía por ahora: se pondrá el dominio propio
+  // (observatoriobq.com) cuando esté comprado.
+  var DOMINIO="";
+  function sitio(){return DOMINIO}
   function slug(t){return t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").replace(/^(.{0,90})-.*$/,function(t,a){return t.length>90?a:t})}
 
   // Formato: vertical (1080 × 1350) desde el celular, para WhatsApp e historias;

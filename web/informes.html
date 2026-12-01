@@ -111,7 +111,7 @@
 
 <script src="comun.js?v=20261124a"></script>
 <script src="datos.js?v=20261124a"></script>
-<script src="compartir.js?v=20261201a"></script>
+<script src="compartir.js?v=20261201c"></script>
 <script>
 (function(){
   var O=OBAQ,$=O.$,esc=O.esc;
@@ -130,7 +130,7 @@
     var v=t.vs_anio||(t.vs_mes&&!t.vs_mes.provisional?t.vs_mes:null);if(!v||v.pct==null||t.parcial)return "";
     var cl=v.dif>0?"up":(v.dif<0?"dn":""),fl=v.dif>0?"▲":(v.dif<0?"▼":"=");
     if(!v.dif)return '<p class="t-pct"><b>= igual</b><small>que en '+esc(O.mes(v.mes,true))+"</small></p>";
-    return '<p class="t-pct '+cl+'"><b>'+fl+" "+Math.abs(v.pct)+' %</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
+    return '<p class="t-pct '+cl+'"><b>'+fl+"\u00a0"+Math.abs(v.pct)+'\u00a0%</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
   }
   // Barras: mismo mes del año anterior, mes anterior y el mes del informe, con su valor encima.
   function barras(t,periodo){
