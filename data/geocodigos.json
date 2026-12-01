@@ -4,6 +4,11 @@
     "lon": -74.81595,
     "nombre_osm": "7 de Abril, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "alfonso lopez|Barranquilla": {
+    "lat": 10.96659,
+    "lon": -74.79222,
+    "nombre_osm": "Alfonso López, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "alto prado|Barranquilla": {
     "lat": 11.01094,
     "lon": -74.81134,
@@ -14,6 +19,21 @@
     "lat": 10.94081,
     "lon": -74.79921,
     "nombre_osm": "Buenos Aires, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
+  "cachimbero|Soledad": {
+    "lat": 10.91749,
+    "lon": -74.76108,
+    "nombre_osm": "Arroyo Cachimbero, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
+  },
+  "carrizal|Barranquilla": {
+    "lat": 10.93627,
+    "lon": -74.80766,
+    "nombre_osm": "Carrizal, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
+  "centro|Soledad": {
+    "lat": 10.90611,
+    "lon": -74.77269,
+    "nombre_osm": "Centro Comercial - Carnaval, Soledad, Atlántico, RAP Caribe, Colombia"
   },
   "chiquinquira|Barranquilla": {
     "lat": 10.976,
@@ -138,6 +158,11 @@
     "lon": -74.81592,
     "nombre_osm": "Los Almendros, Soledad, Atlántico, RAP Caribe, Colombia"
   },
+  "los angeles i|Barranquilla": {
+    "lat": 10.97172,
+    "lon": -74.8434,
+    "nombre_osm": "Los Ángeles I, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "los cedros|Soledad": {
     "lat": 10.91567,
     "lon": -74.80778,
@@ -236,5 +261,10 @@
     "lat": 10.9115,
     "lon": -74.79152,
     "nombre_osm": "Villa Soledad, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
+  },
+  "villa|Soledad": {
+    "lat": 10.92072,
+    "lon": -74.80399,
+    "nombre_osm": "Villa Estadio II, Soledad, Atlántico, RAP Caribe, Colombia"
   }
 }

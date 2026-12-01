@@ -6,7 +6,7 @@ Observatorio abierto de la seguridad en Barranquilla y su área metropolitana: u
 
 - **[Inicio](https://servicessigeduca-sudo.github.io/observatorio-baq/):** titular de la semana que se actualiza solo, buscador por barrio o municipio, vista previa del mapa, fuentes y límites, y enlace al último informe.
 - **[Mapa](https://servicessigeduca-sudo.github.io/observatorio-baq/mapa.html):** un punto aproximado por caso (al azar dentro de su zona), homicidios por barrio con los límites de OpenStreetMap y mapa de calor en metros reales, con filtros de periodo, delito, municipio y modalidad guardados en la URL, y casos recientes de prensa.
-- **[Informes](https://servicessigeduca-sudo.github.io/observatorio-baq/informes.html):** un informe por mes con plantilla fija y archivo por fecha.
+- **[Informes](https://servicessigeduca-sudo.github.io/observatorio-baq/informes.html):** un informe por mes con plantilla fija y archivo por fecha. Cada uno trae tarjetas para compartir como imagen con la cifra del mes frente al mes anterior y al año anterior, incluidas las cifras de cierre que publican los medios mientras llegan los datos oficiales.
 - **[Prensa vs. oficial](https://servicessigeduca-sudo.github.io/observatorio-baq/prensa-oficial.html):** qué parte de los casos llega a los medios, por municipio y mes.
 - **[Estadísticas oficiales](https://servicessigeduca-sudo.github.io/observatorio-baq/estadisticas.html):** los delitos que registra la Policía desde 2003 en los cinco municipios del área. Tiene media móvil de 12 meses, mapas de calor por mes y por día de la semana, variación anual por tipo de delito, promedios por periodo de Presidencia, Alcaldía y Gobernación, el peso de Barranquilla frente al resto del área, y arma, género y edad. Cada vista se descarga en CSV.
 - **[Metodología y datos](https://servicessigeduca-sudo.github.io/observatorio-baq/metodologia.html):** cómo se obtienen y procesan los datos, y descargas.
@@ -22,6 +22,7 @@ Los datos salen de notas publicadas por Zona Cero, Diario La Libertad, Emisora A
 | Archivo | Qué contiene |
 | --- | --- |
 | [`data/publico/`](data/publico) | Lo que publica el sitio: casos de prensa sin titulares, conteos del registro de homicidios 2026, comparación prensa vs. oficial, informes mensuales y diccionario de variables (CSV y JSON) |
+| [`data/cifras_prensa.json`](data/cifras_prensa.json) | Cifras de cierre de mes que publican los medios (p. ej. «Barranquilla cerró octubre con 25 homicidios»): mes, ámbito, cifra, medio y enlace. Se editan a mano; el informe del mes las muestra como cifras de prensa, no oficiales, mientras llegan los datos de la Policía |
 | [`data/casos.json`](data/casos.json) | Uso interno: un registro por hecho, con titulares y ubicación aproximada. El sitio no lo publica |
 | [`data/notas.json`](data/notas.json) | Una entrada por noticia: medio, titular, fecha, enlace y resumen corto |
 | [`data/oficiales.json`](data/oficiales.json) | Delitos registrados por la Policía (SIEDCO) en los cinco municipios del área desde 2003: por mes, día de la semana, arma, género y edad, y qué años cubre cada delito. Sin barrio: la Policía no lo publica |

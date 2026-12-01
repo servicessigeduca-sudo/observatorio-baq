@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261126a">
+<link rel="stylesheet" href="estilos.css?v=20261201b">
 </head>
 <body class="informe">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -61,9 +61,17 @@
   <div class="kpis" id="cifras"></div>
 </div></section>
 
+<section class="sec" id="s-tarjetas" hidden><div class="in">
+  <p class="eyebrow">3 · Tarjetas del mes</p>
+  <h2 class="t" id="tj-tit">El mes frente al anterior y frente al año pasado</h2>
+  <p class="sub" id="tj-sub">Cada tarjeta se puede compartir como imagen con el botón de la esquina. Las de prensa muestran el medio que dio la cifra; no son cifras oficiales.</p>
+  <div class="tcards" id="tarjetas"></div>
+  <div id="cierres"></div>
+</div></section>
+
 <section class="sec"><div class="in grid2 g11">
   <div>
-    <p class="eyebrow">3 · Zonas</p>
+    <p class="eyebrow">4 · Zonas</p>
     <h2 class="t" id="z-tit">Casos por municipio</h2>
     <div class="hbar tipos" id="munis"></div>
   </div>
@@ -74,7 +82,7 @@
 </div></section>
 
 <section class="sec"><div class="in">
-  <p class="eyebrow">4 · Tendencia</p>
+  <p class="eyebrow">5 · Tendencia</p>
   <h2 class="t" id="t-tit">Homicidios por mes</h2>
   <div class="chart" id="tend" style="margin-top:12px"></div>
   <div class="keyrow" id="t-key"></div>
@@ -82,14 +90,14 @@
 </div></section>
 
 <section class="sec"><div class="in">
-  <p class="eyebrow">5 · Comparación con cifras oficiales</p>
+  <p class="eyebrow">6 · Comparación con cifras oficiales</p>
   <h2 class="t" id="c-tit">Las tres fuentes en el mismo mes</h2>
   <div id="comp"></div>
   <p class="no-imprimir" style="margin-top:10px"><a class="link" href="prensa-oficial.html">Ver noticias frente a cifras oficiales, por municipio y mes</a></p>
 </div></section>
 
 <section class="sec"><div class="in">
-  <p class="eyebrow">6 · Limitaciones</p>
+  <p class="eyebrow">7 · Limitaciones</p>
   <ul class="lista-lim" id="lim"></ul>
   <h3 style="font-size:17px;margin:22px 0 8px">Cita sugerida</h3>
   <p class="cita" id="cita"></p>
@@ -106,10 +114,37 @@
 
 <script src="comun.js?v=20261124a"></script>
 <script src="datos.js?v=20261124a"></script>
+<script src="compartir.js?v=20261201a"></script>
 <script>
 (function(){
   var O=OBAQ,$=O.$,esc=O.esc;
   var FUENTE={registro:"la base de homicidios",oficial:"la Policía Nacional",prensa:"la prensa local"};
+  // Tarjetas del mes: cifra de cada fuente, frente al mes anterior y al mismo mes del año anterior.
+  function comparar(v,etq,fuenteTarjeta){
+    if(!v)return '<b>—</b><span>'+etq+": sin dato</span>";
+    var cl=v.dif>0?"up":(v.dif<0?"dn":""),txt=v.pct==null?"Igual":O.signo(v.pct)+" ("+(v.dif>0?"+":"")+v.dif+")";
+    var f=v.fuente&&v.fuente!==fuenteTarjeta?(v.fuente==="prensa"?", prensa":v.fuente.indexOf("Policía")===0?", Policía":", "+esc(v.fuente)):"";
+    return '<b class="'+cl+'">'+txt+"</b><span>frente a "+esc(O.mes(v.mes))+" ("+O.num(v.valor)+f+")</span>";
+  }
+  function tarjetas(d){
+    var ts=d.tarjetas||[],sec=$("s-tarjetas");sec.hidden=!ts.length;if(!ts.length)return;
+    var mes=O.mes(d.periodo);
+    $("tarjetas").innerHTML=ts.map(function(t){
+      var prensa=t.tipo==="prensa_cierre",fte=prensa?"prensa":t.fuente;
+      var medios=prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
+      return '<article class="tcard'+(prensa?" prensa":"")+'" data-contexto="'+esc(t.ambito+" · "+mes)+'" data-fuente="'+esc((prensa?t.fuente:"Fuente: "+t.fuente)+".")+'">'+
+        '<p class="t-amb">'+esc(t.ambito)+" · "+esc(mes)+"</p><h3>"+esc(t.titulo)+"</h3>"+
+        '<p class="t-num">'+O.num(t.valor)+"<small>"+esc(t.unidad)+"</small></p>"+
+        '<div class="t-etqs">'+(t.parcial?'<span class="etq inc">'+esc(t.parcial)+"</span>":"")+(prensa?'<span class="etq">Cifra de prensa, no oficial'+(t.revisado===false?" · sin revisar":"")+"</span>":"")+"</div>"+
+        '<div class="t-var">'+comparar(t.vs_mes,"Mes anterior",fte)+comparar(t.vs_anio,"Año anterior",fte)+"</div>"+
+        '<p class="t-fte">'+medios+"</p></article>"}).join("");
+    [].forEach.call($("tarjetas").querySelectorAll(".tcard"),function(c){OBAQ.compartible&&OBAQ.compartible(c)});
+    var cs=d.prensa_cierre||[];
+    $("cierres").innerHTML=cs.length?'<h3 style="font-size:17px;margin:22px 0 4px">Todas las cifras de cierre que publicaron los medios</h3><ul class="cierres-lista">'+cs.map(function(c){
+      var corte=c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
+      return "<li><b>"+O.num(c.valor)+"</b> "+esc(c.delito==="homicidio"?"homicidios":c.delito)+" en "+esc(c.ambito)+" ("+corte+") · "+'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.medio)+" ↗</a>, "+O.dia(c.fecha_publicacion)+(c.revisado?"":" · sin revisar")+"</li>"}).join("")+
+      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad, área metropolitana o departamento), así que las cifras pueden no coincidir entre sí ni con la Policía.</p>':"";
+  }
   O.cargar("data/publico/informes/index.json").then(function(idx){
     var lista=idx.informes||[];if(!lista.length)throw new Error("sin informes");
     var p=new URLSearchParams(location.search).get("p"),sel=lista.filter(function(i){return i.periodo===p})[0]||lista.filter(function(i){return i.estado==="completo"})[0]||lista[0];
@@ -125,6 +160,7 @@
     $("resumen").innerHTML=d.resumen.length?d.resumen.map(function(f){return "<p>"+esc(f)+"</p>"}).join(""):'<p class="estado">Sin datos para este mes.</p>';
     $("cifras").innerHTML=d.cifras.map(function(c){return '<div class="kpi"><span class="k">'+esc(c.etiqueta)+'</span><b>'+(c.valor==null?"—":O.num(c.valor))+"</b><small>"+
       (c.comparacion==null?(c.valor==null?"Aún no publicado":""):(c.frente_a&&c.frente_a.charAt(0)==="%"?c.comparacion+" "+esc(c.frente_a):'<span class="'+(c.comparacion>0?"up":"dn")+'">'+O.signo(c.comparacion)+"</span> frente a "+esc(c.frente_a)))+"</small></div>"}).join("");
+    tarjetas(d);
     var mu=d.zonas.municipios,mx=Math.max.apply(null,[1].concat(mu.map(function(m){return m.casos})));
     $("z-tit").textContent=mu.length?mu[0].nombre+" concentró "+Math.round(100*mu[0].casos/mu.reduce(function(t,m){return t+m.casos},0))+" % de los casos":"Casos por municipio";
     $("munis").innerHTML=mu.length?mu.map(function(m){return '<div class="hrow"><span>'+esc(m.nombre)+'</span><span class="track"><span class="fill" style="width:'+(100*m.casos/mx)+'%">'+m.casos+"</span></span></div>"}).join(""):'<p class="estado">Sin casos con municipio.</p>';

@@ -645,5 +645,44 @@ details.mas>summary:hover{text-decoration:underline}
   .informe .lista-lim li+li{margin-top:2px}
   .informe .lista-lim+h3{margin-top:14px!important}
   .informe .cita{font:9pt/1.45 var(--f-sans);background:var(--band);border-radius:4px;padding:7px 10px;word-break:normal;overflow-wrap:anywhere}
+  .informe .tcards{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 0}
+  .informe .tcard{border-radius:6px;padding:8px 10px;gap:2px;break-inside:avoid}
+  .informe .tcard .t-amb{font-size:7pt}
+  .informe .tcard h3{font-size:9.5pt!important;margin:0!important;line-height:1.25}
+  .informe .tcard .t-num{font-size:19pt;margin:1px 0}
+  .informe .tcard .t-num small{font-size:8pt}
+  .informe .tcard .t-var{font-size:8pt;gap:1px 6px;margin:2px 0 0}
+  .informe .tcard .t-fte{font-size:7.5pt;margin-top:3px}
+  .informe .tcard .etq{font-size:6.5pt;padding:1px 6px}
+  .informe .tcard.prensa{border-left-width:3px}
+  .informe #cierres h3{margin-top:10px!important}
+  .informe .cierres-lista{font-size:8.5pt;padding-left:14pt;margin-top:2px}
+  .informe .cierres-lista li{margin:1px 0}
+  .informe .sub{font-size:9pt;margin:0 0 4px;color:var(--muted)}
   .informe .pie-imprimir{margin-top:16px;padding-top:6px;border-top:1px solid var(--line);font-size:7.5pt;color:var(--muted)}
 }
+
+/* Informes: tarjetas del mes para compartir como imagen */
+.tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:18px 0 8px}
+.tcard{background:var(--band);border-radius:16px;padding:16px 18px 14px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tcard .t-amb{font-size:13px;font-weight:700;color:var(--muted);margin:0;text-transform:uppercase;letter-spacing:.04em}
+.tcard h3{font-size:16px;margin:0;line-height:1.3}
+.tcard .t-num{font-size:44px;font-weight:800;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums;margin:2px 0}
+.tcard .t-num small{font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:6px}
+.tcard .t-var{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:14px;margin:4px 0 2px}
+.tcard .t-var b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tcard .t-var span{color:var(--muted)}
+.tcard .t-fte{font-size:13px;color:var(--muted);margin:6px 0 0;line-height:1.4}
+.tcard .t-fte a{color:inherit;font-weight:700}
+.tcard .t-etqs{display:flex;flex-wrap:wrap;gap:6px}.tcard .t-etqs:empty{display:none}
+.tcard.prensa{border-left:4px solid var(--flag-y)}
+.captura .tcard{background:transparent;padding:0;border:0}
+.captura .tcard .t-num{font-size:120px}
+.captura .tcard h3{font-size:30px}
+.captura .tcard .t-amb{font-size:20px}
+.captura .tcard .t-var{font-size:26px;gap:8px 18px;margin-top:18px}
+.captura .tcard .t-fte{font-size:18px}
+.captura .tcard .etq{font-size:16px;padding:5px 12px}.captura .tcard .t-etqs{gap:10px}
+.cierres-lista{font-size:14px;margin:14px 0 0;padding-left:18px;color:var(--muted)}
+.cierres-lista li{margin:4px 0}
+.cierres-lista a{color:var(--ink);font-weight:600}

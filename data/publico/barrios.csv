@@ -180,10 +180,13 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08001-villas-de-san-pablo,Villas de San Pablo,Barranquilla,08001,Villa San Pablo,POT
 08001-villate,Villate,Barranquilla,08001,,POT
 08001-zona-franca,Zona Franca,Barranquilla,08001,,POT
-08296-12-de-septiembre,12 de Septiembre,Galapa,08296,,aproximado
+08296-12-de-septiembre,12 de Septiembre,Galapa,08296,,OpenStreetMap
+08296-altos-de-casa-grande,Altos de Casa Grande,Galapa,08296,,aproximado
 08296-altos-de-los-carruajes,Altos de Los Carruajes,Galapa,08296,,aproximado
 08296-asopal,Urbanización Asopal,Galapa,08296,,aproximado
-08296-casa-grande,Urbanización Casa Grande,Galapa,08296,,aproximado
+08296-casa-grande,Urbanización Casa Grande,Galapa,08296,,OpenStreetMap
+08296-casa-grande-2,Urbanización Casa Grande II,Galapa,08296,,OpenStreetMap
+08296-ciruelos-campestre,Ciruelos Campestre,Galapa,08296,,aproximado
 08296-el-libertador,El Libertador,Galapa,08296,,aproximado
 08296-gerlein,Gerlein,Galapa,08296,,aproximado
 08296-la-candelaria-2,La Candelaria II,Galapa,08296,,aproximado
@@ -201,7 +204,7 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08296-manga-de-pital,Manga de Pital,Galapa,08296,,aproximado
 08296-marsev,MARSEV,Galapa,08296,,OpenStreetMap
 08296-mundo-feliz,Mundo Feliz,Galapa,08296,,OpenStreetMap
-08296-pueblito-nuevo,Pueblito Nuevo,Galapa,08296,,aproximado
+08296-pueblito-nuevo,Pueblito Nuevo,Galapa,08296,,OpenStreetMap
 08296-salon-azul,Salon Azul,Galapa,08296,,aproximado
 08296-san-francisco,San Francisco,Galapa,08296,,aproximado
 08296-san-martin,San Martin,Galapa,08296,,aproximado
@@ -219,10 +222,12 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08433-ciudad-belen,Ciudad Belén,Malambo,08433,,OpenStreetMap
 08433-ciudad-belen-2,Ciudad Belén II,Malambo,08433,,aproximado
 08433-ciudad-caribe-2,Ciudad Caribe II,Malambo,08433,,OpenStreetMap
+08433-colinas-del-rey,Colinas del Rey,Malambo,08433,,OpenStreetMap
 08433-cristo-rey,Cristo Rey,Malambo,08433,,aproximado
 08433-el-concord,El Concord,Malambo,08433,,aproximado
 08433-el-concorde,El Concorde,Malambo,08433,,aproximado
 08433-el-eden,El Edén,Malambo,08433,,OpenStreetMap
+08433-el-eden-2,El Edén II,Malambo,08433,,OpenStreetMap
 08433-el-morrito,El Morrito,Malambo,08433,,OpenStreetMap
 08433-el-poblado,El Poblado,Malambo,08433,,aproximado
 08433-el-progreso,El Progreso,Malambo,08433,,OpenStreetMap
@@ -284,10 +289,13 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08573-8-rios,Ocho Rios,Puerto Colombia,08573,,OpenStreetMap
 08573-actually-design-flats,Actually Design Flats,Puerto Colombia,08573,,OpenStreetMap
 08573-altamar-caribe,Altamar Caribe,Puerto Colombia,08573,,OpenStreetMap
+08573-alto-lago,Alto Lago,Puerto Colombia,08573,,OpenStreetMap
 08573-altos-de-los-rosales,Altos de los Rosales,Puerto Colombia,08573,,OpenStreetMap
+08573-altos-de-pradomar,Altos de Pradomar,Puerto Colombia,08573,,OpenStreetMap
 08573-altos-de-villa-campestre,Altos de Villa Campestre,Puerto Colombia,08573,,OpenStreetMap
 08573-amore,Amore,Puerto Colombia,08573,,OpenStreetMap
 08573-ancares-campestre,Ancares Campestre,Puerto Colombia,08573,,OpenStreetMap
+08573-aquanova,Aquanova,Puerto Colombia,08573,,OpenStreetMap
 08573-arrecifes,Arrecifes,Puerto Colombia,08573,,OpenStreetMap
 08573-brisas-de-marahuaca,Conjunto Residencial Brisas de Marahuaca,Puerto Colombia,08573,,OpenStreetMap
 08573-brisas-del-mar,Brisas del Mar,Puerto Colombia,08573,,OpenStreetMap
@@ -304,7 +312,8 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08573-condominio-pielago,Condominio Pielago,Puerto Colombia,08573,,OpenStreetMap
 08573-condominio-villa-campestre,Condominio Villa Campestre,Puerto Colombia,08573,,OpenStreetMap
 08573-cororoima-club-residencial,Cororoima Club Residencial,Puerto Colombia,08573,,OpenStreetMap
-08573-country-club-villas,Country Club Villas,Puerto Colombia,08573,,aproximado
+08573-country-club-villas,Country Club Villas,Puerto Colombia,08573,,OpenStreetMap
+08573-country-mar,Country Mar,Puerto Colombia,08573,,aproximado
 08573-delagua,Delagua,Puerto Colombia,08573,,OpenStreetMap
 08573-delamar,Delamar,Puerto Colombia,08573,,OpenStreetMap
 08573-el-eden,Conjunto Residencial El Eden,Puerto Colombia,08573,,OpenStreetMap
@@ -349,7 +358,6 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08573-palmanova,Palmanova,Puerto Colombia,08573,,OpenStreetMap
 08573-palmar-de-la-cienaga,Palmar de la Cienaga,Puerto Colombia,08573,,OpenStreetMap
 08573-paradise-living,Paradise Living,Puerto Colombia,08573,,OpenStreetMap
-08573-playa-escondida,Playa Escondida,Puerto Colombia,08573,,aproximado
 08573-plazuela-del-mar,Plazuela del Mar,Puerto Colombia,08573,,OpenStreetMap
 08573-plazuela-del-mar-2,Plazuela del Mar II,Puerto Colombia,08573,,OpenStreetMap
 08573-poblado-de-villa-campestre,Poblado de Villa Campestre,Puerto Colombia,08573,,OpenStreetMap
@@ -389,9 +397,12 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08573-villa-de-san-judas-tadeo,Villa de San Judas Tadeo,Puerto Colombia,08573,,OpenStreetMap
 08573-villa-margarita,Villa Margarita,Puerto Colombia,08573,,OpenStreetMap
 08573-villa-maria,Villa María,Puerto Colombia,08573,,OpenStreetMap
+08573-villa-rauzand,Villa Rauzand,Puerto Colombia,08573,,aproximado
+08573-villa-tamarindo,Villa Tamarindo,Puerto Colombia,08573,,OpenStreetMap
 08573-villas-de-mayorquin,Villas de Mayorquín,Puerto Colombia,08573,,OpenStreetMap
 08573-villas-del-portal,Villas del Portal,Puerto Colombia,08573,,OpenStreetMap
 08573-vintage,Vintage,Puerto Colombia,08573,,OpenStreetMap
+08573-vistas-de-pradomar,Urbanización Vistas de Pradomar,Puerto Colombia,08573,,aproximado
 08573-waikiki,Waikiki,Puerto Colombia,08573,,OpenStreetMap
 08573-yaraguay,Yaraguay,Puerto Colombia,08573,,OpenStreetMap
 08758-1-de-mayo,Primero de Mayo,Soledad,08758,,OpenStreetMap
@@ -423,7 +434,7 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08758-ciudad-bolivar,Ciudad Bolívar,Soledad,08758,,aproximado
 08758-ciudad-bonita,Ciudad Bonita,Soledad,08758,,OpenStreetMap
 08758-ciudad-camelot,Ciudad Camelot,Soledad,08758,,OpenStreetMap
-08758-ciudad-caribe,Ciudad Caribe,Soledad,08758,,aproximado
+08758-ciudad-caribe,Ciudad Caribe,Soledad,08758,,OpenStreetMap
 08758-ciudad-caribe-4,Ciudad Caribe IV,Soledad,08758,,OpenStreetMap
 08758-ciudad-cortizo,Ciudad Cortizo,Soledad,08758,,aproximado
 08758-ciudad-cortizos,Ciudad Cortizos,Soledad,08758,,aproximado
@@ -492,12 +503,13 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08758-los-almendros-4,Los Almendros IV,Soledad,08758,,OpenStreetMap
 08758-los-almendros-5,Los Almendros V,Soledad,08758,,OpenStreetMap
 08758-los-arrayanes,Los Arrayanes,Soledad,08758,,OpenStreetMap
-08758-los-campanos,Los Campanos,Soledad,08758,,aproximado
+08758-los-campanos,Los Campanos,Soledad,08758,,OpenStreetMap
 08758-los-campanos-2,Los Campanos II,Soledad,08758,,OpenStreetMap
-08758-los-campanos-3,Los Campanos III,Soledad,08758,,aproximado
-08758-los-cedros,Los Cedros,Soledad,08758,,aproximado
+08758-los-campanos-3,Los Campanos III,Soledad,08758,,OpenStreetMap
+08758-los-cedros,Los Cedros,Soledad,08758,,OpenStreetMap
 08758-los-cerezos,Los Cerezos,Soledad,08758,,OpenStreetMap
 08758-los-cusules,Los Cusules,Soledad,08758,,aproximado
+08758-los-flamencos,Los Flamencos,Soledad,08758,,OpenStreetMap
 08758-los-fundadores,Los Fundadores,Soledad,08758,,OpenStreetMap
 08758-los-katios,Los Katios,Soledad,08758,,OpenStreetMap
 08758-los-loteros,Los Loteros,Soledad,08758,,OpenStreetMap
@@ -540,6 +552,8 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08758-portal-de-los-manantiales,Portal de Los Manantiales,Soledad,08758,,OpenStreetMap
 08758-portal-de-los-manantiales-mz-1,Portal de los Manantiales - MZ 1,Soledad,08758,,OpenStreetMap
 08758-portal-de-los-manantiales-mz-4,Portal de los Manantiales - MZ 4,Soledad,08758,,OpenStreetMap
+08758-portal-de-los-manantiales-mz-7,Portal de los Manantiales - MZ 7,Soledad,08758,,OpenStreetMap
+08758-portal-de-los-manantiales-mz-8,Portal de los Manantiales - MZ 8,Soledad,08758,,OpenStreetMap
 08758-portal-de-los-nogales,Portal de Los Nogales,Soledad,08758,,OpenStreetMap
 08758-portal-de-soledad,Conjunto Residencial Portal de Soledad,Soledad,08758,,OpenStreetMap
 08758-portal-de-villa-sofia,Portal de Villa Sofía,Soledad,08758,,OpenStreetMap
@@ -627,7 +641,7 @@ codigo,barrio,municipio,cod_municipio,alias,limite
 08758-villa-soledad,Urbanización Villa Soledad,Soledad,08758,,OpenStreetMap
 08758-villa-valentina,Villa Valentina,Soledad,08758,,aproximado
 08758-villa-viola,Villa Viola,Soledad,08758,,aproximado
-08758-villa-zambrano,Villa Zambrano,Soledad,08758,,aproximado
+08758-villa-zambrano,Villa Zambrano,Soledad,08758,,OpenStreetMap
 08758-villas-de-san-antonio,Villas de San Antonio,Soledad,08758,,OpenStreetMap
 08758-villas-del-encanto-1,Villas del Encanto 1,Soledad,08758,,OpenStreetMap
 08758-villas-del-encanto-2,Villas del Encanto 2,Soledad,08758,,OpenStreetMap

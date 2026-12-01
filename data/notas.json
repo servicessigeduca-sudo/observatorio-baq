@@ -1,5 +1,2582 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/revocada-libertad-de-adulto-mayor-senalado-de-asesinar-a-su-hijo-en-luruaco/",
+    "titular": "Revocada libertad de adulto mayor señalado de asesinar a su hijo en Luruaco",
+    "fecha_publicacion": "2026-11-30T17:50:32-05:00",
+    "resumen": "Tras la apelación de la Fiscalía, un juez de segunda instancia revocó la decisión que lo había dejado libre. El hombre fue capturado y cobijado con medida de aseguramiento intramural. Por solicitud de la Fiscalía General de la Nación (recurso de apelación), un juez de conocimiento revocó la…",
+    "fecha_captura": "2026-11-30T19:01:56-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c56735957e8bf82291129d0d02a4218160f97feb"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/le-dispararon-por-robarle-una-cadena-primera-version-sobre-ataque-armado-contra-hombre-en-el-norte-de-barranquilla/",
+    "titular": "“Le dispararon por robarle una cadena”: primera versión sobre ataque armado contra hombre en el norte de Barranquilla",
+    "fecha_publicacion": "2026-11-30T17:47:01-05:00",
+    "resumen": "Las autoridades buscan corroborar esta hipótesis y despejar la otra posibilidad que apunta a un hecho de sicariato. A un presunto caso de hurto apuntan las primeras investigaciones de las autoridades sobre el ataque con arma de fuego en el que resultó herido un hombre identificado preliminarmente…",
+    "fecha_captura": "2026-11-30T19:01:56-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8d57591663863c9f8ed10e237e1524b84dce7285"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/comerciante-de-accesorios-tecnologicos-el-hombre-herido-bala-en-el-norte",
+    "titular": "Comerciante de accesorios tecnológicos, el hombre herido a bala en el norte",
+    "fecha_publicacion": "2026-11-30T17:39:00-05:00",
+    "resumen": "Aparentemente se trataría de un atraco.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "eab9d0f7e115187ee91ed40f9b27ddce7f916cf0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/agresion-contra-guardacostas-en-cartagena-los-recibieron-con-piedras-y-palos-cuando-intentaban-inmovilizar-una-moto-acuatica/",
+    "titular": "¡Agresión contra guardacostas en Cartagena! Los recibieron con piedras y palos cuando intentaban inmovilizar una moto acuática",
+    "fecha_publicacion": "2026-11-30T16:16:22-05:00",
+    "resumen": "El presidente De la Espriella y al alcalde Dumek Turbay ordenaron a las autoridades dar con los agresores y llevarlos ante la justicia por su desadaptado comportamiento. Un caso de violencia contra servidor público ocurrido la tarde del domingo 29 de noviembre en la isla de Tierrabomba, en…",
+    "fecha_captura": "2026-11-30T19:01:56-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3b032f5fc37838931290a60483588d3f14f461e3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/balean-hombre-en-la-carrera-50-con-calle-80-en-el-norte-de-barranquilla",
+    "titular": "Balean a hombre en la carrera 50 con calle 80, en el norte de Barranquilla",
+    "fecha_publicacion": "2026-11-30T15:51:00-05:00",
+    "resumen": "Recibió un impacto de bala en la cabeza.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4d5c8a17cc26a6f6ccd8b4df4a33e1fec7149f5e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-cobro-la-vida-de-motociclista-en-el-sector-de-american-bar",
+    "titular": "Ataque sicarial cobró la vida de motociclista en el sector de American Bar",
+    "fecha_publicacion": "2026-11-30T15:37:00-05:00",
+    "resumen": "El crimen ocurrió al mediodía de este lunes.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f2fcc3d65a4f36eb0e581a8f82180b0f30013c76"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-trabajadora-de-la-rama-judicial-fue-arrollada-por-un-bus-en-la-carrera-44",
+    "titular": "Una trabajadora de la Rama Judicial fue arrollada por un bus en la carrera 44",
+    "fecha_publicacion": "2026-11-30T15:09:00-05:00",
+    "resumen": "A la altura de la calle 38.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0bfa6c09a496fca55eff5732b85c56f7b51a2c91"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/investigan-muerte-de-joven-universitaria-que-cayo-de-edificio-en-villa-carolina",
+    "titular": "Investigan muerte de joven universitaria que cayó de edificio en Villa Carolina",
+    "fecha_publicacion": "2026-11-30T14:16:00-05:00",
+    "resumen": "Tenía 21 años de edad.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9057037167853a6ff1ff3a9cd56f2f99c45db92d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/sicarios-asesinan-a-tiros-a-un-motociclista-en-inmediaciones-de-american-bar/",
+    "titular": "Sicarios asesinan a tiros a un motociclista en inmediaciones de American Bar - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T13:39:17-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró este lunes 30 de noviembre en inmediaciones de American Bar, donde un hombre que se movilizaba en una motocicleta fue",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1592db44c1ba75fc2a026ee0e9facf06b820b15f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/a-la-carcel-de-ternera-los-dos-hombres-senalados-de-mantener-secuestradas-a-87-personas-en-el-exito-de-cartagena/",
+    "titular": "A la cárcel de Ternera los dos hombres señalados de mantener secuestradas a 87 personas en el Éxito de Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T12:51:07-05:00",
+    "resumen": "Los dos hombres señalados de protagonizar la toma de rehenes en un almacén Éxito de Cartagena fueron enviados a prisión por decisión de una juez de control de",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura",
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ca8f4ff8296f4b64a5d3ecde80e9efdf90546047"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/la-carcel-de-ternera-los-dos-imputados-por-toma-de-rehenes-en-exito-cartagena",
+    "titular": "A la cárcel de Ternera los dos imputados por toma de rehenes en Éxito Cartagena",
+    "fecha_publicacion": "2026-11-30T12:43:00-05:00",
+    "resumen": "La decisión se tomó este lunes.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "13ec8a703539a88ab53c8f0d478af36ae6d7adf9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/revelan-como-operaba-jailer-muneton-abatido-en-la-toma-de-rehenes-del-exito-en-cartagena-se-llevaron-18-millones/",
+    "titular": "Revelan cómo operaba Jailer Muñetón, abatido en la toma de rehenes del Éxito en Cartagena: se llevaron $18 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T11:49:05-05:00",
+    "resumen": "«Estamos 100 por ciento seguros», afirmó el mandatario al referirse al papel de Muñetón. Según explicó, los testimonios de las personas retenidas y las",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6fa844be5ac599fb6a02995c63619f19df5593e4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/24-capturados-cuatro-armas-de-fuego-y-329-cartuchos-incautados-durante-el-fin-de-semana-en-bolivar/",
+    "titular": "24 capturados, cuatro armas de fuego y 329 cartuchos incautados durante el fin de semana en Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T11:39:34-05:00",
+    "resumen": "Un total de 24 personas capturadas, cuatro armas de fuego incautadas y dos motocicletas recuperadas dejó la ofensiva contra la delincuencia adelantada durante",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "66a1e324d5db9cfdf4b8bc642736928d72abc159"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/armada-inmoviliza-dos-retroexcavadoras-por-presunta-mineria-ilegal-en-antioquia/",
+    "titular": "Armada inmoviliza dos retroexcavadoras por presunta minería ilegal en Antioquia - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T10:53:45-05:00",
+    "resumen": "Dos retroexcavadoras que, al parecer, eran utilizadas en actividades de minería ilegal fueron inmovilizadas por tropas de la Armada Nacional en operaciones de",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f97435b3eb4446a0188a908d0137ea1141c746d5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cae-alias-franco-senalado-cabecilla-del-clan-del-golfo-en-el-magdalena",
+    "titular": "Cae alias 'Franco', señalado cabecilla del 'Clan del Golfo' en el Magdalena",
+    "fecha_publicacion": "2026-11-30T10:29:00-05:00",
+    "resumen": "La Policía confirmó que la captura se realizó en el municipio de Algarrobo, Magdalena.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3b61a05219fb142a651c63659f3e64e81d65fbe3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/caso-odebrecht-absuelven-al-expresidente-de-la-ani-luis-fernando-andrade",
+    "titular": "Caso Odebrecht: absuelven al expresidente de la ANI, Luis Fernando Andrade",
+    "fecha_publicacion": "2026-11-30T10:16:00-05:00",
+    "resumen": "La Fiscalía, según la jueza, no soportó la carga probatoria para demostrar la responsabilidad.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f16ae68022e278e72bea2f198ccb9f044026bed0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-con-drones-una-base-militar-en-bolivar-dejo-un-suboficial-muerto-y-seis-soldados",
+    "titular": "Ataque con drones a una base militar en Bolívar dejó un suboficial muerto y seis soldados heridos",
+    "fecha_publicacion": "2026-11-30T09:58:48-05:00",
+    "resumen": "El Ejército calificó la acción como un ataque terrorista y señaló que constituye una grave violación de los derechos humanos y una infracción del Derecho Internacional Humanitario (DIH).",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "violencia_sexual"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "71c9ca4ae99bd3e1ad50bedef2c9960b3e3d457e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-en-pereira-espanol-fugado-tras-la-muerte-de-un-medico-arrollado-en-una-carrera",
+    "titular": "Capturan en Pereira a español fugado tras la muerte de un médico arrollado en una carrera ilegal de autos en Madrid",
+    "fecha_publicacion": "2026-11-30T09:45:18-05:00",
+    "resumen": "Presuntamente habría causado la muerte de un médico y heridas graves a otra persona en 2021.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "51565b531ad6893a63b1428c1fdac02940bb5ec6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/28-capturados-durante-el-fin-de-semana-en-barranquilla-y-su-area-metropolitana/",
+    "titular": "28 capturados durante el fin de semana en Barranquilla y su área metropolitana - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T09:11:07-05:00",
+    "resumen": "Redacción Judicial",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "487d383141bf6b8e2d65a311f640365dc9e7741a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/cuatro-presuntos-integrantes-de-los-primos-y-el-clan-del-golfo-murieron-en-operativos-en-magdalena/",
+    "titular": "Cuatro presuntos integrantes de ‘Los Primos’ y el Clan del Golfo murieron en operativos en Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T08:35:35-05:00",
+    "resumen": "El balance fue entregado por el coronel Olmer Urriago Jiménez, comandante encargado de la Policía del Magdalena, quien explicó que las acciones estaban",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c55f223eed8d607d227868c1b9f4b7354dd25288"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-hombre-muerto-dejo-un-ataque-sicarial-en-cancha-de-futbol-del-barrio-porvenir",
+    "titular": "Un hombre muerto dejó un ataque sicarial en cancha de fútbol del barrio Porvenir",
+    "fecha_publicacion": "2026-11-30T08:28:00-05:00",
+    "resumen": "La víctima tenía 24 años de edad.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Porvenir",
+    "estado": "pendiente",
+    "id": "5000bcf5344944898a445aee031645b9cfd95f4d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nuevo-ataque-bala-en-villa-esperanza-dejo-un-muerto-y-un-herido",
+    "titular": "Nuevo ataque a bala en Villa Esperanza dejó un muerto y un herido",
+    "fecha_publicacion": "2026-11-30T07:42:00-05:00",
+    "resumen": "El segundo hecho en menos de 24 horas.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "88734ecd98a9325209ed20a742b5b44f1776cf61"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/motocicleta-atropello-a-peaton-en-la-via-la-cordialidad-cerca-del-puente-de-la-prosperidad/",
+    "titular": "Motocicleta atropelló a peatón en la vía La Cordialidad, cerca del puente de la Prosperidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T06:35:57-05:00",
+    "resumen": "De acuerdo con la información preliminar, la persona intentaba cruzar la calzada cuando fue embestida por una motocicleta en la que se desplazaban dos jóvenes.",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f132ad1042ebecb3897235f41e979eee4585f1b2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/domiciliario-murio-arrollado-por-un-camion-en-soledad-quemaron-moto-de-transito-durante-disturbios/",
+    "titular": "Domiciliario murió arrollado por un camión en Soledad: quemaron moto de Tránsito durante disturbios - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T06:35:13-05:00",
+    "resumen": "El siniestro se registró en la prolongación de la calle Murillo, a la altura de la calle 63, en el sector de Villa Estadio. Meriño Serrano se movilizaba en",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f0d5e1aca42c64584c5e8b40fc115dea884d240f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/dos-jovenes-asesinados-a-tiros-en-menos-de-24-horas-en-villa-esperanza-malambo/",
+    "titular": "Dos jóvenes asesinados a tiros en menos de 24 horas en Villa Esperanza, Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T06:34:22-05:00",
+    "resumen": "La primera acción armada ocurrió la noche del sábado. En ese hecho fue asesinado Adrián Darío Rico, de 25 años, quien recibió varios disparos. Durante el",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "eea3e5542b842fe210d0ce7252b1c020af3f1b9a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/alerta-en-el-banco-por-presunto-sobrevuelo-de-drones-cerca-de-estacion-de-policia/",
+    "titular": "Alerta en El Banco por presunto sobrevuelo de drones cerca de estación de Policía - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T06:33:24-05:00",
+    "resumen": "Como medida preventiva, uniformados restringieron el tránsito de peatones y vehículos en el sector mientras verifican la situación y evalúan si existe algún",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "78c1736818aefc72d993f5a185401982b31350b5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/30/fatal-choque-entre-moto-y-bus-de-cootrantico-en-soledad/",
+    "titular": "Fatal choque entre moto y bus de Cootrantico en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-30T06:18:23-05:00",
+    "resumen": "El siniestro ocurrió en la entrada del barrio Hipódromo, frente al establecimiento Sao.",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": "Hipódromo",
+    "estado": "pendiente",
+    "id": "da94562bc6d98a35f4dcfa141669bb406a16e480"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/cuatro-muertes-violentas-se-registraron-durante-el-fin-de-semana-en-el-magdalena/",
+    "titular": "Cuatro muertes violentas se registraron durante el fin de semana en el Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T21:00:39-05:00",
+    "resumen": "Cuatro muertes violentas fueron reportadas durante el fin de semana en el departamento del Magdalena, según información de la Policía Judicial y Medicina",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8f21569818d5b75c8a32cfd1760558bf9c9a9851"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/transito-de-soledad-afirma-que-accidente-donde-murio-motociclista-fue-por-una-maniobra",
+    "titular": "Tránsito de Soledad afirma que accidente donde murió motociclista fue “por una maniobra errática”",
+    "fecha_publicacion": "2026-11-29T19:18:00-05:00",
+    "resumen": "La entidad indicó que el incidente no estuvo relacionado con un control de tránsito.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "20ec09bc7759b9a04d94335d841ad13a4c7e293c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuencia-convierte-trabajadores-del-inpec-en-una-ruleta-rusa-presidente-de-la-utp",
+    "titular": "Delincuencia convierte a trabajadores del Inpec en una ruleta rusa: presidente de la UTP",
+    "fecha_publicacion": "2026-11-29T19:00:00-05:00",
+    "resumen": "En menos de dos meses han sido blanco de 5 actos violentos en Barranquilla. \"No tener cordones de seguridad de Policía y Ejército nos convierte en carne de cañón\", asegura presidente de la UTP.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1d89fd6c84d766512e894dc945056599fcd1f9c9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/vigilante-murio-en-accidente-de-transito-en-el-norte-de-barranquilla/",
+    "titular": "Vigilante murió en accidente de tránsito en el norte de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T17:52:50-05:00",
+    "resumen": "Un trabajador de seguridad privada perdió la vida en un accidente de tránsito ocurrido durante la madrugada de este domingo 29 de noviembre, en el norte de",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "330b7cbc4887d0a4aa1ef5da3997719d790dc370"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/asesinan-a-un-joven-de-21-anos-en-ciudad-salitre-soledad/",
+    "titular": "Asesinan a un joven de 21 años en Ciudad Salitre, Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T17:10:41-05:00",
+    "resumen": "Rafael José Vergara De Las Aguas fue atacado a tiros al mediodía de este domingo en la Transversal 1A4 con calle 68A. Los responsables escaparon.",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "58dfd51aafcfb141f583cfcb44b35b3fffec63f7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/transportaban-mas-de-2-100-babillas-en-una-embarcacion-cuatro-capturados-en-bolivar/",
+    "titular": "Transportaban más de 2.100 babillas en una embarcación: cuatro capturados en Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T17:05:26-05:00",
+    "resumen": "Un operativo de vigilancia sobre el río Magdalena permitió descubrir un cargamento de 2.106 babillas que era movilizado ilegalmente en una embarcación por",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "80e062a10602c165c50d2b518ef63731b6c809d9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/armada-recupera-2106-babillas-en-magangue-bolivar",
+    "titular": "Armada recupera 2.106 babillas en Magangué, Bolívar",
+    "fecha_publicacion": "2026-11-29T17:00:09-05:00",
+    "resumen": "Vendidas en el exterior tendrían un valor de 7,1 millones de dólares.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "839dc04afb4fb81609c473d6d5d9c5702f8918d1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/de-la-espriella-promete-capturar-a-los-responsables-del-ataque-contra-dragoneante-del-inpec-en-barranquilla/",
+    "titular": "De La Espriella promete capturar a los responsables del ataque contra dragoneante del Inpec en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T16:56:05-05:00",
+    "resumen": "El presidente Abelardo De La Espriella condenó el atentado contra el dragoneante del Inpec Marco Antonio Hernández Paternina, ocurrido la noche del sábado en",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "991446136b537a981e61f06f2110ce5968e30279"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/capturado-alias-franco-cabecilla-del-clan-del-golfo/",
+    "titular": "Capturado alias ‘Franco’, cabecilla del Clan del Golfo - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T16:43:37-05:00",
+    "resumen": "“Seguimos golpeando las estructuras criminales, destruyendo sus economías, capturando a sus integrantes y neutralizando las amenazas narcoterroristas”, afirmó",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3d41f04914982a1d88e0bdc78f4af1ba0515a5f3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-joven-fue-asesinado-por-sicarios-en-moto-en-ciudad-salitre",
+    "titular": "Un joven fue asesinado por sicarios en moto en Ciudad Salitre",
+    "fecha_publicacion": "2026-11-29T16:41:00-05:00",
+    "resumen": "El crimen sucedió al mediodía de este domingo,",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6ed643e4724dce16d9eac8857d1ad4e582a0781d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/patrullero-kevin-torres-sepultado-con-honores-por-la-policia-en-barranquilla",
+    "titular": "Patrullero Kevin Torres, sepultado con honores por la Policía en Barranquilla",
+    "fecha_publicacion": "2026-11-29T16:35:00-05:00",
+    "resumen": "Perdió la vida en un ataque criminal en Cauca el miércoles 25 de noviembre.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4d377b1fe50c36e3d0d9bb4b5501ec049817df13"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/domiciliario-murio-arrollado-por-un-camion-tras-incidente-en-reten-de-transito-en-soledad/",
+    "titular": "Domiciliario murió arrollado por un camión tras incidente en retén de tránsito en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T16:05:54-05:00",
+    "resumen": "Un motociclista identificado como Fabián Meriño, quien trabajaba como domiciliario, murió tras ser arrollado por un camión tipo furgón en la prolongación de",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e8f9a0c1618a4df0a9a6363da40ae096df567b9b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/dos-versiones-rodean-la-muerte-de-un-motociclista-arrollado-por-un-furgon-en-soledad/",
+    "titular": "Dos versiones rodean la muerte de un motociclista arrollado por un furgón en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T15:24:34-05:00",
+    "resumen": "Hasta el momento circulan dos versiones sobre lo sucedido. Una de ellas señala que un agente de tránsito habría sujetado la parrilla de la motocicleta,",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "44bc1b49e98425941407bced68ea0a931ef6fa7b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-sin-vida-minero-que-paso-43-horas-atrapado-en-un-socavon-en-antioquia",
+    "titular": "Hallan sin vida a minero que pasó 43 horas atrapado en un socavón en Antioquia",
+    "fecha_publicacion": "2026-11-29T15:21:28-05:00",
+    "resumen": "En el municipio de Remedios.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "30d046c045363bad6e3dbfe63085695f7eb1786f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/alias-castor-estaria-coordinando-desde-prision-ataques-contra-tiendas-olimpica/",
+    "titular": "Alias ‘Castor’ estaría coordinando desde prisión ataques contra tiendas Olímpica - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T15:15:53-05:00",
+    "resumen": "Las autoridades de Barranquilla investigan una serie de ataques armados contra establecimientos de la cadena Olímpica y señalan a alias ‘Castor’, quien",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dbce41d85e5bd493787e76a8eb2f0d34267b92c6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/vigilante-murio-tras-ser-embestido-por-una-camioneta-bmw-en-los-alpes/",
+    "titular": "Vigilante murió tras ser embestido por una camioneta BMW en Los Alpes - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T13:02:06-05:00",
+    "resumen": "Un accidente de tránsito cobró la vida de Harold Antonio Fuentes Tolosa, vigilante de la empresa de seguridad Atenas, durante la noche del sábado en el barrio",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0cb652bb9e78050731c7b94f28716afabcb36342"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/motociclista-trato-de-evadir-reten-del-transito-de-soledad-y-fue-arrollado-por-un-camion",
+    "titular": "Motociclista trató de evadir retén del tránsito de Soledad y fue arrollado por un camión",
+    "fecha_publicacion": "2026-11-29T13:02:00-05:00",
+    "resumen": "En la prolongación de Murillo. Una moto del tránsito de Soledad fue incinerada.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "746def2a323fb8d586ab9a07c240ff93df3bab97"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/ataque-armado-durante-un-quinceanero-deja-dos-jovenes-heridos-en-malambo/",
+    "titular": "Ataque armado durante un quinceañero deja dos jóvenes heridos en Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T12:19:00-05:00",
+    "resumen": "Una menor de edad y un joven fueron baleados mientras participaban en una celebración familiar. El atentado ocurrió en la calle 43B con carrera 3 sur.",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3820d1d0b5e2cb1ebbc9262a53427fb90ecfe19a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/colombia-entrega-a-republica-dominicana-a-alias-dondy-requerido-por-narcotrafico/",
+    "titular": "Colombia entrega a República Dominicana a alias ‘Dondy’, requerido por narcotráfico - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T12:12:49-05:00",
+    "resumen": "El dominicano César Augusto Rodríguez Severino fue capturado en Cali y es señalado de integrar una red que recibía cargamentos de droga procedentes de La",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1aa8b0d029bd0814598cd53b325c397293bfdf9e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/noviembre-suma-79-hechos-de-violencia-criminal-en-el-atlantico-barranquilla-y-soledad-concentran-las-cifras/",
+    "titular": "Noviembre suma 79 hechos de violencia criminal en el Atlántico: Barranquilla y Soledad concentran las cifras - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T12:05:56-05:00",
+    "resumen": "La violencia criminal mantiene en alerta al departamento del Atlántico. Un balance del Sistema Civil de Alertas Tempranas, con corte al 28 de noviembre,",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9eaba861921216db255be1ff3571d3398b1450eb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/familia-de-zoe-soto-pide-no-detener-su-busqueda-tras-desaparecer-en-el-arroyo-el-salao/",
+    "titular": "Familia de Zoe Soto pide no detener su búsqueda tras desaparecer en el arroyo El Salao - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T11:33:15-05:00",
+    "resumen": "Mientras se acerca la temporada navideña, una familia continúa enfrentando días de angustia e incertidumbre por la desaparición de Zoe Soto, una niña de seis",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "79c9bbbf75da3fa3be479daa8ef9843eceeb3d1c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/capturan-a-dos-mujeres-senaladas-de-integrar-los-pachencas-en-zona-rural-de-riohacha/",
+    "titular": "Capturan a dos mujeres señaladas de integrar ‘Los Pachencas’ en zona rural de Riohacha - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T11:21:57-05:00",
+    "resumen": "El procedimiento se desarrolló en el corregimiento de Matitas, zona rural de Riohacha, La Guajira, donde las autoridades adelantaron una diligencia de",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fa76e07c0528740eb58bbeae30c6b69a22727dc4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/asesinan-a-alias-el-mane-en-el-barrio-las-lomas-de-cartagena-registraba-15-anotaciones-judiciales/",
+    "titular": "Asesinan a alias ‘El Mañe’ en el barrio Las Lomas de Cartagena: registraba 15 anotaciones judiciales - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T11:19:21-05:00",
+    "resumen": "Un nuevo homicidio se registró durante la tarde del sábado 28 de noviembre en el barrio Las Lomas de Cartagena, específicamente en el sector conocido como la",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Las Lomas de Cartagena",
+    "estado": "pendiente",
+    "id": "59d8003c58b887709fc7546f2980f8532113d0e4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/exdirector-del-cti-revela-detalles-de-los-crimenes-en-el-bronx-de-bogota-y-asegura-que-el-cocodrilo-no-era-un-mito/",
+    "titular": "Exdirector del CTI revela detalles de los crímenes en el Bronx de Bogotá y asegura que el cocodrilo no era un mito - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T11:11:07-05:00",
+    "resumen": "Julián Quintana, exdirector del Cuerpo Técnico de Investigación (CTI) de la Fiscalía General de la Nación, reveló detalles sobre los graves hechos delictivos",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3f2d72877772431142eff5deeae4a2db79a84807"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/una-navidad-diferente-una-silla-vacia-y-un-amor-que-nunca-muere-el-conmovedor-mensaje-de-una-madre/",
+    "titular": "Una Navidad diferente, una silla vacía y un amor que nunca muere: el conmovedor mensaje de una madre - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T11:03:51-05:00",
+    "resumen": "Entre recuerdos, lágrimas y palabras de esperanza, la mujer relató cómo cambió su vida después de la partida de su pequeño y el temor que siente ante la",
+    "fecha_captura": "2026-11-30T18:56:42-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c7758d84313579564fc47418c595512a62cf041e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-vigilante-murio-en-un-accidente-de-transito-en-el-barrio-los-alpes",
+    "titular": "Un vigilante murió en un accidente de tránsito en el barrio Los Alpes",
+    "fecha_publicacion": "2026-11-29T10:32:00-05:00",
+    "resumen": "Sucedió en la carrera 42F con calle 84B, en la noche del sábado.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Los Alpes",
+    "estado": "pendiente",
+    "id": "f5c02d16908d6ae300ec41a494574a4dcd22f135"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-menor-y-un-joven-heridos-en-ataque-criminal-durante-un-quinceanero-en-malambo",
+    "titular": "Una menor y un joven heridos en ataque criminal durante un quinceañero, en Malambo",
+    "fecha_publicacion": "2026-11-29T09:54:00-05:00",
+    "resumen": "Sucedió en la calle 43B con carrera 3 sur.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f959e58b384e2f8f83c671c42ae8502aef2879a9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/desmantelan-red-que-simulaba-portales-oficiales-para-el-pago-de-soat-en-bogota",
+    "titular": "Desmantelan red que simulaba portales oficiales para el pago de SOAT, en Bogotá",
+    "fecha_publicacion": "2026-11-29T08:41:00-05:00",
+    "resumen": "También utilizaban esta modalidad para engañar a ciudadanos que iban a pagar el pico y placa solidario.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ea164b95ef0c5dfae938f75949086d14e951c3e0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ejercito-destruyo-de-manera-controlada-3-cilindros-con-explosivos-en-maicao",
+    "titular": "Ejército destruyó de manera controlada 3 cilindros con explosivos en Maicao",
+    "fecha_publicacion": "2026-11-29T08:17:00-05:00",
+    "resumen": "Los cilindros contenían 50 kilogramos de explosivos.",
+    "fecha_captura": "2026-11-30T18:54:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "25769e16fa5c4596453c517054ff330138bf1763"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/denuncian-presuntas-irregularidades-por-presencia-de-particular-en-la-casa-de-narino-durante-el-gobierno-petro/",
+    "titular": "Denuncian presuntas irregularidades por presencia de particular en la Casa de Nariño durante el gobierno Petro - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T06:40:34-05:00",
+    "resumen": "Una denuncia presentada ante la Fiscalía General de la Nación por José Alexis Mahecha, exsubdirector del Departamento Administrativo de la Presidencia de la",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9988c69a9225ca1c9e98c5d0fcb05cfe90049a7d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/gaula-militar-rescata-a-victima-de-extorsion-mediante-falso-servicio-en-norte-de-santander/",
+    "titular": "Video: Gaula Militar rescata a víctima de extorsión mediante falso servicio en Norte de Santander - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T06:31:18-05:00",
+    "resumen": "Soldados de la Trigésima Brigada del Ejército Nacional, en coordinación con el Cuerpo Técnico de Investigación (CTI) de la Fiscalía General de la Nación,",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "43ecf026b661bf45778c4a1f046a77e32e1eeb22"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/29/merecemos-un-mejor-servicio-de-acueducto-y-alcantarillado-y-en-eso-trabajamos-pinedo-hace-balance-de-primeros-3-meses-de-la-essmar/",
+    "titular": "“Merecemos un mejor servicio de acueducto y alcantarillado y en eso trabajamos”: Pinedo hace balance de primeros 3 meses de la Essmar - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-29T06:27:49-05:00",
+    "resumen": "El alcalde Carlos Pinedo Cuello siempre ha mostrado sinceridad para con sus gobernados y para la ciudadanía en general. Esto quiere decir que, en torno a lo",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e62570e3cbe687c0766c727a9d8a60857b633308"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/ubpd-alerta-por-recorte-presupuestal-buscan-a-138-900-desaparecidos-en-colombia/",
+    "titular": "UBPD alerta por recorte presupuestal: buscan a 138.900 desaparecidos en Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T21:47:05-05:00",
+    "resumen": "A diez años del Acuerdo de Paz, la directora de la Unidad de Búsqueda, Luz Janeth Forero, advirtió que la falta de recursos puede frenar investigaciones,",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e4c8b9a8b3fc8c8f48848afc60a66d6f50651cce"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/capturan-a-16-personas-en-sucre-por-apuestas-ilegales-incautan-167-millones/",
+    "titular": "Capturan a 16 personas en Sucre por apuestas ilegales; incautan $167 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T21:40:03-05:00",
+    "resumen": "Un operativo conjunto de la Armada Nacional, Coljuegos y el Cuerpo Técnico de Investigación (CTI) de la Fiscalía permitió la captura en flagrancia de 16",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "197a50ae1d7792962558fde91f42366d62b79e19"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/cuatro-abatidos-y-cuatro-capturados-en-ofensiva-contra-bandas-criminales-en-magdalena/",
+    "titular": "Cuatro abatidos y cuatro capturados en ofensiva contra bandas criminales en Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T21:37:02-05:00",
+    "resumen": "Los operativos se desarrollaron en Fundación y Zona Bananera contra las estructuras ‘Los Primos’ y el Clan del Golfo. Tres policías resultaron heridos durante",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4a110f8f81ead4522fc5dcf0d8cc191cfd2a83b7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/denuncian-presuntas-irregularidades-por-6-000-millones-en-la-sae-y-senalan-a-samario-abraham-katime/",
+    "titular": "Denuncian presuntas irregularidades por $6.000 millones en la SAE y señalan a samario Abraham Katime - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T21:28:07-05:00",
+    "resumen": "Una denuncia por presuntas irregularidades que podrían alcanzar los 6.000 millones de pesos puso bajo cuestionamiento la administración de bienes de la",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bace23fad3eb4f7f93db3c6f51705e1d99434168"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/sofia-araujo-revive-version-sobre-petro-y-su-tio-entregame-a-uribe/",
+    "titular": "Sofía Araujo revive versión sobre Petro y su tío: “Entrégame a Uribe” - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:53:16-05:00",
+    "resumen": "La abogada y panelista relató en una conversación con el periodista Santiago Vélez un episodio que su tío, el exsenador Álvaro Araújo Castro, había denunciado",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f6cc08d01446d8fd258b60d9733803d21537349b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/magdalena-refuerza-a-la-fuerza-publica-con-tecnologia-movilidad-y-recompensas/",
+    "titular": "Magdalena refuerza a la Fuerza Pública con tecnología, movilidad y recompensas - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:40:37-05:00",
+    "resumen": "La Gobernación del Magdalena anunció nuevas acciones para fortalecer la seguridad y combatir las organizaciones criminales que operan en el departamento. Las",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "60adf7c5faf820657f97fe5f0060335582188949"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/magdalena-expide-decreto-para-frenar-lesiones-por-polvora-en-navidad/",
+    "titular": "Magdalena expide decreto para frenar lesiones por pólvora en Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:35:21-05:00",
+    "resumen": "La gobernadora Margarita Guerra invitó a los alcaldes de los 29 municipios y de Santa Marta a adoptar medidas de prevención y control. El Decreto 702",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "23544f9525a0b4357fad28fc6aea7833d6224627"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/fiscalia-capturo-a-50-personas-y-golpeo-cinco-estructuras-criminales-en-risaralda/",
+    "titular": "Fiscalía capturó a 50 personas y golpeó cinco estructuras criminales en Risaralda - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:26:52-05:00",
+    "resumen": "Un total de 50 personas fueron capturadas durante una ofensiva judicial adelantada por la Fiscalía General de la Nación en el departamento de Risaralda, como",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c2fe7522a947ddf9cd931ca7d6c376dc3fd89ec4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/de-la-espriella-anuncia-la-ley-arias-cabrales-para-militares-y-policias/",
+    "titular": "De La Espriella anuncia la ‘Ley Arias Cabrales’ para militares y policías - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:17:19-05:00",
+    "resumen": "El presidente Abelardo De La Espriella anunció este sábado 28 de noviembre la presentación ante el Congreso de la República de un proyecto de ley denominado",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3633f21ed021eed3f606cf3ecd6368a4b2422b74"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/atacan-a-dragoneante-del-inpec-cuando-salia-de-trabajar-en-barranquilla/",
+    "titular": "Atacan a dragoneante del INPEC cuando salía de trabajar en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T20:08:42-05:00",
+    "resumen": "Un nuevo hecho de violencia contra un funcionario del Instituto Nacional Penitenciario y Carcelario (INPEC) fue reportado la noche de este sábado 28 de",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2956d3a34932efa3bd5c0516b968f0467224980f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-herido-mientras-conducia-un-vehiculo-en-carrizal-es-dragoneante-del-inpec",
+    "titular": "Hombre herido mientras conducía un vehículo en Carrizal es dragoneante del Inpec",
+    "fecha_publicacion": "2026-11-28T19:32:00-05:00",
+    "resumen": "El líder sindicar Óscar Robayo afirmó que no tienen garantías para trabajar.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "19091f84cf4a1107e3bd0f2d97ad8306ae89d94a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/conductor-de-un-vehiculo-fue-baleado-en-el-barrio-carrizal",
+    "titular": "Conductor de un vehículo fue baleado en el barrio Carrizal",
+    "fecha_publicacion": "2026-11-28T19:02:00-05:00",
+    "resumen": "El vehículo presentaba al menos cuatro impactos de bala.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "e34e7ed7fc1b062bdfa64f41528634f58620a717"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-asesinan-hombre-en-villa-del-rey-soledad",
+    "titular": "Sicarios asesinan a hombre en Villa del Rey, Soledad",
+    "fecha_publicacion": "2026-11-28T18:51:00-05:00",
+    "resumen": "La víctima tenía 28 años.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/patricia-caicedo-pide-garantias-judiciales-tras-detencion-de-su-hermano-en-espana/",
+    "titular": "Patricia Caicedo pide garantías judiciales tras detención de su hermano en España - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T18:40:24-05:00",
+    "resumen": "La senadora del Pacto Histórico Patricia Caicedo se pronunció este sábado 28 de noviembre sobre la detención de su hermano, el exgobernador del Magdalena",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8c4f6e75f05a86092f856014ac763b1bae177572"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/nelfy-melo-rompe-el-silencio-y-defiende-sus-tres-titulos-academicos-ante-acusaciones-de-angie-rodriguez/",
+    "titular": "Nelfy Melo rompe el silencio y defiende sus tres títulos académicos ante acusaciones de Angie Rodríguez - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T18:34:31-05:00",
+    "resumen": "La controversia por los títulos académicos de Nelfy Melo Morales sumó un nuevo capítulo. La exsecretaria del despacho presidencial y actual integrante de la",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dd1d4fda71bf310a5ff34ea623d4077bd04e36c7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-cuatro-presuntos-estafadores-en-el-cesar",
+    "titular": "Capturan a cuatro presuntos estafadores en el Cesar",
+    "fecha_publicacion": "2026-11-28T18:12:10-05:00",
+    "resumen": "Los detenidos fueron puestos a disposición de la autoridad competente para adelantar el respectivo proceso de judicialización.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0a77c70565d050209225ba14dd5a96d7439d86a3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/con-varios-impactos-de-bala-hallan-sin-vida-un-hombre-dentro-de-una-camioneta-en-cesar",
+    "titular": "Con varios impactos de bala hallan sin vida a un hombre dentro de una camioneta en Cesar",
+    "fecha_publicacion": "2026-11-28T17:30:44-05:00",
+    "resumen": "El caso fue reportado en un sector conocido como 'La Burbuja'.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "31c0de653e259714cfda4021809d908b62373a7e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-un-hombre-en-el-barrio-cachimbero-en-soledad",
+    "titular": "Asesinan a un hombre en el barrio Cachimbero, en Soledad",
+    "fecha_publicacion": "2026-11-28T17:18:20-05:00",
+    "resumen": "La víctima no ha sido identificada.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Cachimbero",
+    "estado": "pendiente",
+    "id": "c3fe29db5c3905d5f4a73647d937849b1c1a513e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-en-santander-seis-presuntos-integrantes-de-la-banda-criminal-los-carroneros",
+    "titular": "Capturan en Santander a seis presuntos integrantes de la banda criminal 'Los Carroñeros'",
+    "fecha_publicacion": "2026-11-28T15:58:22-05:00",
+    "resumen": "Los capturados son requeridos por el delito de tráfico, fabricación o porte de estupefacientes y durante el procedimiento fueron incautados cinco teléfonos celulares.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e805a89ce84241b79384118e8c4d55d1a6109bb6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/video-investigan-asesinato-de-naslly-dayana-campo-en-cali-homicidios-de-mujeres-aumentaron-un-31/",
+    "titular": "Video: Investigan asesinato de Naslly Dayana Campo en Cali: homicidios de mujeres aumentaron un 31 % - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T12:39:18-05:00",
+    "resumen": "Las autoridades de Cali investigan el asesinato de Naslly Dayana Campo, una mujer de 28 años, quien fue atacada con arma de fuego mientras se movilizaba en un",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "785c4969f4e3d93c316ad9c1b190f6cb9892c1ad"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/26-anos-de-carcel-para-policia-que-participo-en-asalto-joyeria-en-bucaramanga",
+    "titular": "26 años de cárcel para policía que participó en asalto a joyería en Bucaramanga",
+    "fecha_publicacion": "2026-11-28T12:30:00-05:00",
+    "resumen": "En el hecho un integrante de la Dijin murió cuando intentó frustar el asalto.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_comercio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cd43f82728fdf0f4c94f0c3b9ac33f0f3bb28f54"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombres-armados-robaron-un-camion-y-tres-camionetas-en-la-panamericana",
+    "titular": "Hombres armados robaron un camión y tres camionetas en la Vía Panamericana",
+    "fecha_publicacion": "2026-11-28T12:28:00-05:00",
+    "resumen": "El suceso ocurrió en la mañana de este sábado.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "hurto_carros"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "956ed593298631ad789e8224f23020e0ebdafd63"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/ataque-sicarial-en-chiquinquira-barranquilla-asesinaron-a-un-joven-e-hirieron-a-otro-mientras-tomaban-cervezas/",
+    "titular": "Ataque sicarial en Chiquinquirá, Barranquilla: asesinaron a un joven e hirieron a otro mientras tomaban cervezas",
+    "fecha_publicacion": "2026-11-28T12:12:44-05:00",
+    "resumen": "Las víctimas, al parecer, residían cerca del lugar de los hechos. La noche del viernes 27 de noviembre terminó en la trágica muerte de dos jóvenes que compartían en plena vía pública del barrio Chiquinquirá, en Barranquilla. Un ataque a tiros perpetrado por sicarios en motocicleta dejó muerto a…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "estado": "pendiente",
+    "id": "86713c36451dda68c7f31173a8d8782c7e6d78bf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/investigan-amenazas-previas-en-el-homicidio-de-un-hombre-de-31-anos-en-el-barrio-rebolo-b7arranquilla/",
+    "titular": "Investigan amenazas previas en el homicidio de un hombre de 31 años en el barrio Rebolo, B7arranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T11:28:06-05:00",
+    "resumen": "Un nuevo hecho de sangre se registró en el barrio Rebolo, en el suroriente de Barranquilla, donde un hombre identificado como Jaminson José Ramírez Julio, de",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "9f8ed5559bfeba800f05b7de2176fd73130ee8b7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-un-hombre-frente-su-vivienda-en-rebolo",
+    "titular": "Asesinan a un hombre frente a su vivienda, en Rebolo",
+    "fecha_publicacion": "2026-11-28T11:05:00-05:00",
+    "resumen": "La víctima fue llevada al Hospital General de Barranquilla, donde se confirmó su muerte.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "31389be3c64a627ac65e4c2d63c20abe80962113"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicario-llego-hasta-una-estacion-de-mototaxistas-y-asesino-a-un-hombre-en-el-ferry-barranquilla/",
+    "titular": "Sicario llegó hasta una estación de mototaxistas y asesinó a un hombre en El Ferry, Barranquilla",
+    "fecha_publicacion": "2026-11-28T10:45:22-05:00",
+    "resumen": "El sicario que ejecutó el homicidio sería un sujeto conocido como el Osito. La rutina de trabajo de Euclides Rafael Arenas Caballero, de 49 años, terminó de manera violenta la tarde del viernes 27 de noviembre. El hombre, quien se ganaba la vida como mototaxista, fue asesinado a tiros en el barrio…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "1ae13cfa11e0309e622ac78b717130cb73d19bd2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-semana-despues-de-inaugurado-disparan-contra-local-de-comidas-rapidas-en-simon",
+    "titular": "Una semana después de inaugurado, disparan contra local de comidas rápidas en Simón Bolívar",
+    "fecha_publicacion": "2026-11-28T10:36:00-05:00",
+    "resumen": "En pleno bulevar de Simón Bolívar.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Simón Bolívar",
+    "estado": "pendiente",
+    "id": "ac1b4ab099cbe514755221c3cc752d84911f8eb3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-bala-hombres-que-consumian-cerveza-en-chiquinquira-un-muerto-y-otro-herido",
+    "titular": "Ataque a bala a hombres que consumían cerveza en Chiquinquirá: un muerto y otro herido",
+    "fecha_publicacion": "2026-11-28T10:02:00-05:00",
+    "resumen": "El ataque sicarial ocurrió en la noche del viernes.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5c16ed439b823ce7d22ffcaf44d1101b290db8b7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/a-prision-andres-felipe-castro-investigado-por-el-asesinato-de-celeste-la-nina-de-dos-anos-baleada-en-polonuevo/",
+    "titular": "A prisión Andrés Felipe Castro, investigado por el asesinato de Celeste, la niña de dos años baleada en Polonuevo - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T09:30:42-05:00",
+    "resumen": "Un nuevo avance se produjo en la investigación por el asesinato de Celeste, la niña de dos años que murió tras ser alcanzada por un proyectil de arma de fuego",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "85747c9c8e00b714d864c98be0cac8d48dbf38a1"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/siento-alivio-porque-tuvimos-justicia-madre-de-jack-ramirez-tras-condena-de-uno-de-los-asesinos-de-su-hijo/",
+    "titular": "“Siento alivio porque tuvimos justicia”: madre de Jack Ramírez tras condena de uno de los asesinos de su hijo",
+    "fecha_publicacion": "2026-11-28T09:28:13-05:00",
+    "resumen": "La progenitora de la víctima consideró que este resultado es fruto del respaldo colectivo y lo definió como un paso enorme dentro de una exigencia que continuará hasta que respondan todos los implicados. Tres años después de que una maniobra violenta truncara la vida de Jack Ramírez Comas, un…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c9f88daaa0a9694f409d1d0930ff6388e281e0c3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/presunto-ladron-termino-herido-a-bala-tras-enfrentamiento-durante-intento-de-atraco-en-cartagena/",
+    "titular": "Presunto ladrón terminó herido a bala tras enfrentamiento durante intento de atraco en Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T09:19:44-05:00",
+    "resumen": "Un presunto intento de atraco terminó con un hombre herido por arma de fuego en el barrio San José de Los Campanos, en Cartagena, luego de que, al parecer, la",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "hurto_personas"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "San José de Los Campanos",
+    "estado": "pendiente",
+    "id": "b72d85a3cf59cc192ced3014039823762e194926"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/hombre-fue-asesinado-a-tiros-en-el-barrio-villa-del-rey-en-soledad/",
+    "titular": "Hombre fue asesinado a tiros en el barrio Villa del Rey, en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T09:17:00-05:00",
+    "resumen": "Un hombre fue asesinado a tiros en el barrio Villa del Rey, en el municipio de Soledad, Atlántico, en un hecho que es materia de investigación por parte de",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Villa",
+    "estado": "pendiente",
+    "id": "cf7b8e803f474b9fd01191a2774326ce3a491b52"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/asesinan-a-una-persona-a-tiros-en-el-barrio-los-manantiales-de-soledad/",
+    "titular": "Asesinan a una persona a tiros en el barrio Los Manantiales de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T09:08:29-05:00",
+    "resumen": "Un nuevo episodio de violencia se registró en la noche de este sábado en el municipio de Soledad, Atlántico, donde una persona fue asesinada con arma de fuego",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Los Manantiales",
+    "estado": "pendiente",
+    "id": "735958fcd69111f517b6e14529aac5835309ea1c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/noviembre-bajo-el-signo-de-la-violencia-79-registros-criminales-ponen-en-alerta-al-atlantico/",
+    "titular": "Noviembre bajo el signo de la violencia: 79 registros criminales ponen en alerta al Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T08:50:00-05:00",
+    "resumen": "Noviembre de 2026 todavía no termina, pero el balance preliminar de la violencia criminal en el Atlántico ya deja una fotografía preocupante. Durante los",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a4987d0da51230f7f3321d1a332e5336cdb4e248"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/habria-recibido-amenazas-la-pista-que-rodea-el-homicidio-de-jaminson-ramirez-en-rebolo-barranquilla/",
+    "titular": "“Habría recibido amenazas”: la pista que rodea el homicidio de Jaminson Ramírez en Rebolo, Barranquilla",
+    "fecha_publicacion": "2026-11-28T08:32:19-05:00",
+    "resumen": "Las autoridades pudieron establecer que la víctima sería un presunto expendedor de estupefacientes. Un ataque a bala registrado entre la tarde y la noche del viernes 27 de noviembre en la carrera 13 con calle 14, del barrio Rebolo, en el suroriente de Barranquilla, dejó como víctima mortal a…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "83f6581ac92e44d540012f6f0da35b718c02c206"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/derrumbe-en-una-mina-de-oro-deja-cuatro-trabajadores-atrapados",
+    "titular": "Derrumbe en una mina de oro deja a cuatro trabajadores atrapados",
+    "fecha_publicacion": "2026-11-28T08:27:00-05:00",
+    "resumen": "Sucedió en Remedios, Antioquia. Se desconoce cuál es el estado de los mineros.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f492cf753c53c983d38bf2e970088309204b08ab"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-cuatro-integrantes-de-una-familia-calcinados-en-una-finca-en-la-tola-narino",
+    "titular": "Hallan a cuatro integrantes de una familia calcinados en una finca en La Tola, Nariño",
+    "fecha_publicacion": "2026-11-28T08:19:00-05:00",
+    "resumen": "Dos de las víctimas son menores de edad.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1c80c163c0e14b44c8ac82a208475c4e59a7ef64"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/explosivos-contra-subestacion-de-policia-en-agua-clara-causaron-danos-y-activaron-operativo-en-cucuta/",
+    "titular": "Explosivos contra subestación de Policía en Agua Clara causaron daños y activaron operativo en Cúcuta - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T08:06:10-05:00",
+    "resumen": "Un nuevo ataque contra la Fuerza Pública se registró este sábado en el corregimiento de Agua Clara, zona rural de Cúcuta, donde desconocidos lanzaron un",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7da75406e75649db4c812c60b4a62a5998b972f7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cayo-en-barranquilla-un-hombre-requerido-por-hurto-calificado-y-que-registraba-una-notificacion-azul-de-interpol/",
+    "titular": "Cayó en Barranquilla un hombre requerido por hurto calificado y que registraba una notificación azul de Interpol",
+    "fecha_publicacion": "2026-11-28T08:00:35-05:00",
+    "resumen": "El sujeto está vinculado a un proceso judicial por el presunto delito de hurto, adelantado por la Fiscalía 28 Seccional de Valledupar. Un hombre de 29 años fue capturado por orden judicial en Barranquilla, durante un procedimiento de la Policía Nacional en el marco de la estrategia Sin Tregua al…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_personas"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bf582d014c1c5a1bb1d080869b74209c1f2118a3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atacaron-con-explosivos-subestacion-de-policia-en-agua-clara-cucuta",
+    "titular": "Atacaron con explosivos a subestación de Policía en Agua Clara, Cúcuta",
+    "fecha_publicacion": "2026-11-28T07:50:00-05:00",
+    "resumen": "No se reportan uniformados heridos, pero sí daños estructurales.",
+    "fecha_captura": "2026-11-29T06:43:07-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "98d559d5cfb76128fc414027bff0daec02020ea1"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/asesinan-a-joven-en-el-manantial-soledad-hace-una-semana-habian-matado-a-su-hermano/",
+    "titular": "Asesinan a joven en El Manantial, Soledad: hace una semana habían matado a su hermano",
+    "fecha_publicacion": "2026-11-28T07:45:09-05:00",
+    "resumen": "En el hecho armado resultó herido un menor de edad, a causa de una bala perdida. Un ataque a bala registrado la noche de este viernes 27 de noviembre en el barrio El Manantial, en la zona urbana de Soledad, dejó como víctima mortal a Fernando José Carrillo Díaz, de 27 años. Un adolescente de […]…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Manantial",
+    "estado": "pendiente",
+    "id": "0ebf9e3ea7c581baa81ec38f1e2bbac2186fce72"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/50-anos-de-carcel-para-el-asesino-de-jack-ramirez-debera-responder-por-crimen-cometido-en-barranquilla/",
+    "titular": "50 años de cárcel para el asesino de Jack Ramírez: deberá responder por crimen cometido en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T06:39:58-05:00",
+    "resumen": "La justicia impuso una contundente condena por el asesinato de Jack Ramírez Comas, joven que perdió la vida durante un intento de robo de su vehículo ocurrido",
+    "fecha_captura": "2026-11-29T06:44:23-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_carros"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8e7b0be49210a583d457bba25a07c55ce7f8725d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/28/asesinan-a-una-persona-en-el-barrio-chiquinquira-de-barranquilla/",
+    "titular": "Asesinan a una persona en el barrio Chiquinquirá de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-28T06:18:18-05:00",
+    "resumen": "La violencia volvió a golpear a Barranquilla durante la noche del viernes. Una persona fue asesinada con arma de fuego en el barrio Chiquinquirá, en un hecho",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "estado": "pendiente",
+    "id": "b23cf494240394e12ee03bea1257325a416f58e7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/corte-suprema-pide-negar-nueva-tutela-de-santiago-uribe-por-caso-de-los-12-apostoles/",
+    "titular": "Corte Suprema pide negar nueva tutela de Santiago Uribe por caso de Los 12 Apóstoles - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T22:30:02-05:00",
+    "resumen": "La situación judicial de Santiago Uribe Vélez, hermano del expresidente Álvaro Uribe, enfrenta un nuevo capítulo en la Corte Suprema de Justicia. El",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1c99eba9f709e42f961dfa6b567fc03def8a4af3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/salario-solidario-la-propuesta-de-de-la-espriella-que-abre-debate-sobre-el-minimo-de-2027/",
+    "titular": "‘Salario solidario’: la propuesta de De La Espriella que abre debate sobre el mínimo de 2027 - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T22:04:41-05:00",
+    "resumen": "El presidente planteó destinar una parte concertada del incremento anual del salario mínimo a financiar programas de protección social para trabajadores",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2d3d831fdfc9c2a6dfccf2d1de4131346180aba2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/colombia-busca-eliminar-aranceles-de-ee-uu-acuerdo-se-firmaria-en-diciembre/",
+    "titular": "Colombia busca eliminar aranceles de EE. UU.: acuerdo se firmaría en diciembre - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T21:54:38-05:00",
+    "resumen": "El ministro de Comercio, Mauricio Gómez Amín, anunció que el Gobierno espera suscribir en las próximas semanas un acuerdo comercial recíproco con Estados",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6746d976c4eaaf16bd3ce3d5c844ca5dd27787fb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/corte-suprema-abre-indagacion-contra-petro-y-maria-jose-pizarro-por-el-caso-de-los-sexocontratos/",
+    "titular": "Corte Suprema abre indagación contra Petro y María José Pizarro por el caso de los ‘sexocontratos’ - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T21:49:14-05:00",
+    "resumen": "La Sala de Instrucción busca establecer si existen elementos para avanzar en una investigación penal por las denuncias de Deicy Jiménez. El expediente quedó",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "833d6064543476556479f5bf31cb023796e8d9ce"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/el-proceso-judicial-que-conllevo-la-captura-en-espana-del-exgobernador-carlos-caicedo",
+    "titular": "El proceso judicial que conllevó a la captura en España del exgobernador Carlos Caicedo",
+    "fecha_publicacion": "2026-11-27T21:34:00-05:00",
+    "resumen": "La captura fue realizada por la Guardia Civil en la isla de Lanzarote.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a46a3b7ec881079161df68cf8a9efac4b439bc02"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/50-anos-de-carcel-para-el-asesino-de-jack-ramirez-crimen-cometido-en-el-2023",
+    "titular": "50 años de cárcel para el asesino de Jack Ramírez, crimen cometido en el 2023",
+    "fecha_publicacion": "2026-11-27T21:25:22-05:00",
+    "resumen": "En la misma sentencia se absuelve a Luis David Manzano Orozco.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bd52eb844af447fc8d0a70d2d4ce64d1b9f3c35b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/violencia-contra-la-mujer-en-barranquilla/",
+    "titular": "VIOLENCIA CONTRA LA MUJER EN BARRANQUILLA - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T20:20:32-05:00",
+    "resumen": "Un historial de presuntas agresiones físicas, humillaciones, amenazas de muerte y hasta ataques con arma de fuego habría marcado durante más de cinco años la",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "24c8bf4713db577598cab43201b239c1f5a21b6a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/a-la-carcel-senalado-de-asesinar-a-una-nina-de-2-anos-en-polonuevo/",
+    "titular": "A la cárcel señalado de asesinar a una niña de 2 años en Polonuevo - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T18:33:45-05:00",
+    "resumen": "Un nuevo avance judicial se produjo en la investigación por el asesinato de una niña de apenas dos años en el municipio de Polonuevo, Atlántico. La Fiscalía",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "978b7a7c82724e73435fb3b2e43840745ee77356"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/la-carcel-hombre-senalado-del-crimen-de-celeste-la-menor-de-2-anos-asesinada-en",
+    "titular": "A la cárcel hombre señalado del crimen de Celeste, la menor de 2 años asesinada en Polonuevo",
+    "fecha_publicacion": "2026-11-27T17:55:00-05:00",
+    "resumen": "La Fiscalía le imputó los delitos de homicidio agravado y fabricación, tráfico, porte o tenencia de armas de fuego, accesorios, partes o municiones.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cb65d65bc78d64772d1b91383e96183422915e2e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/ataque-con-drones-deja-un-policia-muerto-en-arenal-bolivar/",
+    "titular": "Ataque con drones deja un policía muerto en Arenal, Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T17:45:52-05:00",
+    "resumen": "El subintendente Óscar Mauricio Díaz perdió la vida durante un ataque con explosivos contra la estación de Policía del municipio. Las autoridades activaron un",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "994aa6a6f860b46b19c3d91c26f879b53ac94d09"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/atencion-condenan-a-asesino-de-jack-ramirez-a-56-anos-y-ocho-meses-de-prision/",
+    "titular": "Condenan a asesino de Jack Ramírez a 56 años y ocho meses de prisión",
+    "fecha_publicacion": "2026-11-27T17:36:40-05:00",
+    "resumen": "Tres años después del crimen del ingeniero Jack Ramírez Comas, la justicia condenó a Edwin Javier Ospino Garcés a 680 meses de prisión, es decir, 56 años y ocho meses, por su responsabilidad en el asesinato. La sentencia la dictó el Juzgado Sexto Penal del Circuito con Funciones de Conocimiento de…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "360391694b32872962ec77b8831d5e7bb6c10534"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/ya-la-nina-aparecio-termino-la-busqueda-de-adolescente-en-los-continentes-barranquilla/",
+    "titular": "“Ya la niña apareció”: terminó la búsqueda de adolescente en Los Continentes, Barranquilla",
+    "fecha_publicacion": "2026-11-27T17:34:22-05:00",
+    "resumen": "Según la madre de la menor, esta se encuentra “un poco desorientada” y va a ser valorada médicamente. La calma vuelve a Jenny, quien a tempranas horas de este viernes 27 de noviembre había reportado la desaparición de su hija Génesis, de 13 años de edad, en el barrio Los Continentes, ubicado en la…",
+    "fecha_captura": "2026-11-28T06:45:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Los Continentes",
+    "estado": "pendiente",
+    "id": "c8bd341dfbc47971af64d0c8765f6018e3686ebc"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/capturan-a-joven-por-receptacion-y-recuperan-motocicleta-hurtada-en-sabanalarga-atlantico/",
+    "titular": "Capturan a joven por receptación y recuperan motocicleta hurtada en Sabanalarga, Atlántico",
+    "fecha_publicacion": "2026-11-27T17:23:57-05:00",
+    "resumen": "Un hombre de 21 años fue capturado en flagrancia por la Policía en el municipio de Sabanalarga, Atlántico, señalado del presunto delito de receptación. Durante el procedimiento, las autoridades recuperaron una motocicleta de color rojo que figuraba con una denuncia por hurto. El operativo se llevó…",
+    "fecha_captura": "2026-11-29T06:48:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_motos"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "de60f43195163e63809e40b719152ce16256e784"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-subintendente-de-la-policia-murio-tras-ataque-con-drones-en-arenal-bolivar",
+    "titular": "Un subintendente de la Policía murió tras ataque con drones en Arenal, Bolívar",
+    "fecha_publicacion": "2026-11-27T17:13:00-05:00",
+    "resumen": "El Presidente de Colombia Abelardo De La Espriella condenó el hecho y advirtió que no quedará en la impunidad.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e477816616a6416ec2e7467d3f586308a4fe2054"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/a-la-carcel-por-presuntamente-someter-a-su-expareja-a-cinco-anos-de-maltratos-amenazas-y-violencia-sexual-en-barranquilla/",
+    "titular": "A la cárcel por presuntamente someter a su expareja a cinco años de maltratos, amenazas y violencia sexual en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T16:53:01-05:00",
+    "resumen": "El procesado fue enviado a la cárcel El Bosque, en Barranquilla, mientras avanza el proceso judicial.",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "captura",
+      "violencia_intrafamiliar",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "19ae0ac029a5f5a02808418ef7833e66e2d990a7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/un-subintendente-asesinado-tras-lanzamiento-de-explosivos-desde-drones-contra-la-policia-en-arenal-del-sur-bolivar/",
+    "titular": "Un subintendente asesinado tras lanzamiento de explosivos desde drones contra la Policía en Arenal del Sur, Bolívar",
+    "fecha_publicacion": "2026-11-27T16:52:13-05:00",
+    "resumen": "Desde Barrancabermeja fueron enviadas unidades de la Sijín a realizar el levantamiento del cadáver. Los ataques con drones cargados con explosivos siguen causando estragos en la fuerza pública del país. Este tipo de actos criminales se han vuelto recurrentes y parece no haber ningún plan de acción…",
+    "fecha_captura": "2026-11-28T06:45:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6f0f5960ee06bf8f7919381bde265227ae51732f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/nuevo-hecho-de-sangre-en-el-municipio-de-soledad-asesinan-a-motocarrista-mientras-realizaba-una-carrera-en-el-barrio-el-ferry-en-soledad/",
+    "titular": "Nuevo hecho de sangre en el municipio de Soledad: Asesinan a motocarrista mientras realizaba una carrera en el barrio El Ferry, en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T16:49:49-05:00",
+    "resumen": "El conductor fue atacado a bala cuando, al parecer, se encontraba dejando a un pasajero. Hasta el momento, las autoridades no han establecido su identidad.",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "31244d7c9ddcc96f63f9894f6eacf5678e8614fb"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/antes-de-pagar-en-linea-revise-policia-emite-recomendaciones-para-evitar-fraudes-digitales-durante-el-black-friday/",
+    "titular": "Antes de pagar en línea, revise: Policía emite recomendaciones para evitar fraudes digitales durante el Black Friday",
+    "fecha_publicacion": "2026-11-27T15:19:03-05:00",
+    "resumen": "Las compras seguras y el autocuidado digital son fundamentales para prevenir las estafas y proteger el patrimonio económico de los ciudadanos durante este día y la temporada navideña. La Policía Nacional en Barranquilla, con motivo del Black Friday y la llegada de la temporada navideña, extendió…",
+    "fecha_captura": "2026-11-28T06:45:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "966cc59c6757b40510f80240c1f66ef9d1935ebc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/buscan-a-adolescente-de-13-anos-reportada-como-desaparecida-en-barranquilla/",
+    "titular": "Buscan a adolescente de 13 años reportada como desaparecida en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T14:46:10-05:00",
+    "resumen": "Una adolescente de 13 años, identificada como Génesis Acevedo Sandoval, es buscada por las autoridades luego de que fuera reportada como desaparecida en",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1866b581dcacbe295cb1dfa5065d199392a2fd0f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/acusan-a-cuatro-hombres-por-secuestro-y-homicidio-de-profesor-universitario-en-bogota/",
+    "titular": "Acusan a cuatro hombres por secuestro y homicidio de profesor universitario en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T13:51:36-05:00",
+    "resumen": "La Fiscalía sostiene que los procesados habrían obligado al docente a entregar las claves de sus tarjetas, retirado cerca de $6 millones y posteriormente",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2bea7c89206bbee0402314b893dcaf53620646c9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/cuatro-policias-resultaron-heridos-tras-atentado-con-explosivos-en-los-patios-norte-de-santander/",
+    "titular": "Cuatro policías resultaron heridos tras atentado con explosivos en Los Patios, Norte de Santander - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T13:23:34-05:00",
+    "resumen": "Un ataque con explosivos contra unidades de la Policía Nacional alteró la tranquilidad en el municipio de Los Patios, Norte de Santander, durante la mañana de",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2fdd87e016be28d00d552d6d9edb61cea086ec3b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/este-fue-el-momento-de-la-captura-de-carlos-caicedo-en-la-isla-de-lanzarote-espana",
+    "titular": "Este fue el momento de la captura de Carlos Caicedo en la isla de Lanzarote, España",
+    "fecha_publicacion": "2026-11-27T13:19:21-05:00",
+    "resumen": "Esposado y custodiado por uniformados de la Guardia Civil.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6259f895ad49241b80e10c6fc9479a8ed642af4f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cuatro-delincuentes-tomaron-de-rehenes-empleados-de-un-oxxo-en-bogota-para-robar",
+    "titular": "Cuatro delincuentes tomaron de rehenes a empleados de un Oxxo en Bogotá para robar",
+    "fecha_publicacion": "2026-11-27T12:01:00-05:00",
+    "resumen": "La Policía frustró el asalto.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "11325d3e93c83e51e48a7d024809160c92bdfd06"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/fiscalia-presenta-acusacion-contra-cuatro-hombres-por-secuestro-y-asesinato-del-profesor-neil-cubides-en-bogota/",
+    "titular": "Fiscalía presenta acusación contra cuatro hombres por secuestro y asesinato del profesor Neil Cubides en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T10:06:43-05:00",
+    "resumen": "Los procesados fueron identificados como Arnold Esteban Páez, conocido como alias ‘Pecueca’; Álvaro Andrés Gómez, alias ‘Cabezón’; Michael Andrés Chitiva,",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "91e55208ea662fb4a373ccc2f9a69b62774f9384"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/doble-homicidio-en-repelon-asesinan-bala-un-hombre-y-una-mujer",
+    "titular": "Doble homicidio en Repelón: asesinan a bala a un hombre y una mujer",
+    "fecha_publicacion": "2026-11-27T09:58:00-05:00",
+    "resumen": "Los hechos se presentaron en la noche del jueves.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ec60f03430d5a46e90578a2d6b760ab77607de59"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/accidente-vial-entre-sabanalarga-y-molineros-moviliza-unidades-de-socorro-en-el-departamento-del-atlantico/",
+    "titular": "Accidente vial entre Sabanalarga y Molineros moviliza unidades de socorro en el departamento del Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T09:51:44-05:00",
+    "resumen": "El siniestro se registra en el tramo carretero que comunica al municipio de Sabanalarga con el corregimiento de Molineros; organismos de emergencia hacen",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "80a9da12ecc44daa0caad84f24df4dae15a967b6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/joven-motociclista-murio-al-chocar-contra-un-camion-articulado-en-barranquilla/",
+    "titular": "Joven motociclista murió al chocar contra un camión articulado en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T09:35:27-05:00",
+    "resumen": "El siniestro se registró en jurisdicción de la localidad Suroriente. Según las primeras versiones, el joven se desplazaba en una motocicleta cuando se produjo",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f9f29f37761d0e8cdf184181b347e7cbbeef42c5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aparatoso-accidente-en-la-calle-30-dejo-un-motociclista-muerto",
+    "titular": "Aparatoso accidente en la calle 30 dejó un motociclista muerto",
+    "fecha_publicacion": "2026-11-27T07:47:00-05:00",
+    "resumen": "En el hecho una persona que iba de parrillera resultó herida.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b4d2add5bbae9cc7bdb14823dfba410dbf066b09"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/balacera-entre-policias-y-presuntos-delincuentes-en-villa-sol-un-patrullero-herido",
+    "titular": "Balacera entre policías y presuntos delincuentes en Villa Sol: un patrullero herido",
+    "fecha_publicacion": "2026-11-27T07:39:00-05:00",
+    "resumen": "En el hecho uno de los presuntos antisociales fue capturado.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a88dc9b3f28f5718480c4054e138dd5390d6569f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/caen-dos-mujeres-con-un-subfusil-mp5-oculto-en-un-bus-hacia-medellin/",
+    "titular": "Caen dos mujeres con un subfusil MP5 oculto en un bus hacia Medellín - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T07:12:49-05:00",
+    "resumen": "El procedimiento se realizó durante un operativo conjunto del Ejército Nacional y la Policía de Tránsito. Al inspeccionar el vehículo, los uniformados",
+    "fecha_captura": "2026-11-28T06:42:21-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3c1657746bd6e2ea62a087d4b45ff579eb23b62d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/director-de-medicina-legal-victima-de-la-delincuencia-en-bogota-asaltaron-su-vivienda",
+    "titular": "Director de Medicina Legal, víctima de la delincuencia en Bogotá: asaltaron su vivienda",
+    "fecha_publicacion": "2026-11-27T06:48:02-05:00",
+    "resumen": "Cuatro antisociales se llevaron dinero y objetos de valor.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "hurto_residencias"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "00f41a3ecc1d08764a57cd97e09e95ff153d39b9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/eln-se-atribuye-atentado-contra-la-policia-que-dejo-60-casas-danadas-en-cucuta",
+    "titular": "ELN se atribuye atentado contra la Policía que dejó 60 casas dañadas en Cúcuta",
+    "fecha_publicacion": "2026-11-27T06:47:42-05:00",
+    "resumen": "El ataque terrorista dejó tres personas heridas, entre ellas un bebé de 18 meses.",
+    "fecha_captura": "2026-11-28T06:41:25-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b5d7d33508e98b5ae43b91a88dc9a4ce34f99d61"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/comisiones-economicas-del-congreso-sesionan-hoy-en-barranquilla-en-audiencia-publica-sobre-la-ley-de-rescate-economico/",
+    "titular": "Comisiones económicas del Congreso sesionan hoy en Barranquilla en audiencia pública sobre la Ley de Rescate Económico - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T06:14:54-05:00",
+    "resumen": "La jornada se realiza desde las 9:00 de la mañana en el Hotel Crowne Plaza, tras las sesiones cumplidas en Bogotá y Cali, con participación de gremios,",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a896be29dce0a45876a501dfeb98fa3fd0d75a6d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/27/autoridades-frustran-atentado-terrorista-en-el-meta-dos-personas-fueron-capturadas/",
+    "titular": "Autoridades frustran atentado terrorista en el Meta: dos personas fueron capturadas - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-27T06:04:56-05:00",
+    "resumen": "El resultado fue anunciado tras la activación del Bloque de Búsqueda y la reciente visita de las autoridades a Villavicencio, donde se adelantan acciones para",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7417a25f2b629c45d810368479b7fc82770a8328"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/jailer-muneton-habia-denunciado-una-crisis-economica-antes-de-morir-en-el-exito-de-cartagena/",
+    "titular": "Jailer Muñetón había denunciado una crisis económica antes de morir en el Éxito de Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T22:14:00-05:00",
+    "resumen": "En una entrevista concedida en febrero de 2025 a El Universal, el hombre de 51 años relató que llevaba años pagando un crédito hipotecario por un apartamento",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b85a7917a49ebe69d72e90f35179367dfaa1545f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/dron-cargado-de-explosivos-mato-a-auxiliar-de-policia-en-condoto-choco/",
+    "titular": "Dron cargado de explosivos mató a auxiliar de Policía en Condoto, Chocó - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T22:10:46-05:00",
+    "resumen": "Un nuevo ataque contra la Fuerza Pública sacudió al departamento del Chocó. El auxiliar de Policía Juan Alcides Murillo Palomino perdió la vida este jueves 26",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0528f255da16e6812fa084f9e9397f0dfd660deb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/uribismo-lleva-a-la-fiscalia-a-nueve-cuentas-por-ataques-contra-paloma-valencia/",
+    "titular": "Uribismo lleva a la Fiscalía a nueve cuentas por ataques contra Paloma Valencia - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T22:06:11-05:00",
+    "resumen": "La confrontación entre el uribismo y sectores identificados con el abelardismo sumó un nuevo capítulo. El Centro Democrático y Paloma Valencia anunciaron",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bea6278144a08547a965f73897c1dedec1682c2a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/pitalito-denuncia-posibles-irregularidades-en-obras-y-falta-de-medicos-los-fines-de-semana/",
+    "titular": "Pitalito denuncia posibles irregularidades en obras y falta de médicos los fines de semana - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T21:53:11-05:00",
+    "resumen": "Dos preocupaciones relacionadas con la infraestructura y la prestación de servicios públicos encendieron las alarmas entre habitantes del corregimiento de",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3a1512a17ee132ada358b8140ffd367ef434e097"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/a-la-carcel-por-presunta-violencia-contra-su-expareja-en-villavicencio/",
+    "titular": "A la cárcel por presunta violencia contra su expareja en Villavicencio - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T21:09:59-05:00",
+    "resumen": "Un juez de control de garantías impuso medida de aseguramiento en centro carcelario contra Álvaro Livi Moreno Beltrán, de 30 años, investigado por presuntos",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5040ca9bb189775d851a85ac54c16e67f94de4bd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/cita-termino-en-captura-joven-habria-hurtado-joyas-a-turista-en-un-hotel/",
+    "titular": "Cita terminó en captura: joven habría hurtado joyas a turista en un hotel - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T21:05:02-05:00",
+    "resumen": "Una mujer de 21 años fue retenida por personal de seguridad cuando presuntamente intentaba abandonar el establecimiento con una cadena de oro y dos relojes,",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f4684ef7c53133a5a7af7e8084f2d5453ae79f5a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/salio-tras-recibir-una-llamada-y-lo-encontraron-muerto-en-santa-marta/",
+    "titular": "Salió tras recibir una llamada y lo encontraron muerto en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T21:00:01-05:00",
+    "resumen": "Jhan José Cristo Ospino, de 25 años, fue hallado con varios impactos de bala en una trocha del sector de Altos de Don Jaca. Las autoridades investigan las",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b46be982f63443ab21c68e9a3cb7f8a810c29178"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/balacera-entre-policias-y-presuntos-delincuentes-causo-panico-en-soledad/",
+    "titular": "Balacera entre policías y presuntos delincuentes causó pánico en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T20:45:32-05:00",
+    "resumen": "Momentos de tensión y temor vivieron los habitantes del barrio Villa Sol, en Soledad, Atlántico, durante la mañana de este jueves, luego de que se registrara",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": "Villa Sol",
+    "estado": "pendiente",
+    "id": "95bc044d72564ba8c449dee319ec2beb89cefcad"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/sic-pone-la-lupa-sobre-contratos-por-119-000-millones-en-barrancabermeja/",
+    "titular": "SIC pone la lupa sobre contratos por $119.000 millones en Barrancabermeja - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T20:38:42-05:00",
+    "resumen": "La administración de los recursos públicos en Barrancabermeja, Santander, quedó bajo revisión de la Superintendencia de Industria y Comercio (SIC), que",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8f516cce59e161ff5c284a12c19af559dc670514"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/sicario-persiguio-y-asesino-a-carolay-en-cucuta/",
+    "titular": "Sicario persiguió y asesinó a Carolay en Cúcuta - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T20:30:06-05:00",
+    "resumen": "La mujer, de 34 años, fue atacada cuando se encontraba trabajando en un establecimiento comercial del barrio Trigal del Norte. Deja un pequeño hijo.",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Trigal",
+    "estado": "pendiente",
+    "id": "d1f6bab13918e37aa75957416ff70d9a54249e8a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/exalcalde-de-pupiales-narino-fue-extraditado-estados-unidos-por-narcotrafico",
+    "titular": "Exalcalde de Pupiales, Nariño, fue extraditado a Estados Unidos por narcotráfico",
+    "fecha_publicacion": "2026-11-26T17:32:00-05:00",
+    "resumen": "Wylton Oleyder Belalcázar tomó posesión del cargo el 1o. de enero de 2024, pero en junio de 2025 fue capturado en Ipiales, Nariño.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "79a3b90c726e2d9270a7717254abf55ad812e2b6"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/se-conocen-primeros-videos-del-momento-en-que-hombres-armados-y-encapuchados-se-tomaron-el-exito-en-cartagena/",
+    "titular": "Se conocen primeros videos del momento en que hombres armados y encapuchados se tomaron el Éxito en Cartagena",
+    "fecha_publicacion": "2026-11-26T17:09:37-05:00",
+    "resumen": "Los primeros en ser abordados fueron los empleados de bodega. En el video se logra observar a tres delincuentes, los cuales estaban vestidos con uniformes tácticos de color negro. Las primeras imágenes de las cámaras de seguridad del almacén Éxito de La Castellana, en Cartagena, revelan con…",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "518210689e176218ef4726d49894230287345690"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/kevin-torres-el-policia-barranquillero-asesinado-en-una-emboscada-en-cauca/",
+    "titular": "Kevin Torres, el policía barranquillero asesinado en una emboscada en Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T16:47:12-05:00",
+    "resumen": "La violencia contra la fuerza pública cobró la vida de otro joven uniformado. Kevin David Torres Berdugo, un barranquillero de apenas 22 años, fue uno de los",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2bc783c160ebcef98adeee4cf564f147eebbe16b"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tres-hermanos-wayuu-de-13-10-y-8-anos-murieron-por-inmersion-en-un-jaguey-de-la-guajira/",
+    "titular": "Tres hermanos wayuu de 13, 10 y 8 años murieron por inmersión en un jagüey de La Guajira",
+    "fecha_publicacion": "2026-11-26T16:26:19-05:00",
+    "resumen": "Las dos niñas y un niño habrían decidido meterse al cuerpo de agua para refrescarse. Un gran tragedia golpeó a una familia de la comunidad indígena wayuu de Ishorshimana hace algunas horas. Tres hermanos, todos menores de edad, perdieron la vida ahogados en un jagüey o represa situada a corta…",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fa9b193cb9ad086c59897315124d231a10df3055"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nuevas-imagenes-del-momento-en-que-los-secuestradores-ingresan-al-exito-cartagena",
+    "titular": "Nuevas imágenes del momento en que los secuestradores ingresan al Éxito Cartagena",
+    "fecha_publicacion": "2026-11-26T16:04:00-05:00",
+    "resumen": "Varios trabajadores fueron obligados a colocarse de rodillas.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7e3cfb0726e163da376b5eadc35d511735fcf995"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-auxiliar-de-policia-muerto-en-ataque-con-drones-estacion-de-condoto-choco",
+    "titular": "Un auxiliar de policía muerto en ataque con drones a estación de Condoto, Chocó",
+    "fecha_publicacion": "2026-11-26T16:01:00-05:00",
+    "resumen": "Los hechos se presentaron en la mañana de este jueves.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e58a453df1a71114306906def73ff9e9795433c3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/buscan-adolescente-desaparecida-desde-el-domingo-22-de-noviembre",
+    "titular": "Buscan a adolescente desaparecida desde el domingo 22 de noviembre",
+    "fecha_publicacion": "2026-11-26T15:53:00-05:00",
+    "resumen": "Desapareció después de salir de su vivienda en el barrio Los Ángeles I.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": null,
+    "barrio": "Los Ángeles I",
+    "estado": "pendiente",
+    "id": "c023f0281f7b2c41bf4060ca913352ac6b78bb85"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/me-dijo-bienvenido-a-la-patria-milagro-rehen-denuncia-haber-sido-senalado-como-secuestrador-por-de-la-espriella/",
+    "titular": "“Me dijo ‘Bienvenido a la patria milagro'”: rehén denuncia haber sido señalado como secuestrador por De la Espriella",
+    "fecha_publicacion": "2026-11-26T15:52:08-05:00",
+    "resumen": "El hombre, oriundo de Medellín e ingeniero, indicó que estuvo esposado algunos minutos tras ser señalado por el presidente como uno de los secuestradores; pero rápidamente pudo demostrar su inocencia. Daniel Díaz Acevedo, un ingeniero industrial de Medellín que trabaja en el área comercial de la…",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "96d5959634a03adfca0e241574b322b54a5feb9c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/rehen-del-exito-de-cartagena-denuncia-que-fue-confundido-con-uno-de-los-secuestradores/",
+    "titular": "Rehén del Éxito de Cartagena denuncia que fue confundido con uno de los secuestradores - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T15:09:09-05:00",
+    "resumen": "Mientras avanzan las investigaciones, el testimonio de Carlos Tapia aporta otro elemento a un caso que todavía tiene varios puntos por esclarecer: un rehén",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8d109cfc4ddf019d1066bb7cb3714b3fa6913aaf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/barranquillero-de-22-anos-entre-los-policias-asesinados-en-emboscada-en-el-cauca/",
+    "titular": "Barranquillero de 22 años, entre los policías asesinados en emboscada en el Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T14:55:42-05:00",
+    "resumen": "La violencia que golpeó este miércoles al norte del Cauca también enluta a una familia barranquillera. Entre los dos patrulleros de la Policía asesinados",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "45cc9dfd7bcb068f3b6b9c1d8442aa285e5d8f34"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/las-dudas-que-rodean-la-muerte-de-jailer-muneton-en-el-operativo-del-exito-de-cartagena/",
+    "titular": "Las dudas que rodean la muerte de Jailer Muñetón en el operativo del Éxito de Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T14:01:09-05:00",
+    "resumen": "La muerte de Jailer Humberto Muñetón Zapata, de 51 años, se convirtió en uno de los puntos más controvertidos del operativo realizado en el almacén Éxito de",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "71976c0e108ea2bda989839671f7dcb528c252df"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/asesinan-a-funcionario-de-la-fiscalia-cuando-se-dirigia-a-su-trabajo-en-cauca/",
+    "titular": "Asesinan a funcionario de la Fiscalía cuando se dirigía a su trabajo en Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T13:36:34-05:00",
+    "resumen": "Harold Fernand Chicaiza Bolaños, asistente de fiscal de la Dirección Seccional Cauca, fue atacado con arma de fuego en el municipio de Balboa. Las autoridades",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "92627c38eff41d6b234ba3d3b75f4cf6eaa8d9c3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/uno-de-los-policias-muertos-en-ataque-en-el-cauca-era-barranquillero",
+    "titular": "Uno de los policías muertos en ataque en el Cauca era barranquillero",
+    "fecha_publicacion": "2026-11-26T13:32:00-05:00",
+    "resumen": "El uniformado se había graduado el año pasado en la Escuela de Policía Antonio Nariño, en Soledad.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a0ca44cbccc33264eaa4c21b9b039702e1d545a5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/fiscalia-imputa-nuevos-cargos-a-exgobernador-de-arauca-por-millonario-contrato-de-planta-avicola/",
+    "titular": "Fiscalía imputa nuevos cargos a exgobernador de Arauca por millonario contrato de planta avícola - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T13:28:09-05:00",
+    "resumen": "La Fiscalía General de la Nación formuló nuevos cargos contra el exgobernador de Arauca José Facundo Castillo Cisneros, dentro de una investigación",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1d39959f35ad7a2efcbf391a6fac2fe61b156b55"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/el-presidente-llega-y-me-dice-bienvenido-la-patria-milagro-y-nos-acusan-injustamente",
+    "titular": "\"El Presidente llega y me dice bienvenido a la Patria Milagro y nos acusan injustamente\"",
+    "fecha_publicacion": "2026-11-26T12:19:00-05:00",
+    "resumen": "Junto a otro hombre luego que la Fuerza Pública tomara las instalaciones del Éxito Cartagena.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c9b99c1240e7df48b002cd0547eea00653a1ff8f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/lo-mandaron-como-carne-de-canon-padre-de-policia-barranquillero-asesinado-en-cauca/",
+    "titular": "“Lo mandaron como carne de cañón”: padre de policía barranquillero asesinado en Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T11:39:23-05:00",
+    "resumen": "La muerte del patrullero Kevin David Torres Berdugo, de 22 años, durante un ataque armado contra una unidad de la Policía en Padilla, norte del Cauca, dejó de",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2394772c9faf8ba8b3a673d4b78fe7fcd6d7f4f4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/desaparecida-menor-en-barranquilla/",
+    "titular": "Desaparecida menor en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T11:18:55-05:00",
+    "resumen": "La menor habría salido de su vivienda para realizar una diligencia y desde entonces sus familiares desconocen su paradero. Sus allegados piden ayuda de la",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fff1fc787822d8d56d23eef27c97fc2d29fe7d0c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/las-victimas-les-daba-poquito-y-los-secuestradores-full-relato-del-rehen-obligado-servir",
+    "titular": "\"A las víctimas les daba 'poquito' y a los secuestradores ‘full’\": relato del rehén obligado a servir tragos",
+    "fecha_publicacion": "2026-11-26T11:01:45-05:00",
+    "resumen": "Denunció maltrato por parte de la Fuerza Pública, que lo \"trataron\" como un secuestrador y que se le perdió una pulsera de oro\".",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "secuestro",
+      "violencia_intrafamiliar"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ff8211ad56bafd78272f21dd6f8ef92fbe9e29f0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mujer-habria-fallecido-de-un-infarto-mientras-caminada-por-el-barrio-el-prado",
+    "titular": "Mujer habría fallecido de un infarto mientras caminada por el barrio El Prado",
+    "fecha_publicacion": "2026-11-26T10:52:00-05:00",
+    "resumen": "La mujer fue cubierta con una manta azul.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Prado",
+    "estado": "pendiente",
+    "id": "e261502fd0f1d93dee5fb0b74f8ceb2c1d6f3b08"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/uno-de-los-capturados-por-secuestro-en-exito-se-quedo-dormido-y-el-otro-se-reia-durante",
+    "titular": "Uno de los capturados por secuestro en Éxito se quedó dormido y el otro se reía durante la audiencia",
+    "fecha_publicacion": "2026-11-26T10:38:00-05:00",
+    "resumen": "La jueza les llamó la atención y les pidió compostura.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "captura",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8d3e61a40a811aebcb450e501cf3303baaf59be1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/tragedia-en-el-barrio-el-prado-mujer-murio-mientras-caminaba-por-un-anden-en-barranquilla/",
+    "titular": "Tragedia en el barrio El Prado: mujer murió mientras caminaba por un andén en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T10:04:44-05:00",
+    "resumen": "Una mujer de 38 años perdió la vida la mañana de este jueves 26 de noviembre mientras caminaba por un andén del barrio El Prado, en el norte de Barranquilla.",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Prado",
+    "estado": "pendiente",
+    "id": "d8e5be2d767523b02cf536bd7cca232ef4e87536"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/alerta-por-red-que-vendia-productos-esteticos-falsos-incautan-240-dosis-de-colageno/",
+    "titular": "Alerta por red que vendía productos estéticos falsos: incautan 240 dosis de colágeno - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T09:39:52-05:00",
+    "resumen": "Una investigación de la Fiscalía General de la Nación permitió identificar y capturar a tres mujeres señaladas de integrar una presunta red familiar dedicada",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "baf11383b20d5f653e4abe0d7d5282e032c4e232"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/caso-exito-cartagena-armas-traumaticas-incautadas-seran-sometidas-analisis-de-balistica",
+    "titular": "Caso Éxito Cartagena: armas traumáticas incautadas serán sometidas a análisis de balística",
+    "fecha_publicacion": "2026-11-26T09:35:05-05:00",
+    "resumen": "Los antisociales, según la Fiscalía, les pusieron explosivos simulados a los secuestrados.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cdb07658557780e0da01facec1e141bc9ac98174"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/judicializan-a-dos-hombres-por-el-secuestro-de-87-personas-en-el-exito-de-cartagena/",
+    "titular": "Judicializan a dos hombres por el secuestro de 87 personas en el Éxito de Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T09:32:42-05:00",
+    "resumen": "Dos hombres señalados de participar en el secuestro de 87 personas dentro de un supermercado de cadena en Cartagena fueron judicializados por la Fiscalía",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f9b60fdf599bb86712b1f8cf9dbb7746767d1edc"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-en-moto-asesinaron-un-hombre-mientras-respondia-una-llamada-telefonica",
+    "titular": "Sicarios en moto asesinaron a un hombre mientras respondía una llamada telefónica",
+    "fecha_publicacion": "2026-11-26T08:44:00-05:00",
+    "resumen": "En el barrio Centro de Soledad.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Centro",
+    "estado": "pendiente",
+    "id": "360cf30043055811e554414a75ff7b4a22a8e4a6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/por-falta-de-respeto-la-plenaria-camara-expulso-al-representante-alfredo-mondragon",
+    "titular": "Por \"falta de respeto a la plenaria\", Cámara expulsó al representante Alfredo Mondragón",
+    "fecha_publicacion": "2026-11-26T08:29:46-05:00",
+    "resumen": "Interrumpió varias de las intervenciones de los parlamentarios.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "43c04edf71ea7ea615f134ab91bd4c79480b7207"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/rehen-del-exito-de-cartagena-relato-como-abatieron-al-presunto-lider-del-secuestro/",
+    "titular": "Rehén del Éxito de Cartagena relató cómo abatieron al presunto líder del secuestro - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T08:13:13-05:00",
+    "resumen": "Tapia se encontraba en el gimnasio del establecimiento cuando ingresó la fuerza pública. Por estar cerca del hombre señalado como líder del grupo, fue tratado",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "afd4db30d7f0379453c37896a5e559d855ff7f82"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/rescatan-a-hombre-que-llevaba-76-dias-secuestrado-por-presuntos-integrantes-del-eln/",
+    "titular": "Rescatan a hombre que llevaba 76 días secuestrado por presuntos integrantes del ELN - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T07:51:50-05:00",
+    "resumen": "Un hombre que permanecía secuestrado desde hacía 76 días fue rescatado durante una operación conjunta del Ejército Nacional y la Policía en el municipio de",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "374707c8c354c05710d5ebb5c85ae16c23a9b12f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/esta-llevando-una-doble-vida-dumek-turbay-sobre-hombre-abatido-en-el-exito/",
+    "titular": "“Está llevando una doble vida”: Dumek Turbay sobre hombre abatido en el Éxito - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T07:28:17-05:00",
+    "resumen": "El alcalde de Cartagena, Dumek Turbay Paz, se refirió a la identidad de Jailer Humberto Muñetón Zapata, el hombre abatido por la Policía durante el operativo",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d2bd019de06247af84630fb73a7a258f1a9fd5bb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/familia-esper-fayad-denuncia-retaliacion-armado-tras-tercer-ataque-a-bala-contra-su-predio-en-el-norte-de-barranquilla/",
+    "titular": "Familia Esper Fayad denuncia retaliación armado tras tercer ataque a bala contra su predio en el norte de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T07:19:43-05:00",
+    "resumen": "De acuerdo con la versión de los afectados, la noche del 25 de noviembre de 2026, varios hombres que se movilizaban en un vehículo llegaron al terreno y",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aa6ab23e7118afc165e33b6596f6fb1e02ced71d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/11/26/delincuentes-fueron-por-carro-de-valores-y-terminaron-entre-whisky-corridos-amenazas-y-capturados-exito-de-cartagena/",
+    "titular": "Delincuentes fueron por carro de valores y terminaron entre whisky, corridos, amenazas y capturados: Éxito de Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-11-26T06:55:39-05:00",
+    "resumen": "En su testimonio, Puello contó que los hombres consumieron distintas bebidas alcohólicas, entre ellas Sello Rojo y Old Parr. Según recordó, algunos estaban en",
+    "fecha_captura": "2026-11-27T06:49:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "amenazas"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9f9fba3527a14540b80ab9fecf599ceed726fe62"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/11/26/atacan-a-tiros-la-casa-de-una-dragoneante-del-inpec-en-el-sur-de-barranquilla/",
     "titular": "Atacan a tiros la casa de una dragoneante del Inpec en el sur de Barranquilla - Diario La Libertad.",
@@ -464,6 +3041,22 @@
     "id": "e737a6dc834acc8318b72fe32943d4d826c11e84"
   },
   {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/revelan-identidad-de-dos-de-los-capturados-por-secuestro-en-exito-cartagena-uno-es",
+    "titular": "Revelan identidad de dos de los capturados por secuestro en Éxito Cartagena: uno es antioqueño",
+    "fecha_publicacion": "2026-11-25T12:42:00-05:00",
+    "resumen": "El Presidente Abelardo De La Espriella indicó que son cuatro los capturados.",
+    "fecha_captura": "2026-11-27T06:48:47-05:00",
+    "tipos_delito": [
+      "captura",
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b6a40273329d0beb70cc059e7e53517901847d70"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/11/25/nuevas-revelaciones-sobre-las-casi-18-horas-de-terror-en-el-exito-de-la-castellana/",
     "titular": "NUEVAS REVELACIONES SOBRE LAS CASI 18 HORAS DE TERROR EN EL ÉXITO DE LA CASTELLANA - Diario La Libertad.",
@@ -532,6 +3125,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "3c7f163ee7e353cffa9c2f8185e9da207abbe920"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/disparan-contra-vivienda-de-una-funcionaria-del-inpec-en-barranquilla",
+    "titular": "Disparan contra vivienda de una funcionaria del INPEC en Barranquilla",
+    "fecha_publicacion": "2026-11-25T11:12:00-05:00",
+    "resumen": "Un ataque armado contra la fachada de una vivienda encendiÃ³ nuevamente las alarmas por las amenazas y hechos violentos contra trabajadores del sistema penitenciario en la ciudad.",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1f054d34a2704a434d390d8df633cf5b9872884a"
   },
   {
     "medio": "Diario La Libertad",
@@ -1905,6 +4513,21 @@
     "id": "a3719ded4552676d70013a64d81d1f7447cb85ac"
   },
   {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/grave-accidente-de-tr-nsito-en-villa-ol-mpica-galapa-dos-personas-resultaron-heridas",
+    "titular": "Grave accidente de trÃ¡nsito en Villa OlÃ­mpica, Galapa: dos personas resultaron heridas",
+    "fecha_publicacion": "2026-11-23T18:50:00-05:00",
+    "resumen": "Grave accidente de trÃ¡nsito en Villa OlÃ­mpica, Galapa: dos personas resultaron heridas",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7df758f8680d7328c66cafbe047e95a64c22f4e4"
+  },
+  {
     "medio": "Zona Cero",
     "url": "https://zonacero.com/judiciales/47-anos-de-carcel-un-hombre-por-el-asesinato-de-un-joven-en-el-barrio-la-esmeralda-en",
     "titular": "47 años de cárcel a un hombre por el asesinato de un joven en el barrio La Esmeralda en febrero de 2023",
@@ -3078,6 +5701,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "4daa136111fe6d38e357f1e3c2a555175e56588c"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/urgente-buscan-a-adolescente-de-14-a-os-desaparecida-en-barranquilla",
+    "titular": "Â¡URGENTE! BUSCAN A ADOLESCENTE DE 14 AÃOS DESAPARECIDA EN BARRANQUILLA",
+    "fecha_publicacion": "2026-11-21T12:15:00-05:00",
+    "resumen": "ANGUSTIOSA BÃSQUEDA DE ADOLESCENTE DE 14 AÃOS",
+    "fecha_captura": "2026-11-27T06:54:53-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1245b0d133d2e1b7cf954c3467fb91e163890b98"
   },
   {
     "medio": "Impacto News",
