@@ -282,38 +282,6 @@
     "confianza_ubicacion": "municipio"
   },
   {
-    "caso_id": "3e7a60cb014b",
-    "tipo": "homicidio",
-    "tipos": [
-      "homicidio"
-    ],
-    "fecha": "2026-11-29",
-    "municipio": null,
-    "barrio": null,
-    "medios": [
-      "Diario La Libertad"
-    ],
-    "notas": [
-      "0cb652bb9e78050731c7b94f28716afabcb36342"
-    ],
-    "fuentes": [
-      {
-        "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/11/29/vigilante-murio-tras-ser-embestido-por-una-camioneta-bmw-en-los-alpes/",
-        "titular": "Vigilante murió tras ser embestido por una camioneta BMW en Los Alpes - Diario La Libertad.",
-        "nota": "0cb652bb9e78050731c7b94f28716afabcb36342"
-      }
-    ],
-    "estado": "descartado",
-    "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "baja",
-    "motivo_descarte": "accidente de tránsito, no homicidio",
-    "revisado_por": "revision-incongruencias",
-    "revisado_en": "2026-12-01"
-  },
-  {
     "caso_id": "f2d0023f821d",
     "tipo": "homicidio",
     "tipos": [
@@ -675,9 +643,7 @@
       "88734ecd98a9325209ed20a742b5b44f1776cf61",
       "a88dc9b3f28f5718480c4054e138dd5390d6569f",
       "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870",
-      "cf7b8e803f474b9fd01191a2774326ce3a491b52",
-      "e8f9a0c1618a4df0a9a6363da40ae096df567b9b",
-      "f0d5e1aca42c64584c5e8b40fc115dea884d240f"
+      "cf7b8e803f474b9fd01191a2774326ce3a491b52"
     ],
     "fuentes": [
       {
@@ -697,18 +663,6 @@
         "url": "https://zonacero.com/judiciales/sicarios-asesinan-hombre-en-villa-del-rey-soledad",
         "titular": "Sicarios asesinan a hombre en Villa del Rey, Soledad",
         "nota": "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870"
-      },
-      {
-        "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/11/29/domiciliario-murio-arrollado-por-un-camion-tras-incidente-en-reten-de-transito-en-soledad/",
-        "titular": "Domiciliario murió arrollado por un camión tras incidente en retén de tránsito en Soledad - Diario La Libertad.",
-        "nota": "e8f9a0c1618a4df0a9a6363da40ae096df567b9b"
-      },
-      {
-        "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/11/30/domiciliario-murio-arrollado-por-un-camion-en-soledad-quemaron-moto-de-transito-durante-disturbios/",
-        "titular": "Domiciliario murió arrollado por un camión en Soledad: quemaron moto de Tránsito durante disturbios - Diario La Libertad.",
-        "nota": "f0d5e1aca42c64584c5e8b40fc115dea884d240f"
       },
       {
         "medio": "Zona Cero",
@@ -1141,12 +1095,12 @@
     "posible_duplicado_de": [
       "3549ae5cfcd0"
     ],
+    "revisado_por": "revision-incongruencias",
+    "revisado_en": "2026-12-01",
+    "motivo_descarte": "liberación de un secuestrado, no homicidio",
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja",
-    "motivo_descarte": "liberación de un secuestrado, no homicidio",
-    "revisado_por": "revision-incongruencias",
-    "revisado_en": "2026-12-01"
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "a45a51c0ac35",
@@ -1234,12 +1188,12 @@
     ],
     "estado": "descartado",
     "posible_duplicado_de": [],
+    "revisado_por": "revision-incongruencias",
+    "revisado_en": "2026-12-01",
+    "motivo_descarte": "fuera del área (Padilla, Cauca)",
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja",
-    "motivo_descarte": "fuera del área (Padilla, Cauca)",
-    "revisado_por": "revision-incongruencias",
-    "revisado_en": "2026-12-01"
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "53c2596bc473",
