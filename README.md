@@ -22,7 +22,7 @@ Los datos salen de notas publicadas por Zona Cero, Diario La Libertad, Emisora A
 | Archivo | Qué contiene |
 | --- | --- |
 | [`data/publico/`](data/publico) | Lo que publica el sitio: casos de prensa sin titulares, conteos del registro de homicidios 2026, comparación prensa vs. oficial, informes mensuales y diccionario de variables (CSV y JSON) |
-| [`data/cifras_prensa.json`](data/cifras_prensa.json) | Cifras de cierre de mes que publican los medios (p. ej. «Barranquilla cerró octubre con 25 homicidios»): mes, ámbito, cifra, medio y enlace. Se editan a mano; el informe las muestra, como cifras de prensa no oficiales, solo en los meses que aún no tienen datos de la Policía ni de la base de homicidios |
+| [`data/cifras_prensa.json`](data/cifras_prensa.json) | Cifras de cierre de mes que publican los medios que sigue el scraper, solo para Barranquilla y su área metropolitana (p. ej. «Barranquilla cerró octubre con 25 homicidios»): mes, ámbito, cifra, medio y enlace. Se editan a mano; el informe las muestra, como cifras de prensa no oficiales, solo en los meses que aún no tienen datos de la Policía ni de la base de homicidios |
 | [`data/casos.json`](data/casos.json) | Uso interno: un registro por hecho, con titulares y ubicación aproximada. El sitio no lo publica |
 | [`data/notas.json`](data/notas.json) | Una entrada por noticia: medio, titular, fecha, enlace y resumen corto |
 | [`data/oficiales.json`](data/oficiales.json) | Delitos registrados por la Policía (SIEDCO) en los cinco municipios del área desde 2003: por mes, día de la semana, arma, género y edad, y qué años cubre cada delito. Sin barrio: la Policía no lo publica |

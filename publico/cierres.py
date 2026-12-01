@@ -25,10 +25,13 @@ from collections import defaultdict
 from datetime import date
 
 from scraper.clasificar import normalizar
+from scraper.fuentes import FUENTES
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
-# Orden en el informe: primero el área, luego el departamento y los municipios.
-AMBITOS = ["Área metropolitana", "Atlántico", "Barranquilla", "Soledad", "Malambo", "Galapa", "Puerto Colombia"]
+# Solo Barranquilla y su área metropolitana (no el departamento), en este orden en el informe.
+AMBITOS = ["Área metropolitana", "Barranquilla", "Soledad", "Malambo", "Galapa", "Puerto Colombia"]
+# Solo los medios que sigue el scraper, los mismos que definimos como confiables.
+MEDIOS = {f.nombre for f in FUENTES}
 _AMBITO_TXT = [
     ("Área metropolitana", r"area metropolitana|area metro\b|barranquilla y (su )?(area|municipios)"),
     ("Atlántico", r"\b(el |del )?atlantico\b|departamento"),
@@ -96,10 +99,18 @@ def detectar(notas: list[dict]) -> list[dict]:
 
 
 def reunir(revisadas: list[dict], notas: list[dict]) -> dict[str, list[dict]]:
-    """Cifras por mes: las revisadas y las detectadas que no estén ya (mismo enlace o misma cifra del mismo medio)."""
+    """Cifras por mes: las revisadas y las detectadas que no estén ya (mismo enlace o misma cifra del mismo medio).
+
+    Solo entran los medios confiables (MEDIOS) y los ámbitos del área metropolitana (AMBITOS).
+    """
+    valida = lambda c: c.get("medio") in MEDIOS and c.get("ambito") in AMBITOS
+    revisadas = [c for c in revisadas if valida(c)]
+    notas = [n for n in notas if n.get("medio") in MEDIOS]
     vistas = {(c["url"], c["mes"], c["ambito"]) for c in revisadas} | {(c["medio"], c["mes"], c["ambito"], c["valor"]) for c in revisadas}
     todas = list(revisadas)
     for c in detectar(notas):
+        if not valida(c):
+            continue
         if (c["url"], c["mes"], c["ambito"]) in vistas or (c["medio"], c["mes"], c["ambito"], c["valor"]) in vistas:
             continue
         vistas.add((c["url"], c["mes"], c["ambito"]))
