@@ -37,7 +37,7 @@
     var max=-1,km=0;for(var k=r[0];k<=fin;k++)if((s[k]||0)>max){max=s[k]||0;km=k}
     $("kpis").innerHTML=[
       ["Últimos 12 meses",nf(u12),varHtml(pct(u12,p12))+" frente a los 12 anteriores"],
-      ["En "+A+" (ene–"+MES[M-1]+")",nf(ytd),varHtml(pct(ytd,pytd))+" frente a "+(A-1)],
+      ["En "+A+" (ene–"+MES[M-1]+")",nf(ytd),varHtml(pct(ytd,pytd))+" frente a "+(A-1)+(M>1?" · incluye "+MES[M-2]+" y "+MES[M-1]+", aún provisionales":"")],
       ["Promedio mensual",nf(u12/12),"en los últimos 12 meses"],
       ["Mes con más casos",nf(max),etiqueta(km)+" (desde "+Math.floor(r[0]/12)+")"]
     ].map(function(x){return '<div class="kpi"><p class="k">'+x[0]+"</p><b>"+x[1]+"</b><small>"+x[2]+"</small></div>"}).join("");
@@ -105,12 +105,13 @@
       if(!ant)return '<td class="n vt" title="'+a+": "+nf(v)+' casos; el año anterior tuvo 0">'+(v?"nuevo":"0")+"</td>";
       var p=100*(v-ant)/ant,t=Math.min(1,Math.abs(p)/100),bg="color-mix(in srgb, var("+(p>0?"--hot":"--primary")+") "+Math.round(12+68*t)+"%, transparent)";
       return '<td class="n vt" style="background:'+bg+(t>.6?";color:var(--primary-ink)":"")+'" title="'+a+": "+nf(v)+" casos, frente a "+nf(ant)+' el año anterior">'+(p>0?"+":"")+Math.round(p)+" %</td>"};
-    var o='<table class="tabla"><thead><tr><th>Delito</th>'+anios.slice(1).map(function(a){return '<th class="n">'+a+"</th>"}).join("")+'<th class="n">Casos '+A+"</th></tr></thead><tbody>";
+    var o='<table class="tabla"><thead><tr><th>Delito</th>'+anios.slice(1).map(function(a){return '<th class="n"'+(CAMBIO_FUENTE[a]?' title="Cambio de fuente: '+CAMBIO_FUENTE[a]+'"':"")+'>'+a+(CAMBIO_FUENTE[a]?"*":"")+"</th>"}).join("")+'<th class="n">Casos '+A+"</th></tr></thead><tbody>";
     cats.forEach(function(x){var val=function(a){return cubreCat(x,a)?c[x+"|"+a]||0:null};
       o+="<tr"+(x===st.cat?' class="sel"':"")+"><td>"+NOM[x]+"</td>"+anios.slice(1).map(function(a){return cel(val(a),val(a-1),a)}).join("")+'<td class="n"><b>'+nf(c[x+"|"+A]||0)+"</b></td></tr>"});
     $("variacion").innerHTML=o+"</tbody></table>";
-    $("variacion-sub").textContent="Se comparan solo los meses de enero a "+MESL[M-1]+" de cada año, para que los periodos sean iguales"+(st.muni?" en "+st.muni:" en el área metropolitana")+". Cada celda es el cambio frente al año anterior: rojo si subió, verde si bajó; cuanto más intenso, mayor el cambio.";
+    $("variacion-sub").textContent="Se comparan solo los meses de enero a "+MESL[M-1]+" de cada año, para que los periodos sean iguales"+(st.muni?" en "+st.muni:" en el área metropolitana")+". Cada celda es el cambio frente al año anterior: rojo si subió, verde si bajó; cuanto más intenso, mayor el cambio. * Año de cambio de fuente (2010: archivos por delito de la Policía; 2020: archivo con todos los delitos): los saltos grandes en esas columnas, y en general los de más de ±100 %, pueden deberse a cambios de registro y no a cambios reales.";
   }
+  var CAMBIO_FUENTE={2010:"desde 2010, archivos por delito de la Policía",2020:"desde 2020, archivo con todos los delitos"};
 
   function municipios(){
     var r=rango(),fin=r[1],c={},p={},tot=0;

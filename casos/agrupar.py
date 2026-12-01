@@ -101,7 +101,7 @@ _JUDICIAL = re.compile(
     r"^(condenan|condenado|condenada|aseguran|imputan|cargos|llaman a juicio|a juicio|a indagacion|absuelven|juez|fiscalia)\b"
     r"|\b(indagacion previa|medida de aseguramiento|fue condenad[oa]|condenan a|aseguran a|seguira investigando)\b"
 )
-_ACCIDENTE = re.compile(r"\b(accidente|choque|chocar|choco|atropell\w*|volco|volcamiento|ahogad[oa]|ahogo|naufragio|hundio|electrocutad[oa]|ola golpeo)\b")
+_ACCIDENTE = re.compile(r"\b(accidente|choque|chocar|choco|atropell\w*|embestid\w*|arrollad\w*|volco|volcamiento|ahogad[oa]|ahogo|naufragio|hundio|electrocutad[oa]|ola golpeo)\b")
 _VIOLENTO = re.compile(r"asesin|sicari|a bala|a tiros|disparo|balead|homicid|feminicid|apunal|machete|arma")
 
 

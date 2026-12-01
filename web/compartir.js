@@ -13,7 +13,10 @@
     return lib;
   }
   function contexto(b){var C=window.OBAQ&&OBAQ.captura;return b.getAttribute("data-contexto")||(C?C.contexto():"")}
-  function sitio(){var p=location.pathname.replace(/[^/]*$/,"");return (location.host+p).replace(/\/$/,"")}
+  // Dirección que va en el pie de cada imagen. Vacía por ahora: se pondrá el dominio propio
+  // (observatoriobq.com) cuando esté comprado.
+  var DOMINIO="";
+  function sitio(){return DOMINIO}
   function slug(t){return t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").replace(/^(.{0,90})-.*$/,function(t,a){return t.length>90?a:t})}
 
   // Formato: vertical (1080 × 1350) desde el celular, para WhatsApp e historias;
@@ -39,7 +42,7 @@
       var op={};for(var k in o._barras[2])op[k]=o._barras[2][k];if(vertical)op.alto=320;
       OBAQ.barrasMes(t,o._barras[0],o._barras[1],op);dest[i].innerHTML=t.innerHTML;t.remove()});
     var pie=document.createElement("div");pie.className="cap-pie";
-    pie.innerHTML="<span></span><b></b>";pie.firstChild.textContent=(bloque.getAttribute("data-fuente")||(C?C.fuente:""))+" Cifras provisionales.";pie.lastChild.textContent=sitio();
+    pie.innerHTML="<span></span><b></b>";var fte=bloque.getAttribute("data-fuente")||(C?C.fuente:"");pie.firstChild.textContent=fte+(/no oficial/.test(fte)?"":" Cifras provisionales.");pie.lastChild.textContent=sitio();
     caja.appendChild(pie);
     document.body.appendChild(caja);
     var ancho=1080;if(!vertical)[].forEach.call(caja.querySelectorAll(".tablewrap"),function(t){ancho=Math.max(ancho,t.scrollWidth+96)});

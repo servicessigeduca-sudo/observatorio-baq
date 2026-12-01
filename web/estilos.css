@@ -327,7 +327,8 @@ footer .in{padding-block:8px 32px}
   .top .in{position:relative;padding-block:12px 10px;gap:8px}
   .logo{font-size:19px}.logo svg{width:26px;height:26px}
   .right{width:100%}
-  .top nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:12px;font-size:13.5px;white-space:nowrap}
+  /* En el celular el menú pasa a dos líneas: así se ven todas las secciones sin deslizar. */
+  .top nav{flex-wrap:wrap;gap:6px 14px;font-size:13.5px;white-space:nowrap}
   .top nav .lg{display:none}
   .top nav::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
   .theme{position:absolute;top:8px;right:16px;width:36px;height:36px}
@@ -508,8 +509,6 @@ a.mapcard{display:block;color:inherit;text-decoration:none}
   .atajos a{padding:12px;border-radius:14px}
   .atajos b{font-size:15px}
   .atajos span{font-size:12px}
-  /* El menú se desliza de lado: un degradado avisa que hay más opciones. */
-  .top nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}
 }
 
 /* ===== Mapa en celular (2026-11-23) ===== */
@@ -687,8 +686,8 @@ details.mas>summary:hover{text-decoration:underline}
 .cierres-lista li{margin:4px 0}
 .cierres-lista a{color:var(--ink);font-weight:600}
 .tcard .t-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.tcard .t-pct{margin:0 0 6px;text-align:right;line-height:1.1}
-.tcard .t-pct b{display:block;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.tcard .t-pct{flex-shrink:0;margin:0 0 6px;text-align:right;line-height:1.1}
+.tcard .t-pct b{display:block;white-space:nowrap;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
 .tcard .t-pct small{font-size:12.5px;color:var(--muted);font-weight:600}
 .tcard .t-pct.up b{color:var(--hot)}.tcard .t-pct.dn b{color:var(--primary)}
 .tcard .t-barras{display:flex;align-items:flex-end;gap:14px;height:128px;margin:10px 0 4px;padding-bottom:20px;border-bottom:1px solid var(--line);position:relative}
@@ -697,6 +696,7 @@ details.mas>summary:hover{text-decoration:underline}
 .tcard .tb-b{width:100%;border-radius:4px 4px 0 0;background:color-mix(in srgb,var(--muted) 38%,transparent);max-height:calc(100% - 20px)}
 .tcard .tb.actual .tb-b{background:var(--c-hom)}
 .tcard .tb.actual.parcial .tb-b{background:repeating-linear-gradient(45deg,var(--c-hom) 0 4px,color-mix(in srgb,var(--c-hom) 55%,transparent) 4px 8px)}
+.tcard .tb.parcial:not(.actual) .tb-b{background:repeating-linear-gradient(45deg,var(--muted) 0 4px,color-mix(in srgb,var(--muted) 45%,transparent) 4px 8px)}
 .tcard .tb-l{position:absolute;bottom:-19px;font-size:12px;color:var(--muted);white-space:nowrap}
 .tcard .tb.actual .tb-l{color:var(--ink);font-weight:700}
 .captura .tcard .t-pct b{font-size:64px}
@@ -719,3 +719,28 @@ details.mas>summary:hover{text-decoration:underline}
   .t-ayuda{display:block;font-size:12.5px;color:var(--muted);text-align:center;margin:8px 0 0}
 }
 @media (max-width:640px) and (prefers-reduced-motion:reduce){.t-prog span i{transition:none}}
+
+/* Tarjetas del informe descargadas en vertical (1080 × 1350): ocupan todo el alto,
+   las barras van de lado a lado y el lugar y la fuente salen una sola vez. */
+.captura.vertical>.tcard{flex:1;display:flex;flex-direction:column;gap:0;min-height:0;border:0}
+.captura.vertical .tcard .t-amb,.captura.vertical .tcard .t-fte{display:none}
+.captura.vertical .tcard h3{font-size:44px;line-height:1.15;letter-spacing:-.01em;margin:6px 0 0}
+.captura.vertical .tcard .t-cab{align-items:center;margin-top:12px}
+.captura.vertical .tcard .t-num{font-size:220px;line-height:.95;letter-spacing:-.04em;display:flex;flex-direction:column}
+.captura.vertical .tcard .t-num small{font-size:40px;font-weight:700;color:var(--ink);margin:4px 0 0 6px;letter-spacing:-.01em}
+.captura.vertical .tcard .t-pct{margin:0;padding:22px 28px;border-radius:24px;background:var(--band)}
+.captura.vertical .tcard .t-pct b{font-size:96px;letter-spacing:-.03em}
+.captura.vertical .tcard .t-pct small{font-size:30px;color:var(--ink)}
+.captura.vertical .tcard .t-etqs{margin-top:20px;gap:12px}
+.captura.vertical .tcard .etq{font-size:22px;padding:8px 16px;border-radius:999px}
+.captura.vertical .tcard .t-barras{flex:1;height:auto;min-height:340px;gap:36px;margin-top:36px;padding-bottom:52px}
+.captura.vertical .tcard .tb{max-width:none}
+.captura.vertical .tcard .tb-v{font-size:40px;font-weight:800;margin-bottom:10px}
+.captura.vertical .tcard .tb-b{max-height:calc(100% - 56px);border-radius:14px 14px 0 0}
+.captura.vertical .tcard .tb-l{font-size:28px;bottom:-46px}
+.captura.vertical .tcard .t-var{font-size:30px;gap:12px 22px;margin-top:30px;line-height:1.3}
+.captura.vertical .tcard .t-var b{font-weight:800}
+.captura.vertical .cap-pie{font-size:22px;line-height:1.4;margin-top:36px;padding-top:20px}
+.captura.vertical .cap-pie span{color:var(--ink)}
+.captura.vertical .tcard .tb{height:auto;align-self:stretch}
+.captura.vertical .tcard .t-var span{color:var(--ink)}

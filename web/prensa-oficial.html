@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261124a">
+<link rel="stylesheet" href="estilos.css?v=20261201e">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -30,7 +30,7 @@
       Observatorio <span>BAQ</span>
     </a>
     <div class="right">
-      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html" aria-current="page">Informes</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
+      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="prensa-oficial.html" aria-current="page">Prensa vs. oficial</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
       <button type="button" class="theme" id="theme" aria-label="Cambiar a modo oscuro"></button>
     </div>
   </div>
@@ -71,7 +71,7 @@
 <section class="sec"><div class="in">
   <p class="eyebrow">Por municipio y mes</p>
   <h2 class="t">Tabla de comparación</h2>
-  <p class="sub">Cada celda muestra prensa / Policía. Un guion significa que esa fuente todavía no tiene el mes, no que hubo cero casos.</p>
+  <p class="sub">Cada celda muestra prensa / Policía. Un guion significa que esa fuente todavía no tiene el mes, no que hubo cero casos. Un asterisco (*) marca un mes con recolección de prensa incompleta.</p>
   <div class="tablewrap" id="tabla"></div>
 </div></section>
 
@@ -122,12 +122,12 @@
     $("g-key").innerHTML=series.map(function(s){return '<span><i style="background:'+s.color+'"></i>'+s.nombre+"</span>"}).join("")+'<span><i style="background:repeating-linear-gradient(45deg,var(--muted) 0 2px,transparent 2px 5px)"></i>Parcial o provisional</span>';
     if(regOf.length){var r=regOf.reduce(function(t,x){return t+x.registro},0),o2=regOf.reduce(function(t,x){return t+x.oficial},0),dif=O.pct(r,o2);
       $("g-tit").textContent=Math.abs(dif)<=5?"La base de homicidios y la Policía casi coinciden":"La base de homicidios y la Policía difieren en "+Math.abs(dif)+" %";
-      $("g-txt").textContent="De "+O.mes(regOf[0].mes)+" a "+O.mes(regOf[regOf.length-1].mes)+", el registro suma "+O.num(r)+" homicidios en "+lugar+" y la Policía "+O.num(o2)+" ("+O.signo(dif)+"). Rayado: meses incompletos o provisionales."}
+      $("g-txt").textContent="De "+O.mes(regOf[0].mes)+" a "+O.mes(regOf[regOf.length-1].mes)+", la base de homicidios suma "+O.num(r)+" homicidios en "+lugar+" y la Policía "+O.num(o2)+" ("+O.signo(dif)+"). Rayado: meses incompletos o provisionales."}
     else{$("g-tit").textContent="Casos de "+nombre+" por mes según cada fuente";$("g-txt").innerHTML='Rayado: meses incompletos o provisionales. <a class="porque" href="preguntas.html#rayadas">¿Por qué?</a>'}
     var munis=st.m?[st.m]:O.MUNICIPIOS,ms=meses.map(function(x){return x.mes});
     $("tabla").innerHTML='<table class="tabla"><thead><tr><th>Municipio</th>'+ms.map(function(m){return '<th class="n">'+O.mes(m,true)+"</th>"}).join("")+"</tr></thead><tbody>"+
       munis.map(function(mu){return "<tr><td>"+esc(mu)+"</td>"+ms.map(function(m){var f=D.filas.filter(function(f){return f.mes===m&&f.municipio===mu&&f.delito===st.t})[0]||{};
-        var pr=f.notas&&f.notas.indexOf("prensa_parcial")>=0?"–":f.prensa;return '<td class="n vt" title="Prensa / Policía">'+pr+" / "+(f.oficial==null?"–":f.oficial)+(f.proporcion_prensa!=null?"<br><small>"+Math.round(100*f.proporcion_prensa)+" %</small>":"")+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>";
+        var pp=f.notas&&f.notas.indexOf("prensa_parcial")>=0,pr=pp?(f.prensa?f.prensa+"*":"–"):f.prensa;return '<td class="n vt" title="Prensa / Policía">'+pr+" / "+(f.oficial==null?"–":f.oficial)+(f.proporcion_prensa!=null?"<br><small>"+Math.round(100*f.proporcion_prensa)+" %</small>":"")+"</td>"}).join("")+"</tr>"}).join("")+"</tbody></table>";
   }
   function siguiente(m){var a=+m.slice(0,4),n=+m.slice(5);return n===12?(a+1)+"-01":a+"-"+(n<9?"0":"")+(n+1)}
   $("f-t").onchange=function(){st.t=this.value;render()};$("f-m").onchange=function(){st.m=this.value;render()};

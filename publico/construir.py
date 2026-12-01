@@ -27,6 +27,7 @@ from . import cierres as cierres_mod
 from .cuadricula import TAMANO_M, zonas
 from .lista_barrios import DANE, a_csv
 from .nombres_barrio import Referencia
+from .registro import limpiar_barrio
 from .limpieza import MUNICIPIOS, modalidad_de_texto, normalizar_modalidad, normalizar_municipio, normalizar_sexo, revisar_fecha
 
 BOGOTA = timezone(timedelta(hours=-5))
@@ -89,6 +90,10 @@ def oficializar_registro(registro: dict | None, ref: Referencia) -> dict | None:
     bajo el nombre más usado, para que un barrio no se cuente partido en dos."""
     if not registro:
         return registro
+    # Lo que no es un barrio (vías, kilómetros, «por establecer») pasa a «Sin barrio».
+    limpio = lambda b: b if b == "Sin barrio" else (limpiar_barrio(b) or "Sin barrio")
+    registro = {**registro, "filas": [f[:3] + [limpio(f[3])] + f[4:] for f in registro["filas"]],
+                "barrios": [{**b, "barrio": limpio(b["barrio"])} for b in registro.get("barrios", []) if limpio(b["barrio"]) != "Sin barrio"]}
     usos = defaultdict(Counter)  # (municipio, nombre oficial) -> grafías y cuántos casos
     for f in registro["filas"]:
         oficial = ref.oficial(f[3], f[1]) if f[3] != "Sin barrio" else None
@@ -125,10 +130,69 @@ def fuera_de_lista(internos: list[dict], registro: dict | None, ref: Referencia)
     return {k: dict(v.most_common()) for k, v in faltan.items()}
 
 
+def _medios_unicos(fuentes: list[dict]) -> list[dict]:
+    """Un enlace por medio: «Lo cubrieron N medios» cuenta medios distintos, no notas."""
+    vistos = {}
+    for f in fuentes:
+        if f.get("medio") and f["medio"] not in vistos:
+            vistos[f["medio"]] = {"medio": f["medio"], "url": f.get("url")}
+    return list(vistos.values())
+
+
+def _etiqueta_caso(c: dict) -> str:
+    """«Homicidio reportado», «Caso de lesiones reportado»… con la concordancia correcta."""
+    fijas = {"hom": "Homicidio reportado", "les": "Caso de lesiones reportado", "hur": "Hurto reportado", "ext": "Extorsión reportada"}
+    if c["grupo"] in fijas:
+        return fijas[c["grupo"]]
+    return f"Caso de {(c['tipo'] or 'otro delito').replace('_', ' ')} reportado"
+
+
+def _unir_posibles_duplicados(casos: list[dict]) -> list[dict]:
+    """Los casos marcados «posible duplicado» se cuentan una sola vez hasta que un editor los revise.
+
+    Cada grupo de casos enlazados por posible_duplicado_de queda en un caso (el revisado, o el que
+    más medios cubrieron), que suma las fuentes y notas de los demás. Los otros no se cuentan.
+    """
+    vivos = {c["caso_id"]: c for c in casos if c.get("estado") != "descartado"}
+    padre = {k: k for k in vivos}
+    def raiz(k):
+        while padre[k] != k:
+            padre[k] = padre[padre[k]]
+            k = padre[k]
+        return k
+    for c in vivos.values():
+        if c.get("estado") != "posible_duplicado":
+            continue
+        for otro in c.get("posible_duplicado_de") or []:
+            if otro in vivos:
+                padre[raiz(otro)] = raiz(c["caso_id"])
+    grupos = defaultdict(list)
+    for k in vivos:
+        grupos[raiz(k)].append(vivos[k])
+    quitar, cambia = set(), {}
+    for g in grupos.values():
+        if len(g) < 2:
+            continue
+        g.sort(key=lambda c: (c.get("estado") != "publicado", c.get("municipio") is None, -len(c.get("fuentes") or []), c.get("fecha") or "", c["caso_id"]))
+        rep = dict(g[0])
+        rep["fuentes"] = [f for c in g for f in (c.get("fuentes") or [])]
+        rep["notas"] = list(dict.fromkeys(n for c in g for n in (c.get("notas") or [])))
+        if rep.get("municipio") is None:
+            rep["municipio"] = next((c["municipio"] for c in g if c.get("municipio")), None)
+        if rep.get("lat") is None:  # barrio y coordenadas van juntos, del mismo caso
+            otro = next((c for c in g if c.get("lat") is not None and c.get("municipio") in (None, rep["municipio"])), None)
+            if otro:
+                rep.update(barrio=otro.get("barrio"), lat=otro["lat"], lon=otro["lon"])
+        cambia[rep["caso_id"]] = rep
+        quitar.update(c["caso_id"] for c in g[1:])
+    return [cambia.get(c["caso_id"], c) for c in casos if c["caso_id"] not in quitar]
+
+
 def prensa_publica(casos: list[dict], notas: list[dict], hoy: date) -> tuple[dict, list[dict], dict]:
     """Casos de prensa sin datos sensibles. Devuelve (publicable, internos con fecha, calidad)."""
     por_nota = {n["id"]: n for n in notas}
     internos, calidad = [], Counter()
+    casos = _unir_posibles_duplicados(casos)
     for c in casos:
         if c.get("estado") == "descartado":
             continue
@@ -150,7 +214,7 @@ def prensa_publica(casos: list[dict], notas: list[dict], hoy: date) -> tuple[dic
             "id": c["caso_id"], "fecha": date.fromisoformat(c["fecha"]), "tipo": c.get("tipo"), "grupo": grupo(c.get("tipo")),
             "municipio": muni, "barrio": barrio,
             "lat": c.get("lat"), "lon": c.get("lon"), "modalidad": modalidad_de_texto(texto),
-            "medios": [{"medio": f.get("medio"), "url": f.get("url")} for f in c.get("fuentes") or []],
+            "medios": _medios_unicos(c.get("fuentes") or []),
             "revisado": c.get("estado") == "publicado", "alerta_fecha": alerta,
         })
     internos.sort(key=lambda x: (x["fecha"], x["id"]), reverse=True)
@@ -163,7 +227,7 @@ def prensa_publica(casos: list[dict], notas: list[dict], hoy: date) -> tuple[dic
         publicos.append({
             "id": c["id"], "mes": _mes(c["fecha"]), "grupo": c["grupo"], "tipo": c["tipo"], "municipio": c["municipio"],
             "barrio": c["barrio"], "zona": z, "modalidad": c["modalidad"], "revisado": c["revisado"],
-            "resumen": f"{TIPOS[c['grupo']][0] if c['grupo'] != 'otr' else (c['tipo'] or 'Hecho').capitalize().replace('_', ' ')} reportado en {lugar}, "
+            "resumen": f"{_etiqueta_caso(c)} en {lugar}, "
                        f"{nombre_mes(_mes(c['fecha']))}. Lo {'cubrieron' if n > 1 else 'cubrió'} {n} {'medios' if n > 1 else 'medio'}.",
             "medios": c["medios"],
         })
@@ -241,6 +305,8 @@ def registro_mensual(registro: dict | None) -> dict[tuple[str, str], int]:
 # ---------------------------------------------------------------- resumen y comparación
 
 def resumen(internos: list[dict], hoy: date, inicio_prensa: date | None) -> dict:
+    # Igual que en los informes: solo cuentan los casos con municipio del área identificado.
+    internos = [c for c in internos if c["municipio"]]
     hasta = hoy - timedelta(days=1)  # el último día completo
     def ventana(fin: date):
         ini = fin - timedelta(days=6)
@@ -329,11 +395,11 @@ def _mes_menos(mes: str, n: int) -> str:
     return f"{k // 12:04d}-{k % 12 + 1:02d}"
 
 
-def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, ultimo_oficial, cierres, cierres_ant, hoy) -> list[dict]:
+def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, ultimo_oficial, cierres, cierres_ant, hoy, provisionales=frozenset()) -> list[dict]:
     """Tarjetas para compartir: la cifra del mes de cada fuente, frente al mes anterior y al mismo mes del año anterior.
 
     El año anterior sale de la Policía (SIEDCO), la única fuente con años previos para
-    los cinco municipios; para el departamento se usa la cifra que dé la misma nota.
+    los cinco municipios; si no la hay, se usa la cifra que dé la misma nota.
     """
     ant, hace_un_anio = _mes_menos(mes, 1), _mes_menos(mes, 12)
     munis = lambda ambito: MUNICIPIOS if ambito == "Área metropolitana" else ([ambito] if ambito in MUNICIPIOS else None)
@@ -353,7 +419,19 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
         out.append({"tipo": "oficial", "titulo": "Homicidios según la Policía", "ambito": "Área metropolitana", "unidad": "homicidios",
                     "valor": of, "fuente": "Policía Nacional (SIEDCO)", "medios": [],
                     "parcial": "Cifra provisional" if mes == ultimo_oficial else None,
-                    "vs_mes": _variacion(of, of_ant, ant), "vs_anio": anio_previo(of, "Área metropolitana")})
+                    "vs_mes": _variacion(of, of_ant, ant, **({"provisional": True} if ant in provisionales else {})),
+                    "vs_anio": anio_previo(of, "Área metropolitana")})
+        # Una tarjeta por municipio del área, con las mismas cifras de la Policía.
+        for muni in MUNICIPIOS:
+            v = siedco(mes, muni)
+            if v is None:
+                continue
+            v_ant = siedco(ant, muni)
+            out.append({"tipo": "oficial", "titulo": "Homicidios según la Policía", "ambito": muni, "unidad": "homicidios",
+                        "valor": v, "fuente": "Policía Nacional (SIEDCO)", "medios": [],
+                        "parcial": "Cifra provisional" if mes == ultimo_oficial else None,
+                        "vs_mes": _variacion(v, v_ant, ant, **({"provisional": True} if ant in provisionales else {})),
+                        "vs_anio": anio_previo(v, muni)})
     if reg is not None:
         out.append({"tipo": "registro", "titulo": "Homicidios en la base 2026", "ambito": "Área metropolitana", "unidad": "homicidios",
                     "valor": reg, "fuente": "Base de homicidios 2026", "medios": [],
@@ -367,11 +445,14 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
         hasta = f"Hasta el {int(c['hasta'][8:])} de {MESES[int(c['hasta'][5:7]) - 1]}" if c["hasta"] and not c["completo"] else None
         unidad = "homicidios" if c["delito"] == "homicidio" else c["delito"]
         out.append({"tipo": "prensa_cierre", "titulo": f"{unidad.capitalize()} según la prensa", "ambito": ambito, "unidad": unidad,
-                    "valor": c["valor"], "fuente": "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
+                    "valor": c["valor"], "fuente": c.get("calculo") or "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
+                    "calculo": c.get("calculo"),
                     "medios": c["medios"], "revisado": c["revisado"],
                     "parcial": hasta or (None if c["completo"] else "Cifra parcial"),
                     # Primero nuestros datos (Policía); si no cubren el ámbito, la cifra de prensa del mes anterior.
-                    "vs_mes": (_variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)")
+                    # Si ese mes de la Policía todavía es provisional, se marca para no leerlo como cifra final.
+                    "vs_mes": (_variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)",
+                                          **({"provisional": True} if ant in provisionales else {}))
                                or (_variacion(c["valor"], p["valor"], ant, fuente="prensa") if p else None)),
                     "vs_anio": anio_previo(c["valor"], ambito, c.get("anio_anterior"))})
     if pr is not None and not out:
@@ -380,6 +461,36 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
                     "parcial": parcial_mes or ("Cifra parcial" if incompleto else None),
                     "vs_mes": _variacion(pr, pr_ant, ant), "vs_anio": None})
     return out
+
+
+def _derivar_municipios(cm: list[dict], mes: str, oficial: dict, ultimo_oficial: str | None) -> list[dict]:
+    """Cifra del mes por municipio a partir del acumulado del año que publica un medio.
+
+    Si un medio da el acumulado de enero al mes por municipio (p. ej. «Barranquilla, 553
+    homicidios en 2026»), la cifra del mes es ese acumulado menos lo que la Policía registró
+    de enero al mes anterior. Solo se usa si están los cinco municipios, ninguno queda negativo
+    y la suma coincide con la cifra del área que dio el mismo medio; si no, se descartan.
+    """
+    base = [c for c in cm if not c.get("acumulado")]
+    acum = [c for c in cm if c.get("acumulado") and c["ambito"] in MUNICIPIOS]
+    previo_mes = _mes_menos(mes, 1)
+    if not acum or not ultimo_oficial or ultimo_oficial < previo_mes:
+        return base
+    derivados = []
+    for c in acum:
+        a = c["acumulado"]
+        previo = sum(oficial.get((m, c["ambito"], "hom"), 0) for m in _meses(a["desde"], previo_mes))
+        hasta_txt = MESES[int(previo_mes[5:]) - 1]
+        derivados.append({**c, "valor": a["valor"] - previo, "anio_anterior": None,
+                          "calculo": f"Cálculo del observatorio: {a['valor']} homicidios de {MESES[int(a['desde'][5:]) - 1]} a {MESES[int(mes[5:]) - 1]} "
+                                     f"según {c['medio']}, menos {previo} que la Policía registró hasta {hasta_txt}"})
+    amb = cierres_mod.principal(base, "Área metropolitana")
+    medios_acum = {c["medio"] for c in acum}
+    if (len({c["ambito"] for c in derivados}) != len(MUNICIPIOS) or any(c["valor"] < 0 for c in derivados)
+            or not amb or amb["medio"] not in medios_acum or sum(c["valor"] for c in derivados) != amb["valor"]):
+        return base
+    orden = lambda c: (cierres_mod.AMBITOS.index(c["ambito"]) if c["ambito"] in cierres_mod.AMBITOS else 99, not c["completo"])
+    return sorted(base + derivados, key=orden)
 
 
 def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=None, oficial=None) -> tuple[list[dict], dict]:
@@ -416,15 +527,32 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
         of, pr = total(mes, "oficial"), total(mes, "prensa")
         if not inicio_prensa or mes < _mes(inicio_prensa):
             pr = None  # antes de la recolección diaria, la prensa no se puede comparar
-        fuente_principal = "registro" if reg is not None else ("oficial" if of is not None else "prensa")
         # Las cifras de medios solo se usan cuando el mes no tiene datos propios (Policía o base de homicidios).
-        cm = cierres.get(mes, []) if reg is None and of is None else []
+        cm = _derivar_municipios(cierres.get(mes, []), mes, oficial, ultimo_oficial if ult else None) if reg is None and of is None else []
         if reg is None and of is None and pr is None and not cm:
             continue
-        principal = {"registro": reg, "oficial": of, "prensa": pr}[fuente_principal]
+        cierre_amb = cierres_mod.principal(cm, "Área metropolitana")
+        cierre_mes = next((c for c in cm if c["completo"]), None)
+        fuente_principal = ("registro" if reg is not None else "oficial" if of is not None
+                            else "prensa_cierre" if cierre_amb else "prensa")
+        principal = {"registro": reg, "oficial": of, "prensa": pr, "prensa_cierre": cierre_amb["valor"] if cierre_amb else None}[fuente_principal]
+        prensa_desde = inicio_prensa if inicio_prensa and _mes(inicio_prensa) == mes and inicio_prensa.day > 1 else None
         incompleto, motivos = False, []
         if mes >= _mes(hoy):
             incompleto, motivos = True, ["El mes no ha terminado."]
+        elif reg is None and of is None:
+            # Mes sin datos propios. Se da por cerrado cuando un medio publica la cifra del mes
+            # desde el día 1 del mes siguiente; es provisional hasta que llegue SIEDCO.
+            if cierre_mes:
+                motivos.append(f"Mes cerrado con la cifra que publicó {cierre_mes['medio']} el {int(cierre_mes['fecha_publicacion'][8:])} de "
+                               f"{MESES[int(cierre_mes['fecha_publicacion'][5:7]) - 1]}. Es una cifra de prensa, no oficial: "
+                               "se reemplazará por la de la Policía (SIEDCO) cuando se publique.")
+            else:
+                incompleto = True
+                motivos.append("Ningún medio ha publicado todavía la cifra de cierre del mes, y la Policía aún no publica sus datos.")
+            if prensa_desde:
+                motivos.append(f"La recolección diaria de prensa empezó el {prensa_desde.day} de {MESES[prensa_desde.month - 1]}, "
+                               "así que el conteo propio de noticias no cubre el mes completo.")
         if registro and mes == registro["corte"][:7] and registro["corte"] < _fin_de_mes(mes).isoformat():
             incompleto = True
             motivos.append(f"La base de homicidios llega hasta el {int(registro['corte'][8:])} de {nombre_mes(mes)}.")
@@ -434,9 +562,18 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             incompleto = True
             motivos.append("Posible retraso en la carga: el mes tiene muchos menos casos que los seis anteriores, así que puede no ser una caída real.")
         top = reg_barrios[mes].most_common(5)
-        nombre_fuente = {"registro": "la base de homicidios", "oficial": "la Policía Nacional", "prensa": "la prensa local"}[fuente_principal]
+        nombre_fuente = {"registro": "la base de homicidios", "oficial": "la Policía Nacional", "prensa": "la prensa local", "prensa_cierre": "la prensa"}[fuente_principal]
         frases = []
-        if principal is not None:
+        desde_txt = f" desde el {prensa_desde.day} de {MESES[prensa_desde.month - 1]}" if prensa_desde else ""
+        if fuente_principal == "prensa_cierre":
+            frases.append(cierres_mod.frase(nombre_mes(mes), [cierre_amb]))
+            if pr is not None:
+                frases.append(f"El observatorio recogió {pr} homicidios con municipio identificado en las noticias locales{desde_txt}; "
+                              "es un conteo propio que no incluye todos los casos.")
+        elif fuente_principal == "prensa" and principal is not None:
+            frases.append(f"En {nombre_mes(mes)} el observatorio recogió {principal} homicidios en las noticias locales del área metropolitana{desde_txt}"
+                          + (" (cifra parcial)." if incompleto or prensa_desde else "."))
+        elif principal is not None:
             frases.append(f"En {nombre_mes(mes)} {nombre_fuente} contó {principal} homicidios en el área metropolitana"
                           + (" (cifra parcial)." if incompleto else "."))
         if reg is not None and reg_ant and not incompleto:
@@ -446,13 +583,20 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             frases.append(f"El barrio con más casos fue {top[0][0][0]} ({top[0][0][1]}), con {top[0][1]}.")
         if of is not None and reg is not None:
             frases.append(f"La Policía Nacional registró {of} en el mismo mes; la comparación entre fuentes está al final del informe.")
-        if cm:
+        if cm and fuente_principal != "prensa_cierre":
             f = cierres_mod.frase(nombre_mes(mes), cm)
             if f:
                 frases.append(f)
-        munis = sorted(((m, v[fuente_principal]) for m, v in por_mes[mes].items() if v[fuente_principal]), key=lambda x: -x[1])
-        tendencia = [{"mes": m, "registro": total(m, "registro"), "oficial": total(m, "oficial"),
-                      "prensa": total(m, "prensa") if inicio_prensa and date.fromisoformat(m + "-01") >= inicio_prensa.replace(day=1) else None}
+        campo_zonas = "prensa" if fuente_principal == "prensa_cierre" else fuente_principal
+        munis = sorted(((m, v[campo_zonas]) for m, v in por_mes[mes].items() if v[campo_zonas]), key=lambda x: -x[1])
+        def prensa_mes(m):
+            if not inicio_prensa or date.fromisoformat(m + "-01") < inicio_prensa.replace(day=1):
+                return None
+            if m == mes:
+                return principal if fuente_principal == "prensa_cierre" else total(m, "prensa")
+            return docs[m]["tendencia"][-1]["prensa"] if m in docs else total(m, "prensa")
+        tendencia = [{"mes": m, "registro": total(m, "registro"), "oficial": total(m, "oficial"), "prensa": prensa_mes(m),
+                      "incompleto": incompleto if m == mes else docs.get(m, {}).get("estado") == "incompleto"}
                      for m in meses[max(0, i - 11): i + 1]]
         mods = reg_mod[mes]
         doc = {
@@ -463,7 +607,10 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             "cifras": [x for x in [
                 {"etiqueta": "Homicidios en la base 2026", "valor": reg, "comparacion": _pct(reg, reg_ant) if reg is not None and reg_ant and not incompleto else None, "frente_a": nombre_mes(anterior) if anterior else None} if reg is not None else None,
                 {"etiqueta": "Homicidios según la Policía", "valor": of, "comparacion": None, "frente_a": None} if of is not None else None,
-                {"etiqueta": "Homicidios en la prensa", "valor": pr, "comparacion": None, "frente_a": None} if pr is not None else None,
+                {"etiqueta": "Homicidios según la prensa (cierre del mes)", "valor": principal, "comparacion": None, "frente_a": None,
+                 "nota": f"{cierre_amb['medio']}, no oficial"} if fuente_principal == "prensa_cierre" else None,
+                {"etiqueta": "Homicidios recogidos por el observatorio", "valor": pr, "comparacion": None, "frente_a": None,
+                 "nota": f"En las noticias{desde_txt}" if desde_txt else "En las noticias locales"} if pr is not None else None,
                 {"etiqueta": "Por sicariato", "valor": mods.get("Sicariato"), "comparacion": round(100 * mods["Sicariato"] / sum(mods.values())) if mods.get("Sicariato") else None, "frente_a": "% del total"} if mods else None,
             ] if x],
             "zonas": {"municipios": [{"nombre": m, "casos": n} for m, n in munis],
@@ -474,18 +621,20 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             "tarjetas": tarjetas(mes, reg=reg, reg_ant=reg_ant, of=of, of_ant=total(anterior, "oficial") if anterior else None,
                                  pr=pr, pr_ant=total(anterior, "prensa") if anterior and pr is not None and anterior >= _mes(inicio_prensa) else None,
                                  incompleto=incompleto, oficial=oficial, ultimo_oficial=ultimo_oficial if ult else None,
-                                 cierres=cm, cierres_ant=cierres.get(_mes_menos(mes, 1), []), hoy=hoy),
+                                 cierres=cm, cierres_ant=cierres.get(_mes_menos(mes, 1), []), hoy=hoy,
+                                 provisionales={m for m, x in docs.items() if x["estado"] == "incompleto"} | ({ultimo_oficial} if ult else set())),
             "limitaciones": [
                 "La prensa no cubre todos los casos: sus cifras muestran lo que llega a los medios, no el total.",
                 "La base de homicidios y las cifras de la Policía pueden diferir por fecha de corte, criterio de registro y municipio asignado.",
                 "Los barrios con menos de 3 casos en el mes no se nombran.",
                 "Los datos no permiten atribuir causas: muestran cuántos casos hubo, dónde y cuándo.",
-            ] + (["Las cifras de cierre que publican los medios no son oficiales: cada medio usa su propia fuente, corte y territorio (ciudad, área metropolitana o departamento), así que pueden no coincidir entre sí ni con la Policía."] if cm else [])
+            ] + (["Las cifras de cierre que publican los medios no son oficiales: cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que pueden no coincidir entre sí ni con la Policía."] if cm else [])
               + ([f"La cobertura automática de prensa empezó el {inicio_prensa.day} de {MESES[inicio_prensa.month - 1]} de {inicio_prensa.year}" + "; antes de esa fecha solo hay notas sueltas."] if inicio_prensa and date.fromisoformat(mes + "-01") < inicio_prensa else []),
         }
         docs[mes] = doc
         lista.append({"periodo": mes, "titulo": doc["titulo"], "estado": doc["estado"], "homicidios": principal, "fuente": fuente_principal,
-                      "cifras_prensa": len(cm)})
+                      "medio": cierre_amb["medio"] if fuente_principal == "prensa_cierre" else None,
+                      "prensa_recogidos": pr, "cifras_prensa": len(cm)})
     return list(reversed(lista)), docs
 
 

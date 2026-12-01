@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261201d">
+<link rel="stylesheet" href="estilos.css?v=20261201e">
 </head>
 <body class="informe">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -30,7 +30,7 @@
       Observatorio <span>BAQ</span>
     </a>
     <div class="right">
-      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html" aria-current="page">Informes</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
+      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html" aria-current="page">Informes</a><a href="prensa-oficial.html">Prensa vs. oficial</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
       <button type="button" class="theme" id="theme" aria-label="Cambiar a modo oscuro"></button>
     </div>
   </div>
@@ -116,29 +116,32 @@
 
 <script src="comun.js?v=20261124a"></script>
 <script src="datos.js?v=20261124a"></script>
-<script src="compartir.js?v=20261201a"></script>
+<script src="compartir.js?v=20261201c"></script>
 <script>
 (function(){
   var O=OBAQ,$=O.$,esc=O.esc;
-  var FUENTE={registro:"la base de homicidios",oficial:"la Policía Nacional",prensa:"la prensa local"};
+  var FUENTE={registro:"la base de homicidios",oficial:"la Policía Nacional",prensa:"la prensa local",prensa_cierre:"la cifra de cierre publicada por la prensa (no oficial)"};
   // Tarjetas del mes: cifra de cada fuente, frente al mes anterior y al mismo mes del año anterior.
   function comparar(v,etq,fuenteTarjeta){
     if(!v)return '<b>—</b><span>'+etq+": sin dato</span>";
     var cl=v.dif>0?"up":(v.dif<0?"dn":""),txt=v.pct==null?"Igual":O.signo(v.pct)+" ("+(v.dif>0?"+":"")+v.dif+")";
     var f=v.fuente&&v.fuente!==fuenteTarjeta?(v.fuente==="prensa"?", prensa":v.fuente.indexOf("Policía")===0?", Policía":", "+esc(v.fuente)):"";
+    if(v.provisional)f+=", provisional: puede subir";
     return '<b class="'+cl+'">'+txt+"</b><span>frente a "+esc(O.mes(v.mes))+" ("+O.num(v.valor)+f+")</span>";
   }
   // Porcentaje destacado: frente al año anterior si existe, si no frente al mes anterior.
   function pct(t){
-    var v=t.vs_anio||t.vs_mes;if(!v||v.pct==null)return "";
+    // No se destaca un cambio frente a una cifra provisional ni el de una cifra parcial.
+    var v=t.vs_anio||(t.vs_mes&&!t.vs_mes.provisional?t.vs_mes:null);if(!v||v.pct==null||t.parcial)return "";
     var cl=v.dif>0?"up":(v.dif<0?"dn":""),fl=v.dif>0?"▲":(v.dif<0?"▼":"=");
-    return '<p class="t-pct '+cl+'"><b>'+fl+" "+Math.abs(v.pct)+' %</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
+    if(!v.dif)return '<p class="t-pct"><b>= igual</b><small>que en '+esc(O.mes(v.mes,true))+"</small></p>";
+    return '<p class="t-pct '+cl+'"><b>'+fl+"\u00a0"+Math.abs(v.pct)+'\u00a0%</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
   }
   // Barras: mismo mes del año anterior, mes anterior y el mes del informe, con su valor encima.
   function barras(t,periodo){
     var b=[];
     if(t.vs_anio)b.push({mes:t.vs_anio.mes,v:t.vs_anio.valor});
-    if(t.vs_mes)b.push({mes:t.vs_mes.mes,v:t.vs_mes.valor});
+    if(t.vs_mes)b.push({mes:t.vs_mes.mes,v:t.vs_mes.valor,parcial:!!t.vs_mes.provisional});
     if(!b.length)return "";
     b.push({mes:periodo,v:t.valor,actual:true,parcial:!!t.parcial});
     var mx=Math.max.apply(null,b.map(function(x){return x.v}).concat([1]));
@@ -161,13 +164,21 @@
     cont.onkeydown=function(e){if(e.key==="ArrowRight")ir(actual+1);else if(e.key==="ArrowLeft")ir(actual-1)};
     marcar(0);
   }
+  // Pie de la imagen descargada: la fuente una sola vez y en corto.
+  function pieFuente(t){
+    if(t.tipo!=="prensa_cierre")return "Fuente: "+t.fuente+".";
+    var ms=t.medios.map(function(m){return m.medio}).filter(function(m,i,a){return a.indexOf(m)===i}).join(", ");
+    return t.calculo?"Fuente: cálculo del observatorio con el acumulado del año que publicó "+ms+" y los datos de la Policía (SIEDCO). Cifra de prensa, no oficial."
+      :"Fuente: "+ms+". Cifra de prensa, no oficial.";
+  }
   function tarjetas(d){
     var ts=d.tarjetas||[],sec=$("s-tarjetas");sec.hidden=!ts.length;if(!ts.length)return;
     var mes=O.mes(d.periodo);
     $("tarjetas").innerHTML=ts.map(function(t){
       var prensa=t.tipo==="prensa_cierre",fte=prensa?"prensa":t.fuente;
-      var medios=prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
-      return '<article class="tcard'+(prensa?" prensa":"")+'" data-contexto="'+esc(t.ambito+" · "+mes)+'" data-fuente="'+esc((prensa?t.fuente:"Fuente: "+t.fuente)+".")+'">'+
+      var enl=function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"};
+      var medios=prensa&&t.calculo?esc(t.calculo)+" · "+t.medios.map(enl).join(", "):prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
+      return '<article class="tcard'+(prensa?" prensa":"")+'" data-contexto="'+esc(t.ambito+" · "+mes)+'" data-fuente="'+esc(pieFuente(t))+'">'+
         '<p class="t-amb">'+esc(t.ambito)+" · "+esc(mes)+"</p><h3>"+esc(t.titulo)+"</h3>"+
         '<div class="t-cab"><p class="t-num">'+O.num(t.valor)+"<small>"+esc(t.unidad)+"</small></p>"+pct(t)+"</div>"+
         '<div class="t-etqs">'+(t.parcial?'<span class="etq inc">'+esc(t.parcial)+"</span>":"")+(prensa?'<span class="etq">Cifra de prensa, no oficial'+(t.revisado===false?" · sin revisar":"")+"</span>":"")+"</div>"+
@@ -178,9 +189,9 @@
     deslizador(ts.length);
     var cs=d.prensa_cierre||[];
     $("cierres").innerHTML=cs.length?'<h3 style="font-size:17px;margin:22px 0 4px">Todas las cifras de cierre que publicaron los medios</h3><ul class="cierres-lista">'+cs.map(function(c){
-      var corte=c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
+      var corte=c.calculo?"calculado con el acumulado del año":c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
       return "<li><b>"+O.num(c.valor)+"</b> "+esc(c.delito==="homicidio"?"homicidios":c.delito)+" en "+esc(c.ambito)+" ("+corte+") · "+'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.medio)+" ↗</a>, "+O.dia(c.fecha_publicacion)+(c.revisado?"":" · sin revisar")+"</li>"}).join("")+
-      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad, área metropolitana o departamento), así que las cifras pueden no coincidir entre sí ni con la Policía.</p>':"";
+      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que las cifras pueden no coincidir entre sí ni con la Policía.'+(cs.some(function(c){return c.calculo})?" Las cifras por municipio se calculan restando al acumulado del año que publicó el medio lo que la Policía registró hasta el mes anterior; solo se muestran si suman exactamente la cifra del área que dio el mismo medio.":"")+'</p>':"";
   }
   O.cargar("data/publico/informes/index.json").then(function(idx){
     var lista=idx.informes||[];if(!lista.length)throw new Error("sin informes");
@@ -196,24 +207,27 @@
     $("estado-inf").textContent=(d.estado==="incompleto"?"A este mes todavía le llegan datos. ":"")+d.motivos.join(" ")+" Fuente principal: "+FUENTE[d.fuente_principal]+". Generado el "+O.dia(d.generado)+".";
     $("resumen").innerHTML=d.resumen.length?d.resumen.map(function(f){return "<p>"+esc(f)+"</p>"}).join(""):'<p class="estado">Sin datos para este mes.</p>';
     $("cifras").innerHTML=d.cifras.map(function(c){return '<div class="kpi"><span class="k">'+esc(c.etiqueta)+'</span><b>'+(c.valor==null?"—":O.num(c.valor))+"</b><small>"+
-      (c.comparacion==null?(c.valor==null?"Aún no publicado":""):(c.frente_a&&c.frente_a.charAt(0)==="%"?c.comparacion+" "+esc(c.frente_a):'<span class="'+(c.comparacion>0?"up":"dn")+'">'+O.signo(c.comparacion)+"</span> frente a "+esc(c.frente_a)))+"</small></div>"}).join("");
+      (c.comparacion==null?(c.valor==null?"Aún no publicado":esc(c.nota||"")):(c.frente_a&&c.frente_a.charAt(0)==="%"?c.comparacion+" "+esc(c.frente_a):'<span class="'+(c.comparacion>0?"up":"dn")+'">'+O.signo(c.comparacion)+"</span> frente a "+esc(c.frente_a)))+"</small></div>"}).join("");
     tarjetas(d);
     var mu=d.zonas.municipios,mx=Math.max.apply(null,[1].concat(mu.map(function(m){return m.casos})));
-    $("z-tit").textContent=mu.length?mu[0].nombre+" concentró "+Math.round(100*mu[0].casos/mu.reduce(function(t,m){return t+m.casos},0))+" % de los casos":"Casos por municipio";
+    $("z-tit").textContent=mu.length?mu[0].nombre+" concentró "+Math.round(100*mu[0].casos/mu.reduce(function(t,m){return t+m.casos},0))+" % de los "+(d.fuente_principal==="prensa_cierre"?"homicidios recogidos en las noticias":"casos"):"Casos por municipio";
     $("munis").innerHTML=mu.length?mu.map(function(m){return '<div class="hrow"><span>'+esc(m.nombre)+'</span><span class="track"><span class="fill" style="width:'+(100*m.casos/mx)+'%">'+m.casos+"</span></span></div>"}).join(""):'<p class="estado">Sin casos con municipio.</p>';
     $("barrios").innerHTML=d.zonas.barrios.length?'<table class="tabla" style="min-width:0"><thead><tr><th>Barrio</th><th>Municipio</th><th class="n">Casos</th></tr></thead><tbody>'+d.zonas.barrios.map(function(b){return "<tr><td>"+esc(b.nombre)+"</td><td>"+esc(b.municipio)+'</td><td class="n">'+b.casos+"</td></tr>"}).join("")+"</tbody></table>"
       :'<p class="estado">Ningún barrio tuvo 3 casos o más este mes, así que no se nombra ninguno.</p>';
     var t=d.tendencia,inc=d.estado==="incompleto"?d.periodo:null;
+    var esInc=function(x){return x.incompleto!=null?x.incompleto:x.mes===inc},hayInc=t.some(esInc);
     var series=[{clave:"registro",nombre:"Base de homicidios",color:"var(--c-hom)"},{clave:"oficial",nombre:"Policía Nacional",color:"var(--qna)"},{clave:"prensa",nombre:"Prensa",color:"var(--c-les)"}].filter(function(s){return t.some(function(x){return x[s.clave]!=null})});
-    O.barrasMes("tend",t.map(function(x){return {mes:x.mes,registro:x.registro,oficial:x.oficial,prensa:x.prensa,incompleto:x.mes===inc?["registro","oficial","prensa"]:[]}}),series,{alt:"Homicidios por mes según cada fuente"});
-    $("t-key").innerHTML=series.map(function(s){return '<span><i style="background:'+s.color+'"></i>'+s.nombre+"</span>"}).join("")+(inc?'<span><i style="background:repeating-linear-gradient(45deg,var(--muted) 0 2px,transparent 2px 5px)"></i>Mes incompleto</span>':"");
-    var comp=t.filter(function(x){return x.mes!==inc&&x.registro!=null}),top=comp.reduce(function(a,x){return !a||x.registro>a.registro?x:a},null);
+    O.barrasMes("tend",t.map(function(x){return {mes:x.mes,registro:x.registro,oficial:x.oficial,prensa:x.prensa,incompleto:esInc(x)?["registro","oficial","prensa"]:[]}}),series,{alt:"Homicidios por mes según cada fuente"});
+    $("t-key").innerHTML=series.map(function(s){return '<span><i style="background:'+s.color+'"></i>'+s.nombre+"</span>"}).join("")+(hayInc?'<span><i style="background:repeating-linear-gradient(45deg,var(--muted) 0 2px,transparent 2px 5px)"></i>Mes incompleto o provisional</span>':"");
+    var comp=t.filter(function(x){return !esInc(x)&&x.registro!=null}),top=comp.reduce(function(a,x){return !a||x.registro>a.registro?x:a},null);
     if(top){$("t-tit").textContent=O.mes(top.mes).replace(/^./,function(c){return c.toUpperCase()})+" fue el mes con más homicidios del periodo";
-      $("t-txt").innerHTML="Entre los meses completos de los últimos doce, la base contó entre "+Math.min.apply(null,comp.map(function(x){return x.registro}))+" y "+top.registro+" homicidios por mes."+(inc?' Rayado: mes incompleto. <a class="porque" href="preguntas.html#rayadas">¿Por qué?</a>':"")}
+      $("t-txt").innerHTML="Entre los meses completos desde "+O.mes(comp[0].mes)+", la base contó entre "+Math.min.apply(null,comp.map(function(x){return x.registro}))+" y "+top.registro+" homicidios por mes."+(hayInc?' Rayado: meses incompletos o provisionales, que no entran en ese rango. <a class="porque" href="preguntas.html#rayadas">¿Por qué?</a>':"")}
     var u=t[t.length-1];
     $("c-tit").textContent=u.oficial==null?"La Policía aún no publica las cifras de este mes":"Las fuentes difieren en "+Math.abs((u.registro||0)-u.oficial)+" casos este mes";
     $("comp").innerHTML='<div class="tablewrap cartas"><table class="tabla"><thead><tr><th>Fuente</th><th class="n">'+esc(O.mes(d.periodo))+"</th></tr></thead><tbody>"+
-      [["Base de homicidios",u.registro],["Policía Nacional",u.oficial],["Prensa local",u.prensa]].map(function(r){return '<tr><td data-k="Fuente">'+r[0]+'</td><td class="n" data-k="Casos">'+(r[1]==null?"Aún no disponible":O.num(r[1]))+"</td></tr>"}).join("")+"</tbody></table></div>"+
+      [["Base de homicidios",u.registro],["Policía Nacional",u.oficial]].concat(d.fuente_principal==="prensa_cierre"?
+        [["Cierre publicado por la prensa (no oficial)",u.prensa],["Recogidos por el observatorio en las noticias",(d.cifras.filter(function(c){return /observatorio/.test(c.etiqueta)})[0]||{}).valor]]:
+        [["Prensa local",u.prensa]]).map(function(r){return '<tr><td data-k="Fuente">'+r[0]+'</td><td class="n" data-k="Casos">'+(r[1]==null?"Aún no disponible":O.num(r[1]))+"</td></tr>"}).join("")+"</tbody></table></div>"+
       '<p class="fuente">Un vacío significa que la fuente aún no tiene ese mes, no que hubo cero casos.</p>';
     $("lim").innerHTML=d.limitaciones.map(function(l){return "<li>"+esc(l)+"</li>"}).join("");
   }).catch(function(e){$("titulo").textContent="No se pudo cargar el informe";$("estado-inf").textContent="Intenta de nuevo en unos minutos ("+e.message+").";O.estado("resumen","error","No se pudo cargar el informe.")});

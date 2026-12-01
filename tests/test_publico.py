@@ -155,3 +155,20 @@ def test_homicidios_de_portada_hasta_el_ultimo_mes_completo():
     assert h["dias"] == 243
     assert len(h["por_mes"]) == 24 and h["por_mes"][-1] == {"mes": "2026-10", "casos": 20, "incompleto": True}
     assert homicidios_oficiales({}, {}, []) is None
+
+
+def test_posibles_duplicados_cuentan_una_vez_y_medios_unicos():
+    from publico.construir import _unir_posibles_duplicados, _medios_unicos
+    a = {"caso_id": "a", "estado": "posible_duplicado", "posible_duplicado_de": ["b"], "fuentes": [{"medio": "Zona Cero", "url": "z"}], "notas": ["1"], "municipio": None, "lat": None}
+    b = {"caso_id": "b", "estado": "posible_duplicado", "posible_duplicado_de": ["a"], "fuentes": [{"medio": "Zona Cero", "url": "z2"}, {"medio": "Diario La Libertad", "url": "l"}],
+         "notas": ["2", "3"], "municipio": "Soledad", "lat": None}
+    out = _unir_posibles_duplicados([a, b])
+    assert len(out) == 1 and out[0]["municipio"] == "Soledad" and len(out[0]["fuentes"]) == 3
+    assert [m["medio"] for m in _medios_unicos(out[0]["fuentes"])] == ["Zona Cero", "Diario La Libertad"]
+
+
+def test_textos_que_no_son_barrios():
+    from publico.registro import limpiar_barrio
+    assert limpiar_barrio("Por Establecer") is None and limpiar_barrio("Km 14 Sentido Baranoa-Caracoli") is None
+    assert limpiar_barrio("Villa San Pedro Iii") == "Villa San Pedro III"
+    assert limpiar_barrio("La Loma de los Chivos- Vía Juan Mina") == "La Loma de los Chivos"

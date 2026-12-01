@@ -199,11 +199,11 @@ mes,municipio,delito,prensa,oficial,registro,proporcion_prensa,notas
 2026-10,Puerto Colombia,les,0,9,,,prensa_parcial oficial_provisional
 2026-10,Puerto Colombia,hur,0,45,,,prensa_parcial oficial_provisional
 2026-10,Puerto Colombia,ext,0,0,,,prensa_parcial
-2026-11,Barranquilla,hom,38,,,,prensa_parcial
+2026-11,Barranquilla,hom,33,,,,prensa_parcial
 2026-11,Barranquilla,les,7,,,,prensa_parcial
 2026-11,Barranquilla,hur,2,,,,prensa_parcial
 2026-11,Barranquilla,ext,0,,,,prensa_parcial
-2026-11,Soledad,hom,22,,,,prensa_parcial
+2026-11,Soledad,hom,16,,,,prensa_parcial
 2026-11,Soledad,les,1,,,,prensa_parcial
 2026-11,Soledad,hur,0,,,,prensa_parcial
 2026-11,Soledad,ext,0,,,,prensa_parcial
@@ -211,7 +211,7 @@ mes,municipio,delito,prensa,oficial,registro,proporcion_prensa,notas
 2026-11,Malambo,les,1,,,,prensa_parcial
 2026-11,Malambo,hur,0,,,,prensa_parcial
 2026-11,Malambo,ext,1,,,,prensa_parcial
-2026-11,Galapa,hom,7,,,,prensa_parcial
+2026-11,Galapa,hom,5,,,,prensa_parcial
 2026-11,Galapa,les,0,,,,prensa_parcial
 2026-11,Galapa,hur,0,,,,prensa_parcial
 2026-11,Galapa,ext,0,,,,prensa_parcial
