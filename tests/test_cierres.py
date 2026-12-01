@@ -99,16 +99,3 @@ def test_mes_sin_datos_propios_se_cierra_con_la_cifra_de_prensa():
     _, docs = informes([], comp, None, {"ultimo_mes": {"anio": 2026, "mes": 10}}, date(2026, 12, 1), date(2026, 11, 12), {}, {})
     assert docs["2026-11"]["estado"] == "incompleto"
 
-
-def test_cifra_por_municipio_desde_el_acumulado_del_anio():
-    from publico.construir import _derivar_municipios
-    from publico.limpieza import MUNICIPIOS
-    oficial = {("2026-10", m, "hom"): 10 for m in MUNICIPIOS}
-    base = {"mes": "2026-11", "delito": "homicidio", "hasta": None, "completo": True, "medio": "Diario La Libertad", "url": "u",
-            "fecha_publicacion": "2026-12-01", "revisado": True, "anio_anterior": None}
-    amb = dict(base, ambito="Área metropolitana", valor=15, acumulado=None)
-    acum = [dict(base, ambito=m, valor=None, acumulado={"desde": "2026-10", "valor": 13}) for m in MUNICIPIOS]
-    out = _derivar_municipios([amb] + acum, "2026-11", oficial, "2026-10")
-    assert sorted(c["valor"] for c in out if c["ambito"] != "Área metropolitana") == [3, 3, 3, 3, 3]
-    # Si no suman la cifra del área, no se usan.
-    assert _derivar_municipios([dict(amb, valor=16)] + acum, "2026-11", oficial, "2026-10") == [dict(amb, valor=16)]

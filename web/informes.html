@@ -163,16 +163,14 @@
   function pieFuente(t){
     if(t.tipo!=="prensa_cierre")return "Fuente: "+t.fuente+".";
     var ms=t.medios.map(function(m){return m.medio}).filter(function(m,i,a){return a.indexOf(m)===i}).join(", ");
-    return t.calculo?"Fuente: cálculo del observatorio con el acumulado del año que publicó "+ms+" y los datos de la Policía (SIEDCO). Cifra de prensa, no oficial."
-      :"Fuente: "+ms+". Cifra de prensa, no oficial.";
+    return "Fuente: "+ms+". Cifra de prensa, no oficial"+(t.parcial?" ("+t.parcial.toLowerCase()+").":".");
   }
   function tarjetas(d){
     var ts=d.tarjetas||[],sec=$("s-tarjetas");sec.hidden=!ts.length;if(!ts.length)return;
     var mes=O.mes(d.periodo);
     $("tarjetas").innerHTML=ts.map(function(t){
       var prensa=t.tipo==="prensa_cierre",fte=prensa?"prensa":t.fuente;
-      var enl=function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"};
-      var medios=prensa&&t.calculo?esc(t.calculo)+" · "+t.medios.map(enl).join(", "):prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
+      var medios=prensa?"Informado por "+t.medios.map(function(m){return '<a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.medio)+" ↗</a>"}).join(", "):esc(t.fuente);
       return '<article class="tcard'+(prensa?" prensa":"")+'" data-contexto="'+esc(t.ambito+" · "+mes)+'" data-fuente="'+esc(pieFuente(t))+'">'+
         '<p class="t-amb">'+esc(t.ambito)+" · "+esc(mes)+"</p><h3>"+esc(t.titulo)+"</h3>"+
         '<div class="t-cab"><p class="t-num">'+O.num(t.valor)+"<small>"+esc(t.unidad)+"</small></p>"+pct(t)+"</div>"+
@@ -184,9 +182,9 @@
     deslizador(ts.length);
     var cs=d.prensa_cierre||[];
     $("cierres").innerHTML=cs.length?'<h3 style="font-size:17px;margin:22px 0 4px">Todas las cifras de cierre que publicaron los medios</h3><ul class="cierres-lista">'+cs.map(function(c){
-      var corte=c.calculo?"calculado con el acumulado del año":c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
+      var corte=c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
       return "<li><b>"+O.num(c.valor)+"</b> "+esc(c.delito==="homicidio"?"homicidios":c.delito)+" en "+esc(c.ambito)+" ("+corte+") · "+'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.medio)+" ↗</a>, "+O.dia(c.fecha_publicacion)+(c.revisado?"":" · sin revisar")+"</li>"}).join("")+
-      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que las cifras pueden no coincidir entre sí ni con la Policía.'+(cs.some(function(c){return c.calculo})?" Las cifras por municipio se calculan restando al acumulado del año que publicó el medio lo que la Policía registró hasta el mes anterior; solo se muestran si suman exactamente la cifra del área que dio el mismo medio.":"")+'</p>':"";
+      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que las cifras pueden no coincidir entre sí ni con la Policía.'+'</p>':"";
   }
   O.cargar("data/publico/informes/index.json").then(function(idx){
     var lista=idx.informes||[];if(!lista.length)throw new Error("sin informes");

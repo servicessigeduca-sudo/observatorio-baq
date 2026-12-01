@@ -445,8 +445,7 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
         hasta = f"Hasta el {int(c['hasta'][8:])} de {MESES[int(c['hasta'][5:7]) - 1]}" if c["hasta"] and not c["completo"] else None
         unidad = "homicidios" if c["delito"] == "homicidio" else c["delito"]
         out.append({"tipo": "prensa_cierre", "titulo": f"{unidad.capitalize()} según la prensa", "ambito": ambito, "unidad": unidad,
-                    "valor": c["valor"], "fuente": c.get("calculo") or "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
-                    "calculo": c.get("calculo"),
+                    "valor": c["valor"], "fuente": "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
                     "medios": c["medios"], "revisado": c["revisado"],
                     "parcial": hasta or (None if c["completo"] else "Cifra parcial"),
                     # Primero nuestros datos (Policía); si no cubren el ámbito, la cifra de prensa del mes anterior.
@@ -461,36 +460,6 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
                     "parcial": parcial_mes or ("Cifra parcial" if incompleto else None),
                     "vs_mes": _variacion(pr, pr_ant, ant), "vs_anio": None})
     return out
-
-
-def _derivar_municipios(cm: list[dict], mes: str, oficial: dict, ultimo_oficial: str | None) -> list[dict]:
-    """Cifra del mes por municipio a partir del acumulado del año que publica un medio.
-
-    Si un medio da el acumulado de enero al mes por municipio (p. ej. «Barranquilla, 553
-    homicidios en 2026»), la cifra del mes es ese acumulado menos lo que la Policía registró
-    de enero al mes anterior. Solo se usa si están los cinco municipios, ninguno queda negativo
-    y la suma coincide con la cifra del área que dio el mismo medio; si no, se descartan.
-    """
-    base = [c for c in cm if not c.get("acumulado")]
-    acum = [c for c in cm if c.get("acumulado") and c["ambito"] in MUNICIPIOS]
-    previo_mes = _mes_menos(mes, 1)
-    if not acum or not ultimo_oficial or ultimo_oficial < previo_mes:
-        return base
-    derivados = []
-    for c in acum:
-        a = c["acumulado"]
-        previo = sum(oficial.get((m, c["ambito"], "hom"), 0) for m in _meses(a["desde"], previo_mes))
-        hasta_txt = MESES[int(previo_mes[5:]) - 1]
-        derivados.append({**c, "valor": a["valor"] - previo, "anio_anterior": None,
-                          "calculo": f"Cálculo del observatorio: {a['valor']} homicidios de {MESES[int(a['desde'][5:]) - 1]} a {MESES[int(mes[5:]) - 1]} "
-                                     f"según {c['medio']}, menos {previo} que la Policía registró hasta {hasta_txt}"})
-    amb = cierres_mod.principal(base, "Área metropolitana")
-    medios_acum = {c["medio"] for c in acum}
-    if (len({c["ambito"] for c in derivados}) != len(MUNICIPIOS) or any(c["valor"] < 0 for c in derivados)
-            or not amb or amb["medio"] not in medios_acum or sum(c["valor"] for c in derivados) != amb["valor"]):
-        return base
-    orden = lambda c: (cierres_mod.AMBITOS.index(c["ambito"]) if c["ambito"] in cierres_mod.AMBITOS else 99, not c["completo"])
-    return sorted(base + derivados, key=orden)
 
 
 def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=None, oficial=None) -> tuple[list[dict], dict]:
@@ -528,7 +497,7 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
         if not inicio_prensa or mes < _mes(inicio_prensa):
             pr = None  # antes de la recolección diaria, la prensa no se puede comparar
         # Las cifras de medios solo se usan cuando el mes no tiene datos propios (Policía o base de homicidios).
-        cm = _derivar_municipios(cierres.get(mes, []), mes, oficial, ultimo_oficial if ult else None) if reg is None and of is None else []
+        cm = cierres.get(mes, []) if reg is None and of is None else []
         if reg is None and of is None and pr is None and not cm:
             continue
         cierre_amb = cierres_mod.principal(cm, "Área metropolitana")
