@@ -1,0 +1,56 @@
+from publico.cierres import detectar, frase, principal, reunir
+
+
+def nota(titular, resumen="", fecha="2026-11-02T10:00:00-05:00", medio="Zona Cero", url="https://x/1"):
+    return {"titular": titular, "resumen": resumen, "fecha_publicacion": fecha, "medio": medio, "url": url}
+
+
+def test_detecta_cierre_de_mes():
+    c = detectar([nota("Barranquilla cerró octubre con 25 homicidios, la cifra más baja del año")])
+    assert len(c) == 1
+    assert (c[0]["mes"], c[0]["ambito"], c[0]["valor"], c[0]["completo"], c[0]["revisado"]) == ("2026-10", "Barranquilla", 25, True, False)
+
+
+def test_detecta_area_metropolitana_y_mes_en_curso():
+    c = detectar([nota("Van 93 homicidios en noviembre en el área metropolitana", fecha="2026-11-29T08:00:00-05:00")])
+    assert (c[0]["mes"], c[0]["ambito"], c[0]["completo"], c[0]["hasta"]) == ("2026-11", "Área metropolitana", False, "2026-11-29")
+
+
+def test_diciembre_publicado_en_enero_es_del_anio_anterior():
+    c = detectar([nota("Atlántico cerró diciembre con 70 homicidios", fecha="2027-01-02T08:00:00-05:00")])
+    assert c[0]["mes"] == "2026-12" and c[0]["ambito"] == "Atlántico"
+
+
+def test_ignora_notas_de_un_solo_caso():
+    assert detectar([nota("Asesinan a hombre en Rebolo"), nota("Capturan a alias El Mello por 3 homicidios")]) == []
+
+
+def test_reunir_no_repite_lo_revisado_y_elige_la_cifra_mas_citada():
+    revisadas = [
+        {"mes": "2026-10", "ambito": "Barranquilla", "delito": "homicidio", "valor": 25, "hasta": None, "completo": True,
+         "medio": "Semana", "url": "https://s/1", "fecha_publicacion": "2026-11-03", "revisado": True},
+        {"mes": "2026-10", "ambito": "Barranquilla", "delito": "homicidio", "valor": 26, "hasta": None, "completo": True,
+         "medio": "El Norte", "url": "https://n/1", "fecha_publicacion": "2026-11-03", "revisado": True},
+    ]
+    por_mes = reunir(revisadas, [nota("Barranquilla cerró octubre con 25 homicidios", medio="Diario La Libertad", url="https://l/1")])
+    assert len(por_mes["2026-10"]) == 3
+    p = principal(por_mes["2026-10"], "Barranquilla")
+    assert p["valor"] == 25 and {m["medio"] for m in p["medios"]} == {"Semana", "Diario La Libertad"}
+    assert "no oficial" in frase("octubre de 2026", por_mes["2026-10"])
+    # La misma nota ya revisada no se vuelve a sumar.
+    assert len(reunir(revisadas, [nota("Barranquilla cerró octubre con 25 homicidios", medio="Semana", url="https://s/1")])["2026-10"]) == 2
+
+
+def test_tarjetas_comparan_con_mes_y_anio_anterior():
+    from datetime import date
+    from publico.construir import tarjetas
+    oficial = {("2025-11", m, "hom"): 10 for m in ["Barranquilla", "Soledad", "Malambo", "Galapa", "Puerto Colombia"]}
+    oficial[("2026-10", "Barranquilla", "hom")] = 30
+    cm = [{"ambito": "Barranquilla", "delito": "homicidio", "valor": 40, "hasta": None, "completo": True, "medio": "El Norte",
+           "url": "https://n/1", "fecha_publicacion": "2026-12-01", "revisado": True}]
+    ts = tarjetas("2026-11", reg=None, reg_ant=None, of=None, of_ant=None, pr=None, pr_ant=None, incompleto=True,
+                  oficial=oficial, ultimo_oficial="2026-10", cierres=cm, cierres_ant=[], hoy=date(2026, 12, 1))
+    t = ts[0]
+    assert t["fuente"] == "Informado por El Norte"
+    assert (t["vs_mes"]["valor"], t["vs_mes"]["pct"]) == (30, 33)
+    assert (t["vs_anio"]["valor"], t["vs_anio"]["pct"]) == (10, 300)
