@@ -159,7 +159,7 @@
   function clave(t){return O.claveBarrio(t).replace(/\bsiete\b/g,"7")}
   function indices(){
     var reg=D.reg,L={},inc={};
-    (D.inf.informes||[]).forEach(function(i){if(i.estado==="incompleto"&&i.fuente==="registro")inc[i.periodo]=1});
+    (D.inf.informes||[]).forEach(function(i){if(i.estado==="incompleto"&&(i.fuente==="registro"||i.fuente==="combinado"))inc[i.periodo]=1});
     D.incompletos=inc;
     function lugar(nombre,muni,tipo){var k=tipo+"|"+nombre+"|"+muni;return L[k]=L[k]||{nombre:nombre,municipio:muni,tipo:tipo,mes:{},prensa:[]}}
     if(reg)reg.filas.forEach(function(f){var m=f[0],muni=f[1],b=f[3],n=f[7];
@@ -248,7 +248,7 @@
     semana(D.res,cifra(D.res.homicidios));indices();$("ficha").innerHTML="";mapa();
     var inf=D.inf.informes||[],comp=inf.filter(function(i){return i.estado==="completo"})[0];
     if(comp){$("inf-tit").textContent="Informe de "+O.mes(comp.periodo);
-      var fte={registro:" según la base de homicidios",oficial:" según la Policía",prensa:" recogidos en las noticias locales (conteo parcial)",
+      var fte={combinado:" según la base de homicidios y la prensa local",registro:" según la base de homicidios",oficial:" según la Policía",prensa:" recogidos en las noticias locales (conteo parcial)",
         prensa_cierre:" según "+(comp.medio||"la prensa")+" (cifra de prensa, no oficial, hasta que publique la Policía)"}[comp.fuente]||"";
       $("inf-txt").textContent=(comp.homicidios!=null?O.num(comp.homicidios)+" homicidios en el área metropolitana"+fte+". ":"")+"Las cifras del mes, las zonas con más casos y la tendencia"+(comp.fuente==="registro"||comp.fuente==="oficial"?", y la comparación con la Policía.":".");
       $("inf-btn").href=$("inf-atajo").href="informes.html?p="+comp.periodo;$("inf-btn").textContent="Leer el informe"}

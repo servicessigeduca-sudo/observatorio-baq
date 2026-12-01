@@ -19,6 +19,7 @@ from scraper.clasificar import normalizar
 
 from .cuadricula import DLAT, DLON, celda, zonas
 from .limpieza import MUNICIPIOS, normalizar_municipio, normalizar_sexo
+from .nombres_barrio import Referencia, clave
 
 BOGOTA = timezone(timedelta(hours=-5))
 
@@ -115,9 +116,122 @@ def fecha_del_hecho(p: dict) -> tuple[date | None, str | None]:
     return f, None
 
 
-def procesar(geojson: dict, hoy: date | None = None) -> dict:
+# Caja del área metropolitana, con margen. Un punto fuera de ella es una coordenada de relleno:
+# en noviembre de 2026 la capa trae los casos en una cuadrícula en el mar frente a Puerto Colombia.
+LAT_AREA, LON_AREA = (10.70, 11.12), (-75.00, -74.68)
+
+
+def coordenada_valida(lat, lon) -> bool:
+    return (isinstance(lat, (int, float)) and isinstance(lon, (int, float))
+            and LAT_AREA[0] < lat < LAT_AREA[1] and LON_AREA[0] < lon < LON_AREA[1])
+
+
+def _centro_anillo(anillo: list) -> tuple[float, float, float]:
+    """Centroide (lat, lon) y área de un anillo, con la fórmula del polígono (sin shapely)."""
+    a = cx = cy = 0.0
+    for (x0, y0), (x1, y1) in zip(anillo, anillo[1:] + anillo[:1]):
+        k = x0 * y1 - x1 * y0
+        a += k
+        cx += (x0 + x1) * k
+        cy += (y0 + y1) * k
+    if not a:
+        xs, ys = [p[0] for p in anillo], [p[1] for p in anillo]
+        return sum(ys) / len(ys), sum(xs) / len(xs), 0.0
+    return cy / (3 * a), cx / (3 * a), abs(a) / 2
+
+
+def centros_barrios(geojson: dict | None) -> dict[tuple[str, str], tuple[float, float]]:
+    """(municipio, nombre oficial) → centro del polígono más grande del barrio."""
+    out = {}
+    for f in (geojson or {}).get("features", []):
+        p, g = f.get("properties") or {}, f.get("geometry") or {}
+        polis = [g["coordinates"]] if g.get("type") == "Polygon" else g.get("coordinates") or [] if g.get("type") == "MultiPolygon" else []
+        centros = [_centro_anillo([tuple(c[:2]) for c in poli[0]]) for poli in polis if poli and poli[0]]
+        if centros and p.get("municipio") and p.get("barrio"):
+            lat, lon, _ = max(centros, key=lambda c: c[2])
+            out[(p["municipio"], p["barrio"])] = (lat, lon)
+    return out
+
+
+def dias_sin_casos(fechas: list[date], minimo: int = 4) -> list[dict]:
+    """Tramos de `minimo` días o más sin ningún caso en el área: casi seguro, días que no se cargaron."""
+    if not fechas:
+        return []
+    hay, out = set(fechas), []
+    d, fin, ini = min(fechas), max(fechas), None
+    while d <= fin:
+        if d not in hay:
+            ini = ini or d
+        elif ini:
+            if (d - ini).days >= minimo:
+                out.append({"desde": ini.isoformat(), "hasta": (d - timedelta(days=1)).isoformat()})
+            ini = None
+        d += timedelta(days=1)
+    return out
+
+
+_PALABRAS_COMUNES = {"de", "del", "la", "las", "los", "el", "y", "alias", "jose", "maria", "luis", "carlos", "juan"}
+
+
+def _tokens_nombre(nombre: str | None) -> set[str]:
+    t = re.sub(r"[^a-z ]+", " ", normalizar(str(nombre or "")))
+    return {w for w in t.split() if len(w) >= 4 and w not in _PALABRAS_COMUNES}
+
+
+def _coinciden_nombre(nombre: set[str], palabras: set[str]) -> bool:
+    """Al menos dos palabras del nombre en el texto, aceptando una letra de diferencia («Estefany» = «Estefanny»)."""
+    cerca = lambda w: w in palabras or any(abs(len(w) - len(x)) <= 1 and difflib.SequenceMatcher(None, w, x).ratio() >= 0.85
+                                           for x in palabras if len(x) >= 4)
+    return sum(1 for w in nombre if cerca(w)) >= 2
+
+
+def cruzar_prensa(base: list[dict], casos: list[dict], notas: list[dict], ref: Referencia | None, corte: date) -> tuple[list[str], int]:
+    """Notas de prensa de homicidios que ya están en la base, para no contarlas dos veces.
+
+    Un caso de prensa es el mismo hecho que uno de la base si la fecha está entre un día antes y
+    tres días después (la prensa a veces fecha por la publicación) y coincide el barrio, el titular
+    nombra el barrio de la base o comparte al menos dos palabras del nombre de la víctima. Solo se revisan los casos de prensa hasta tres días
+    después del corte de la base. Devuelve las notas cruzadas y cuántos casos quedaron sin cruzar.
+    """
+    por_nota = {n["id"]: n for n in notas}
+    oficial = lambda b, m: clave((ref.oficial(b, m) if ref else None) or b) if b else None
+    base_k = [{**b, "k": oficial(b["barrio"], b["municipio"]), "nom": _tokens_nombre(b.get("nombre"))} for b in base]
+    cruzadas, sin_cruzar = set(), 0
+    for c in casos:
+        if c.get("estado") == "descartado" or c.get("tipo") not in ("homicidio", "feminicidio") or not c.get("fecha"):
+            continue
+        try:
+            fp = date.fromisoformat(c["fecha"])
+        except ValueError:
+            continue
+        if fp > corte + timedelta(days=3):
+            continue
+        ns = [por_nota[i] for i in c.get("notas") or [] if i in por_nota]
+        texto = normalizar(" ".join(f"{n.get('titular') or ''} {n.get('resumen') or ''}" for n in ns)
+                           + " " + " ".join(f.get("titular") or "" for f in c.get("fuentes") or []))
+        palabras = set(re.sub(r"[^a-z ]+", " ", texto).split())
+        muni = normalizar_municipio(c.get("municipio")) or (ref.municipio_unico(c.get("barrio")) if ref else None)
+        k = oficial(c.get("barrio"), muni)
+        frase = " " + " ".join(clave(texto).split()) + " "
+        igual = any(-1 <= (fp - b["fecha"]).days <= 3
+                    and ((k and k == b["k"]) or _coinciden_nombre(b["nom"], palabras)
+                         # El barrio de la base nombrado en el titular («dos muertos en Las Moras y Santa María»).
+                         or (b["k"] and len(b["k"]) >= 5 and f" {b['k']} " in frase))
+                    for b in base_k)
+        if igual:
+            cruzadas.update(c.get("notas") or [])
+        elif fp <= corte:
+            sin_cruzar += 1
+    return sorted(cruzadas), sin_cruzar
+
+
+def procesar(geojson: dict, hoy: date | None = None, ref: Referencia | None = None, centros: dict | None = None,
+             casos: list[dict] | None = None, notas: list[dict] | None = None) -> dict:
+    """`ref` y `centros` ubican por barrio los casos con coordenadas de relleno; `casos` y `notas`
+    (prensa) sirven para marcar qué notas ya están en la base."""
     hoy = hoy or datetime.now(BOGOTA).date()
-    filas, alertas, fuera = [], Counter(), Counter()
+    centros = centros or {}
+    filas, alertas, fuera, ubic = [], Counter(), Counter(), Counter()
     for feat in geojson.get("features", []):
         p = feat.get("properties") or {}
         muni = normalizar_municipio(p.get("municipio"))
@@ -131,11 +245,16 @@ def procesar(geojson: dict, hoy: date | None = None) -> dict:
         if alerta:
             alertas[alerta] += 1
         coords = (feat.get("geometry") or {}).get("coordinates") or [None, None]
+        barrio = nombre_barrio(p.get("barrio"))
+        if not coordenada_valida(coords[1], coords[0]):
+            c = centros.get((muni, ref.oficial(barrio, muni))) if ref and barrio else None
+            ubic["ubicados_por_barrio" if c else "sin_ubicacion"] += 1
+            coords = [c[1], c[0]] if c else [None, None]
         filas.append({
             "mes": f"{f.year:04d}-{f.month:02d}", "municipio": muni,
-            "localidad": normalizar_localidad(p.get("localidad"), muni), "barrio": nombre_barrio(p.get("barrio")),
+            "localidad": normalizar_localidad(p.get("localidad"), muni), "barrio": barrio,
             "sexo": normalizar_sexo_registro(p.get("SEXO")), "modalidad": normalizar_modalidad_registro(p.get("MODALIDAD")),
-            "lat": coords[1], "lon": coords[0], "fecha": f,
+            "lat": coords[1], "lon": coords[0], "fecha": f, "nombre": p.get("NOMBRE_DEL_OCCISO"),
         })
     lista_zonas, de = zonas([(f["lat"], f["lon"]) for f in filas], prefijo="h")
     # Centro de barrio: promedio de los centros de celda de sus casos, solo si tiene 3 casos o más.
@@ -152,16 +271,23 @@ def procesar(geojson: dict, hoy: date | None = None) -> dict:
     for f, z in zip(filas, de):
         conteo[(f["mes"], f["municipio"], f["localidad"], f["barrio"] or "Sin barrio", z, f["sexo"], f["modalidad"])] += 1
     fechas = [f["fecha"] for f in filas]
+    corte = max(fechas) if fechas else None
+    en_base, sin_cruzar = cruzar_prensa(filas, casos, notas or [], ref, corte) if casos and corte else ([], None)
     return {
         "fuente": "Base de homicidios 2026 (capa ArcGIS del Atlántico), usada con autorización de su propietario",
-        "corte": max(fechas).isoformat() if fechas else None,
+        "corte": corte.isoformat() if corte else None,
         "desde": min(fechas).isoformat() if fechas else None,
         "columnas": ["mes", "municipio", "localidad", "barrio", "zona", "sexo", "modalidad", "casos"],
         "filas": [list(k) + [n] for k, n in sorted(conteo.items(), key=lambda x: tuple(str(v) for v in x[0]))],
         "zonas": lista_zonas,
         "barrios": barrios,
+        # Días sin ningún caso cargado (no se publica la fecha de cada caso, solo estos tramos).
+        "dias_sin_casos": dias_sin_casos(fechas),
+        # Notas de prensa que cuentan el mismo hecho que un caso de la base (ver cruzar_prensa).
+        "prensa_en_base": en_base,
         "calidad": {"registros": len(geojson.get("features", [])), "en_el_area": len(filas),
-                    "fuera_del_area": sum(fuera.values()), "alertas_fecha": dict(alertas)},
+                    "fuera_del_area": sum(fuera.values()), "alertas_fecha": dict(alertas),
+                    "coordenadas_de_relleno": dict(ubic), "prensa_sin_cruzar_hasta_el_corte": sin_cruzar},
     }
 
 
