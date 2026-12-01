@@ -1,5 +1,316 @@
 [
   {
+    "caso_id": "b6a7d7ac59ae",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones",
+      "hurto_personas"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "eab9d0f7e115187ee91ed40f9b27ddce7f916cf0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/comerciante-de-accesorios-tecnologicos-el-hombre-herido-bala-en-el-norte",
+        "titular": "Comerciante de accesorios tecnológicos, el hombre herido a bala en el norte",
+        "nota": "eab9d0f7e115187ee91ed40f9b27ddce7f916cf0"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "743e7efa589e",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones",
+      "hurto_personas"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "8d57591663863c9f8ed10e237e1524b84dce7285"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/le-dispararon-por-robarle-una-cadena-primera-version-sobre-ataque-armado-contra-hombre-en-el-norte-de-barranquilla/",
+        "titular": "“Le dispararon por robarle una cadena”: primera versión sobre ataque armado contra hombre en el norte de Barranquilla",
+        "nota": "8d57591663863c9f8ed10e237e1524b84dce7285"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "7316f1de9e19",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": null,
+    "barrio": "Porvenir",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "5000bcf5344944898a445aee031645b9cfd95f4d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-hombre-muerto-dejo-un-ataque-sicarial-en-cancha-de-futbol-del-barrio-porvenir",
+        "titular": "Un hombre muerto dejó un ataque sicarial en cancha de fútbol del barrio Porvenir",
+        "nota": "5000bcf5344944898a445aee031645b9cfd95f4d"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3126bdc6dc16"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "4bb073331626",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "1592db44c1ba75fc2a026ee0e9facf06b820b15f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/30/sicarios-asesinan-a-tiros-a-un-motociclista-en-inmediaciones-de-american-bar/",
+        "titular": "Sicarios asesinan a tiros a un motociclista en inmediaciones de American Bar - Diario La Libertad.",
+        "nota": "1592db44c1ba75fc2a026ee0e9facf06b820b15f"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "4708969964db",
+      "3126bdc6dc16"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "05de50cc7557",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "eea3e5542b842fe210d0ce7252b1c020af3f1b9a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/30/dos-jovenes-asesinados-a-tiros-en-menos-de-24-horas-en-villa-esperanza-malambo/",
+        "titular": "Dos jóvenes asesinados a tiros en menos de 24 horas en Villa Esperanza, Malambo - Diario La Libertad.",
+        "nota": "eea3e5542b842fe210d0ce7252b1c020af3f1b9a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "d374af6d2399",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-29",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "6ed643e4724dce16d9eac8857d1ad4e582a0781d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-joven-fue-asesinado-por-sicarios-en-moto-en-ciudad-salitre",
+        "titular": "Un joven fue asesinado por sicarios en moto en Ciudad Salitre",
+        "nota": "6ed643e4724dce16d9eac8857d1ad4e582a0781d"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "5b7cccfed9f1"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "763d6d923889",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-11-29",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "991446136b537a981e61f06f2110ce5968e30279"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/29/de-la-espriella-promete-capturar-a-los-responsables-del-ataque-contra-dragoneante-del-inpec-en-barranquilla/",
+        "titular": "De La Espriella promete capturar a los responsables del ataque contra dragoneante del Inpec en Barranquilla - Diario La Libertad.",
+        "nota": "991446136b537a981e61f06f2110ce5968e30279"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "6a03e182505e",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-11-29",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "3820d1d0b5e2cb1ebbc9262a53427fb90ecfe19a",
+      "f959e58b384e2f8f83c671c42ae8502aef2879a9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/una-menor-y-un-joven-heridos-en-ataque-criminal-durante-un-quinceanero-en-malambo",
+        "titular": "Una menor y un joven heridos en ataque criminal durante un quinceañero, en Malambo",
+        "nota": "f959e58b384e2f8f83c671c42ae8502aef2879a9"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/29/ataque-armado-durante-un-quinceanero-deja-dos-jovenes-heridos-en-malambo/",
+        "titular": "Ataque armado durante un quinceañero deja dos jóvenes heridos en Malambo - Diario La Libertad.",
+        "nota": "3820d1d0b5e2cb1ebbc9262a53427fb90ecfe19a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "5b7cccfed9f1",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-29",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "58dfd51aafcfb141f583cfcb44b35b3fffec63f7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/29/asesinan-a-un-joven-de-21-anos-en-ciudad-salitre-soledad/",
+        "titular": "Asesinan a un joven de 21 años en Ciudad Salitre, Soledad - Diario La Libertad.",
+        "nota": "58dfd51aafcfb141f583cfcb44b35b3fffec63f7"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "f2d0023f821d",
+      "d374af6d2399"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3e7a60cb014b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-29",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "0cb652bb9e78050731c7b94f28716afabcb36342"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/29/vigilante-murio-tras-ser-embestido-por-una-camioneta-bmw-en-los-alpes/",
+        "titular": "Vigilante murió tras ser embestido por una camioneta BMW en Los Alpes - Diario La Libertad.",
+        "nota": "0cb652bb9e78050731c7b94f28716afabcb36342"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "f2d0023f821d",
     "tipo": "homicidio",
     "tipos": [
@@ -24,7 +335,8 @@
     ],
     "estado": "publicado",
     "posible_duplicado_de": [
-      "3126bdc6dc16"
+      "3126bdc6dc16",
+      "5b7cccfed9f1"
     ],
     "revisado_por": "servicessigeduca-sudo",
     "revisado_en": "2026-11-29",
@@ -106,7 +418,9 @@
       }
     ],
     "estado": "publicado",
-    "posible_duplicado_de": [],
+    "posible_duplicado_de": [
+      "3126bdc6dc16"
+    ],
     "revisado_por": "servicessigeduca-sudo",
     "revisado_en": "2026-11-29",
     "lat": 10.976,
@@ -168,7 +482,9 @@
       }
     ],
     "estado": "publicado",
-    "posible_duplicado_de": [],
+    "posible_duplicado_de": [
+      "4bb073331626"
+    ],
     "revisado_por": "servicessigeduca-sudo",
     "revisado_en": "2026-11-29",
     "lat": 10.90189,
@@ -353,9 +669,12 @@
       "Zona Cero"
     ],
     "notas": [
+      "88734ecd98a9325209ed20a742b5b44f1776cf61",
       "a88dc9b3f28f5718480c4054e138dd5390d6569f",
       "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870",
-      "cf7b8e803f474b9fd01191a2774326ce3a491b52"
+      "cf7b8e803f474b9fd01191a2774326ce3a491b52",
+      "e8f9a0c1618a4df0a9a6363da40ae096df567b9b",
+      "f0d5e1aca42c64584c5e8b40fc115dea884d240f"
     ],
     "fuentes": [
       {
@@ -375,11 +694,32 @@
         "url": "https://zonacero.com/judiciales/sicarios-asesinan-hombre-en-villa-del-rey-soledad",
         "titular": "Sicarios asesinan a hombre en Villa del Rey, Soledad",
         "nota": "ac6d31cbb92973ddaeef8fc1bfc899b43a2bd870"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/29/domiciliario-murio-arrollado-por-un-camion-tras-incidente-en-reten-de-transito-en-soledad/",
+        "titular": "Domiciliario murió arrollado por un camión tras incidente en retén de tránsito en Soledad - Diario La Libertad.",
+        "nota": "e8f9a0c1618a4df0a9a6363da40ae096df567b9b"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/11/30/domiciliario-murio-arrollado-por-un-camion-en-soledad-quemaron-moto-de-transito-durante-disturbios/",
+        "titular": "Domiciliario murió arrollado por un camión en Soledad: quemaron moto de Tránsito durante disturbios - Diario La Libertad.",
+        "nota": "f0d5e1aca42c64584c5e8b40fc115dea884d240f"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nuevo-ataque-bala-en-villa-esperanza-dejo-un-muerto-y-un-herido",
+        "titular": "Nuevo ataque a bala en Villa Esperanza dejó un muerto y un herido",
+        "nota": "88734ecd98a9325209ed20a742b5b44f1776cf61"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
-      "f2d0023f821d"
+      "955c8561f2ba",
+      "f2d0023f821d",
+      "4bb073331626",
+      "7316f1de9e19"
     ],
     "lat": 10.92072,
     "lon": -74.80399,
