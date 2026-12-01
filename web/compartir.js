@@ -13,8 +13,9 @@
     return lib;
   }
   function contexto(b){var C=window.OBAQ&&OBAQ.captura;return b.getAttribute("data-contexto")||(C?C.contexto():"")}
-  // Dirección que va en el pie de cada imagen: el dominio propio del observatorio, no la de GitHub Pages.
-  var DOMINIO="observatoriobq.com";
+  // Dirección que va en el pie de cada imagen. Vacía por ahora: se pondrá el dominio propio
+  // (observatoriobq.com) cuando esté comprado.
+  var DOMINIO="";
   function sitio(){return DOMINIO}
   function slug(t){return t.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").replace(/^(.{0,90})-.*$/,function(t,a){return t.length>90?a:t})}
 
