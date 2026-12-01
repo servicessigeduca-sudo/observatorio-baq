@@ -333,7 +333,7 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
     """Tarjetas para compartir: la cifra del mes de cada fuente, frente al mes anterior y al mismo mes del año anterior.
 
     El año anterior sale de la Policía (SIEDCO), la única fuente con años previos para
-    los cinco municipios; para el departamento se usa la cifra que dé la misma nota.
+    los cinco municipios; si no la hay, se usa la cifra que dé la misma nota.
     """
     ant, hace_un_anio = _mes_menos(mes, 1), _mes_menos(mes, 12)
     munis = lambda ambito: MUNICIPIOS if ambito == "Área metropolitana" else ([ambito] if ambito in MUNICIPIOS else None)
@@ -480,7 +480,7 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
                 "La base de homicidios y las cifras de la Policía pueden diferir por fecha de corte, criterio de registro y municipio asignado.",
                 "Los barrios con menos de 3 casos en el mes no se nombran.",
                 "Los datos no permiten atribuir causas: muestran cuántos casos hubo, dónde y cuándo.",
-            ] + (["Las cifras de cierre que publican los medios no son oficiales: cada medio usa su propia fuente, corte y territorio (ciudad, área metropolitana o departamento), así que pueden no coincidir entre sí ni con la Policía."] if cm else [])
+            ] + (["Las cifras de cierre que publican los medios no son oficiales: cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que pueden no coincidir entre sí ni con la Policía."] if cm else [])
               + ([f"La cobertura automática de prensa empezó el {inicio_prensa.day} de {MESES[inicio_prensa.month - 1]} de {inicio_prensa.year}" + "; antes de esa fecha solo hay notas sueltas."] if inicio_prensa and date.fromisoformat(mes + "-01") < inicio_prensa else []),
         }
         docs[mes] = doc

@@ -28,17 +28,17 @@ def test_ignora_notas_de_un_solo_caso():
 def test_reunir_no_repite_lo_revisado_y_elige_la_cifra_mas_citada():
     revisadas = [
         {"mes": "2026-10", "ambito": "Barranquilla", "delito": "homicidio", "valor": 25, "hasta": None, "completo": True,
-         "medio": "Semana", "url": "https://s/1", "fecha_publicacion": "2026-11-03", "revisado": True},
+         "medio": "Zona Cero", "url": "https://s/1", "fecha_publicacion": "2026-11-03", "revisado": True},
         {"mes": "2026-10", "ambito": "Barranquilla", "delito": "homicidio", "valor": 26, "hasta": None, "completo": True,
-         "medio": "El Norte", "url": "https://n/1", "fecha_publicacion": "2026-11-03", "revisado": True},
+         "medio": "Impacto News", "url": "https://n/1", "fecha_publicacion": "2026-11-03", "revisado": True},
     ]
     por_mes = reunir(revisadas, [nota("Barranquilla cerró octubre con 25 homicidios", medio="Diario La Libertad", url="https://l/1")])
     assert len(por_mes["2026-10"]) == 3
     p = principal(por_mes["2026-10"], "Barranquilla")
-    assert p["valor"] == 25 and {m["medio"] for m in p["medios"]} == {"Semana", "Diario La Libertad"}
+    assert p["valor"] == 25 and {m["medio"] for m in p["medios"]} == {"Zona Cero", "Diario La Libertad"}
     assert "no oficial" in frase("octubre de 2026", por_mes["2026-10"])
     # La misma nota ya revisada no se vuelve a sumar.
-    assert len(reunir(revisadas, [nota("Barranquilla cerró octubre con 25 homicidios", medio="Semana", url="https://s/1")])["2026-10"]) == 2
+    assert len(reunir(revisadas, [nota("Barranquilla cerró octubre con 25 homicidios", medio="Zona Cero", url="https://s/1")])["2026-10"]) == 2
 
 
 def test_tarjetas_comparan_con_mes_y_anio_anterior():
@@ -66,3 +66,14 @@ def test_informe_usa_cifras_de_medios_solo_sin_datos_propios():
     _, docs = informes([], comp, None, {"ultimo_mes": {"anio": 2026, "mes": 10}}, date(2026, 12, 1), None, cierres, {})
     assert docs["2026-10"]["prensa_cierre"] == [] and all(t["tipo"] != "prensa_cierre" for t in docs["2026-10"]["tarjetas"])
     assert docs["2026-11"]["prensa_cierre"] and docs["2026-11"]["tarjetas"][0]["fuente"] == "Informado por Semana"
+
+
+def test_solo_medios_confiables_y_area_metropolitana():
+    base = {"mes": "2026-11", "delito": "homicidio", "valor": 79, "hasta": None, "completo": True,
+            "fecha_publicacion": "2026-12-01", "revisado": True}
+    revisadas = [dict(base, ambito="Atlántico", medio="Zona Cero", url="https://z/1"),
+                 dict(base, ambito="Barranquilla", medio="El Tiempo", url="https://t/1"),
+                 dict(base, ambito="Barranquilla", medio="Zona Cero", url="https://z/2")]
+    notas = [nota("Atlántico cerró noviembre con 80 homicidios", fecha="2026-12-01T08:00:00-05:00", url="https://z/3"),
+             nota("Barranquilla cerró noviembre con 40 homicidios", fecha="2026-12-01T08:00:00-05:00", medio="El Heraldo", url="https://h/1")]
+    assert [(c["ambito"], c["medio"]) for c in reunir(revisadas, notas)["2026-11"]] == [("Barranquilla", "Zona Cero")]

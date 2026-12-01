@@ -175,7 +175,7 @@
     $("cierres").innerHTML=cs.length?'<h3 style="font-size:17px;margin:22px 0 4px">Todas las cifras de cierre que publicaron los medios</h3><ul class="cierres-lista">'+cs.map(function(c){
       var corte=c.completo?"mes completo":(c.hasta?"hasta el "+O.dia(c.hasta):"cifra parcial");
       return "<li><b>"+O.num(c.valor)+"</b> "+esc(c.delito==="homicidio"?"homicidios":c.delito)+" en "+esc(c.ambito)+" ("+corte+") · "+'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.medio)+" ↗</a>, "+O.dia(c.fecha_publicacion)+(c.revisado?"":" · sin revisar")+"</li>"}).join("")+
-      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad, área metropolitana o departamento), así que las cifras pueden no coincidir entre sí ni con la Policía.</p>':"";
+      '</ul><p class="fuente">Cada medio usa su propia fuente, corte y territorio (ciudad o área metropolitana), así que las cifras pueden no coincidir entre sí ni con la Policía.</p>':"";
   }
   O.cargar("data/publico/informes/index.json").then(function(idx){
     var lista=idx.informes||[];if(!lista.length)throw new Error("sin informes");
