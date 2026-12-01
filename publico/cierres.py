@@ -125,7 +125,7 @@ def reunir(revisadas: list[dict], notas: list[dict]) -> dict[str, list[dict]]:
         if not c.get("hasta") and (c.get("fecha_publicacion") or "")[:7] > c["mes"]:
             c["completo"] = True
         por_mes[c["mes"]].append({k: c.get(k) for k in ("ambito", "delito", "valor", "hasta", "completo", "medio", "url",
-                                                        "fecha_publicacion", "anio_anterior", "revisado", "acumulado")})
+                                                        "fecha_publicacion", "anio_anterior", "revisado")})
     orden = lambda c: (AMBITOS.index(c["ambito"]) if c["ambito"] in AMBITOS else 99, not c["revisado"], c["fecha_publicacion"])
     return {m: sorted(v, key=orden) for m, v in por_mes.items()}
 
