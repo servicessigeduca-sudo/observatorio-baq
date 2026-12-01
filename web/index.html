@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
 <link rel="stylesheet" href="leaflet.css">
-<link rel="stylesheet" href="estilos.css?v=20261124a">
+<link rel="stylesheet" href="estilos.css?v=20261201d">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -31,7 +31,7 @@
       Observatorio <span>BAQ</span>
     </a>
     <div class="right">
-      <nav aria-label="Principal"><a href="./" aria-current="page">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
+      <nav aria-label="Principal"><a href="./" aria-current="page">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="prensa-oficial.html">Prensa vs. oficial</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
       <button type="button" class="theme" id="theme" aria-label="Cambiar a modo oscuro"></button>
     </div>
   </div>
@@ -73,7 +73,7 @@
       <ul class="lista-q" id="lista-q" role="listbox" aria-label="Sugerencias" hidden></ul>
     </div>
   </form>
-  <p class="sug-eti" id="sug-eti">Los más consultados:</p>
+  <p class="sug-eti" id="sug-eti">Con más homicidios en 2026:</p>
   <div class="sug" id="sug"></div>
   <div id="ficha" aria-live="polite"></div>
 </div></section>
@@ -150,7 +150,7 @@
     if(!s.anterior.parcial&&s.variacion_pct!=null)partes.push("La semana anterior hubo "+O.num(s.anterior.casos)+" ("+O.signo(s.variacion_pct)+").");
     if(s.zona&&s.zona.casos>1)partes.push((s.zona.nivel==="barrio"?"Más casos: "+s.zona.nombre+" ("+s.zona.municipio+")":"Más casos: "+s.zona.nombre)+", con "+s.zona.casos+".");
     $("s-linea").textContent=partes.join(" ");
-    $("s-fuente").textContent=("Cinco medios locales. Actualizado el "+O.fechaHora(r.generado)+".").replace(/\.\.$/,".");
+    $("s-fuente").textContent=("Cinco medios locales. Solo casos con municipio del área; si dos notas parecen el mismo hecho, cuentan una vez. Actualizado el "+O.fechaHora(r.generado)+".").replace(/\.\.$/,".");
     if(!principal){var h=document.createElement("h1");h.className="oculto";h.textContent="Seguridad en Barranquilla y su área metropolitana";$("contenido").insertBefore(h,$("contenido").firstChild)}
   }
 
@@ -187,7 +187,7 @@
     var meses=D.reg?O.meses(D.reg.desde.slice(0,7),D.reg.corte.slice(0,7)):[],tot=0;meses.forEach(function(m){tot+=x.mes[m]||0});
     var comp=meses.filter(function(m){return !D.incompletos[m]}),u3=comp.slice(-3),a3=comp.slice(-6,-3),s=function(a){return a.reduce(function(t,m){return t+(x.mes[m]||0)},0)};
     var v=O.pct(s(u3),s(a3)),k1,k2,k3="";
-    k1='<div class="kpi"><span class="k">Homicidios en 2026</span><b>'+O.num(tot)+'</b><small>Hasta el '+O.dia(D.reg.corte)+"</small></div>";
+    k1='<div class="kpi"><span class="k">Homicidios en 2026</span><b>'+O.num(tot)+'</b><small>Base de homicidios 2026, hasta el '+O.dia(D.reg.corte)+"</small></div>";
     k2='<div class="kpi"><span class="k">'+O.mes(u3[0]||meses[0],true)+" a "+O.mes(u3[u3.length-1]||meses[0],true)+'</span><b>'+O.num(s(u3))+'</b><small>'+(v==null?"Sin casos en los tres meses anteriores":'<span class="'+(v>0?"up":"dn")+'">'+O.signo(v)+"</span> frente a los tres meses anteriores")+"</small></div>";
     if(x.tipo==="barrio"){var p=D.prom[x.municipio],pm=p?p.t/p.n:null;
       if(pm&&tot)k3='<div class="kpi"><span class="k">Frente a otros barrios</span><b>'+(tot/pm).toLocaleString("es-CO",{maximumFractionDigits:1})+'×</b><small>el promedio de los barrios de '+esc(x.municipio)+" con algún homicidio ("+pm.toLocaleString("es-CO",{maximumFractionDigits:1})+")</small></div>";
@@ -248,7 +248,9 @@
     semana(D.res,cifra(D.res.homicidios));indices();$("ficha").innerHTML="";mapa();
     var inf=D.inf.informes||[],comp=inf.filter(function(i){return i.estado==="completo"})[0];
     if(comp){$("inf-tit").textContent="Informe de "+O.mes(comp.periodo);
-      $("inf-txt").textContent=(comp.homicidios!=null?O.num(comp.homicidios)+" homicidios en el área metropolitana. ":"")+"Las cifras del mes, las zonas con más casos, la tendencia y la comparación con la Policía.";
+      var fte={registro:" según la base de homicidios",oficial:" según la Policía",prensa:" recogidos en las noticias locales (conteo parcial)",
+        prensa_cierre:" según "+(comp.medio||"la prensa")+" (cifra de prensa, no oficial, hasta que publique la Policía)"}[comp.fuente]||"";
+      $("inf-txt").textContent=(comp.homicidios!=null?O.num(comp.homicidios)+" homicidios en el área metropolitana"+fte+". ":"")+"Las cifras del mes, las zonas con más casos y la tendencia"+(comp.fuente==="registro"||comp.fuente==="oficial"?", y la comparación con la Policía.":".");
       $("inf-btn").href=$("inf-atajo").href="informes.html?p="+comp.periodo;$("inf-btn").textContent="Leer el informe"}
     var pedido=new URLSearchParams(location.search).get("lugar");
     if(pedido){var k=Object.keys(D.lugares).filter(function(k){return etiqueta(D.lugares[k])===pedido})[0];if(k){elegir(k,false);setTimeout(function(){$("barrio").scrollIntoView()},50)}}

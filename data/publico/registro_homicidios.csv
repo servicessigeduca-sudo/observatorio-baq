@@ -24,12 +24,12 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-01,Barranquilla,Suroccidente,El Romance,h048,Hombre,Sicariato,1,08001,08001-el-romance
 2026-01,Barranquilla,Suroccidente,Evaristo Sourdis,h054,Hombre,Riña,1,08001,08001-evaristo-sourdis
 2026-01,Barranquilla,Suroccidente,Evaristo Sourdis,h054,Hombre,Sicariato,1,08001,08001-evaristo-sourdis
-2026-01,Barranquilla,Suroccidente,La Loma de los Chivos- Vía Juan Mina,,Hombre,Sicariato,1,08001,
+2026-01,Barranquilla,Suroccidente,La Loma de los Chivos,,Hombre,Sicariato,1,08001,
 2026-01,Barranquilla,Suroccidente,Ciudadela de la Paz,h129,Hombre,Riña,1,08001,08001-la-paz
 2026-01,Barranquilla,Suroccidente,La Sierra,h193,Hombre,Sicariato,1,08001,08001-la-sierra
 2026-01,Barranquilla,Suroccidente,Lipaya,h006,Hombre,Sicariato,1,08001,08001-lipaya
 2026-01,Barranquilla,Suroccidente,Nueva Colombia,h204,Hombre,Sicariato,1,08001,08001-nueva-colombia
-2026-01,Barranquilla,Suroccidente,Por Establecer,h166,Hombre,Por establecer,1,08001,
+2026-01,Barranquilla,Suroccidente,Sin barrio,h166,Hombre,Por establecer,1,08001,
 2026-01,Barranquilla,Suroccidente,San Felipe,h134,Hombre,Sicariato,1,08001,08001-san-felipe
 2026-01,Barranquilla,Suroccidente,Santo Domingo,h111,Hombre,Sicariato,1,08001,08001-santo-domingo-de-guzman
 2026-01,Barranquilla,Suroriente,Bella Arena,h108,Hombre,Sicariato,1,08001,08001-bella-arena
@@ -51,7 +51,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-01,Malambo,Malambo,El Concord,h072,Hombre,Sicariato,1,08433,08433-el-concord
 2026-01,Malambo,Malambo,Malambo,h076,Hombre,Sicariato,1,08433,08433-malambo
 2026-01,Malambo,Malambo,Malambo,h148,Hombre,Sicariato,1,08433,08433-malambo
-2026-01,Malambo,Malambo,Trocha Villa Bertha,h026,Hombre,Sicariato,1,08433,
+2026-01,Malambo,Malambo,Sin barrio,h026,Hombre,Sicariato,1,08433,
 2026-01,Malambo,Malambo,Villa Aida,h065,Mujer,Sicariato,1,08433,08433-villa-aida
 2026-01,Puerto Colombia,Puerto Colombia,Bello Mar,h062,Hombre,Sicariato,1,08573,
 2026-01,Puerto Colombia,Puerto Colombia,Invasion Colina del Sol 2,h020,Hombre,Sicariato,1,08573,
@@ -123,14 +123,14 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-02,Barranquilla,Suroriente,San Roque,h203,Hombre,Sicariato,1,08001,08001-san-roque
 2026-02,Malambo,Malambo,Caracoli,h147,Hombre,Sicariato,2,08433,08433-caracoli
 2026-02,Malambo,Malambo,El Eden,h149,Hombre,Sicariato,1,08433,08433-el-eden
-2026-02,Malambo,Malambo,Km 14 Sentido Baranoa-Caracoli,h069,Mujer,Sicariato,1,08433,
+2026-02,Malambo,Malambo,Sin barrio,h069,Mujer,Sicariato,1,08433,
 2026-02,Malambo,Malambo,Lluvia de Oro,h075,Hombre,Sicariato,1,08433,
 2026-02,Malambo,Malambo,Renacer,h068,Mujer,Sicariato,2,08433,
 2026-02,Malambo,Malambo,Villa Esperanza,h066,Hombre,Sicariato,1,08433,08433-villa-esperanza
 2026-02,Malambo,Malambo,Villa Esperanza,h144,Hombre,Sicariato,1,08433,08433-villa-esperanza
 2026-02,Malambo,Malambo,Villa Esperanza,h146,Hombre,Sicariato,1,08433,08433-villa-esperanza
 2026-02,Puerto Colombia,Puerto Colombia,Brisas,h060,Hombre,Sicariato,1,08573,
-2026-02,Puerto Colombia,Puerto Colombia,Monumento Ventana Al Mundo,h023,Hombre,Sicariato,1,08573,
+2026-02,Puerto Colombia,Puerto Colombia,Sin barrio,h023,Hombre,Sicariato,1,08573,
 2026-02,Soledad,Soledad,12 de Octubre,h014,Hombre,Sicariato,1,08758,
 2026-02,Soledad,Soledad,Cachimbero,h014,Hombre,Sicariato,1,08758,
 2026-02,Soledad,Soledad,Ciudad Paraiso,h075,Hombre,Sicariato,1,08758,08758-ciudad-paraiso
@@ -198,7 +198,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-03,Galapa,Galapa,Villa Olimpica,h166,Hombre,Sicariato,1,08296,08296-villa-olimpica
 2026-03,Malambo,Malambo,Bellavista,h024,Hombre,Sicariato,1,08433,08433-bellavista
 2026-03,Malambo,Malambo,Centro,h070,Hombre,Sicariato,1,08433,
-2026-03,Malambo,Malambo,Correguimiento la Guadua,h147,Hombre,Sicariato,1,08433,
+2026-03,Malambo,Malambo,Corregimiento la Guadua,h147,Hombre,Sicariato,1,08433,
 2026-03,Malambo,Malambo,La Popa,h071,Hombre,Sicariato,1,08433,08433-la-popa
 2026-03,Malambo,Malambo,Montecarlo,h067,Hombre,Sicariato,1,08433,08433-montecarlo
 2026-03,Malambo,Malambo,Paraiso,h148,Hombre,Sicariato,1,08433,08433-paraiso
@@ -270,7 +270,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-04,Barranquilla,Suroriente,San Roque,h138,Hombre,Sicariato,1,08001,08001-san-roque
 2026-04,Barranquilla,Suroriente,Simon Bolivar,h183,Mujer,Sicariato,1,08001,08001-simon-bolivar
 2026-04,Barranquilla,Suroriente,Simon Bolivar,h187,Hombre,Sicariato,2,08001,08001-simon-bolivar
-2026-04,Galapa,Galapa,Kilómetro 13+800 Metros Vía la Prosperidad- Sentido Malambo – Galapa,,Hombre,Sicariato,1,08296,
+2026-04,Galapa,Galapa,Sin barrio,,Hombre,Sicariato,1,08296,
 2026-04,Galapa,Galapa,Mundo Feliz,h037,Hombre,Sicariato,1,08296,08296-mundo-feliz
 2026-04,Galapa,Galapa,Mundo Feliz Etapa 2,h088,Hombre,Sicariato,1,08296,
 2026-04,Galapa,Galapa,Mundo Feliz Etapa 2,h088,Mujer,Sicariato,1,08296,
@@ -477,7 +477,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-06,Soledad,Soledad,El Tucan,h104,Hombre,Sicariato,1,08758,08758-el-tucan
 2026-06,Soledad,Soledad,Ferrocarril,h094,Hombre,Sicariato,1,08758,08758-ferrocarril
 2026-06,Soledad,Soledad,Ferrocarril,h094,Mujer,Sicariato,1,08758,08758-ferrocarril
-2026-06,Soledad,Soledad,Hospital Universidad del Norte - Soledad,h084,Hombre,Sicariato,1,08758,
+2026-06,Soledad,Soledad,Sin barrio,h084,Hombre,Sicariato,1,08758,
 2026-06,Soledad,Soledad,Invasion el Yucal,h076,Hombre,Sicariato,1,08758,
 2026-06,Soledad,Soledad,Invasion los Angeles,h029,Hombre,Sicariato,1,08758,
 2026-06,Soledad,Soledad,La Arboleda,h099,Hombre,Sicariato,1,08758,08758-la-arboleda
@@ -561,7 +561,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-07,Barranquilla,Suroriente,Rebolo,h203,Hombre,Sicariato,1,08001,08001-rebolo
 2026-07,Barranquilla,Suroriente,San Roque,h002,Hombre,Sicariato,2,08001,08001-san-roque
 2026-07,Barranquilla,Suroriente,Simon Bolivar,h183,Hombre,Sicariato,1,08001,08001-simon-bolivar
-2026-07,Galapa,Galapa,Avenida Cordialidad,,Hombre,Sicariato,1,08296,
+2026-07,Galapa,Galapa,Sin barrio,,Hombre,Sicariato,1,08296,
 2026-07,Galapa,Galapa,Mundo Feliz,h037,Hombre,Sicariato,1,08296,08296-mundo-feliz
 2026-07,Malambo,Malambo,Bellavista,h145,Hombre,Sicariato,1,08433,08433-bellavista
 2026-07,Malambo,Malambo,Ciudadela Real del Caribe,h094,Hombre,Sicariato,1,08433,08433-real-del-caribe
@@ -628,7 +628,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-08,Barranquilla,Suroccidente,Evaristo Sourdis,h121,Hombre,Sicariato,1,08001,08001-evaristo-sourdis
 2026-08,Barranquilla,Suroccidente,La Esmeralda,h006,Hombre,Sicariato,2,08001,08001-la-esmeralda
 2026-08,Barranquilla,Suroccidente,Las Malvinas,h190,Hombre,Sicariato,1,08001,08001-las-malvinas
-2026-08,Barranquilla,Suroccidente,Los Corales- Sector las Cayenas,h057,Hombre,Sicariato,1,08001,
+2026-08,Barranquilla,Suroccidente,Los Corales,h057,Hombre,Sicariato,1,08001,
 2026-08,Barranquilla,Suroccidente,Los Olivos 2,h129,Hombre,Sicariato,1,08001,08001-los-olivos-2
 2026-08,Barranquilla,Suroccidente,Los Olivos 2,h133,Hombre,Sicariato,1,08001,08001-los-olivos-2
 2026-08,Barranquilla,Suroccidente,Los Rosales,h121,Hombre,Sicariato,1,08001,08001-los-rosales
@@ -659,7 +659,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-08,Malambo,Malambo,San Antonio,h067,Hombre,Sicariato,1,08433,
 2026-08,Malambo,Malambo,Villa Espencer,h073,Hombre,Sicariato,1,08433,
 2026-08,Malambo,Malambo,Villa Rica 2,h065,Hombre,Sicariato,1,08433,08433-villa-rica-2
-2026-08,Malambo,Malambo,Vía Malambo -Caracolí- Trocha el Paraíso,h026,Hombre,Sicariato,1,08433,
+2026-08,Malambo,Malambo,Sin barrio,h026,Hombre,Sicariato,1,08433,
 2026-08,Puerto Colombia,Puerto Colombia,Brisas del Puerto,h020,Hombre,Sicariato,1,08573,
 2026-08,Puerto Colombia,Puerto Colombia,Villa del Rosario,h060,Hombre,Sicariato,1,08573,
 2026-08,Soledad,Soledad,Ciudadela Metropolitana,h164,Hombre,Sicariato,1,08758,08758-metropolitana
@@ -707,7 +707,7 @@ mes,municipio,localidad,barrio,zona,sexo,modalidad,casos,cod_municipio,cod_barri
 2026-09,Barranquilla,Metropolitana,San Luis,h043,Hombre,Sicariato,1,08001,08001-san-luis
 2026-09,Barranquilla,Metropolitana,Santa Maria,h040,Hombre,Sicariato,1,08001,08001-santa-maria
 2026-09,Barranquilla,Metropolitana,Santa Maria,h041,Hombre,Sicariato,2,08001,08001-santa-maria
-2026-09,Barranquilla,Metropolitana,Villa San Pedro Iii,h017,Hombre,Sicariato,1,08001,
+2026-09,Barranquilla,Metropolitana,Villa San Pedro III,h017,Hombre,Sicariato,1,08001,
 2026-09,Barranquilla,Norte-Centro Histórico,Centro,h139,Hombre,Sicariato,1,08001,08001-centro
 2026-09,Barranquilla,Norte-Centro Histórico,Ciudad Jardin,h022,Hombre,Sicariato,1,08001,08001-ciudad-jardin
 2026-09,Barranquilla,Suroccidente,El Bosque,h122,Hombre,Sicariato,1,08001,08001-el-bosque

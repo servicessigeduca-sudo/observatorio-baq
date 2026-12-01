@@ -304,11 +304,14 @@
         "nota": "0cb652bb9e78050731c7b94f28716afabcb36342"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "motivo_descarte": "accidente de tránsito, no homicidio",
+    "revisado_por": "revision-incongruencias",
+    "revisado_en": "2026-12-01"
   },
   {
     "caso_id": "f2d0023f821d",
@@ -1134,13 +1137,16 @@
         "nota": "588f653ca79050aa6427ce21c5e6093206d3d228"
       }
     ],
-    "estado": "posible_duplicado",
+    "estado": "descartado",
     "posible_duplicado_de": [
       "3549ae5cfcd0"
     ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "motivo_descarte": "liberación de un secuestrado, no homicidio",
+    "revisado_por": "revision-incongruencias",
+    "revisado_en": "2026-12-01"
   },
   {
     "caso_id": "a45a51c0ac35",
@@ -1226,11 +1232,14 @@
         "nota": "aa3be44db9bf41a61cee94c4aad4aa5c2cfcfc7a"
       }
     ],
-    "estado": "pendiente",
+    "estado": "descartado",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "baja",
+    "motivo_descarte": "fuera del área (Padilla, Cauca)",
+    "revisado_por": "revision-incongruencias",
+    "revisado_en": "2026-12-01"
   },
   {
     "caso_id": "53c2596bc473",
