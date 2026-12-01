@@ -54,3 +54,15 @@ def test_tarjetas_comparan_con_mes_y_anio_anterior():
     assert t["fuente"] == "Informado por El Norte"
     assert (t["vs_mes"]["valor"], t["vs_mes"]["pct"]) == (30, 33)
     assert (t["vs_anio"]["valor"], t["vs_anio"]["pct"]) == (10, 300)
+
+
+def test_informe_usa_cifras_de_medios_solo_sin_datos_propios():
+    from datetime import date
+    from publico.construir import informes
+    comp = [{"mes": "2026-10", "municipio": "Barranquilla", "delito": "hom", "prensa": 0, "oficial": 30, "registro": None}]
+    c = {"ambito": "Barranquilla", "delito": "homicidio", "valor": 25, "hasta": None, "completo": True, "medio": "Semana",
+         "url": "https://s/1", "fecha_publicacion": "2026-11-03", "anio_anterior": None, "revisado": True}
+    cierres = {"2026-10": [c], "2026-11": [dict(c, fecha_publicacion="2026-12-01")]}
+    _, docs = informes([], comp, None, {"ultimo_mes": {"anio": 2026, "mes": 10}}, date(2026, 12, 1), None, cierres, {})
+    assert docs["2026-10"]["prensa_cierre"] == [] and all(t["tipo"] != "prensa_cierre" for t in docs["2026-10"]["tarjetas"])
+    assert docs["2026-11"]["prensa_cierre"] and docs["2026-11"]["tarjetas"][0]["fuente"] == "Informado por Semana"
