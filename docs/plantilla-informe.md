@@ -22,7 +22,7 @@ Tarjetas: homicidios según el registro (con variación), según la Policía, se
 Una tarjeta por fuente, cada una con botón para compartirla como imagen (`compartir.js`): la cifra del mes, la variación frente al mes anterior y frente al mismo mes del año anterior.
 - **Policía (SIEDCO)** y **base de homicidios 2026**, cuando tienen el mes.
 - **Cifras de cierre de prensa:** solo en los meses que aún no tienen datos de la Policía ni de la base de homicidios. Una por ámbito (área metropolitana, Atlántico, Barranquilla, Soledad…). Si varios medios dan cifras distintas, sale la que más medios repiten. La tarjeta dice «Informado por ‹medio›» y «Cifra de prensa, no oficial». Si la cifra va hasta un día del mes, lo dice.
-- El mes anterior se compara con la cifra de prensa del mismo ámbito; si no hay, con la Policía. El año anterior sale de la Policía (o de la cifra que dé la misma nota, para el departamento). Cuando la comparación usa otra fuente, la tarjeta lo dice.
+- El mes anterior se compara con la Policía; si no cubre el ámbito (por ejemplo, el departamento), con la cifra de prensa del mismo ámbito. Las «muertes violentas» que reporta la prensa también se comparan con los homicidios de la Policía. El año anterior sale de la Policía (o de la cifra que dé la misma nota, para el departamento). Cuando la comparación usa otra fuente, la tarjeta lo dice.
 
 Debajo, en esos mismos meses, la lista de todas las cifras de cierre que publicaron los medios, con enlace.
 

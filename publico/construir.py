@@ -370,9 +370,10 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
                     "valor": c["valor"], "fuente": "Informado por " + ", ".join(dict.fromkeys(m["medio"] for m in c["medios"])),
                     "medios": c["medios"], "revisado": c["revisado"],
                     "parcial": hasta or (None if c["completo"] else "Cifra parcial"),
-                    "vs_mes": (_variacion(c["valor"], p["valor"], ant, fuente="prensa") if p and p["delito"] == c["delito"]
-                               else _variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)") if c["delito"] == "homicidio" else None),
-                    "vs_anio": anio_previo(c["valor"], ambito, c.get("anio_anterior")) if c["delito"] == "homicidio" else None})
+                    # Primero nuestros datos (Policía); si no cubren el ámbito, la cifra de prensa del mes anterior.
+                    "vs_mes": (_variacion(c["valor"], siedco(ant, ambito), ant, fuente="Policía Nacional (SIEDCO)")
+                               or (_variacion(c["valor"], p["valor"], ant, fuente="prensa") if p else None)),
+                    "vs_anio": anio_previo(c["valor"], ambito, c.get("anio_anterior"))})
     if pr is not None and not out:
         out.append({"tipo": "prensa", "titulo": "Homicidios en las noticias", "ambito": "Área metropolitana", "unidad": "homicidios",
                     "valor": pr, "fuente": "Conteo del observatorio en la prensa local", "medios": [],
