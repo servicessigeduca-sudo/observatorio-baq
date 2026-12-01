@@ -96,7 +96,7 @@ def test_mes_del_corte_suma_base_y_prensa_sin_duplicar(tmp_path):
     cifra = {c["etiqueta"]: c["valor"] for c in nov["cifras"]}
     assert cifra["Homicidios: base y prensa"] == 17 and cifra["Homicidios en la base 2026"] == 15
     assert {m["nombre"]: m["casos"] for m in nov["zonas"]["municipios"]} == {"Barranquilla": 11, "Soledad": 6}
-    assert nov["tarjetas"][0]["tipo"] == "combinado" and nov["tarjetas"][0]["parcial"] == "Cifra parcial"
+    assert nov["tarjetas"] == []  # sin Policía ni cifras de medios: la base parcial no genera tarjetas
     assert not any("retraso" in m for m in nov["motivos"])
     octubre = json.loads((data / "publico" / "informes" / "2026-10.json").read_text())
     assert octubre["estado"] == "incompleto" and any("del 27 al 31 de octubre" in m for m in octubre["motivos"])

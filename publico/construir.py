@@ -395,8 +395,7 @@ def _mes_menos(mes: str, n: int) -> str:
     return f"{k // 12:04d}-{k % 12 + 1:02d}"
 
 
-def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, ultimo_oficial, cierres, cierres_ant, hoy, provisionales=frozenset(),
-             hasta_reg=None) -> list[dict]:
+def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, ultimo_oficial, cierres, cierres_ant, hoy, provisionales=frozenset()) -> list[dict]:
     """Tarjetas para compartir: la cifra del mes de cada fuente, frente al mes anterior y al mismo mes del año anterior.
 
     El año anterior sale de la Policía (SIEDCO), la única fuente con años previos para
@@ -436,7 +435,7 @@ def tarjetas(mes, *, reg, reg_ant, of, of_ant, pr, pr_ant, incompleto, oficial, 
     if reg is not None:
         out.append({"tipo": "registro", "titulo": "Homicidios en la base 2026", "ambito": "Área metropolitana", "unidad": "homicidios",
                     "valor": reg, "fuente": "Base de homicidios 2026", "medios": [],
-                    "parcial": f"Hasta el {hasta_reg}" if hasta_reg else ("Aún llegan datos" if incompleto else None),
+                    "parcial": "Aún llegan datos" if incompleto else None,
                     "vs_mes": _variacion(reg, reg_ant, ant), "vs_anio": None})
     for ambito in cierres_mod.AMBITOS:
         c = cierres_mod.principal(cierres, ambito)
@@ -631,16 +630,13 @@ def informes(internos, comp, registro, oficiales, hoy, inicio_prensa, cierres=No
             "perfil": {"modalidad": dict(reg_mod[mes]), "sexo": dict(reg_sexo[mes])} if reg is not None else None,
             "tendencia": tendencia,
             "prensa_cierre": cm,
-            "tarjetas": ([{"tipo": "combinado", "titulo": "Homicidios: base y prensa", "ambito": "Área metropolitana", "unidad": "homicidios",
-                           "valor": comb, "fuente": f"Base de homicidios 2026 hasta el {dia_corte} y prensa local después", "medios": [],
-                           "parcial": "Cifra parcial", "vs_mes": _variacion(comb, reg_ant, anterior, provisional=True) if anterior else None,
-                           "vs_anio": None}] if comb is not None else [])
-                        + tarjetas(mes, reg=reg, reg_ant=reg_ant, of=of, of_ant=total(anterior, "oficial") if anterior else None,
-                                 pr=pr, pr_ant=total(anterior, "prensa") if anterior and pr is not None and anterior >= _mes(inicio_prensa) else None,
+            # Las tarjetas siguen el orden de fuentes: Policía o base completa; si la base está cortada a mitad
+            # de mes, solo las cifras publicadas por los medios confiables (no la base parcial ni la suma).
+            "tarjetas": tarjetas(mes, reg=reg if comb is None else None, reg_ant=reg_ant, of=of, of_ant=total(anterior, "oficial") if anterior else None,
+                                 pr=pr if comb is None else None, pr_ant=total(anterior, "prensa") if anterior and pr is not None and anterior >= _mes(inicio_prensa) else None,
                                  incompleto=incompleto, oficial=oficial, ultimo_oficial=ultimo_oficial if ult else None,
                                  cierres=cm, cierres_ant=cierres.get(_mes_menos(mes, 1), []), hoy=hoy,
-                                 provisionales={m for m, x in docs.items() if x["estado"] == "incompleto"} | ({ultimo_oficial} if ult else set()),
-                                 hasta_reg=dia_corte if comb is not None else None),
+                                 provisionales={m for m, x in docs.items() if x["estado"] == "incompleto"} | ({ultimo_oficial} if ult else set())),
             "limitaciones": [
                 "La prensa no cubre todos los casos: sus cifras muestran lo que llega a los medios, no el total.",
                 "La base de homicidios y las cifras de la Policía pueden diferir por fecha de corte, criterio de registro y municipio asignado.",
