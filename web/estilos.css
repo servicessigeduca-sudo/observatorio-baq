@@ -327,7 +327,8 @@ footer .in{padding-block:8px 32px}
   .top .in{position:relative;padding-block:12px 10px;gap:8px}
   .logo{font-size:19px}.logo svg{width:26px;height:26px}
   .right{width:100%}
-  .top nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:12px;font-size:13.5px;white-space:nowrap}
+  /* En el celular el menú pasa a dos líneas: así se ven todas las secciones sin deslizar. */
+  .top nav{flex-wrap:wrap;gap:6px 14px;font-size:13.5px;white-space:nowrap}
   .top nav .lg{display:none}
   .top nav::-webkit-scrollbar,.tabs::-webkit-scrollbar{display:none}
   .theme{position:absolute;top:8px;right:16px;width:36px;height:36px}
@@ -508,8 +509,6 @@ a.mapcard{display:block;color:inherit;text-decoration:none}
   .atajos a{padding:12px;border-radius:14px}
   .atajos b{font-size:15px}
   .atajos span{font-size:12px}
-  /* El menú se desliza de lado: un degradado avisa que hay más opciones. */
-  .top nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}
 }
 
 /* ===== Mapa en celular (2026-11-23) ===== */
@@ -627,6 +626,7 @@ details.mas>summary:hover{text-decoration:underline}
 .tcard .tb-b{width:100%;border-radius:4px 4px 0 0;background:color-mix(in srgb,var(--muted) 38%,transparent);max-height:calc(100% - 20px)}
 .tcard .tb.actual .tb-b{background:var(--c-hom)}
 .tcard .tb.actual.parcial .tb-b{background:repeating-linear-gradient(45deg,var(--c-hom) 0 4px,color-mix(in srgb,var(--c-hom) 55%,transparent) 4px 8px)}
+.tcard .tb.parcial:not(.actual) .tb-b{background:repeating-linear-gradient(45deg,var(--muted) 0 4px,color-mix(in srgb,var(--muted) 45%,transparent) 4px 8px)}
 .tcard .tb-l{position:absolute;bottom:-19px;font-size:12px;color:var(--muted);white-space:nowrap}
 .tcard .tb.actual .tb-l{color:var(--ink);font-weight:700}
 .captura .tcard .t-pct b{font-size:64px}

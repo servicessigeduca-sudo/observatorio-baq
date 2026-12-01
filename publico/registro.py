@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import difflib
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -72,6 +73,22 @@ CORRECCIONES_BARRIO = {
 }
 
 
+# Textos de la columna barrio que no son un barrio: vías, kilómetros, hospitales, monumentos, «por establecer».
+_NO_BARRIO = re.compile(r"^(km|kilometro|via|avenida|av|hospital|monumento|trocha|por establecer|sin dato|n/?a)\b|\bsentido\b")
+_ROMANO = re.compile(r"\b(Ii|Iii|Iv|Vi|Vii|Viii|Ix)\b")
+
+
+def limpiar_barrio(t: str | None) -> str | None:
+    """Corrige mayúsculas y errores de digitación, y devuelve None si el texto no es un barrio."""
+    if not t:
+        return None
+    if _NO_BARRIO.search(normalizar(t).lower()):
+        return None
+    t = re.sub(r"\s*-\s*(v[ií]a|sector)\b.*$", "", t, flags=re.I)  # «La Loma de los Chivos- Vía Juan Mina»
+    t = _ROMANO.sub(lambda m: m.group(1).upper(), t)
+    return t.replace("Correguimiento", "Corregimiento")
+
+
 def nombre_barrio(texto: str | None) -> str | None:
     if not texto or not str(texto).strip():
         return None
@@ -79,7 +96,7 @@ def nombre_barrio(texto: str | None) -> str | None:
     t = CORRECCIONES_BARRIO.get(normalizar(t).lower(), t).title()
     for chico in (" De ", " Del ", " La ", " Las ", " Los ", " El ", " Y "):
         t = t.replace(chico, chico.lower())
-    return t
+    return limpiar_barrio(t)
 
 
 def fecha_del_hecho(p: dict) -> tuple[date | None, str | None]:

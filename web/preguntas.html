@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261124a">
+<link rel="stylesheet" href="estilos.css?v=20261201d">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -30,7 +30,7 @@
       Observatorio <span>BAQ</span>
     </a>
     <div class="right">
-      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html" aria-current="page">Preguntas</a></nav>
+      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="prensa-oficial.html">Prensa vs. oficial</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html">Metodología y datos</a><a href="preguntas.html" aria-current="page">Preguntas</a></nav>
       <button type="button" class="theme" id="theme" aria-label="Cambiar a modo oscuro"></button>
     </div>
   </div>
@@ -47,7 +47,8 @@
 
 <section class="sec faq" id="preguntas"><div class="in" style="padding-top:8px">
   <details><summary>¿Por qué las cifras de la prensa son más bajas que las de la Policía?</summary><p>Porque la prensa no cubre todos los casos. Los homicidios casi siempre llegan a las noticias; los hurtos y la extorsión, muchas veces no. La página «Noticias frente a cifras oficiales» mide esa diferencia.</p></details>
-  <details><summary>¿Por qué la base de homicidios y la Policía no dan el mismo número?</summary><p>Son registros distintos, con fechas de corte, criterios y municipios asignados que pueden variar. De enero a septiembre de 2026 difieren en pocos casos al mes.</p></details>
+  <details><summary>¿Por qué la base de homicidios y la Policía no dan el mismo número?</summary><p>Son registros distintos, con fechas de corte, criterios y municipios asignados que pueden variar. De enero a agosto de 2026 difieren en pocos casos al mes; en los meses recientes la diferencia crece mientras ambas terminan de cargar sus datos.</p></details>
+  <details id="cierre"><summary>¿Qué es la «cifra de cierre» de la prensa en un informe?</summary><p>Es el total del mes que publica uno de los medios que seguimos (Zona Cero, Diario La Libertad, Emisora Atlántico, Impacto News o CTV Barranquilla), solo para Barranquilla y su área metropolitana. Aparece únicamente en los meses que todavía no tienen datos de la Policía ni de la base de homicidios. Si el medio la publica desde el día 1 del mes siguiente, el mes se da por cerrado. Es una cifra de prensa, no oficial, y es temporal: cuando la Policía publica ese mes, el informe usa sus datos. Es distinta del número de casos que el observatorio recoge en las noticias, que es más bajo porque no todos los casos se publican.</p></details>
   <details id="rayadas"><summary>¿Qué significan las barras rayadas?</summary><p>Son meses con datos todavía incompletos. Las fuentes cargan los casos con semanas de retraso: la base de homicidios y la Policía pueden tardar uno o dos meses, y la prensa solo cuenta desde que empezamos a revisarla cada día. Por eso un mes rayado suele verse más bajo, pero no indica una baja real. Las cifras principales, como la de la portada, no suman esos meses.</p></details>
   <details id="ubicacion"><summary>¿Por qué los puntos del mapa no están en el lugar exacto?</summary><p>Para proteger a las víctimas y a sus familias. Nunca publicamos la dirección ni la hora. La ciudad se divide en cuadros de 400 m, y los cuadros vecinos se unen hasta reunir al menos 3 casos. Cada punto se dibuja al azar dentro de esa zona: muestra dónde se concentran los casos, no dónde ocurrió cada uno.</p></details>
   <details id="faltan"><summary>¿Por qué algunos casos o barrios no aparecen en el mapa?</summary><p>Un caso no se dibuja si la fuente no dice dónde ocurrió o si su zona tiene menos de 3 casos, para que nadie pueda ser identificado. Un barrio no se nombra en la tabla si tiene menos de 3 casos. En la vista de barrios, un borde punteado indica que el límite del barrio es aproximado, y un círculo, que no tenemos su límite y se dibuja en su centro. Todos esos casos siguen contando en las cifras del municipio.</p></details>

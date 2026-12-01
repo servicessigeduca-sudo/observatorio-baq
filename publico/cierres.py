@@ -89,9 +89,10 @@ def detectar(notas: list[dict]) -> list[dict]:
             ambito = _ambito(texto[max(0, m.start() - 120): m.end() + 80]) or _ambito(texto)
             if not ambito:
                 break
+            # Un balance publicado desde el día 1 del mes siguiente cuenta como cierre del mes.
             fin_mes = pub[:7] > mes
             out.append({"mes": mes, "ambito": ambito, "delito": "homicidio" if delito in ("homicidios", "asesinatos", "crimenes") else "muertes violentas",
-                        "valor": valor, "hasta": None if fin_mes else pub, "completo": fin_mes and "cerr" in m.group(0),
+                        "valor": valor, "hasta": None if fin_mes else pub, "completo": fin_mes,
                         "medio": n.get("medio"), "url": n.get("url"), "fecha_publicacion": pub,
                         "revisado": False})
             break
@@ -117,8 +118,14 @@ def reunir(revisadas: list[dict], notas: list[dict]) -> dict[str, list[dict]]:
         todas.append(c)
     por_mes: dict[str, list[dict]] = defaultdict(list)
     for c in todas:
+        c = dict(c)
+        # Regla de cierre: si el medio publica la cifra desde el día 1 del mes siguiente y no da
+        # otra fecha de corte, se toma como la cifra del mes completo. Es provisional: cuando
+        # llegan los datos de la Policía (SIEDCO), el informe usa esos y deja de mostrar esta.
+        if not c.get("hasta") and (c.get("fecha_publicacion") or "")[:7] > c["mes"]:
+            c["completo"] = True
         por_mes[c["mes"]].append({k: c.get(k) for k in ("ambito", "delito", "valor", "hasta", "completo", "medio", "url",
-                                                        "fecha_publicacion", "anio_anterior", "revisado")})
+                                                        "fecha_publicacion", "anio_anterior", "revisado", "acumulado")})
     orden = lambda c: (AMBITOS.index(c["ambito"]) if c["ambito"] in AMBITOS else 99, not c["revisado"], c["fecha_publicacion"])
     return {m: sorted(v, key=orden) for m, v in por_mes.items()}
 
@@ -132,6 +139,9 @@ def frase(mes_nombre: str, cifras: list[dict]) -> str | None:
     corte = f" hasta el {int(c['hasta'][8:])} de {MESES[int(c['hasta'][5:7]) - 1]}" if c["hasta"] and not c["completo"] else ""
     tipo = "parcial de prensa" if not c["completo"] and not c["hasta"] else "de prensa"
     unidad = "homicidios" if c["delito"] == "homicidio" else c["delito"]
+    if c["completo"]:
+        return (f"Según {c['medio']}, {donde} cerró {mes_nombre} con {c['valor']} {unidad} "
+                "(cifra de prensa, no oficial: se confirmará con los datos de la Policía).")
     return f"{c['medio']} reportó {c['valor']} {unidad} en {donde} en {mes_nombre}{corte} (cifra {tipo}, no oficial)."
 
 
@@ -146,7 +156,7 @@ def principal(cifras: list[dict], ambito: str) -> dict | None:
     grupos: dict[tuple, list[dict]] = defaultdict(list)
     for c in del_ambito:
         grupos[(c["valor"], c["delito"], c["hasta"])].append(c)
-    mejor = max(grupos.values(), key=lambda g: (any(c["revisado"] for c in g), len(g), max(c["fecha_publicacion"] for c in g)))
+    mejor = max(grupos.values(), key=lambda g: (any(c["revisado"] for c in g), any(c["completo"] for c in g), len(g), max(c["fecha_publicacion"] for c in g)))
     base = dict(mejor[0])
     base["medios"] = [{"medio": c["medio"], "url": c["url"]} for c in mejor]
     base["anio_anterior"] = next((c["anio_anterior"] for c in mejor if c.get("anio_anterior") is not None), None)

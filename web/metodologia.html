@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261124a">
+<link rel="stylesheet" href="estilos.css?v=20261201d">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -30,7 +30,7 @@
       Observatorio <span>BAQ</span>
     </a>
     <div class="right">
-      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html" aria-current="page">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
+      <nav aria-label="Principal"><a href="./">Inicio</a><a href="mapa.html">Mapa</a><a href="informes.html">Informes</a><a href="prensa-oficial.html">Prensa vs. oficial</a><a href="estadisticas.html">Estadísticas oficiales</a><a href="metodologia.html" aria-current="page">Metodología y datos</a><a href="preguntas.html">Preguntas</a></nav>
       <button type="button" class="theme" id="theme" aria-label="Cambiar a modo oscuro"></button>
     </div>
   </div>
@@ -54,8 +54,9 @@
   <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:24px">Casos de la prensa</h2>
   <div class="method">
     <div><h3>De dónde salen</h3><p>Un programa revisa cada día, a las 6:00 a. m., las secciones judiciales de Zona Cero, Diario La Libertad, Emisora Atlántico, Impacto News y CTV Barranquilla, respetando sus reglas de acceso. Guardamos titular, fecha, enlace y un resumen corto para clasificar cada nota, pero en el sitio no publicamos el titular (puede nombrar a la víctima): cada caso muestra un resumen escrito por nosotros y el enlace a la nota original. El Heraldo y El Tiempo prohíben el scraping sin permiso escrito y no se incluyen.</p></div>
-    <div><h3>Cómo se ubican</h3><p>De cada noticia se extraen el tipo de delito y el barrio mencionado, y el barrio se ubica con OpenStreetMap. Si varios medios cubren el mismo hecho (mismo tipo, a 2 días o menos, mismo barrio, misma víctima o titulares muy parecidos), se cuenta una sola vez. No cuentan como caso las notas con cifras acumuladas, los seguimientos judiciales de hechos anteriores, los accidentes ni las noticias de otras regiones. Los casos sin barrio cuentan en las cifras pero no aparecen en el mapa.</p></div>
+    <div><h3>Cómo se ubican</h3><p>De cada noticia se extraen el tipo de delito y el barrio mencionado, y el barrio se ubica con OpenStreetMap. Si varios medios cubren el mismo hecho (mismo tipo, a 2 días o menos, mismo barrio, misma víctima o titulares muy parecidos), se cuenta una sola vez. No cuentan como caso las notas con cifras acumuladas, los seguimientos judiciales de hechos anteriores, los accidentes ni las noticias de otras regiones. Los casos sin barrio cuentan en las cifras pero no aparecen en el mapa. Los casos sin municipio identificado salen en la lista de noticias, pero no entran en los conteos hasta que un editor los ubique, para no sumar hechos de fuera del área. Si el sistema marca dos casos como posible duplicado, se cuentan una sola vez hasta que un editor decida.</p></div>
     <div><h3>Qué no muestran</h3><p>Esta lista refleja lo que publica la prensa, no el total de delitos: los homicidios casi siempre son noticia, los hurtos casi nunca. La clasificación es automática y un editor la revisa; cada caso indica si ya fue revisado.</p></div>
+    <div id="cierres"><h3>Cifras de cierre de los medios</h3><p>Cuando un mes todavía no tiene datos de la Policía ni de la base de homicidios, el informe muestra la cifra de cierre que publique uno de los cinco medios (por ejemplo, «el área metropolitana cerró noviembre con 93 homicidios»), con su enlace y marcada como cifra de prensa, no oficial. Solo se toman cifras de Barranquilla y su área metropolitana, nunca del departamento. Si el medio la publica desde el día 1 del mes siguiente, el mes se da por cerrado. Es una cifra temporal: cuando la Policía (SIEDCO) publica ese mes, el informe pasa a usar sus datos y deja de mostrar la de prensa. Si el medio da el acumulado del año por municipio, la cifra del mes de cada municipio se calcula restando lo que la Policía registró hasta el mes anterior; solo se publica si los cinco municipios suman exactamente la cifra del área que dio el mismo medio.</p></div>
   </div>
 </div></section>
 
@@ -75,7 +76,7 @@
   <div class="method">
     <div><h3>De dónde salen</h3><p>La Policía publica en <a href="https://www.policia.gov.co/estadistica-delictiva">policia.gov.co/estadistica-delictiva</a> un archivo anual con un delito por fila (sistema SIEDCO). Cada mes descargamos los años 2020 a hoy y nos quedamos con Barranquilla, Soledad, Malambo, Galapa y Puerto Colombia. De 2010 a 2019 usamos los archivos por delito y año de su <a href="https://www.policia.gov.co/estadistica-delictiva-old">histórico</a>, que cubren los delitos de alto impacto. De 2003 a 2009 (y algunos años que faltan en el histórico) los datos vienen de consultas hechas directamente en SIEDCO; en los años en que coincide con los archivos públicos, las cifras son idénticas. La Policía no publicó algunos de esos archivos (por ejemplo, hurto a personas de 2017), y entre años puede haber cambios de criterio de registro, así que conviene leer los saltos bruscos con cuidado.</p></div>
     <div><h3>Qué traen</h3><p>Fecha, municipio, tipo de delito, arma o medio, género y grupo de edad de la víctima. No traen barrio, dirección ni hora: el nivel más fino es el municipio, y el día de la semana se calcula a partir de la fecha.</p></div>
-    <div><h3>Cuidados al leerlos</h3><p>Son cifras provisionales hasta marzo del año siguiente y llegan con unos dos meses de retraso. Miden denuncias y registros, no todos los delitos: un aumento puede reflejar más denuncias. La promedio de los últimos 12 meses suaviza la estacionalidad. Cuando falta el archivo de un delito en algún año, ese año aparece como «sin datos» y no como cero.</p></div>
+    <div><h3>Cuidados al leerlos</h3><p>Son cifras provisionales hasta marzo del año siguiente y llegan con unos dos meses de retraso. Miden denuncias y registros, no todos los delitos: un aumento puede reflejar más denuncias. El promedio de los últimos 12 meses suaviza la estacionalidad. Cuando falta el archivo de un delito en algún año, ese año aparece como «sin datos» y no como cero.</p></div>
     <div><h3>Comparar gobiernos</h3><p>Los promedios por periodo de Presidencia, Alcaldía o Gobernación dividen los casos entre los meses con datos de cada periodo, así que se pueden comparar periodos de distinta duración. El cambio de presidente es el 7 de agosto y ese mes se cuenta para el gobierno que entra. Los alcaldes de los cinco municipios tienen los mismos periodos (2001–2003 y cuatrienios desde 2004): con un municipio elegido se comparan los periodos de su alcaldía (con nombres solo para Barranquilla), y con el área metropolitana cada periodo suma los cinco municipios. Un promedio más alto no prueba por sí solo que un gobierno lo hizo peor: también cambian la población, la denuncia y la forma de registrar.</p></div>
   </div>
 </div></section>
@@ -183,7 +184,7 @@
   }).catch(function(e){O.estado("dicc","error","No se pudo cargar el diccionario ("+e.message+").")});
   O.cargar("data/publico/resumen.json").then(function(r){var q=r.calidad||{},g=q.registro,p=q.prensa||{};
     $("calidad").textContent="Última corrida: "+(g?g.registros+" registros en la capa de homicidios, "+g.en_el_area+" en el área metropolitana, "+g.fuera_del_area+" de otros municipios descartados, "+Object.keys(g.alertas_fecha).reduce(function(t,k){return t+g.alertas_fecha[k]},0)+" con fecha para revisar. ":"")+
-      "Prensa: "+r.totales.prensa+" casos publicados"+(Object.keys(p).length?", "+Object.keys(p).map(function(k){return p[k]+" "+k.replace(/_/g," ")}).join(", "):"")+"."}).catch(function(){});
+      "Prensa: "+r.totales.prensa+" casos ("+r.totales.prensa_revisados+" revisados por un editor)"+(Object.keys(p).length?", "+Object.keys(p).map(function(k){return p[k]+" "+k.replace(/_/g," ")}).join(", "):"")+"."}).catch(function(){});
 })();
 </script>
 

@@ -77,3 +77,38 @@ def test_solo_medios_confiables_y_area_metropolitana():
     notas = [nota("Atlántico cerró noviembre con 80 homicidios", fecha="2026-12-01T08:00:00-05:00", url="https://z/3"),
              nota("Barranquilla cerró noviembre con 40 homicidios", fecha="2026-12-01T08:00:00-05:00", medio="El Heraldo", url="https://h/1")]
     assert [(c["ambito"], c["medio"]) for c in reunir(revisadas, notas)["2026-11"]] == [("Barranquilla", "Zona Cero")]
+
+
+def test_cifra_publicada_desde_el_dia_1_del_mes_siguiente_cierra_el_mes():
+    base = {"mes": "2026-11", "ambito": "Área metropolitana", "delito": "homicidio", "valor": 93, "hasta": None,
+            "completo": False, "medio": "Diario La Libertad", "url": "https://l/1", "revisado": True}
+    assert reunir([dict(base, fecha_publicacion="2026-12-01")], [])["2026-11"][0]["completo"] is True
+    assert reunir([dict(base, fecha_publicacion="2026-11-29")], [])["2026-11"][0]["completo"] is False
+
+
+def test_mes_sin_datos_propios_se_cierra_con_la_cifra_de_prensa():
+    from datetime import date
+    from publico.construir import informes
+    comp = [{"mes": "2026-11", "municipio": "Barranquilla", "delito": "hom", "prensa": 40, "oficial": None, "registro": None}]
+    c = {"ambito": "Área metropolitana", "delito": "homicidio", "valor": 93, "hasta": None, "completo": True, "medio": "Diario La Libertad",
+         "url": "https://l/1", "fecha_publicacion": "2026-12-01", "anio_anterior": 49, "revisado": True}
+    lista, docs = informes([], comp, None, {"ultimo_mes": {"anio": 2026, "mes": 10}}, date(2026, 12, 1), date(2026, 11, 12), {"2026-11": [c]}, {})
+    assert docs["2026-11"]["estado"] == "completo" and docs["2026-11"]["fuente_principal"] == "prensa_cierre"
+    assert lista[0]["homicidios"] == 93 and lista[0]["prensa_recogidos"] == 40
+    # Sin cifra de cierre, el mes queda incompleto.
+    _, docs = informes([], comp, None, {"ultimo_mes": {"anio": 2026, "mes": 10}}, date(2026, 12, 1), date(2026, 11, 12), {}, {})
+    assert docs["2026-11"]["estado"] == "incompleto"
+
+
+def test_cifra_por_municipio_desde_el_acumulado_del_anio():
+    from publico.construir import _derivar_municipios
+    from publico.limpieza import MUNICIPIOS
+    oficial = {("2026-10", m, "hom"): 10 for m in MUNICIPIOS}
+    base = {"mes": "2026-11", "delito": "homicidio", "hasta": None, "completo": True, "medio": "Diario La Libertad", "url": "u",
+            "fecha_publicacion": "2026-12-01", "revisado": True, "anio_anterior": None}
+    amb = dict(base, ambito="Área metropolitana", valor=15, acumulado=None)
+    acum = [dict(base, ambito=m, valor=None, acumulado={"desde": "2026-10", "valor": 13}) for m in MUNICIPIOS]
+    out = _derivar_municipios([amb] + acum, "2026-11", oficial, "2026-10")
+    assert sorted(c["valor"] for c in out if c["ambito"] != "Área metropolitana") == [3, 3, 3, 3, 3]
+    # Si no suman la cifra del área, no se usan.
+    assert _derivar_municipios([dict(amb, valor=16)] + acum, "2026-11", oficial, "2026-10") == [dict(amb, valor=16)]
