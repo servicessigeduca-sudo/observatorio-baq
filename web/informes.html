@@ -115,7 +115,7 @@
 <script>
 (function(){
   var O=OBAQ,$=O.$,esc=O.esc;
-  var FUENTE={registro:"la base de homicidios",oficial:"la Policía Nacional",prensa:"la prensa local",prensa_cierre:"la cifra de cierre publicada por la prensa (no oficial)"};
+  var FUENTE={combinado:"la base de homicidios hasta su fecha de corte y la prensa local después",registro:"la base de homicidios",oficial:"la Policía Nacional",prensa:"la prensa local",prensa_cierre:"la cifra de cierre publicada por la prensa (no oficial)"};
   // Tarjetas del mes: cifra de cada fuente, frente al mes anterior y al mismo mes del año anterior.
   function comparar(v,etq,fuenteTarjeta){
     if(!v)return '<b>—</b><span>'+etq+": sin dato</span>";
@@ -221,7 +221,7 @@
     $("comp").innerHTML='<div class="tablewrap cartas"><table class="tabla"><thead><tr><th>Fuente</th><th class="n">'+esc(O.mes(d.periodo))+"</th></tr></thead><tbody>"+
       [["Base de homicidios",u.registro],["Policía Nacional",u.oficial]].concat(d.fuente_principal==="prensa_cierre"?
         [["Cierre publicado por la prensa (no oficial)",u.prensa],["Recogidos por el observatorio en las noticias",(d.cifras.filter(function(c){return /observatorio/.test(c.etiqueta)})[0]||{}).valor]]:
-        [["Prensa local",u.prensa]]).map(function(r){return '<tr><td data-k="Fuente">'+r[0]+'</td><td class="n" data-k="Casos">'+(r[1]==null?"Aún no disponible":O.num(r[1]))+"</td></tr>"}).join("")+"</tbody></table></div>"+
+        [["Prensa local",u.prensa]].concat(d.fuente_principal==="combinado"?[["Base y prensa, sin contar dos veces",(d.cifras.filter(function(c){return c.etiqueta==="Homicidios: base y prensa"})[0]||{}).valor]]:[])).map(function(r){return '<tr><td data-k="Fuente">'+r[0]+'</td><td class="n" data-k="Casos">'+(r[1]==null?"Aún no disponible":O.num(r[1]))+"</td></tr>"}).join("")+"</tbody></table></div>"+
       '<p class="fuente">Un vacío significa que la fuente aún no tiene ese mes, no que hubo cero casos.</p>';
     $("lim").innerHTML=d.limitaciones.map(function(l){return "<li>"+esc(l)+"</li>"}).join("");
   }).catch(function(e){$("titulo").textContent="No se pudo cargar el informe";$("estado-inf").textContent="Intenta de nuevo en unos minutos ("+e.message+").";O.estado("resumen","error","No se pudo cargar el informe.")});

@@ -179,43 +179,43 @@ mes,municipio,delito,prensa,oficial,registro,proporcion_prensa,notas
 2026-09,Puerto Colombia,les,0,10,,,prensa_parcial oficial_provisional
 2026-09,Puerto Colombia,hur,0,33,,,prensa_parcial oficial_provisional
 2026-09,Puerto Colombia,ext,0,0,,,prensa_parcial
-2026-10,Barranquilla,hom,0,27,21,,prensa_parcial oficial_provisional registro_incompleto
+2026-10,Barranquilla,hom,0,27,21,,prensa_parcial oficial_provisional
 2026-10,Barranquilla,les,0,215,,,prensa_parcial oficial_provisional
 2026-10,Barranquilla,hur,0,927,,,prensa_parcial oficial_provisional
 2026-10,Barranquilla,ext,0,73,,,prensa_parcial oficial_provisional
-2026-10,Soledad,hom,0,22,19,,prensa_parcial oficial_provisional registro_incompleto
+2026-10,Soledad,hom,0,22,19,,prensa_parcial oficial_provisional
 2026-10,Soledad,les,0,52,,,prensa_parcial oficial_provisional
 2026-10,Soledad,hur,0,235,,,prensa_parcial oficial_provisional
 2026-10,Soledad,ext,0,21,,,prensa_parcial oficial_provisional
-2026-10,Malambo,hom,0,10,8,,prensa_parcial oficial_provisional registro_incompleto
+2026-10,Malambo,hom,0,10,8,,prensa_parcial oficial_provisional
 2026-10,Malambo,les,0,23,,,prensa_parcial oficial_provisional
 2026-10,Malambo,hur,0,33,,,prensa_parcial oficial_provisional
 2026-10,Malambo,ext,0,8,,,prensa_parcial oficial_provisional
-2026-10,Galapa,hom,0,4,1,,prensa_parcial oficial_provisional registro_incompleto
+2026-10,Galapa,hom,0,4,1,,prensa_parcial oficial_provisional
 2026-10,Galapa,les,0,7,,,prensa_parcial oficial_provisional
 2026-10,Galapa,hur,0,16,,,prensa_parcial oficial_provisional
 2026-10,Galapa,ext,0,1,,,prensa_parcial oficial_provisional
-2026-10,Puerto Colombia,hom,0,0,0,,prensa_parcial registro_incompleto
+2026-10,Puerto Colombia,hom,0,0,0,,prensa_parcial
 2026-10,Puerto Colombia,les,0,9,,,prensa_parcial oficial_provisional
 2026-10,Puerto Colombia,hur,0,45,,,prensa_parcial oficial_provisional
 2026-10,Puerto Colombia,ext,0,0,,,prensa_parcial
-2026-11,Barranquilla,hom,33,,,,prensa_parcial
+2026-11,Barranquilla,hom,33,,21,,prensa_parcial registro_incompleto
 2026-11,Barranquilla,les,7,,,,prensa_parcial
 2026-11,Barranquilla,hur,2,,,,prensa_parcial
 2026-11,Barranquilla,ext,0,,,,prensa_parcial
-2026-11,Soledad,hom,16,,,,prensa_parcial
+2026-11,Soledad,hom,16,,16,,prensa_parcial registro_incompleto
 2026-11,Soledad,les,1,,,,prensa_parcial
 2026-11,Soledad,hur,0,,,,prensa_parcial
 2026-11,Soledad,ext,0,,,,prensa_parcial
-2026-11,Malambo,hom,1,,,,prensa_parcial
+2026-11,Malambo,hom,1,,3,,prensa_parcial registro_incompleto
 2026-11,Malambo,les,1,,,,prensa_parcial
 2026-11,Malambo,hur,0,,,,prensa_parcial
 2026-11,Malambo,ext,1,,,,prensa_parcial
-2026-11,Galapa,hom,5,,,,prensa_parcial
+2026-11,Galapa,hom,5,,1,,prensa_parcial registro_incompleto
 2026-11,Galapa,les,0,,,,prensa_parcial
 2026-11,Galapa,hur,0,,,,prensa_parcial
 2026-11,Galapa,ext,0,,,,prensa_parcial
-2026-11,Puerto Colombia,hom,0,,,,prensa_parcial
+2026-11,Puerto Colombia,hom,0,,0,,prensa_parcial registro_incompleto
 2026-11,Puerto Colombia,les,1,,,,prensa_parcial
 2026-11,Puerto Colombia,hur,0,,,,prensa_parcial
 2026-11,Puerto Colombia,ext,0,,,,prensa_parcial
