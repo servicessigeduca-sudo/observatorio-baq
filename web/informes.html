@@ -19,7 +19,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='6' fill='%23D3261C'/%3E%3Crect x='4' y='4' width='22' height='22' rx='3' fill='%23F6C200'/%3E%3Crect x='8' y='8' width='14' height='14' rx='2' fill='%230B6B3A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
-<link rel="stylesheet" href="estilos.css?v=20261201c">
+<link rel="stylesheet" href="estilos.css?v=20261201d">
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -111,7 +111,7 @@
 
 <script src="comun.js?v=20261124a"></script>
 <script src="datos.js?v=20261124a"></script>
-<script src="compartir.js?v=20261201a"></script>
+<script src="compartir.js?v=20261201b"></script>
 <script>
 (function(){
   var O=OBAQ,$=O.$,esc=O.esc;
@@ -127,7 +127,7 @@
   function pct(t){
     var v=t.vs_anio||t.vs_mes;if(!v||v.pct==null)return "";
     var cl=v.dif>0?"up":(v.dif<0?"dn":""),fl=v.dif>0?"▲":(v.dif<0?"▼":"=");
-    return '<p class="t-pct '+cl+'"><b>'+fl+" "+Math.abs(v.pct)+' %</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
+    return '<p class="t-pct '+cl+'"><b>'+fl+"\u00a0"+Math.abs(v.pct)+'\u00a0%</b><small>'+(v.dif>0?"más":"menos")+" que en "+esc(O.mes(v.mes,true))+"</small></p>";
   }
   // Barras: mismo mes del año anterior, mes anterior y el mes del informe, con su valor encima.
   function barras(t,periodo){
