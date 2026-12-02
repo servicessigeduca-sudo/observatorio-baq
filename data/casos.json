@@ -1,18 +1,414 @@
 [
   {
-    "caso_id": "b6a7d7ac59ae",
-    "tipo": "lesiones",
+    "caso_id": "fb0b0a1a45b8",
+    "tipo": "extorsion",
     "tipos": [
-      "lesiones",
-      "hurto_personas"
+      "extorsion",
+      "amenazas"
     ],
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "e0e7d5242999ca8273cf80ec293daa6038077af7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/golpe-a-los-lida-la-estructura-criminal-senalada-de-extorsionar-a-comerciantes-y-promover-el-microtrafico-en-arjona/",
+        "titular": "Golpe a ‘Los Lida’, la estructura criminal señalada de extorsionar a comerciantes y promover el microtráfico en Arjona - Diario La Libertad.",
+        "nota": "e0e7d5242999ca8273cf80ec293daa6038077af7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "f2b52a55b85b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "98d7306228084924a0782ad3e72b00bf02ea45d3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/caen-dos-presuntos-sicarios-senalados-de-asesinar-a-comerciante-en-soledad/",
+        "titular": "Caen dos presuntos sicarios señalados de asesinar a comerciante en Soledad - Diario La Libertad.",
+        "nota": "98d7306228084924a0782ad3e72b00bf02ea45d3"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "4bb073331626"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "dbeae9a92b77",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio",
+      "amenazas"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "65eb8f3f8d4f09fcf63c1a98afd1df454deafd07",
+      "84ef929cbb62a673e95715c977f396e7c8b97702"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/tres-delincuentes-asaltan-tienda-de-celulares-en-centro-comercial-del-norte-de",
+        "titular": "Tres delincuentes asaltan tienda de celulares en Centro Comercial del Norte de Barranquilla",
+        "nota": "84ef929cbb62a673e95715c977f396e7c8b97702"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/delincuentes-armados-asaltan-tienda-de-celulares-full-movil-en-el-norte-de-barranquilla/",
+        "titular": "Delincuentes armados asaltan tienda de celulares Full Móvil en el norte de Barranquilla",
+        "nota": "65eb8f3f8d4f09fcf63c1a98afd1df454deafd07"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a1308693a8b7",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "908a7118fdf1add5e04cf4f2df1f935013d18ac2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/operador-de-grua-murio-al-caer-del-piso-43-al-35-en-edificio-en-construccion-en-el-norte",
+        "titular": "Operador de grúa murió al caer del piso 43 al 35 en edificio en construcción en el norte de Barranquilla",
+        "nota": "908a7118fdf1add5e04cf4f2df1f935013d18ac2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9e0fc809347f",
+    "tipo": "amenazas",
+    "tipos": [
+      "amenazas"
+    ],
+    "fecha": "2026-12-01",
     "municipio": null,
     "barrio": null,
     "medios": [
       "Zona Cero"
     ],
     "notas": [
+      "bf7f056812c0faae67756d805e26b302e54207cb"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/lanzan-explosivo-y-un-panfleto-en-carcel-de-girardot-amenazando-presuntos-costenos",
+        "titular": "Lanzan explosivo y un panfleto en cárcel de Girardot, amenazando a presuntos ‘Costeños’",
+        "nota": "bf7f056812c0faae67756d805e26b302e54207cb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "71f448425c8b",
+    "tipo": "amenazas",
+    "tipos": [
+      "amenazas"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "99badf024bda136501f5b18ad3f47a0800a2e228"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/en-malambo-sicario-pidio-un-frito-y-despues-asesino-de-varios-disparos-la-vendedora",
+        "titular": "En Malambo, sicario pidió un frito y después asesinó de varios disparos a la vendedora",
+        "nota": "99badf024bda136501f5b18ad3f47a0800a2e228"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "6eec1e453d10",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "7ecb3437fef9deaf84fe2fe70ef5f4863b42167f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hamzad-jasseff-tambien-le-robaron-una-pistola-con-salvoconducto",
+        "titular": "A Hamzad Jasseff también le robaron una pistola con salvoconducto",
+        "nota": "7ecb3437fef9deaf84fe2fe70ef5f4863b42167f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "6711daa4c744",
+    "tipo": "hurto_residencias",
+    "tipos": [
+      "hurto_residencias"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8942ad3ceb0adc5bf9b02dbc3739031d2ee8b61f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/con-una-machetilla-delincuente-atraco-cliente-de-una-farmacia-la-comunidad-lo-atrapo",
+        "titular": "Con una “machetilla” delincuente atracó a cliente de una farmacia: la comunidad lo atrapó",
+        "nota": "8942ad3ceb0adc5bf9b02dbc3739031d2ee8b61f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "5c23ed2b52c5",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Barranquilla",
+    "barrio": "Los Andes",
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "1c08a709fb10d25af140377c506282cb1899cc36"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/comunidad-atrapa-a-presunto-ladron-tras-atraco-en-una-drogueria-del-barrio-los-andes-en-barranquilla/",
+        "titular": "Comunidad atrapa a presunto ladrón tras atraco en una droguería del barrio Los Andes, en Barranquilla",
+        "nota": "1c08a709fb10d25af140377c506282cb1899cc36"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4f826833bc74",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "66e481723643a59fd8f525d51faf37679ee9af6e"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/noviembre-cerr-con-varios-accidentes-de-tr-nsito-y-v-ctimas-mortales-en-barranquilla-y-su-rea-metropolitana",
+        "titular": "Noviembre cerrÃ³ con varios accidentes de trÃ¡nsito y vÃ­ctimas mortales en Barranquilla y su Ã¡rea metropolitana",
+        "nota": "66e481723643a59fd8f525d51faf37679ee9af6e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3f7de8ca31f6",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones",
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "8fdd1171d7aa9a033cf3d718525444d5aea1bed5"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/atraco-o-sicariato/",
+        "titular": "¿Atraco o sicariato? - Diario La Libertad.",
+        "nota": "8fdd1171d7aa9a033cf3d718525444d5aea1bed5"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b6a7d7ac59ae"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "333952a0836a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "0ec6cb9ae06a2ad516b953983f98a26de7349e16"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/michael-caine-leyenda-del-cine-britanico-murio-a-los-93-anos/",
+        "titular": "Michael Caine, leyenda del cine británico, murió a los 93 años - Diario La Libertad.",
+        "nota": "0ec6cb9ae06a2ad516b953983f98a26de7349e16"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "02b416a1a3dc",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-01",
+    "municipio": "Barranquilla",
+    "barrio": "La Sierrita",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a491525ea4d59d9c486e6880be100306e18f71b6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-sobrino-de-anibal-velasquez-fue-asesinado-en-el-barrio-la-sierrita",
+        "titular": "Un sobrino de Aníbal Velásquez fue asesinado en el barrio La Sierrita",
+        "nota": "a491525ea4d59d9c486e6880be100306e18f71b6"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.94771,
+    "lon": -74.81146,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "b6a7d7ac59ae",
+    "tipo": "homicidio",
+    "tipos": [
+      "lesiones",
+      "hurto_personas",
+      "homicidio"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "bfef7928ced785c5c71b6b8482cc5a8f0002dee0",
       "eab9d0f7e115187ee91ed40f9b27ddce7f916cf0"
     ],
     "fuentes": [
@@ -21,13 +417,22 @@
         "url": "https://zonacero.com/judiciales/comerciante-de-accesorios-tecnologicos-el-hombre-herido-bala-en-el-norte",
         "titular": "Comerciante de accesorios tecnológicos, el hombre herido a bala en el norte",
         "nota": "eab9d0f7e115187ee91ed40f9b27ddce7f916cf0"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-comerciante-herido-en-atraco-en-el-norte-de-barranquilla",
+        "titular": "Murió comerciante herido en atraco en el norte de Barranquilla",
+        "nota": "bfef7928ced785c5c71b6b8482cc5a8f0002dee0"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "21025237c861",
+      "3f7de8ca31f6"
+    ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "743e7efa589e",
@@ -98,13 +503,15 @@
       "homicidio"
     ],
     "fecha": "2026-11-30",
-    "municipio": null,
+    "municipio": "Soledad",
     "barrio": null,
     "medios": [
-      "Diario La Libertad"
+      "Diario La Libertad",
+      "Zona Cero"
     ],
     "notas": [
-      "1592db44c1ba75fc2a026ee0e9facf06b820b15f"
+      "1592db44c1ba75fc2a026ee0e9facf06b820b15f",
+      "369e8b55de28b89595d2aa4bb48e49039f820e7e"
     ],
     "fuentes": [
       {
@@ -112,16 +519,72 @@
         "url": "https://diariolalibertad.com/2026/11/30/sicarios-asesinan-a-tiros-a-un-motociclista-en-inmediaciones-de-american-bar/",
         "titular": "Sicarios asesinan a tiros a un motociclista en inmediaciones de American Bar - Diario La Libertad.",
         "nota": "1592db44c1ba75fc2a026ee0e9facf06b820b15f"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/policia-confirmo-captura-de-2-presuntos-sicarios-que-mataron-comerciante-en-soledad",
+        "titular": "Policía confirmó captura de 2 presuntos sicarios que mataron a comerciante en Soledad",
+        "nota": "369e8b55de28b89595d2aa4bb48e49039f820e7e"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "4708969964db",
-      "3126bdc6dc16"
+      "3126bdc6dc16",
+      "f2b52a55b85b"
     ],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "21025237c861",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_motos",
+      "hurto_comercio",
+      "hurto_personas"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "40f4e21c516e304980783c163e94da8b39b4419c",
+      "6a0992ebc0a2c7f8b576b128a92d9edb41c4f9f3",
+      "e0f8516ed1c13e76903b960a26ee86182864661a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hamzad-jaseeff-asesinado-en-atraco-otra-victima-de-la-delincuencia-en-zona-prohibida-de",
+        "titular": "Hamzad Jaseeff, asesinado en atraco, otra víctima de la delincuencia en zona prohibida de parrilleros en moto",
+        "nota": "40f4e21c516e304980783c163e94da8b39b4419c"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/asesinan-a-hamzad-jaseeff-castro-durante-atraco-en-el-norte-de-barranquilla-murio-en-una-clinica/",
+        "titular": "Asesinan a Hamzad Jaseeff Castro durante atraco en el norte de Barranquilla: murió en una clínica - Diario La Libertad.",
+        "nota": "e0f8516ed1c13e76903b960a26ee86182864661a"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/01/comerciante-fue-asesinado-durante-un-atraco-en-zona-con-prohibicion-de-parrillero-en-barranquilla/",
+        "titular": "Comerciante fue asesinado durante un atraco en zona con prohibición de parrillero en Barranquilla - Diario La Libertad.",
+        "nota": "6a0992ebc0a2c7f8b576b128a92d9edb41c4f9f3"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b6a7d7ac59ae"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "05de50cc7557",
@@ -151,6 +614,35 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "0550d285a240",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-11-30",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "700f855550554ec4a820487d1b862e70dda51669"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/por-guerra-de-costenos-pepes-y-nuevo-freseo-se-dispararon-homicidios-en-noviembre",
+        "titular": "Por guerra de 'Costeños', 'Pepes' y 'Nuevo Freseo' se 'dispararon' homicidios en noviembre",
+        "nota": "700f855550554ec4a820487d1b862e70dda51669"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "d374af6d2399",
