@@ -271,5 +271,10 @@
     "lat": 10.92072,
     "lon": -74.80399,
     "nombre_osm": "Villa Estadio II, Soledad, Atlántico, RAP Caribe, Colombia"
+  },
+  "vista hermosa|Soledad": {
+    "lat": 10.94051,
+    "lon": -74.77574,
+    "nombre_osm": "Vista Hemorsa, Soledad, Atlántico, RAP Caribe, Colombia"
   }
 }

@@ -69,13 +69,16 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Soledad,Villa María,hom,Arma de fuego,1,08758,08758-villa-maria
 2026-11,Soledad,Villa Soledad,hom,Arma de fuego,1,08758,08758-villa-soledad
 2026-12,,,ext,Sin dato,1,,
-2026-12,,,hom,Sin dato,1,,
+2026-12,,,hom,Sin dato,2,,
 2026-12,,,hur,Arma de fuego,1,,
-2026-12,,,hur,Sin dato,1,,
+2026-12,,,hur,Sin dato,3,,
 2026-12,,,otr,Sin dato,1,,
+2026-12,,Porvenir,les,Arma de fuego,1,,
 2026-12,Barranquilla,,hom,Sin dato,1,08001,
-2026-12,Barranquilla,,hur,Sin dato,1,08001,
-2026-12,Barranquilla,La Sierrita,hom,Sin dato,1,08001,08001-la-sierrita
+2026-12,Barranquilla,,hur,Sin dato,2,08001,
+2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
+2026-12,Barranquilla,La Sierrita,hom,Arma de fuego,1,08001,08001-la-sierrita
 2026-12,Barranquilla,Los Andes,hur,Sin dato,1,08001,08001-los-andes
 2026-12,Malambo,,otr,Arma de fuego,1,08433,
-2026-12,Soledad,,hom,Sin dato,1,08758,
+2026-12,Soledad,,hom,Sin dato,2,08758,
+2026-12,Soledad,Vista Hermosa,hur,Sin dato,1,08758,
