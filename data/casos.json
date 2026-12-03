@@ -1,5 +1,270 @@
 [
   {
+    "caso_id": "5f732681775a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicario-asesino-de-un-disparo-a-un-cobradiario-mientras-compartia-con-un-familiar-en-carrizal-barranquilla/",
+        "titular": "Sicario asesinó de un disparo a un cobradiario mientras compartía con un familiar en Carrizal, Barranquilla",
+        "nota": "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.93627,
+    "lon": -74.80766,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "3654f25ccc2e",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": null,
+    "barrio": "Porvenir",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "767b35cf4e3f0776f0af17c61af57e04fd8d3593"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/03/ataque-a-bala-deja-a-un-hombre-gravemente-herido-en-el-barrio-porvenir/",
+        "titular": "Ataque a bala deja a un hombre gravemente herido en el barrio Porvenir - Diario La Libertad.",
+        "nota": "767b35cf4e3f0776f0af17c61af57e04fd8d3593"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "fbf007b80746",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "6c40614c2e545ef24652b445b75c61a8d6124040"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/02/gafas-inteligentes-grabaron-robo-armado-en-tienda-de-celulares-en-el-norte-de-barranquilla-identifican-a-los-tres-responsables/",
+        "titular": "Gafas inteligentes grabaron robo armado en tienda de celulares en el norte de Barranquilla: identifican a los tres responsables - Diario La Libertad.",
+        "nota": "6c40614c2e545ef24652b445b75c61a8d6124040"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "dbeae9a92b77"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "946cdb9e5c4b",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "efda2972908d2af5dc87c7261a716110fffeeb30"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/02/caen-dos-presuntos-responsables-de-27-robos-violentos-en-el-norte-de-barranquilla/",
+        "titular": "Caen dos presuntos responsables de 27 robos violentos en el norte de Barranquilla - Diario La Libertad.",
+        "nota": "efda2972908d2af5dc87c7261a716110fffeeb30"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "7445f63c8da1",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "amenazas"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "afd6367cd74a5d49818bf30bfc2aaad730d19796"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-barbero-en-malambo-y-un-menor-de-edad-en-soledad",
+        "titular": "Asesinan a un barbero en Malambo y a un menor de edad en Soledad",
+        "nota": "afd6367cd74a5d49818bf30bfc2aaad730d19796"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "70c80f4d7d6d",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "28b68f24fd5b01e92b1291611ad8d2ca46ec2fff"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/infame-delincuente-arrastro-mujer-para-robarle-su-bolso-en-altos-de-los-robles",
+        "titular": "¡Infame! delincuente arrastró a mujer para robarle su bolso, en Altos de Los Robles",
+        "nota": "28b68f24fd5b01e92b1291611ad8d2ca46ec2fff"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "4d1db323fd36",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": "Soledad",
+    "barrio": "Vista Hermosa",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "253f9677ff636301b682f990f3f669d9f2e157d2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/02/denuncian-atraco-a-mano-limpia-para-robar-una-cadena-frente-a-tienda-ara-en-soledad/",
+        "titular": "Denuncian atraco a mano limpia para robar una cadena frente a tienda Ara en Soledad - Diario La Libertad.",
+        "nota": "253f9677ff636301b682f990f3f669d9f2e157d2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4b1e6355505d",
+    "tipo": "hurto_residencias",
+    "tipos": [
+      "hurto_residencias"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "6750f870b7526690c9ba4e94aa998e39ed8f1c03"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/joven-atracador-con-machetilla-estuvo-punto-de-ser-linchado",
+        "titular": "Joven atracador con “machetilla” estuvo a punto de ser linchado",
+        "nota": "6750f870b7526690c9ba4e94aa998e39ed8f1c03"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "3dda6470b214",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-02",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "324134475ffa44ad60af79e49bbd90efc2c4d4a9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/uno-de-los-asaltantes-que-robo-tienda-de-celulares-en-el-norte-fue-abatido-dias-despues",
+        "titular": "Uno de los asaltantes que robó tienda de celulares en el norte fue abatido días después por otra víctima de robo en la 72",
+        "nota": "324134475ffa44ad60af79e49bbd90efc2c4d4a9"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "fb0b0a1a45b8",
     "tipo": "extorsion",
     "tipos": [
@@ -92,8 +357,10 @@
         "nota": "65eb8f3f8d4f09fcf63c1a98afd1df454deafd07"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "fbf007b80746"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -367,16 +634,21 @@
     "caso_id": "02b416a1a3dc",
     "tipo": "homicidio",
     "tipos": [
-      "homicidio"
+      "homicidio",
+      "extorsion",
+      "amenazas"
     ],
     "fecha": "2026-12-01",
     "municipio": "Barranquilla",
     "barrio": "La Sierrita",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
-      "a491525ea4d59d9c486e6880be100306e18f71b6"
+      "a22e387de7a5752e3bf7466ca9f0fa2bcce89b0d",
+      "a491525ea4d59d9c486e6880be100306e18f71b6",
+      "d8b26ad8edb19d9ccb37434bc3a5805975e78a2d"
     ],
     "fuentes": [
       {
@@ -384,11 +656,22 @@
         "url": "https://zonacero.com/judiciales/un-sobrino-de-anibal-velasquez-fue-asesinado-en-el-barrio-la-sierrita",
         "titular": "Un sobrino de Aníbal Velásquez fue asesinado en el barrio La Sierrita",
         "nota": "a491525ea4d59d9c486e6880be100306e18f71b6"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/02/sicarios-asesinan-a-familiar-de-anibal-sensacion-velasquez-y-nelson-velasquez-en-barranquilla/",
+        "titular": "Sicarios asesinan a familiar de Aníbal ‘Sensación’ Velásquez y Nelson Velásquez en Barranquilla - Diario La Libertad.",
+        "nota": "a22e387de7a5752e3bf7466ca9f0fa2bcce89b0d"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/02/asesinan-a-sobrino-del-cantante-anibal-velasquez-en-barranquilla-habria-recibido-amenazas-extorsivas/",
+        "titular": "Asesinan a sobrino del cantante Aníbal Velásquez en Barranquilla: habría recibido amenazas extorsivas - Diario La Libertad.",
+        "nota": "d8b26ad8edb19d9ccb37434bc3a5805975e78a2d"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "municipio_deducido": true,
     "lat": 10.94771,
     "lon": -74.81146,
     "confianza_ubicacion": "alta"
@@ -556,6 +839,7 @@
     "notas": [
       "40f4e21c516e304980783c163e94da8b39b4419c",
       "6a0992ebc0a2c7f8b576b128a92d9edb41c4f9f3",
+      "ae6e50cd94d8c2787d43ec6c77745faa54afb031",
       "e0f8516ed1c13e76903b960a26ee86182864661a"
     ],
     "fuentes": [
@@ -576,6 +860,12 @@
         "url": "https://diariolalibertad.com/2026/12/01/comerciante-fue-asesinado-durante-un-atraco-en-zona-con-prohibicion-de-parrillero-en-barranquilla/",
         "titular": "Comerciante fue asesinado durante un atraco en zona con prohibición de parrillero en Barranquilla - Diario La Libertad.",
         "nota": "6a0992ebc0a2c7f8b576b128a92d9edb41c4f9f3"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/10-millones-de-recompensa-por-informacion-sobre-homicidio-de-comerciante-y-hurto-local",
+        "titular": "$10 millones de recompensa por información sobre homicidio de comerciante y hurto a local de celulares, en el norte",
+        "nota": "ae6e50cd94d8c2787d43ec6c77745faa54afb031"
       }
     ],
     "estado": "posible_duplicado",
