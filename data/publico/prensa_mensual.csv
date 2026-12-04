@@ -6,7 +6,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,,,otr,Sin dato,4,,
 2026-11,,La Esmeralda,hom,Arma de fuego,1,,
 2026-11,,Villa María,hom,Arma de fuego,1,,
-2026-11,Barranquilla,,hom,Arma de fuego,3,08001,
+2026-11,Barranquilla,,hom,Arma de fuego,2,08001,
 2026-11,Barranquilla,,hur,Sin dato,1,08001,
 2026-11,Barranquilla,,les,Sin dato,2,08001,
 2026-11,Barranquilla,,otr,Arma de fuego,1,08001,
@@ -25,6 +25,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Barranquilla,Conidec,hom,Sin dato,1,08001,
 2026-11,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-11,Barranquilla,El Ferry,hom,Arma de fuego,3,08001,08001-el-ferry
+2026-11,Barranquilla,El Golf,hom,Arma de fuego,1,08001,08001-el-golf
 2026-11,Barranquilla,El Limón,hom,Arma de fuego,1,08001,08001-limon
 2026-11,Barranquilla,El Prado,hom,Arma de fuego,1,08001,08001-el-prado
 2026-11,Barranquilla,El Prado,hom,Sin dato,1,08001,08001-el-prado
@@ -69,16 +70,20 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Soledad,Villa María,hom,Arma de fuego,1,08758,08758-villa-maria
 2026-11,Soledad,Villa Soledad,hom,Arma de fuego,1,08758,08758-villa-soledad
 2026-12,,,ext,Sin dato,1,,
-2026-12,,,hom,Sin dato,2,,
+2026-12,,,hom,Arma de fuego,4,,
+2026-12,,,hom,Sin dato,4,,
 2026-12,,,hur,Arma de fuego,1,,
 2026-12,,,hur,Sin dato,3,,
+2026-12,,,les,Sin dato,1,,
 2026-12,,,otr,Sin dato,1,,
-2026-12,,Porvenir,les,Arma de fuego,1,,
-2026-12,Barranquilla,,hom,Sin dato,1,08001,
+2026-12,Barranquilla,,hom,Sin dato,2,08001,
 2026-12,Barranquilla,,hur,Sin dato,2,08001,
 2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
+2026-12,Barranquilla,El Santuario,hom,Arma de fuego,1,08001,08001-el-santuario
 2026-12,Barranquilla,La Sierrita,hom,Arma de fuego,1,08001,08001-la-sierrita
 2026-12,Barranquilla,Los Andes,hur,Sin dato,1,08001,08001-los-andes
+2026-12,Barranquilla,Miramar,hom,Sin dato,1,08001,08001-miramar
 2026-12,Malambo,,otr,Arma de fuego,1,08433,
-2026-12,Soledad,,hom,Sin dato,2,08758,
+2026-12,Soledad,,hom,Arma de fuego,1,08758,
+2026-12,Soledad,,hom,Sin dato,1,08758,
 2026-12,Soledad,Vista Hermosa,hur,Sin dato,1,08758,

@@ -76,6 +76,11 @@
     "nombre_osm": "Primero de Mayo | El Ferry, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Co"
   },
   "el ferry|Soledad": null,
+  "el golf|Barranquilla": {
+    "lat": 11.00965,
+    "lon": -74.80848,
+    "nombre_osm": "El Golf, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080001,"
+  },
   "el limon|Barranquilla": null,
   "el manantial|Soledad": {
     "lat": 10.9048,
@@ -197,6 +202,11 @@
     "lat": 10.88704,
     "lon": -74.76679,
     "nombre_osm": "Mesolandia, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
+  "miramar|Barranquilla": {
+    "lat": 11.00452,
+    "lon": -74.8354,
+    "nombre_osm": "Miramar, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080020,"
   },
   "nueva colombia|Barranquilla": {
     "lat": 10.97094,
