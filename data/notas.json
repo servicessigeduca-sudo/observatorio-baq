@@ -1,5 +1,742 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/ingeniero-fue-asesinado-durante-un-presunto-atraco-mientras-hacia-ejercicio-en-el-norte-de-barranquilla/",
+    "titular": "Ingeniero fue asesinado durante un presunto atraco mientras hacía ejercicio en el norte de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T13:11:59-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió el norte de Barranquilla. Un ingeniero de 52 años fue asesinado a tiros la noche del jueves 3 de diciembre, cuando",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "70349ca627458b4fd2a4e022b081864226107339"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/atlantico-cerro-noviembre-con-91-homicidios-barranquilla-y-soledad-concentraron-el-82-de-los-asesinatos/",
+    "titular": "Atlántico cerró noviembre con 91 homicidios: Barranquilla y Soledad concentraron el 82 % de los asesinatos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T13:04:05-05:00",
+    "resumen": "Barranquilla y Soledad concentraron la mayor cantidad de hechos criminales. La capital del Atlántico registró 44 homicidios, mientras que el municipio vecino",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "77aa88f78f3de5da6e9618c927649661370dacf8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/fallecio-militar-pensionado-tras-permanecer-cuatro-dias-hospitalizado-por-accidente-de-transito-en-barranquilla/",
+    "titular": "Falleció militar pensionado tras permanecer cuatro días hospitalizado por accidente de tránsito en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T12:40:28-05:00",
+    "resumen": "La víctima fue identificada como Pascual Antonio García Flores, de 63 años, un militar pensionado que fue arrollado por una motocicleta en la calle 120 con",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cf7bf49eaa2a85233d75e6241f04c9d656a61339"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/no-me-haga-nada-le-doy-todo-rogo-elkin-azuero-antes-de-que-lo-asesinaran-en-atraco-al-norte-de-barranquilla/",
+    "titular": "“No me haga nada, le doy todo”, rogó Elkin Azuero antes de que lo asesinaran en atraco al norte de Barranquilla",
+    "fecha_publicacion": "2026-12-04T12:09:26-05:00",
+    "resumen": "Su hija asegura que el ingeniero estaba haciendo actividad física en el parque El Golf cuando delincuentes lo intimidaron para robarle una cadena de oro. Afirma que no se resistió, pero aún así le dispararon en el pecho. El ingeniero civil Elkin Jair Azuero Orjuela, de 52 años, salió la noche del…",
+    "fecha_captura": "2026-12-04T14:41:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1020256bec40abaf9f4f7b4dedf79a5913991a23"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/japon-complica-a-colombia-en-el-mundial-sub-17-la-tricolor-sufrio-para-contener-el-ataque-asiatico/",
+    "titular": "Japón complica a Colombia en el Mundial Sub-17: la Tricolor sufrió para contener el ataque asiático - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T11:50:11-05:00",
+    "resumen": "El conjunto colombiano había comenzado ganando, pero Japón reaccionó y consiguió el empate por intermedio de Kakeru Saito, al minuto 38. El delantero japonés",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a685330f42ceb961041d718a5f9044193a9a9675"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/militar-pensionado-murio-tras-ser-arrollado-por-una-moto-en-caribe-verde",
+    "titular": "Militar pensionado murió tras ser arrollado por una moto en Caribe Verde",
+    "fecha_publicacion": "2026-12-04T11:38:00-05:00",
+    "resumen": "Su deceso se produjo en el Camino Adelita de Char.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ca731070865dbb40dc358ca306d2124ac3dc88e5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cuatro-sicarios-irrumpieron-en-vivienda-en-altos-de-jesus-un-hombre-muerto-y-una-mujer",
+    "titular": "Cuatro sicarios irrumpieron en vivienda en Altos de Jesús: un hombre muerto y una mujer herida",
+    "fecha_publicacion": "2026-12-04T11:36:00-05:00",
+    "resumen": "A las 3 a.m. de este viernes 4 de diciembre.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8e9b4a1f9df60926ad2398772860170a52c5e0af"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/no-me-hagan-nada-yo-les-entrego-todo-lo-ultimo-que-alcanzo-decir-elkin-azuero-ante-de",
+    "titular": "\"No me hagan nada, yo les entrego todo\": lo último que alcanzó a decir Elkin Azuero ante de ser baleado",
+    "fecha_publicacion": "2026-12-04T11:32:00-05:00",
+    "resumen": "Desde hacía cuatro meses había tomado como rutina hacer deporte en el Parque 'Cristo Rey', en el barrio El Golf.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "El Golf",
+    "estado": "pendiente",
+    "id": "42884e60fb4ab791fd9df64d364e830dc5fdf971"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cae-en-el-norte-alias-mono-stiven-investigado-por-homicidios-y-concierto-para-delinquir",
+    "titular": "Cae en el norte alias 'Mono Stiven', investigado por homicidios y concierto para delinquir",
+    "fecha_publicacion": "2026-12-04T11:28:01-05:00",
+    "resumen": "Señalado cabecilla de 'Los Pepes' que reside en el barrio Miramar. Tiene 13 anotaciones judiciales.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Miramar",
+    "estado": "pendiente",
+    "id": "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/trabajamos-con-el-credo-en-la-boca-cinco-barberos-asesinados-entre-agosto-y-diciembre-en-barranquilla-y-su-area-metropolitana/",
+    "titular": "“Trabajamos con el credo en la boca”: cinco barberos asesinados entre agosto y diciembre en Barranquilla y su Área Metropolitana",
+    "fecha_publicacion": "2026-12-04T10:45:18-05:00",
+    "resumen": "Entre el pasado mes de agosto y los días que corren de diciembre se han reportado dicho número de homicidios, cuyos móviles no han sido determinados todavía, pero sin descartarse que hayan tenido que ver con temas extorsivos. “Se sigue trabajando, guerreándola día a día para subsistir, eso sí, con…",
+    "fecha_captura": "2026-12-04T14:41:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "61fa30ac1ec4df09450cf28bd2526159bd71999e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/barranquilla-reforzara-controles-contra-el-parrillero-hombre-tras-dos-homicidios-en-el-norte/",
+    "titular": "Barranquilla reforzará controles contra el parrillero hombre tras dos homicidios en el norte - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T10:30:19-05:00",
+    "resumen": "El anuncio fue hecho por el jefe de la Oficina de Seguridad Ciudadana, el coronel retirado Nicolás Aníbal Martín Eljadue, quien lamentó los crímenes de Elkin",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "44c101f69ed9fb6cc430bd6d47238910052ea358"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/le-dispararon-por-la-espalda-para-robarle-una-cadena-de-oro-asi-asesinaron-al-ingeniero-en-el-golf/",
+    "titular": "Le dispararon por la espalda para robarle una cadena de oro: así asesinaron al ingeniero en El Golf - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T10:24:51-05:00",
+    "resumen": "El ataque ocurrió la noche del jueves en la carrera 59B entre calles 79 y 80. De acuerdo con la reconstrucción preliminar del CTI de la Fiscalía, dos hombres",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ccc197ba108bd573d4e8d8ceb1d4fc4694f984bc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/operacion-firmeza-deja-dos-capturados-y-un-aprehendido-del-frente-jaime-martinez-senalados-por-siete-atentados-en-cali-y-el-peaje-estambul/",
+    "titular": "Operación Firmeza deja dos capturados y un aprehendido del frente Jaime Martínez señalados por siete atentados en Cali y el peaje Estambul - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T10:14:41-05:00",
+    "resumen": "De acuerdo con el pronunciamiento oficial del Gobierno nacional y reportes de la Fuerza Pública, los detenidos integrarían esa estructura de las disidencias",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d0969e90ccb78f1e3a52532dd2cbe14047016675"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ingeniero-civil-asesinado-en-el-parque-cristo-rey-en-el-golf-le-robaron-una-cadena-de",
+    "titular": "A ingeniero civil asesinado en el parque ‘Cristo Rey’, en El Golf, le robaron una cadena de oro",
+    "fecha_publicacion": "2026-12-04T10:07:00-05:00",
+    "resumen": "Es el segundo homicidio en medio de un atraco en el norte de Barranquilla.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6b28959246f2d5c1d368f7c595348c772714131f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/autoridades-reforzaran-controles-por-asesinatos-en-zonas-donde-esta-prohibido-parrillero",
+    "titular": "Autoridades reforzarán controles por asesinatos en zonas donde está prohibido parrillero hombre",
+    "fecha_publicacion": "2026-12-04T10:03:00-05:00",
+    "resumen": "El jefe de la Oficina de Seguridad Ciudadana de Barranquilla, el coronel retirado Nicolás Martín, lamentó los crímenes de Elkin Jair Azuero Orjuela y Hamzad Jaseeff Castro.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "495e0a20293508d8bca6355e58bd7e84f13fdefe"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-barbero-en-soledad-el-tercero-en-el-area-metropolitana-en-menos-de-48-horas",
+    "titular": "Asesinan a barbero en Soledad, el tercero en el área metropolitana en menos de 48 horas",
+    "fecha_publicacion": "2026-12-04T09:29:13-05:00",
+    "resumen": "La víctima fue identificada como José Luis Meza Estrada, de 27 años de edad. Le propinaron cuatro disparos.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bc2cf2c5094462cbd569897c972ede9a59fa8fdd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/doble-homicidio-en-villa-del-rey-asesinan-a-una-pareja-dentro-de-su-vivienda/",
+    "titular": "Doble homicidio en Villa del Rey: asesinan a una pareja dentro de su vivienda - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T09:21:52-05:00",
+    "resumen": "El reporte inicial señala que en el ataque se habrían realizado más de 60 disparos. Las circunstancias en las que ocurrió el doble homicidio son materia de",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dfa260d741e8ddae97170b24ae13ba5905515def"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/32-capturados-en-el-atlantico-caen-presuntos-integrantes-de-los-costenos-y-los-del-freseo/",
+    "titular": "32 capturados en el Atlántico: caen presuntos integrantes de ‘Los Costeños’ y ‘Los del Freseo’ - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T09:00:22-05:00",
+    "resumen": "La intervención fue desarrollada por el Departamento de Policía Atlántico como parte del primer Bloque Operacional de Seguridad Urbana y Defensa. Más de 140",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2d3a5a2fc2ea7085ebbf6a348f35186d67b4309b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/siete-capturados-y-arsenal-incautado-tras-la-desarticulacion-de-la-mafia-vallenata/",
+    "titular": "Siete capturados y arsenal incautado tras la desarticulación de “La Mafia Vallenata”. - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T08:55:37-05:00",
+    "resumen": "Valledupar. En el marco de las acciones contra las estructuras delincuenciales que afectan la seguridad ciudadana, la Policía Nacional logró la captura en",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "167e3d1099923d468ce18d5053aa48533017abc1"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/hombre-fue-asesinado-a-bala-durante-un-presunto-atraco-en-el-barrio-el-golf-en-barranquilla",
+    "titular": "Hombre fue asesinado a bala durante un presunto atraco en el barrio El Golf, en Barranquilla",
+    "fecha_publicacion": "2026-12-04T08:47:00-05:00",
+    "resumen": "Un nuevo hecho de violencia se registrÃ³ en el norte de Barranquilla. Un hombre de 52 aÃ±os fue asesinado a tiros durante la noche del jueves 3 de diciembre, en un parque del barrio El Golf, al parecer, en medio de un hurto.",
+    "fecha_captura": "2026-12-04T14:41:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Golf",
+    "estado": "pendiente",
+    "id": "1745176a6278eaf650b4448f5ff07301a8bab1cd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/galapa-adopta-medidas-para-regular-el-uso-de-polvora-durante-las-festividades-de-fin-de-ano/",
+    "titular": "Galapa adopta medidas para regular el uso de pólvora durante las festividades de fin de año - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T08:46:39-05:00",
+    "resumen": "Mediante el Decreto 132 del 19 de noviembre de 2026, la Alcaldía establece controles para la fabricación, comercialización, transporte y manipulación de",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f2aa541d7dba538e84d29835fc16396daf5bb408"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/expulsan-de-cartagena-a-52-ciudadanos-venezolanos-que-acumulaban-275-medidas-correctivas/",
+    "titular": "Expulsan de Cartagena a 52 ciudadanos venezolanos que acumulaban 275 medidas correctivas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T08:45:00-05:00",
+    "resumen": "El procedimiento fue realizado mediante un operativo coordinado entre Migración Colombia, la Policía Nacional y las autoridades locales. Entre las conductas",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1207bb85b08d40b63a25431a27bd28d193ab8a35"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/diputado-federico-ucros-cuestiona-demora-de-la-policia-tras-ataque-a-bala-en-el-parque-el-golf/",
+    "titular": "Diputado Federico Ucrós cuestiona demora de la Policía tras ataque a bala en el parque El Golf",
+    "fecha_publicacion": "2026-12-04T08:38:17-05:00",
+    "resumen": "El diputado del Atlántico Federico Ucros cuestionó la demora en la reacción de la Policía tras el ataque a bala contra un hombre en el parque El Golf, en el norte de Barranquilla. En declaraciones a Emisora Atlántico, el asambleísta también expresó su indignación por la indiferencia de las…",
+    "fecha_captura": "2026-12-04T14:41:15-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "166f3f423718b363339fb76c18fc849b121a2c6c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/padrastro-senalado-de-matar-a-nino-de-tres-anos-en-bogota-no-acepto-los-cargos/",
+    "titular": "Padrastro señalado de matar a niño de tres años en Bogotá no aceptó los cargos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T08:10:52-05:00",
+    "resumen": "Durante la audiencia de imputación, el ente acusador le atribuyó los delitos de homicidio agravado, violencia intrafamiliar agravada y acceso carnal abusivo",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "violencia_sexual",
+      "violencia_intrafamiliar"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2463017f46cb90a01bb9a36e095c8837c01dd956"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/madre-abrazo-el-cadaver-de-su-hijo-asesinado-cerca-de-los-mangos/",
+    "titular": "Madre abrazó el cadáver de su hijo asesinado cerca de Los Mangos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T06:08:03-05:00",
+    "resumen": "La víctima fue identificada como José Meza, quien murió en un ataque a tiros ocurrido a las afueras del parqueadero del conjunto residencial Los Mangos.",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "94de3106f7e50e92b7b5e6b5a8a37097f0f92a90"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/balacera-en-el-norte-de-barranquilla-atacan-a-tiros-a-un-hombre-cerca-del-parque-el-golf/",
+    "titular": "Balacera en el norte de Barranquilla: atacan a tiros a un hombre cerca del parque El Golf - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T06:05:57-05:00",
+    "resumen": "De acuerdo con la información preliminar, el hombre fue interceptado por sujetos que se movilizaban en una motocicleta. Los atacantes le dispararon en",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9a77d4cccae8868f2ea652287ba21c80647cc4f5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-ingeniero-civil-mientras-hacia-ejercicios-en-el-parque-cristo-rey-en-el-barrio",
+    "titular": "Asesinan a ingeniero civil mientras hacía ejercicios en el parque ‘Cristo Rey’, en el barrio El Golf",
+    "fecha_publicacion": "2026-12-04T05:41:54-05:00",
+    "resumen": "Otra vez sicarios en moto en zona prohibida de parrillero.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Golf",
+    "estado": "pendiente",
+    "id": "e0aab6411bd726a8c2e6f12b81f2243647839401"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-sin-vida-los-cuerpos-de-cuatro-personas-en-una-zona-rural-de-tibu",
+    "titular": "Hallan sin vida los cuerpos de cuatro personas en una zona rural de Tibú",
+    "fecha_publicacion": "2026-12-04T05:24:36-05:00",
+    "resumen": "En la zona hacen presencia el Ejército de Liberación Nacional (ELN) y disidencias de las Fuerzas Armadas Revolucionarias de Colombia (FARC).",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/condenan-la-fiscalia-general-por-injusta-detencion-de-carlos-diago-en-2001",
+    "titular": "Condenan a la Fiscalía General por injusta detención de Carlos Diago en 2001",
+    "fecha_publicacion": "2026-12-03T22:14:12-05:00",
+    "resumen": "Para la época, el ingeniero eléctrico gerenció el Plan de Inversiones Prioritarias para la Costa Atlántica (Planiep), un proyecto para ampliar la infraestructura eléctrica en la Costa.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a758349e3b61b7562073c73b4e6962a93daed311"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ya-son-62-los-quemados-con-polvora-en-el-pais-en-tres-dias-de-diciembre-segun-ins",
+    "titular": "Ya son 62 los quemados con pólvora en el país en tres días de diciembre, según INS",
+    "fecha_publicacion": "2026-12-03T21:34:00-05:00",
+    "resumen": "Atlántico se mantiene con dos quemados.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4b26c94ab25a2369dfc53de133e42ebff0f78978"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/indira-lambis-habria-firmado-cinco-contratos-con-la-alcaldia-de-cartagena-por-1204-millones/",
+    "titular": "Indira Lambis habría firmado cinco contratos con la Alcaldía de Cartagena por $120,4 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T19:18:08-05:00",
+    "resumen": "La aparición de Indira Lambis durante la emergencia registrada en un almacén Éxito de Cartagena abrió un nuevo interrogante sobre sus vínculos con la",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2e08bf54570ca9192d89264ee19196fa872e16ac"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/pinedo-reconoce-crisis-de-seguridad-en-santa-marta-vivimos-un-momento-traumatico/",
+    "titular": "Pinedo reconoce crisis de seguridad en Santa Marta: «Vivimos un momento traumático» - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T19:16:44-05:00",
+    "resumen": "La inseguridad en Santa Marta volvió a ocupar el centro del debate público luego de que el alcalde Carlos Pinedo Cuello reconociera que la ciudad atraviesa un",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c9ab4039649392121ec459ec9417be68d7a098ef"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-ataques-con-drones-dejan-un-lider-social-muerto-y-tres-heridos-en-tibu",
+    "titular": "Dos ataques con drones dejan un líder social muerto y tres heridos en Tibú",
+    "fecha_publicacion": "2026-12-03T18:04:00-05:00",
+    "resumen": "El primer hecho ocurrió en la vereda La Selva y, el segundo, en el sector conocido como P30.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e4e2709854902b09b2c6d89d8c8dc99ebeb8d491"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/jep-cerro-caso-de-crimenes-de-guerra-y-lesa-humanidad-imputando-ocho-excomandantes-de",
+    "titular": "JEP cerró caso de crímenes de guerra y lesa humanidad imputando a ocho excomandantes de las FARC",
+    "fecha_publicacion": "2026-12-03T17:31:00-05:00",
+    "resumen": "Entre los imputados está Pastor Alape.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "84aa2959eec6f4535058f3e7e7b1c51eaeb6b833"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aumenta-seis-el-numero-de-heridos-por-atentado-en-san-vicente-del-caguan",
+    "titular": "Aumenta a seis el número de heridos por atentado en San Vicente del Caguán",
+    "fecha_publicacion": "2026-12-03T16:18:00-05:00",
+    "resumen": "El director de la Policía sostuvo que este ataque no solo atenta contra los uniformados, sino que afecta la seguridad de los colombianos.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9c63a46041887f66c4d7b76af8dc10e1f9e05f3b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/negro-ober-y-alias-keko-entre-los-ocho-presuntos-integrantes-del-bloque-resistencia-caribe-enviados-a-prision/",
+    "titular": "‘Negro Ober’ y alias ‘Keko’, entre los ocho presuntos integrantes del ‘Bloque Resistencia Caribe’ enviados a prisión - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T15:35:15-05:00",
+    "resumen": "Ocho presuntos integrantes del grupo delincuencial conocido como ‘Bloque Resistencia Caribe’ fueron cobijados con medida de aseguramiento en centro",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8f908dec2540ff81f6f9aa33c0238b757737ba0a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/imputan-cargos-presuntos-miembros-del-bloque-resistencia-caribe-entre-ellos-el-negro",
+    "titular": "Imputan cargos a presuntos miembros del 'Bloque Resistencia Caribe': entre ellos 'El Negro Ober' y 'Keko'",
+    "fecha_publicacion": "2026-12-03T15:27:00-05:00",
+    "resumen": "Señalados de extorsiones a comerciantes en la capital del Atlántico y su área metropolitana.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "170f75c8f6de75d15a26b6ba31a37b940cbab2b6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/son-cuatro-los-heridos-por-atentado-en-san-vicente-del-caguan-uno-es-patrullero",
+    "titular": "Son cuatro los heridos por atentado en San Vicente del Caguán: uno es patrullero",
+    "fecha_publicacion": "2026-12-03T14:38:00-05:00",
+    "resumen": "Así lo confirmó el Presidente Abelardo De La Espriella en su cuenta de X.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dba2e3e354c81ffa7f5ba583bb93d413aec57781"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/hallan-celulares-armas-blancas-y-droga-ocultos-en-paredes-y-techos-de-la-penitenciaria-el-bosque/",
+    "titular": "Hallan celulares, armas blancas y droga ocultos en paredes y techos de la Penitenciaría El Bosque - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T14:24:24-05:00",
+    "resumen": "Un operativo de control adelantado por la Policía Metropolitana de Barranquilla en la Penitenciaría El Bosque dejó al descubierto elementos prohibidos que",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "8a73a98d7f1aba00bc8d7fc7c60059ac71b2395c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ocultos-en-las-paredes-y-techos-encontraron-celulares-y-droga-en-celdas-de-la",
+    "titular": "Ocultos en las paredes y techos encontraron celulares y droga en celdas de la Penitenciaría El Bosque",
+    "fecha_publicacion": "2026-12-03T14:06:00-05:00",
+    "resumen": "Tras un operativo en el establecimiento carcelario.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "9b0bc0566817a03707e7c8def3e5694b9f6b326b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/ataque-con-explosivos-contra-patrulla-policial-en-caqueta-deja-varios-heridos-en-san-vicente-del-caguan/",
+    "titular": "Ataque con explosivos contra patrulla policial en Caquetá deja varios heridos en San Vicente del Caguán - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T12:53:17-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió al departamento del Caquetá este jueves 3 de diciembre, luego de que una motocicleta acondicionada con explosivos fuera",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ea62dab6ce9a43ff3e722f6bfaa69079522ae40f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/estaba-sentado-en-una-banca-cuando-le-dispararon-crimen-de-barbero-en-malambo",
+    "titular": "Estaba sentado en una banca cuando le dispararon: crimen de barbero en Malambo",
+    "fecha_publicacion": "2026-12-03T11:19:00-05:00",
+    "resumen": "Tenía 25 años de edad.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "564658d916ad89d6312f551474f679de693eab5c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-alias-joel-senalado-como-maximo-cabecilla-de-los-tiguerones-en-ecuador",
+    "titular": "Capturan a alias ‘Joel’, señalado como máximo cabecilla de ‘Los Tiguerones’, en Ecuador",
+    "fecha_publicacion": "2026-12-03T10:53:00-05:00",
+    "resumen": "Fue capturado en Itagüí, Antioquia.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0a76708c2f047620800f47af5d2fa2030767b6ca"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-padrastro-de-nino-de-3-anos-lo-abandono-sin-signos-vitales-en-hospital-de",
+    "titular": "Capturan a padrastro de niño de 3 años: lo abandonó sin signos vitales en hospital de Bogotá",
+    "fecha_publicacion": "2026-12-03T10:37:00-05:00",
+    "resumen": "El menor también presentaba signos de violencia.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1f9ccd73d2225a0b4135714587700563adf83196"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cobradiario-lo-asesinaron-bala-cuando-compartia-con-un-familiar-en-el-santuario",
+    "titular": "A cobradiario lo asesinaron a bala cuando compartía con un familiar en El Santuario",
+    "fecha_publicacion": "2026-12-03T10:05:00-05:00",
+    "resumen": "Un sicario se le acercó y le disparó en la cabeza.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Santuario",
+    "estado": "pendiente",
+    "id": "3b008051219b8193a5a59beec3d141db102480c2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-muerto-y-un-herido-deja-ataque-sicarial-en-el-eden-la-victima-mortal-era-un-barbero",
+    "titular": "Un muerto y un herido deja ataque sicarial en El Edén: la víctima mortal era un barbero",
+    "fecha_publicacion": "2026-12-03T09:51:50-05:00",
+    "resumen": "Se trata del segundo barbero asesinado en menos de 24 horas.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e0741ae0ae69d7dc1d92bea4fc4344a0b067bbd8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/de-ternera-a-combita-trasladan-a-carcel-de-maxima-seguridad-a-los-dos-procesados-por-toma-de-rehenes-en-exito-cartagena/",
+    "titular": "De Ternera a Cómbita: trasladan a cárcel de máxima seguridad a los dos procesados por toma de rehenes en Éxito Cartagena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T09:16:03-05:00",
+    "resumen": "Los dos hombres permanecían inicialmente en la cárcel de Ternera, en Cartagena, luego de que el pasado 30 de noviembre una juez de control de garantías les",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "48f67466ab791d58e6fd10311fd5d9baad69b72c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/03/policia-capturo-a-137-personas-y-saco-30-armas-de-fuego-de-las-calles-de-bolivar-en-noviembre/",
+    "titular": "Policía capturó a 137 personas y sacó 30 armas de fuego de las calles de Bolívar en noviembre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-03T08:46:49-05:00",
+    "resumen": "Con una ofensiva operacional encaminada a contrarrestar los delitos que afectan la seguridad y tranquilidad de los bolivarenses, la Policía Nacional cerró",
+    "fecha_captura": "2026-12-04T14:37:26-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7174d2f222eb97788747a8a3a99a01d231011158"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/trasladan-la-carcel-de-combita-los-dos-imputados-por-toma-de-rehenes-en-exito-cartagena",
+    "titular": "Trasladan a la cárcel de Cómbita a los dos imputados por toma de rehenes en Éxito Cartagena",
+    "fecha_publicacion": "2026-12-03T08:28:46-05:00",
+    "resumen": "Fueron motilados y uniformados.",
+    "fecha_captura": "2026-12-04T14:35:30-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7ded1351430609bc6ac36fd0f2d448badc0bfd22"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/sistema-de-c-maras-del-atl-ntico-debuta-con-megaoperativo-que-deja-m-s-de-30-capturados",
+    "titular": "Sistema de cÃ¡maras del AtlÃ¡ntico debuta con megaoperativo que deja mÃ¡s de 30 capturados",
+    "fecha_publicacion": "2026-12-03T08:21:00-05:00",
+    "resumen": "El nuevo Sistema Integrado de Emergencias y Seguridad (SIES) del AtlÃ¡ntico tuvo su primer gran despliegue operativo durante un megaoperativo de la PolicÃ­a Nacional",
+    "fecha_captura": "2026-12-04T14:41:16-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1520e8954869b2543bd3df2d560649e3e75dd176"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/sicario-asesino-de-un-disparo-a-un-cobradiario-mientras-compartia-con-un-familiar-en-carrizal-barranquilla/",
     "titular": "Sicario asesinó de un disparo a un cobradiario mientras compartía con un familiar en Carrizal, Barranquilla",

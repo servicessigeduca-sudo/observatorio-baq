@@ -1,5 +1,309 @@
 [
   {
+    "caso_id": "e5d40b8ca941",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "61fa30ac1ec4df09450cf28bd2526159bd71999e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/trabajamos-con-el-credo-en-la-boca-cinco-barberos-asesinados-entre-agosto-y-diciembre-en-barranquilla-y-su-area-metropolitana/",
+        "titular": "“Trabajamos con el credo en la boca”: cinco barberos asesinados entre agosto y diciembre en Barranquilla y su Área Metropolitana",
+        "nota": "61fa30ac1ec4df09450cf28bd2526159bd71999e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "d27c790cc76d",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "dfa260d741e8ddae97170b24ae13ba5905515def"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/doble-homicidio-en-villa-del-rey-asesinan-a-una-pareja-dentro-de-su-vivienda/",
+        "titular": "Doble homicidio en Villa del Rey: asesinan a una pareja dentro de su vivienda - Diario La Libertad.",
+        "nota": "dfa260d741e8ddae97170b24ae13ba5905515def"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "90ccdf5c2a10",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": "Barranquilla",
+    "barrio": "Miramar",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/cae-en-el-norte-alias-mono-stiven-investigado-por-homicidios-y-concierto-para-delinquir",
+        "titular": "Cae en el norte alias 'Mono Stiven', investigado por homicidios y concierto para delinquir",
+        "nota": "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "80d62a9cff85",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "94de3106f7e50e92b7b5e6b5a8a37097f0f92a90"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/madre-abrazo-el-cadaver-de-su-hijo-asesinado-cerca-de-los-mangos/",
+        "titular": "Madre abrazó el cadáver de su hijo asesinado cerca de Los Mangos - Diario La Libertad.",
+        "nota": "94de3106f7e50e92b7b5e6b5a8a37097f0f92a90"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "7981ce18cd46",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hallan-sin-vida-los-cuerpos-de-cuatro-personas-en-una-zona-rural-de-tibu",
+        "titular": "Hallan sin vida los cuerpos de cuatro personas en una zona rural de Tibú",
+        "nota": "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "2681365764ad",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "bc2cf2c5094462cbd569897c972ede9a59fa8fdd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-barbero-en-soledad-el-tercero-en-el-area-metropolitana-en-menos-de-48-horas",
+        "titular": "Asesinan a barbero en Soledad, el tercero en el área metropolitana en menos de 48 horas",
+        "nota": "bc2cf2c5094462cbd569897c972ede9a59fa8fdd"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "7445f63c8da1"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "267841dc13c4",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8e9b4a1f9df60926ad2398772860170a52c5e0af"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/cuatro-sicarios-irrumpieron-en-vivienda-en-altos-de-jesus-un-hombre-muerto-y-una-mujer",
+        "titular": "Cuatro sicarios irrumpieron en vivienda en Altos de Jesús: un hombre muerto y una mujer herida",
+        "nota": "8e9b4a1f9df60926ad2398772860170a52c5e0af"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "fed26443523e",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "e4e2709854902b09b2c6d89d8c8dc99ebeb8d491"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dos-ataques-con-drones-dejan-un-lider-social-muerto-y-tres-heridos-en-tibu",
+        "titular": "Dos ataques con drones dejan un líder social muerto y tres heridos en Tibú",
+        "nota": "e4e2709854902b09b2c6d89d8c8dc99ebeb8d491"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "9db51f9bcd46",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "9c63a46041887f66c4d7b76af8dc10e1f9e05f3b",
+      "dba2e3e354c81ffa7f5ba583bb93d413aec57781"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/son-cuatro-los-heridos-por-atentado-en-san-vicente-del-caguan-uno-es-patrullero",
+        "titular": "Son cuatro los heridos por atentado en San Vicente del Caguán: uno es patrullero",
+        "nota": "dba2e3e354c81ffa7f5ba583bb93d413aec57781"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/aumenta-seis-el-numero-de-heridos-por-atentado-en-san-vicente-del-caguan",
+        "titular": "Aumenta a seis el número de heridos por atentado en San Vicente del Caguán",
+        "nota": "9c63a46041887f66c4d7b76af8dc10e1f9e05f3b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "667298c432bb",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": "Barranquilla",
+    "barrio": "El Santuario",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "3b008051219b8193a5a59beec3d141db102480c2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/cobradiario-lo-asesinaron-bala-cuando-compartia-con-un-familiar-en-el-santuario",
+        "titular": "A cobradiario lo asesinaron a bala cuando compartía con un familiar en El Santuario",
+        "nota": "3b008051219b8193a5a59beec3d141db102480c2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.94585,
+    "lon": -74.80224,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "5f732681775a",
     "tipo": "homicidio",
     "tipos": [
@@ -51,8 +355,42 @@
         "nota": "767b35cf4e3f0776f0af17c61af57e04fd8d3593"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "1a3ffe208b9f"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "1a3ffe208b9f",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "e0741ae0ae69d7dc1d92bea4fc4344a0b067bbd8"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-muerto-y-un-herido-deja-ataque-sicarial-en-el-eden-la-victima-mortal-era-un-barbero",
+        "titular": "Un muerto y un herido deja ataque sicarial en El Edén: la víctima mortal era un barbero",
+        "nota": "e0741ae0ae69d7dc1d92bea4fc4344a0b067bbd8"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3654f25ccc2e"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
@@ -141,8 +479,10 @@
         "nota": "afd6367cd74a5d49818bf30bfc2aaad730d19796"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "2681365764ad"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -827,19 +1167,33 @@
       "homicidio",
       "hurto_motos",
       "hurto_comercio",
-      "hurto_personas"
+      "hurto_personas",
+      "lesiones"
     ],
     "fecha": "2026-11-30",
     "municipio": "Barranquilla",
-    "barrio": null,
+    "barrio": "El Golf",
     "medios": [
+      "CTV Barranquilla",
       "Diario La Libertad",
+      "Emisora Atlántico",
+      "Impacto News",
       "Zona Cero"
     ],
     "notas": [
+      "1020256bec40abaf9f4f7b4dedf79a5913991a23",
+      "166f3f423718b363339fb76c18fc849b121a2c6c",
+      "1745176a6278eaf650b4448f5ff07301a8bab1cd",
       "40f4e21c516e304980783c163e94da8b39b4419c",
+      "42884e60fb4ab791fd9df64d364e830dc5fdf971",
+      "44c101f69ed9fb6cc430bd6d47238910052ea358",
+      "495e0a20293508d8bca6355e58bd7e84f13fdefe",
       "6a0992ebc0a2c7f8b576b128a92d9edb41c4f9f3",
+      "6b28959246f2d5c1d368f7c595348c772714131f",
+      "70349ca627458b4fd2a4e022b081864226107339",
       "ae6e50cd94d8c2787d43ec6c77745faa54afb031",
+      "ccc197ba108bd573d4e8d8ceb1d4fc4694f984bc",
+      "e0aab6411bd726a8c2e6f12b81f2243647839401",
       "e0f8516ed1c13e76903b960a26ee86182864661a"
     ],
     "fuentes": [
@@ -866,6 +1220,66 @@
         "url": "https://zonacero.com/judiciales/10-millones-de-recompensa-por-informacion-sobre-homicidio-de-comerciante-y-hurto-local",
         "titular": "$10 millones de recompensa por información sobre homicidio de comerciante y hurto a local de celulares, en el norte",
         "nota": "ae6e50cd94d8c2787d43ec6c77745faa54afb031"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-ingeniero-civil-mientras-hacia-ejercicios-en-el-parque-cristo-rey-en-el-barrio",
+        "titular": "Asesinan a ingeniero civil mientras hacía ejercicios en el parque ‘Cristo Rey’, en el barrio El Golf",
+        "nota": "e0aab6411bd726a8c2e6f12b81f2243647839401"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/diputado-federico-ucros-cuestiona-demora-de-la-policia-tras-ataque-a-bala-en-el-parque-el-golf/",
+        "titular": "Diputado Federico Ucrós cuestiona demora de la Policía tras ataque a bala en el parque El Golf",
+        "nota": "166f3f423718b363339fb76c18fc849b121a2c6c"
+      },
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/hombre-fue-asesinado-a-bala-durante-un-presunto-atraco-en-el-barrio-el-golf-en-barranquilla",
+        "titular": "Hombre fue asesinado a bala durante un presunto atraco en el barrio El Golf, en Barranquilla",
+        "nota": "1745176a6278eaf650b4448f5ff07301a8bab1cd"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/autoridades-reforzaran-controles-por-asesinatos-en-zonas-donde-esta-prohibido-parrillero",
+        "titular": "Autoridades reforzarán controles por asesinatos en zonas donde está prohibido parrillero hombre",
+        "nota": "495e0a20293508d8bca6355e58bd7e84f13fdefe"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ingeniero-civil-asesinado-en-el-parque-cristo-rey-en-el-golf-le-robaron-una-cadena-de",
+        "titular": "A ingeniero civil asesinado en el parque ‘Cristo Rey’, en El Golf, le robaron una cadena de oro",
+        "nota": "6b28959246f2d5c1d368f7c595348c772714131f"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/le-dispararon-por-la-espalda-para-robarle-una-cadena-de-oro-asi-asesinaron-al-ingeniero-en-el-golf/",
+        "titular": "Le dispararon por la espalda para robarle una cadena de oro: así asesinaron al ingeniero en El Golf - Diario La Libertad.",
+        "nota": "ccc197ba108bd573d4e8d8ceb1d4fc4694f984bc"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/barranquilla-reforzara-controles-contra-el-parrillero-hombre-tras-dos-homicidios-en-el-norte/",
+        "titular": "Barranquilla reforzará controles contra el parrillero hombre tras dos homicidios en el norte - Diario La Libertad.",
+        "nota": "44c101f69ed9fb6cc430bd6d47238910052ea358"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/no-me-hagan-nada-yo-les-entrego-todo-lo-ultimo-que-alcanzo-decir-elkin-azuero-ante-de",
+        "titular": "\"No me hagan nada, yo les entrego todo\": lo último que alcanzó a decir Elkin Azuero ante de ser baleado",
+        "nota": "42884e60fb4ab791fd9df64d364e830dc5fdf971"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/no-me-haga-nada-le-doy-todo-rogo-elkin-azuero-antes-de-que-lo-asesinaran-en-atraco-al-norte-de-barranquilla/",
+        "titular": "“No me haga nada, le doy todo”, rogó Elkin Azuero antes de que lo asesinaran en atraco al norte de Barranquilla",
+        "nota": "1020256bec40abaf9f4f7b4dedf79a5913991a23"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/ingeniero-fue-asesinado-durante-un-presunto-atraco-mientras-hacia-ejercicio-en-el-norte-de-barranquilla/",
+        "titular": "Ingeniero fue asesinado durante un presunto atraco mientras hacía ejercicio en el norte de Barranquilla - Diario La Libertad.",
+        "nota": "70349ca627458b4fd2a4e022b081864226107339"
       }
     ],
     "estado": "posible_duplicado",
