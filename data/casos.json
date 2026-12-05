@@ -1,5 +1,64 @@
 [
   {
+    "caso_id": "aa50fc5fbc7b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-05",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "daac80305ccd84fa213e23464319a7c21149edbc"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/mayores-controles-policiales-exige-la-ciudadania-para-atacar-inseguridad-en-el-norte",
+        "titular": "Mayores controles policiales exige la ciudadanía para atacar inseguridad en el norte",
+        "nota": "daac80305ccd84fa213e23464319a7c21149edbc"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "637aa6ef1a68",
+    "tipo": "hurto_motos",
+    "tipos": [
+      "hurto_motos"
+    ],
+    "fecha": "2026-12-05",
+    "municipio": "Barranquilla",
+    "barrio": "La Pradera",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "b02b8539382e52e47c9b46af992ccf05edee842c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/ciudadania-denuncia-que-atracadores-en-moto-estan-madrugando-para-hacerse-su-diciembre-en-el-barrio-la-pradera-barranquilla/",
+        "titular": "Ciudadanía denuncia que atracadores en moto están madrugando para “hacerse su diciembre” en el barrio La Pradera, Barranquilla",
+        "nota": "b02b8539382e52e47c9b46af992ccf05edee842c"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "e5d40b8ca941",
     "tipo": "homicidio",
     "tipos": [
@@ -138,6 +197,35 @@
         "url": "https://zonacero.com/judiciales/hallan-sin-vida-los-cuerpos-de-cuatro-personas-en-una-zona-rural-de-tibu",
         "titular": "Hallan sin vida los cuerpos de cuatro personas en una zona rural de Tibú",
         "nota": "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "4aefe6d7200f",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-04",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "ce9576a0a29583ef2d1bd933815a026b0dd1b20a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/04/se-robaron-el-estado-de-la-espriella-acusa-al-gobierno-petro-de-depredar-los-recursos-publicos-y-abandonar-a-la-fuerza-publica/",
+        "titular": "“¡Se robaron el Estado!”: De la Espriella acusa al gobierno Petro de depredar los recursos públicos y abandonar a la Fuerza Pública - Diario La Libertad.",
+        "nota": "ce9576a0a29583ef2d1bd933815a026b0dd1b20a"
       }
     ],
     "estado": "pendiente",
@@ -316,7 +404,8 @@
       "Impacto News"
     ],
     "notas": [
-      "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7"
+      "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7",
+      "719556126457c147ebb1eaf6bb01cdbaf2cca045"
     ],
     "fuentes": [
       {
@@ -324,6 +413,12 @@
         "url": "https://impactonews.co/sicario-asesino-de-un-disparo-a-un-cobradiario-mientras-compartia-con-un-familiar-en-carrizal-barranquilla/",
         "titular": "Sicario asesinó de un disparo a un cobradiario mientras compartía con un familiar en Carrizal, Barranquilla",
         "nota": "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/decirle-al-sicario-que-dios-lo-perdona-yo-lo-perdono-hermano-del-hombre-asesinado-en-la-sala-de-su-casa-en-carrizal-barranquilla/",
+        "titular": "“Decirle al sicario que Dios lo perdona, yo lo perdono”: hermano del hombre asesinado en la sala de su casa en Carrizal, Barranquilla",
+        "nota": "719556126457c147ebb1eaf6bb01cdbaf2cca045"
       }
     ],
     "estado": "pendiente",
@@ -394,6 +489,36 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "014b5c71091b",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-03",
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "75df07959b6a026c4b5cfb073494efa717dbbe4e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/quiero-ver-sangre-el-chat-en-telefono-incautado-presunto-autor-de-atentado-olimpica",
+        "titular": "“Quiero ver sangre”: el chat en teléfono incautado a presunto autor de atentado a Olímpica",
+        "nota": "75df07959b6a026c4b5cfb073494efa717dbbe4e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.976,
+    "lon": -74.78683,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "fbf007b80746",
@@ -1182,6 +1307,7 @@
     ],
     "notas": [
       "1020256bec40abaf9f4f7b4dedf79a5913991a23",
+      "14a13c29fbfb672684c537c35d7f21b690cd9aae",
       "166f3f423718b363339fb76c18fc849b121a2c6c",
       "1745176a6278eaf650b4448f5ff07301a8bab1cd",
       "40f4e21c516e304980783c163e94da8b39b4419c",
@@ -1280,6 +1406,12 @@
         "url": "https://diariolalibertad.com/2026/12/04/ingeniero-fue-asesinado-durante-un-presunto-atraco-mientras-hacia-ejercicio-en-el-norte-de-barranquilla/",
         "titular": "Ingeniero fue asesinado durante un presunto atraco mientras hacía ejercicio en el norte de Barranquilla - Diario La Libertad.",
         "nota": "70349ca627458b4fd2a4e022b081864226107339"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/ingeniero-asesinado-en-el-golf-intento-huir-de-un-atraco-lo-que-se-sabe/",
+        "titular": "Ingeniero asesinado en El Golf intentó huir de un atraco: lo que se sabe",
+        "nota": "14a13c29fbfb672684c537c35d7f21b690cd9aae"
       }
     ],
     "estado": "posible_duplicado",

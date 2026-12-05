@@ -1,6 +1,433 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/juez-ordena-a-matador-retirar-publicaciones-contra-la-primera-dama-ana-lucia-pineda-en-un-plazo-de-48-horas/",
+    "titular": "Juez ordena a ‘Matador’ retirar publicaciones contra la primera dama Ana Lucía Pineda en un plazo de 48 horas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T13:41:19-05:00",
+    "resumen": "El Juzgado Cuarto de Causas Mixtas de Barranquilla ordenó al caricaturista Julio César González, conocido como ‘Matador’, retirar en un plazo máximo de 48",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3ab076046cd9af6c4054c40546725ac286b7efd2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/fallecio-docente-juan-cubillos-tras-ser-victima-de-un-asalto-en-engativa-bogota/",
+    "titular": "Falleció docente Juan Cubillos tras ser víctima de un asalto en Engativá, Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T13:35:55-05:00",
+    "resumen": "La secretaria de Educación de Bogotá, Julia Rubiano, confirmó este sábado 5 de diciembre de 2026 el fallecimiento del docente Juan Cubillos, quien resultó",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "122216a4981975d59512a74f74349e75cd4c00c4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/video-operacion-contra-el-clan-del-golfo-en-andes-antioquia-deja-un-muerto-y-dos-capturados/",
+    "titular": "Video: Operación contra el Clan del Golfo en Andes, Antioquia, deja un muerto y dos capturados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T13:30:30-05:00",
+    "resumen": "En desarrollo de operaciones militares contra los grupos armados ilegales, tropas del Ejército Nacional, en coordinación con la Policía Nacional, sostuvieron",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a4d8fe3688154ace0190f5cfa789b9a9bdea6578"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/hombre-muere-en-el-acto-tras-chocar-violentamente-su-moto-contra-un-poste-en-la-via-candelaria-carreto-atlantico/",
+    "titular": "Hombre muere en el acto tras chocar violentamente su moto contra un poste en la vía Candelaria-Carreto, Atlántico",
+    "fecha_publicacion": "2026-12-05T13:00:26-05:00",
+    "resumen": "No se tienen pistas claras aún sobre qué produjo que el hoy occiso colisionara contra la estructura de concreto. Luego de chocar de forma violenta contra un poste de luz, momentos en que conducía una motocicleta, el hombre identificado como Ulfan Manuel Soto Giraldo pereció en el acto. Este…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e179a33495f0c43a079a548460c85987ab74c591"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/asesinan-a-intendente-de-la-policia-en-el-mercado-publico-de-santa-marta-dos-personas-resultaron-heridas/",
+    "titular": "Asesinan a intendente de la Policía en el Mercado Público de Santa Marta: dos personas resultaron heridas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T12:56:41-05:00",
+    "resumen": "Un ataque armado registrado este sábado 5 de diciembre de 2026 en el Mercado Público de Santa Marta cobró la vida de Ángel Flórez, intendente de la Policía",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d38f6d8732fb2944eb1beeffa0ea22dfa04b97c8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mayores-controles-policiales-exige-la-ciudadania-para-atacar-inseguridad-en-el-norte",
+    "titular": "Mayores controles policiales exige la ciudadanía para atacar inseguridad en el norte",
+    "fecha_publicacion": "2026-12-05T12:25:00-05:00",
+    "resumen": "Luego de registrarse esta semana dos homicidios en medio de asaltos.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "daac80305ccd84fa213e23464319a7c21149edbc"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/decirle-al-sicario-que-dios-lo-perdona-yo-lo-perdono-hermano-del-hombre-asesinado-en-la-sala-de-su-casa-en-carrizal-barranquilla/",
+    "titular": "“Decirle al sicario que Dios lo perdona, yo lo perdono”: hermano del hombre asesinado en la sala de su casa en Carrizal, Barranquilla",
+    "fecha_publicacion": "2026-12-05T11:26:32-05:00",
+    "resumen": "El familiar de esta víctima de las balas, de quien se dice extraoficialmente que habría sido confundida por el homicida, también contó que su hermano vivía unos días felices, pues su hija recibiría grado la próxima semana. Por: Iván Peña. Con un dolor que horada su corazón, aunque sus palabras no…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "719556126457c147ebb1eaf6bb01cdbaf2cca045"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/familia-de-luicelys-perdomo-denuncia-presuntos-maltratos-antes-de-su-asesinato-en-cartagena-y-pide-investigar-a-su-expareja/",
+    "titular": "Familia de Luicelys Perdomo denuncia presuntos maltratos antes de su asesinato en Cartagena y pide investigar a su expareja - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T11:21:16-05:00",
+    "resumen": "Nuevos elementos conocidos por la familia de Luicelys Guadalupe Perdomo, la joven asesinada a tiros en el barrio Ternera, en Cartagena, podrían aportar",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "violencia_intrafamiliar"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Ternera",
+    "estado": "pendiente",
+    "id": "b9d2f9aacbc84ffa4ca75483bcaf67d836e426f2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/motociclista-murio-tras-colisionar-con-un-poste-en-la-candelaria-carreto",
+    "titular": "Motociclista murió tras colisionar con un poste en la vía Candelaria- Carreto",
+    "fecha_publicacion": "2026-12-05T10:53:00-05:00",
+    "resumen": "A las 4:30 de la mañana de este sábado.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6c4af6146ed1598c2e05c7a3d9a0e522c930f336"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/sicario-asesino-a-un-vigilante-informal-dentro-de-su-vivienda-en-el-barrio-carrizal-de-barranquilla/",
+    "titular": "Sicario asesinó a un vigilante informal dentro de su vivienda en el barrio Carrizal de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T10:35:11-05:00",
+    "resumen": "De acuerdo con las primeras informaciones, la víctima se encontraba preparándose para salir a trabajar durante la noche como vigilante informal, cuando un",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "22422984bc4b92c0d57b89c8fe103f7affde60d0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cinco-policias-heridos-en-ataque-con-drones-en-zona-rural-de-pueblo-rico-risaralda",
+    "titular": "Cinco policías heridos en ataque con drones en zona rural de Pueblo Rico, Risaralda",
+    "fecha_publicacion": "2026-12-05T10:28:00-05:00",
+    "resumen": "El Presidente Abelardo De La Espriella condenó la acción terrorista.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d4c1709d4bee1e07d45bb87fdbae96153fe988eb"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policia-capturo-en-soledad-a-mujer-senalada-con-el-alias-de-charon-por-supuestamente-integrar-un-grupo-delincuencial/",
+    "titular": "Policía capturó a mujer señalada como alias Charon por, supuestamente, integrar grupo delincuencial que opera en Soledad y Barranquilla",
+    "fecha_publicacion": "2026-12-05T10:18:18-05:00",
+    "resumen": "La joven fue detenida en una vivienda que las autoridades policiales señalan como un centro de acopio que el combo delincuencial urbano utilizaría para guardar y distribuir armamento y sustancias alucinógenas. En el marco de la puesta en marcha del plan denominado ‘Sin Tregua al Delito’, la…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c272de5e301a265328196045dcb5aa4d4dd994cb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/capturan-a-alias-mono-stiven-en-medio-de-operativo-tras-homicidio-de-ingeniero-en-el-norte-de-barranquilla/",
+    "titular": "Capturan a alias ‘Mono Stiven’ en medio de operativo tras homicidio de ingeniero en el norte de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T10:15:45-05:00",
+    "resumen": "Un procedimiento de la Policía Metropolitana de Barranquilla permitió la captura de Stiven Javier Márquez Pertuz, de 27 años, conocido con el alias de ‘Mono",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6f12169a67405200ea77516933ac557649601538"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/condenan-en-espana-11-anos-de-carcel-hombre-que-abuso-de-su-cunada-procedente-de",
+    "titular": "Condenan en España a 11 años de cárcel a hombre que abusó de su cuñada procedente de Colombia",
+    "fecha_publicacion": "2026-12-05T09:54:00-05:00",
+    "resumen": "El procesado la violó en varias ocasiones.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "85f780342da4af69ce55fc2acb3a2b0c0036a965"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/ciudadania-denuncia-que-atracadores-en-moto-estan-madrugando-para-hacerse-su-diciembre-en-el-barrio-la-pradera-barranquilla/",
+    "titular": "Ciudadanía denuncia que atracadores en moto están madrugando para “hacerse su diciembre” en el barrio La Pradera, Barranquilla",
+    "fecha_publicacion": "2026-12-05T09:33:22-05:00",
+    "resumen": "Para nadie es un secreto que, cuando se adentra diciembre, la delincuencia en los barrios se incrementa y no tiene reparo alguno, hurtando los atracadores lo que puedan y a quien sea. El viejo adagio popular que reza: “Al que madruga, Dios lo ayuda”, no parece ser suficiente para blindar a muchos…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [
+      "hurto_motos"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "La Pradera",
+    "estado": "pendiente",
+    "id": "b02b8539382e52e47c9b46af992ccf05edee842c"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/juez-en-barranquilla-ordeno-a-matador-retirar-publicaciones-consideradas-violencia-digital-contra-la-primera-dama-de-colombia/",
+    "titular": "Juez en Barranquilla ordenó a Matador retirar publicaciones consideradas violencia digital contra la primera dama de Colombia",
+    "fecha_publicacion": "2026-12-05T08:55:22-05:00",
+    "resumen": "El caricaturista tiene 48 horas para retirar seis mensajes descalificativos dirigidos a Ana Lucía Pineda. Sin embargo, el despacho judicial dejó claro que los cuestionamientos sobre las donaciones a damnificados siguen amparados por la libertad de expresión. Por: Iván Peña Ropaín. Un nuevo…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "78c1951739d857366a05ad238f08b09fd0894a47"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicario-irrumpio-en-vivienda-en-carrizal-y-asesino-bala-un-hombre",
+    "titular": "Sicario irrumpió en vivienda en Carrizal y asesinó a bala ‎a un hombre",
+    "fecha_publicacion": "2026-12-05T08:32:00-05:00",
+    "resumen": "La víctima tenía 37 años.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "724b65499fe4daf38fd670ec3c1be88d0d1a91b7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/con-uniformados-de-la-policia-y-el-ejercito-se-dio-pie-al-plan-navidad-que-se-toma-a-barranquilla/",
+    "titular": "Con uniformados de la Policía y el Ejército, se dio pie al ‘Plan Navidad’, que se toma a Barranquilla",
+    "fecha_publicacion": "2026-12-05T07:28:46-05:00",
+    "resumen": "Por lo que se ha conocido de manera preliminar, en este primer operativo puesto en marcha se dieron algunas capturas de sujetos que, al parecer, son requeridos por la justicia, lo que deberán informar las autoridades competentes. Por: Iván Peña Ropaín. La noche del viernes 4 de diciembre,…",
+    "fecha_captura": "2026-12-05T14:06:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a2ce26188588f9b71f8d218e61ea62f869df1719"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/se-robaron-el-estado-de-la-espriella-acusa-al-gobierno-petro-de-depredar-los-recursos-publicos-y-abandonar-a-la-fuerza-publica/",
+    "titular": "“¡Se robaron el Estado!”: De la Espriella acusa al gobierno Petro de depredar los recursos públicos y abandonar a la Fuerza Pública - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T22:39:07-05:00",
+    "resumen": "Durante la ceremonia de ascenso del director de la Policía Nacional, Jesús Alejandro Barrera Peña, al grado de general, el presidente Abelardo De la Espriella",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ce9576a0a29583ef2d1bd933815a026b0dd1b20a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/piques-ilegales-y-maniobras-peligrosas-en-la-ventana-al-mundo/",
+    "titular": "¡Piques ilegales y maniobras peligrosas en la Ventana al Mundo! - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T21:46:37-05:00",
+    "resumen": "La comunidad hizo un llamado urgente a la Alcaldía de Barranquilla y a las autoridades de tránsito para que adelanten operativos de control, refuercen la",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "015ba9ce42415571bfc5a1c85594bcd594216360"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/mindefensa-pide-llevar-a-gustavo-petro-a-juicio-de-indignidad-denuncia-presuntas-irregularidades-en-el-sector-defensa/",
+    "titular": "¡MinDefensa pide llevar a Gustavo Petro a juicio de indignidad! Denuncia presuntas irregularidades en el sector Defensa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T21:19:05-05:00",
+    "resumen": "La confrontación política alrededor del gobierno del expresidente Gustavo Petro sumó un nuevo capítulo. El ministro de Defensa, general en retiro Jorge Mora,",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Defensa",
+    "estado": "pendiente",
+    "id": "5d54a54f39fba2f9c61d41c6f67955e2624923eb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/embargo-millonario-sacude-a-air-e-juzgado-ordena-retener-260-924-millones-y-compromete-sus-ingresos/",
+    "titular": "¡Embargo millonario sacude a Air-e! Juzgado ordena retener $260.924 millones y compromete sus ingresos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T20:52:05-05:00",
+    "resumen": "La empresa de energía enfrenta una nueva presión financiera por cuenta de un proceso ejecutivo promovido por ISA, Intercolombia y Transelca. La decisión del",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5d13b3806211cd5cd2d4e3fa240dd2bf0ef03fcd"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/capturan-a-presunta-integrante-de-los-pepes-por-extorsion-a-comerciantes-en-malambo/",
+    "titular": "Capturan a presunta integrante de ‘Los Pepes’ por extorsión a comerciantes en Malambo",
+    "fecha_publicacion": "2026-12-04T20:50:12-05:00",
+    "resumen": "Una mujer fue capturada en flagrancia por el delito de extorsión durante un operativo adelantado por unidades del Grupo de Acción Unificada por la Libertad Personal (Gaula) de la Policía en el barrio Ciudad Belén III, en el municipio de Malambo. El procedimiento se desarrolló en el marco del Plan…",
+    "fecha_captura": "2026-12-05T14:06:37-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Ciudad Belén III",
+    "estado": "pendiente",
+    "id": "0b2664021003115929ee63c7662e08acaac891e5"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/capturan-en-el-barrio-el-prado-de-barranquilla-a-alias-mono-stiven-presunto-cabecilla-de-los-pepes/",
+    "titular": "Capturan en el barrio El Prado de Barranquilla a alias ‘Mono Stiven’, presunto cabecilla de ‘Los Pepes’",
+    "fecha_publicacion": "2026-12-04T20:47:54-05:00",
+    "resumen": "Stiven Javier Márquez Pertuz, conocido con el alias de ‘Mono Stiven’, fue capturado por la Policía Metropolitana de Barranquilla durante un procedimiento realizado en el barrio Prado. El hombre, de 27 años, es señalado como presunto cabecilla de ‘Los Pepes’ y es investigado por su posible…",
+    "fecha_captura": "2026-12-05T14:06:37-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Prado",
+    "estado": "pendiente",
+    "id": "635d7fc2872c4f9e32c89fe6be0c152982467148"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/capturan-a-presunto-integrante-de-los-costenos-senalado-de-extorsionar-a-comerciantes-en-soledad/",
+    "titular": "Capturan a presunto integrante de ‘Los Costeños’ señalado de extorsionar a comerciantes en Soledad",
+    "fecha_publicacion": "2026-12-04T20:44:08-05:00",
+    "resumen": "Un presunto integrante del grupo delincuencial ‘Los Costeños’, identificado como Jhoandry Vicuña Quintero, fue capturado en flagrancia por unidades del Gaula de la Policía Metropolitana de Barranquilla durante un operativo contra la extorsión adelantado en el barrio Villa Adela, en el municipio de…",
+    "fecha_captura": "2026-12-05T14:06:37-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Villa Adela",
+    "estado": "pendiente",
+    "id": "0f5012899ef313e8064cabfd11bc6347c220086d"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/ingeniero-asesinado-en-el-golf-intento-huir-de-un-atraco-lo-que-se-sabe/",
+    "titular": "Ingeniero asesinado en El Golf intentó huir de un atraco: lo que se sabe",
+    "fecha_publicacion": "2026-12-04T18:10:28-05:00",
+    "resumen": "Nuevos detalles se conocen sobre el asesinato del ingeniero civil Elkin Jair Azuero Orjuela, de 52 años, ocurrido en la noche del jueves 3 de diciembre en el parque Cristo Rey, en el barrio El Golf, en el norte de Barranquilla. Según la información recopilada por las autoridades y los testimonios…",
+    "fecha_captura": "2026-12-05T14:06:37-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Golf",
+    "estado": "pendiente",
+    "id": "14a13c29fbfb672684c537c35d7f21b690cd9aae"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/56-anos-de-carcel-para-hombre-por-el-crimen-de-su-hijastro-de-un-ano-en-bogota",
+    "titular": "56 años de cárcel para hombre por el crimen de su hijastro de un año en Bogotá",
+    "fecha_publicacion": "2026-12-04T17:58:00-05:00",
+    "resumen": "Por los delitos de homicidio agravado y acto sexual violento agravado.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "violencia_sexual"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9134262dc532dc170eb243b3e9a201e9cdb6bdf8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/04/capturan-en-soledad-a-dos-presuntos-integrantes-de-los-costenos-les-incautaron-un-arma-cocaina-y-dinero-en-efectivo/",
+    "titular": "Capturan en Soledad a dos presuntos integrantes de Los Costeños: les incautaron un arma, cocaína y dinero en efectivo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-04T16:16:45-05:00",
+    "resumen": "Un nuevo golpe contra las estructuras delincuenciales fue asestado en el municipio de Soledad, Atlántico, donde tropas del Ejército Nacional, en coordinación",
+    "fecha_captura": "2026-12-05T14:04:31-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "43218b2a2fa519a309fb1c8b5e929ea7c07dd240"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/imputan-cargos-exgobernador-de-la-guajira-jorge-perez-por-presuntos-contratos",
+    "titular": "Imputan cargos a exgobernador de La Guajira Jorge Pérez por presuntos contratos irregulares",
+    "fecha_publicacion": "2026-12-04T15:21:00-05:00",
+    "resumen": "Dos programas que contemplaban 72 escenarios nuevos habrían sido contratadas en medio de inconsistencias en la planeación, según la Fiscalía.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e370e9613da0ecac008b863dd5b35d67a0774a28"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/04/ingeniero-fue-asesinado-durante-un-presunto-atraco-mientras-hacia-ejercicio-en-el-norte-de-barranquilla/",
     "titular": "Ingeniero fue asesinado durante un presunto atraco mientras hacía ejercicio en el norte de Barranquilla - Diario La Libertad.",
     "fecha_publicacion": "2026-12-04T13:11:59-05:00",
@@ -490,6 +917,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "e4e2709854902b09b2c6d89d8c8dc99ebeb8d491"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/quiero-ver-sangre-el-chat-en-telefono-incautado-presunto-autor-de-atentado-olimpica",
+    "titular": "“Quiero ver sangre”: el chat en teléfono incautado a presunto autor de atentado a Olímpica",
+    "fecha_publicacion": "2026-12-03T18:01:00-05:00",
+    "resumen": "Fue imputado por los hechos ocurridos en el supermercado del barrio Chiquinquirá el pasado 21 de noviembre. No aceptó los cargos.",
+    "fecha_captura": "2026-12-05T14:03:50-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Chiquinquirá",
+    "estado": "pendiente",
+    "id": "75df07959b6a026c4b5cfb073494efa717dbbe4e"
   },
   {
     "medio": "Zona Cero",
