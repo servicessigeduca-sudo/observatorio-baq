@@ -1,6 +1,408 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/mas-de-400-soldados-llegan-a-barranquilla-tras-escalada-de-homicidios-de-la-espriella-anuncia-refuerzo-militar/",
+    "titular": "Más de 400 soldados llegan a Barranquilla tras escalada de homicidios: De la Espriella anuncia refuerzo militar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T13:55:19-05:00",
+    "resumen": "El anuncio fue realizado por el presidente Abelardo de la Espriella a través de su cuenta de X, donde informó que ordenó ampliar la presencia militar en",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6bedc9d4e5a4890e5f43720bf61e3c4d23e8e926"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/gobierno-de-trump-advierte-a-maria-corina-machado-que-no-interfiera-en-los-acuerdos-petroleros-con-venezuela/",
+    "titular": "Gobierno de Trump advierte a María Corina Machado que no interfiera en los acuerdos petroleros con Venezuela - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T11:55:36-05:00",
+    "resumen": "La administración del presidente estadounidense Donald Trump habría enviado una advertencia a la líder opositora venezolana María Corina Machado para que no",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "197522f9163b6f6ed39b485bb6b0e11ba60fbc4d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/media-maraton-el-corazon-del-mundo-reunio-a-mas-de-2-500-corredores-en-santa-marta/",
+    "titular": "Media Maratón ‘El Corazón del Mundo’ reunió a más de 2.500 corredores en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T11:51:09-05:00",
+    "resumen": "Santa Marta fue escenario de una multitudinaria jornada deportiva con la realización de la Media Maratón ‘El Corazón del Mundo’, competencia que reunió a más",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7db4839b9bd830e08d1ed10c70f7c872afee41b1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/santa-marta-suspende-el-pico-y-placa-para-taxis-durante-siete-dias-de-diciembre-de-2026/",
+    "titular": "Santa Marta suspende el pico y placa para taxis durante siete días de diciembre de 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T11:48:12-05:00",
+    "resumen": "La Alcaldía Distrital de Santa Marta, mediante el Decreto 596, estableció la suspensión temporal del pico y placa para los vehículos de servicio público",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "19428bb489050b919066a50dbb83e95bcd043c0e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/eln-asesino-con-explosivos-dos-militares-en-hato-corozal-en-casanare",
+    "titular": "ELN asesinó con explosivos a dos militares en Hato Corozal, en Casanare",
+    "fecha_publicacion": "2026-12-06T11:38:08-05:00",
+    "resumen": "Los soldados realizaban operaciones en una zona rural.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "01f18ef27e388c07e071c1a2e8d86f3a477c0940"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/operativos-viales-en-barranquilla-dejan-70-motos-inmovilizadas-y-120-comparendos-autoridades-intensifican-controles-en-diciembre/",
+    "titular": "Operativos viales en Barranquilla dejan 70 motos inmovilizadas y 120 comparendos: autoridades intensifican controles en diciembre",
+    "fecha_publicacion": "2026-12-06T10:48:33-05:00",
+    "resumen": "Estas intervenciones hacen parte de una estrategia conjunta entre las autoridades que continuará desarrollándose en diferentes puntos de Barranquilla, mediante controles focalizados, acciones preventivas y presencia institucional. La Policía Metropolitana y la Alcaldía Distrital de Barranquilla…",
+    "fecha_captura": "2026-12-06T14:05:17-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fa2419aa967a5f4d1959de0bffc5a86cd6d4a74e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/tres-personas-fueron-asesinadas-en-ataque-armado-en-rozo-zona-rural-de-palmira-valle-del-cauca/",
+    "titular": "Tres personas fueron asesinadas en ataque armado en Rozo, zona rural de Palmira, Valle del Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T10:47:41-05:00",
+    "resumen": "Un ataque armado registrado en un establecimiento para adultos del corregimiento de Rozo, zona rural del municipio de Palmira, Valle del Cauca, dejó tres",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d888d710086dcc38876e0fd66564a95271eda4c2"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cabecilla-que-pongan-cabecilla-que-caera-de-la-espriella-tras-captura-de-comando-90-senalado-sucesor-de-bendito-menor/",
+    "titular": "“¡Cabecilla que pongan, cabecilla que caerá!”: De la Espriella tras captura de Comando 90, señalado sucesor de Bendito Menor",
+    "fecha_publicacion": "2026-12-06T10:17:22-05:00",
+    "resumen": "Las autoridades presumen que el sujeto pretendía reorganizar la estructura armada que comandaba Naín Andrés Pérez Toncel, quien fue abatido el 3 de septiembre de este año en Riohacha, La Guajira. El Gobierno asestó un nuevo golpe a las Autodefensas Conquistadoras de la Sierra Nevada con la captura…",
+    "fecha_captura": "2026-12-06T14:05:17-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "28ee83f6e4127bd1a76c63f265c46c4dbca6f280"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/dos-soldados-fueron-asesinados-en-ataque-atribuido-al-eln-en-hato-corozal-casanare/",
+    "titular": "Dos soldados fueron asesinados en ataque atribuido al ELN en Hato Corozal, Casanare - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T10:16:32-05:00",
+    "resumen": "El Ejército Nacional confirmó la muerte de dos soldados profesionales en un ataque registrado el sábado 5 de diciembre de 2026 en zona rural del municipio de",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8c381bcd2ab65afc2dd2a06dc72b1ae7ef8c7a81"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/la-delincuencia-tiene-claro-que-no-vamos-a-ceder-espacios-policia-en-barranquilla-intensifica-operativos-en-diciembre/",
+    "titular": "“La delincuencia tiene claro que no vamos a ceder espacios”: Policía en Barranquilla intensifica operativos en diciembre",
+    "fecha_publicacion": "2026-12-06T08:10:14-05:00",
+    "resumen": "El despliegue interinstitucional busca consolidar una presencia visible, cercana y efectiva de las autoridades, fortaleciendo la prevención y cerrando espacios a las actividades delincuenciales. Con un amplio despliegue de uniformados en diferentes sectores de Barranquilla, la Policía…",
+    "fecha_captura": "2026-12-06T14:05:17-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d68099bd04b6c4f83a4bb3da9b40b78cb496ecd7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/noche-violenta-en-el-sur-de-barranquilla-asesinaron-a-hombre-en-el-barrio-santo-domingo/",
+    "titular": "Noche violenta en el sur de Barranquilla: asesinaron a hombre en el barrio Santo Domingo",
+    "fecha_publicacion": "2026-12-06T07:41:19-05:00",
+    "resumen": "Aunque la víctima fue llevada a un centro asistencial cercano, murió como consecuencia de las heridas. Un nuevo hecho de sangre sacudió la noche de este sábado 5 de diciembre al sur de Barranquilla. Un hombre fue asesinado en el barrio Santo Domingo de Guzmán, en un ataque registrado en la calle…",
+    "fecha_captura": "2026-12-06T14:05:17-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Santo Domingo",
+    "estado": "pendiente",
+    "id": "4956840268c3f8a4e1a3e12bb857a3f415b037eb"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/otra-agresion-contra-el-inpec-en-barranquilla-dragoneante-sobrevivio-a-un-ataque-a-tiros-en-la-cordialidad/",
+    "titular": "Otra agresión contra el Inpec en Barranquilla: dragoneante sobrevivió a un ataque a tiros en la Cordialidad",
+    "fecha_publicacion": "2026-12-06T07:12:03-05:00",
+    "resumen": "Dos sicarios en moto abrieron fuego contra el funcionario, quien se desplazaba a bordo de su vehículo particular. La brigadier general Sandra Liliana Rodríguez, comandante de la Policía Metropolitana de Barranquilla, confirmó que un funcionario del Inpec —Instituto Nacional Penitenciario y…",
+    "fecha_captura": "2026-12-06T14:05:17-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9e3482c9264fa3dcacde099fe8a6f8c0db3383d8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/violento-atraco-en-el-salitre-delincuentes-robaron-un-vehiculo-tras-intimidar-a-sus-ocupantes/",
+    "titular": "Violento atraco en El Salitre: delincuentes robaron un vehículo tras intimidar a sus ocupantes - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T21:38:48-05:00",
+    "resumen": "Un nuevo hecho de inseguridad quedó registrado en cámaras de seguridad en el sector de El Salitre, en Bogotá. Los responsables interceptaron un automóvil",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "hurto_carros"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4bc0fc52386d6006d6246483165ca82895282552"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/ejercito-golpea-al-clan-del-golfo-en-el-bagre-dos-muertos-y-tres-capturados/",
+    "titular": "Ejército golpea al Clan del Golfo en El Bagre: dos muertos y tres capturados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T21:16:19-05:00",
+    "resumen": "Un nuevo golpe contra las estructuras armadas del Clan del Golfo se registró en el municipio de El Bagre, Antioquia, donde tropas del Ejército Nacional",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a2761a96ae97b31982b0aff720a5a310d00d093f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/nuevo-ataque-sicarial-contra-dragoneante-del-inpec-en-barranquilla-dispararon-contra-su-vehiculo/",
+    "titular": "Nuevo ataque sicarial contra dragoneante del INPEC en Barranquilla: dispararon contra su vehículo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T20:55:46-05:00",
+    "resumen": "Un nuevo hecho de violencia contra un funcionario del Instituto Nacional Penitenciario y Carcelario (INPEC) se registró en Barranquilla. Un dragoneante fue",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b3ed28ba2fac697cd5c472b2f7d58de709be1202"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dragoneante-del-inpec-atacado-bala-se-encuentra-fuera-de-peligro-policia",
+    "titular": "Dragoneante del Inpec atacado a bala \"se encuentra fuera de peligro\": Policía",
+    "fecha_publicacion": "2026-12-05T20:45:40-05:00",
+    "resumen": "Autoridades adelantan operativos para capturar a los responsables.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7166d50c0969f34c573defb42bb722f821969b72"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/denuncian-abandono-de-las-sedes-educativas-en-polonuevo-atlantico/",
+    "titular": "Denuncian abandono de las sedes educativas en Polonuevo, Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T20:26:28-05:00",
+    "resumen": "La infraestructura de las instituciones educativas de Polonuevo, Atlántico, se encuentra en el centro de las preocupaciones de la comunidad, que denuncia un",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "540d0126ca2881aa98cb44f1e33c8fbc8249855e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/jep-revela-alianza-entre-paramilitares-agentes-estatales-y-politicos-para-dominar-el-magdalena/",
+    "titular": "JEP revela alianza entre paramilitares, agentes estatales y políticos para dominar el Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T20:04:56-05:00",
+    "resumen": "La Jurisdicción Especial para la Paz (JEP) puso en evidencia una de las dimensiones más graves de la violencia que golpeó al Caribe colombiano durante una",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7df32a81d6413ddab6cdbca3b4686b54c3e75ebe"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/1-000-policias-custodiaran-al-magdalena-durante-el-plan-navidad-2026/",
+    "titular": "1.000 policías custodiarán al Magdalena durante el Plan Navidad 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T19:52:04-05:00",
+    "resumen": "El operativo contempla actividades de prevención, patrullajes permanentes, controles policiales y acompañamiento a la ciudadanía, especialmente en lugares",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "693f35b3d31b3599a0f04ac3ab3d9fb8c13ff461"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/el-accionar-de-las-autoridades-para-contrarrestar-los-homicidios-y-las-extorsiones-en",
+    "titular": "El accionar de las autoridades para contrarrestar los homicidios y las extorsiones en diciembre",
+    "fecha_publicacion": "2026-12-05T19:49:00-05:00",
+    "resumen": "Luego de un aumento de la criminalidad y los ataques a bala contra el comercio en la ciudad y su área metropolitana en el mes de noviembre.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b5b98eb43bf4d4704876a3aa343af119b0ff03cd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/orden-judicial-contra-matador-tiene-48-horas-para-borrar-seis-publicaciones-sobre-la-primera-dama/",
+    "titular": "¡Orden judicial contra Matador! Tiene 48 horas para borrar seis publicaciones sobre la primera dama - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T19:35:16-05:00",
+    "resumen": "El caricaturista Julio César González Quiceno, conocido como ‘Matador’, recibió una orden judicial para retirar seis publicaciones de sus redes sociales en un",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dc6a6091295133d1ca0cbca3444d3991b2fe3420"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nuevo-ataque-bala-contra-dragoneante-del-inpec-en-barranquilla-le-dispararon-en-la",
+    "titular": "Nuevo ataque a bala contra dragoneante del Inpec en Barranquilla: le dispararon en la Cordialidad",
+    "fecha_publicacion": "2026-12-05T19:16:56-05:00",
+    "resumen": "Cuando se movilizaba en su vehículo particular.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "adeab960210f4a33a4950f425d1faea6f3c0449a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/asesinan-a-subintendente-de-la-policia-en-el-mercado-de-santa-marta/",
+    "titular": "Asesinan a subintendente de la Policía en el mercado de Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T18:35:04-05:00",
+    "resumen": "La violencia volvió a golpear a la Policía en Santa Marta. El subintendente Ángel Flóres Castellares, adscrito a la Policía Metropolitana de la capital del",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "41826f292911216457ca3bebe404df36cb701d65"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/05/cae-otro-jefe-de-los-pachenca-capturan-a-alias-comando-90-sucesor-de-bendito-menor-en-la-guajira/",
+    "titular": "¡Cae otro jefe de ‘Los Pachenca’! Capturan a alias ‘Comando 90’, sucesor de ‘Bendito Menor’, en La Guajira - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-05T18:30:48-05:00",
+    "resumen": "El resultado fue confirmado este sábado por el presidente Abelardo De la Espriella, quien informó que la operación conjunta de la Policía Nacional y el",
+    "fecha_captura": "2026-12-06T14:02:41-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "696d19cb348d4e3f829e32822a7bf8c54087d077"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-en-la-guajira-alias-comando-90-presunto-cabecilla-de-las-acsn",
+    "titular": "Capturan en La Guajira a alias 'Comando 90', presunto cabecilla de las ACSN",
+    "fecha_publicacion": "2026-12-05T18:27:32-05:00",
+    "resumen": "Autoridades lo señalan como sucesor de alias 'Bendito Menor' y 'Kevin Masacre'.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7c5f1d28d9f45be43e1d301ef18f4ad15f53fcf7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/autoridades-incautan-41-toneladas-de-cocaina-camufladas-en-marmol-en-cartagena-y",
+    "titular": "Autoridades incautan 4,1 toneladas de cocaína camufladas en mármol en Cartagena y Valencia",
+    "fecha_publicacion": "2026-12-05T16:58:00-05:00",
+    "resumen": "El operativo fue adelantando por la Policía en Colombia en coordinación con las autoridades en España.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7af8ddb63133ce57cd62423df282d2738fa170dc"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-bala-en-mercado-publico-de-santa-marta-dejo-un-policia-muerto",
+    "titular": "Ataque a bala en mercado público de Santa Marta dejó un policía muerto",
+    "fecha_publicacion": "2026-12-05T16:46:20-05:00",
+    "resumen": "En el hecho resultaron dos personas heridas.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0069bec4fdbe0bf694f5fa41ddb3f311bed03f4e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/muere-en-combate-con-el-ejercito-presunto-integrante-del-clan-del-golfo-en-antioquia",
+    "titular": "Muere en combate con el Ejército presunto integrante del Clan del Golfo en Antioquia",
+    "fecha_publicacion": "2026-12-05T15:01:00-05:00",
+    "resumen": "También resultaron dos capturados e incautación de armas, comunicaciones y droga.",
+    "fecha_captura": "2026-12-06T14:02:01-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c581d857ba7df646aa178a0d197ea49155503a37"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/05/juez-ordena-a-matador-retirar-publicaciones-contra-la-primera-dama-ana-lucia-pineda-en-un-plazo-de-48-horas/",
     "titular": "Juez ordena a ‘Matador’ retirar publicaciones contra la primera dama Ana Lucía Pineda en un plazo de 48 horas - Diario La Libertad.",
     "fecha_publicacion": "2026-12-05T13:41:19-05:00",

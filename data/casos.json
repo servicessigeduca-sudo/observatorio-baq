@@ -1,5 +1,64 @@
 [
   {
+    "caso_id": "69b6c0a86c22",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-06",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "6bedc9d4e5a4890e5f43720bf61e3c4d23e8e926"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/06/mas-de-400-soldados-llegan-a-barranquilla-tras-escalada-de-homicidios-de-la-espriella-anuncia-refuerzo-militar/",
+        "titular": "Más de 400 soldados llegan a Barranquilla tras escalada de homicidios: De la Espriella anuncia refuerzo militar - Diario La Libertad.",
+        "nota": "6bedc9d4e5a4890e5f43720bf61e3c4d23e8e926"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4852ed9ed5e8",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-06",
+    "municipio": "Barranquilla",
+    "barrio": "Santo Domingo",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "4956840268c3f8a4e1a3e12bb857a3f415b037eb"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/noche-violenta-en-el-sur-de-barranquilla-asesinaron-a-hombre-en-el-barrio-santo-domingo/",
+        "titular": "Noche violenta en el sur de Barranquilla: asesinaron a hombre en el barrio Santo Domingo",
+        "nota": "4956840268c3f8a4e1a3e12bb857a3f415b037eb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.97732,
+    "lon": -74.8014,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "aa50fc5fbc7b",
     "tipo": "homicidio",
     "tipos": [
@@ -57,6 +116,65 @@
     "lat": 10.97869,
     "lon": -74.84267,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "5cc361c850c5",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-05",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "b5b98eb43bf4d4704876a3aa343af119b0ff03cd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/el-accionar-de-las-autoridades-para-contrarrestar-los-homicidios-y-las-extorsiones-en",
+        "titular": "El accionar de las autoridades para contrarrestar los homicidios y las extorsiones en diciembre",
+        "nota": "b5b98eb43bf4d4704876a3aa343af119b0ff03cd"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "1775c5e9186d",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-05",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "adeab960210f4a33a4950f425d1faea6f3c0449a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nuevo-ataque-bala-contra-dragoneante-del-inpec-en-barranquilla-le-dispararon-en-la",
+        "titular": "Nuevo ataque a bala contra dragoneante del Inpec en Barranquilla: le dispararon en la Cordialidad",
+        "nota": "adeab960210f4a33a4950f425d1faea6f3c0449a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "e5d40b8ca941",
