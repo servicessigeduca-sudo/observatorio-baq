@@ -1,26 +1,92 @@
 [
   {
-    "caso_id": "f98deb6906ca",
+    "caso_id": "ec25bd7728ab",
     "tipo": "homicidio",
     "tipos": [
       "homicidio",
-      "lesiones"
+      "amenazas"
     ],
-    "fecha": "2026-12-07",
-    "municipio": "Soledad",
-    "barrio": null,
+    "fecha": "2026-12-08",
+    "municipio": null,
+    "barrio": "La Chuscada",
     "medios": [
       "Diario La Libertad"
     ],
     "notas": [
-      "13eacb799ba010d24995bc2ff655051a871bba52"
+      "f12355adb9e87939b406baeeecca7724d9d0d972"
     ],
     "fuentes": [
       {
         "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-tecnico-en-camaras-de-seguridad-y-hieren-a-su-hermano-en-portal-de-las-moras-soledad/",
-        "titular": "Asesinan a técnico en cámaras de seguridad y hieren a su hermano en Portal de Las Moras, Soledad - Diario La Libertad.",
-        "nota": "13eacb799ba010d24995bc2ff655051a871bba52"
+        "url": "https://diariolalibertad.com/2026/12/08/asesinan-a-una-pareja-en-la-puerta-de-su-casa-y-dejan-panfleto-con-acusacion/",
+        "titular": "Asesinan a una pareja en la puerta de su casa y dejan panfleto con acusación - Diario La Libertad.",
+        "nota": "f12355adb9e87939b406baeeecca7724d9d0d972"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "e0c8afbcb2f3",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Barranquilla",
+    "barrio": "El Valle",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "d3c7449efeb26e84e5d329c85fdb55a80667207e",
+      "de540b7ebbc994c5d975e719be3d14433f0eaa5c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/presunta-discusion-entre-vecinos-termino-en-crimen-hombre-fue-asesinado-a-tiros-en-el-valle-barranquilla/",
+        "titular": "Presunta discusión entre vecinos terminó en crimen: hombre fue asesinado a tiros en El Valle, Barranquilla",
+        "nota": "de540b7ebbc994c5d975e719be3d14433f0eaa5c"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/en-medio-de-una-discusion-por-una-deuda-de-120000-asesinan-un-hombre-en-el-barrio-el",
+        "titular": "En medio de una discusión por una deuda de $120.000 asesinan a un hombre en el barrio El Valle",
+        "nota": "d3c7449efeb26e84e5d329c85fdb55a80667207e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.96627,
+    "lon": -74.81026,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "c9ddabcd39b0",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "2b03d795c3046574b5f0ea0100850f20f595237b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/incendio-sorprendio-los-residentes-de-un-edificio-en-el-norte-de-barranquilla",
+        "titular": "Incendio sorprendió a los residentes de un edificio en el norte de Barranquilla",
+        "nota": "2b03d795c3046574b5f0ea0100850f20f595237b"
       }
     ],
     "estado": "pendiente",
@@ -28,6 +94,177 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a04f652ef5f2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "f02e86dcf289df226e40e4aef5531802dae8bd00"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-joven-venezolano-que-intento-ayudar-una-persona-que-era-atracada",
+        "titular": "Asesinan a un joven venezolano que intentó ayudar a una persona que era atracada",
+        "nota": "f02e86dcf289df226e40e4aef5531802dae8bd00"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9f39d7731316",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "2710f15107784fdc1bea30c81fbbc8318067e31e",
+      "952c175725370ce83a0ee1fe61a456821701ce32",
+      "c0549578d20a6f2cbc05f18a7b6febad0b85de29"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/cinco-sujetos-habrian-participado-en-el-asesinato-de-un-hombre-en-el-bosque-barranquilla/",
+        "titular": "Cinco sujetos habrían participado en el asesinato de un hombre en El Bosque, Barranquilla",
+        "nota": "2710f15107784fdc1bea30c81fbbc8318067e31e"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/08/ataque-armado-cobro-la-vida-de-un-cobradiario-en-el-barrio-el-bosque-de-barranquilla/",
+        "titular": "Ataque armado cobró la vida de un cobradiario en el barrio El Bosque de Barranquilla - Diario La Libertad.",
+        "nota": "952c175725370ce83a0ee1fe61a456821701ce32"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-hombre-fue-asesinado-en-el-bosque-despues-de-intervenir-en-una-rina",
+        "titular": "Un hombre fue asesinado en El Bosque después de intervenir en una riña",
+        "nota": "c0549578d20a6f2cbc05f18a7b6febad0b85de29"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.95276,
+    "lon": -74.81664,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "95a7b4bf1490",
+    "tipo": "amenazas",
+    "tipos": [
+      "amenazas"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "43a506e457f90b67fc98be0db5903a386914cb98"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/08/jose-felix-lafaurie-denuncia-amenazas-tras-controversia-politica-y-pide-al-gobierno-proteger-a-los-ganaderos/",
+        "titular": "José Félix Lafaurie denuncia amenazas tras controversia política y pide al Gobierno proteger a los ganaderos - Diario La Libertad.",
+        "nota": "43a506e457f90b67fc98be0db5903a386914cb98"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "8bda1c4d57a5",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "52295a1a10052421a1061f69c2ab2f7a9345f2cd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/08/la-buscaron-durante-nueve-dias-y-la-encontraron-sin-vida-en-medicina-legal-tragedia-de-una-familia-en-barranquilla/",
+        "titular": "La buscaron durante nueve días y la encontraron sin vida en Medicina Legal: tragedia de una familia en Barranquilla - Diario La Libertad.",
+        "nota": "52295a1a10052421a1061f69c2ab2f7a9345f2cd"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "029f687bfda9",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Barranquilla",
+    "barrio": "La Sierrita",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "7564993bdc796bbace1978a7d95b5c1b503a48f8",
+      "a2ef5ee9651b0f64e5fc65ed1ffa76bb625e3046"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/08/ataque-a-bala-deja-un-hombre-muerto-en-el-barrio-la-sierrita-en-barranquilla/",
+        "titular": "Ataque a bala deja un hombre muerto en el barrio La Sierrita, en Barranquilla - Diario La Libertad.",
+        "nota": "a2ef5ee9651b0f64e5fc65ed1ffa76bb625e3046"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-hombre-cuando-departia-en-la-celebracion-de-velitas-en-la-sierrita",
+        "titular": "Asesinan a un hombre cuando departía en la celebración de velitas, en La Sierrita",
+        "nota": "7564993bdc796bbace1978a7d95b5c1b503a48f8"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.94771,
+    "lon": -74.81146,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "f70c8b3a9e9a",
@@ -319,8 +556,10 @@
         "nota": "aab71c7687693c6385694ef495db0d86eaae96f9"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "6fd949460fe9"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
@@ -353,6 +592,37 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "6fd949460fe9",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "8a98257a72fb0f1377050855a9e9df9209cdc948"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/dragoneantes-del-inpec-protestaron-en-barranquilla-por-atentados-contra-guardianes/",
+        "titular": "Dragoneantes del Inpec protestaron en Barranquilla por atentados contra guardianes - Diario La Libertad.",
+        "nota": "8a98257a72fb0f1377050855a9e9df9209cdc948"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "780de437413f"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "6f9c2079a740",
@@ -425,27 +695,49 @@
       "lesiones"
     ],
     "fecha": "2026-12-07",
-    "municipio": null,
-    "barrio": null,
+    "municipio": "Soledad",
+    "barrio": "Portal de Las Moras",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
-      "9930bff5a4e3452385754baf6e23470cc23f90a2"
+      "13eacb799ba010d24995bc2ff655051a871bba52",
+      "70bba723de19d8bab4cd0e707a5cd14e65c74461",
+      "9930bff5a4e3452385754baf6e23470cc23f90a2",
+      "a7a52c835f35f80113e8636d8931ae9ba6832586"
     ],
     "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicarios-asesinan-un-hombre-y-hieren-su-hermano-en-vivienda-del-portal-de-las-moras",
+        "titular": "Sicarios asesinan a un hombre y hieren a su hermano en vivienda del Portal de las Moras",
+        "nota": "a7a52c835f35f80113e8636d8931ae9ba6832586"
+      },
       {
         "medio": "Zona Cero",
         "url": "https://zonacero.com/judiciales/crimen-en-portal-de-las-moras-los-pepes-estaban-exigiendo-dinero-ocupantes-del-inmueble",
         "titular": "Crimen en Portal de Las Moras: 'Los Pepes' estaban exigiendo dinero a ocupantes del inmueble",
         "nota": "9930bff5a4e3452385754baf6e23470cc23f90a2"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-tecnico-en-camaras-de-seguridad-y-hieren-a-su-hermano-en-portal-de-las-moras-soledad/",
+        "titular": "Asesinan a técnico en cámaras de seguridad y hieren a su hermano en Portal de Las Moras, Soledad - Diario La Libertad.",
+        "nota": "13eacb799ba010d24995bc2ff655051a871bba52"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/08/asesinan-a-tecnico-instalador-de-camaras-en-su-vivienda-en-portal-de-las-moras-soledad/",
+        "titular": "Asesinan a técnico instalador de cámaras en su vivienda en Portal de Las Moras, Soledad - Diario La Libertad.",
+        "nota": "70bba723de19d8bab4cd0e707a5cd14e65c74461"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "229f321bf9b2",
