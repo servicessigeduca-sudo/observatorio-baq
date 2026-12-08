@@ -219,11 +219,11 @@ mes,municipio,delito,prensa,oficial,registro,proporcion_prensa,notas
 2026-11,Puerto Colombia,les,1,,,,prensa_parcial
 2026-11,Puerto Colombia,hur,0,,,,prensa_parcial
 2026-11,Puerto Colombia,ext,0,,,,prensa_parcial
-2026-12,Barranquilla,hom,8,,,,prensa_parcial
+2026-12,Barranquilla,hom,9,,,,prensa_parcial
 2026-12,Barranquilla,les,2,,,,prensa_parcial
-2026-12,Barranquilla,hur,4,,,,prensa_parcial
+2026-12,Barranquilla,hur,5,,,,prensa_parcial
 2026-12,Barranquilla,ext,0,,,,prensa_parcial
-2026-12,Soledad,hom,2,,,,prensa_parcial
+2026-12,Soledad,hom,3,,,,prensa_parcial
 2026-12,Soledad,les,0,,,,prensa_parcial
 2026-12,Soledad,hur,1,,,,prensa_parcial
 2026-12,Soledad,ext,0,,,,prensa_parcial
@@ -233,9 +233,9 @@ mes,municipio,delito,prensa,oficial,registro,proporcion_prensa,notas
 2026-12,Malambo,ext,0,,,,prensa_parcial
 2026-12,Galapa,hom,0,,,,prensa_parcial
 2026-12,Galapa,les,0,,,,prensa_parcial
-2026-12,Galapa,hur,0,,,,prensa_parcial
+2026-12,Galapa,hur,1,,,,prensa_parcial
 2026-12,Galapa,ext,0,,,,prensa_parcial
-2026-12,Puerto Colombia,hom,0,,,,prensa_parcial
+2026-12,Puerto Colombia,hom,1,,,,prensa_parcial
 2026-12,Puerto Colombia,les,0,,,,prensa_parcial
 2026-12,Puerto Colombia,hur,0,,,,prensa_parcial
 2026-12,Puerto Colombia,ext,0,,,,prensa_parcial
