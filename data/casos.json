@@ -1,5 +1,529 @@
 [
   {
+    "caso_id": "f98deb6906ca",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "13eacb799ba010d24995bc2ff655051a871bba52"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-tecnico-en-camaras-de-seguridad-y-hieren-a-su-hermano-en-portal-de-las-moras-soledad/",
+        "titular": "Asesinan a técnico en cámaras de seguridad y hieren a su hermano en Portal de Las Moras, Soledad - Diario La Libertad.",
+        "nota": "13eacb799ba010d24995bc2ff655051a871bba52"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "f70c8b3a9e9a",
+    "tipo": "hurto_entidades",
+    "tipos": [
+      "hurto_entidades"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "c4fd4b99c2add8212f04b010fbd020bc23a22359"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/el-apoyo-ciudadano-fue-vital-detalles-del-presunto-intento-de-robo-a-entidad-bancaria-en-el-norte-de-barranquilla/",
+        "titular": "“El apoyo ciudadano fue vital”: detalles del presunto intento de robo a entidad bancaria en el norte de Barranquilla",
+        "nota": "c4fd4b99c2add8212f04b010fbd020bc23a22359"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "f1aa5be1adef",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "5270c8f9dc479fea0897b9c3940fcd8e288c0e70"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/motociclista-lo-mataron-balazos-en-plena-circunvalar-la-altura-de-villa-san-carlos",
+        "titular": "A motociclista lo mataron a balazos en plena Circunvalar, a la altura de Villa San Carlos",
+        "nota": "5270c8f9dc479fea0897b9c3940fcd8e288c0e70"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "ecbfc44e2551",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "hurto_motos"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": "Alameda",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a7e514ee9c2c6b919e33a3f4c7b879ada083f32a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-motociclista-fue-asesinado-con-una-piedra-en-aparente-caso-de-atraco",
+        "titular": "Un motociclista fue asesinado con una piedra en aparente caso de atraco",
+        "nota": "a7e514ee9c2c6b919e33a3f4c7b879ada083f32a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "e90e67ab0cfd",
+    "tipo": "hurto_motos",
+    "tipos": [
+      "hurto_motos"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "2e30066d53fa105afdc0669fa53ccfae349b584d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/delincuentes-alcanzaron-asaltar-davivienda-y-se-enfrentaron-bala-con-la-policia",
+        "titular": "Delincuentes alcanzaron a asaltar Davivienda y se enfrentaron a bala con la Policía",
+        "nota": "2e30066d53fa105afdc0669fa53ccfae349b584d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "d4aeac3d27bf",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": "Fátima",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "b7341219fd8676915517e84670397c2a9221fec9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/mujer-asesinada-en-el-barrio-fatima-tenia-28-anotaciones-por-presunta-estafa/",
+        "titular": "Mujer asesinada en el barrio Fátima tenía 28 anotaciones por presunta estafa - Diario La Libertad.",
+        "nota": "b7341219fd8676915517e84670397c2a9221fec9"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "d492ce697fd6",
+    "tipo": "hurto_carros",
+    "tipos": [
+      "hurto_carros"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Galapa",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "9a441c34efb785ce1e17cd5eb05317cd4892037b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/siete-hombres-armados-asaltaron-un-bus-de-galapa-y-golpearon-a-un-pasajero/",
+        "titular": "Siete hombres armados asaltaron un bus de Galapa y golpearon a un pasajero - Diario La Libertad.",
+        "nota": "9a441c34efb785ce1e17cd5eb05317cd4892037b"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "a7a7b62c45a9"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "b9bac9e9aaac",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a8abfe2f4dd3f3f8f12363466596a1c129ef8c5a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/iban-asaltar-sucursal-de-davivienda-y-se-formo-balacera-tras-ser-repelidos-por-la-sijin",
+        "titular": "Iban a asaltar sucursal de Davivienda y se formó balacera tras ser repelidos por la Sijin",
+        "nota": "a8abfe2f4dd3f3f8f12363466596a1c129ef8c5a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "a7a7b62c45a9",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Galapa",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "0fed5af7267e93e44f111d7e854c5b18b574d292"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/siete-delincuentes-asaltaron-pasajeros-de-bus-en-la-cordialidad",
+        "titular": "Siete delincuentes asaltaron a pasajeros de bus en La Cordialidad",
+        "nota": "0fed5af7267e93e44f111d7e854c5b18b574d292"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "d492ce697fd6"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8ef3099bca82",
+    "tipo": "amenazas",
+    "tipos": [
+      "amenazas"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "e533973c74d2b340de19b05cdda6f3c3b20f18cf"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/mas-de-400-soldados-refuerzan-la-seguridad-en-barranquilla-con-operativos-nocturnos/",
+        "titular": "Más de 400 soldados refuerzan la seguridad en Barranquilla con operativos nocturnos - Diario La Libertad.",
+        "nota": "e533973c74d2b340de19b05cdda6f3c3b20f18cf"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "780de437413f",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "aab71c7687693c6385694ef495db0d86eaae96f9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/con-feretro-simbolico-guardias-del-inpec-protestan-por-los-atentados-contra-ellos",
+        "titular": "Con féretro simbólico, guardias del Inpec protestan por los atentados contra ellos",
+        "nota": "aab71c7687693c6385694ef495db0d86eaae96f9"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "72e22de4d6ce",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "f96a386e828a1717926c11d2688087db0eca1056"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/atentado-contra-un-dirigente-campesino/",
+        "titular": "ATENTADO, CONTRA UN DIRIGENTE CAMPESINO - Diario La Libertad.",
+        "nota": "f96a386e828a1717926c11d2688087db0eca1056"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "6f9c2079a740",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "901e288eb4162d681db9b991f84b4c09140332c4"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/sicarios-asesinaron-a-un-motociclista-e-hirieron-a-una-mujer-en-la-avenida-circunvalar-de-barranquilla/",
+        "titular": "Sicarios asesinaron a un motociclista e hirieron a una mujer en la avenida Circunvalar de Barranquilla - Diario La Libertad.",
+        "nota": "901e288eb4162d681db9b991f84b4c09140332c4"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3f0844aecf19"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3f0844aecf19",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "5b8e1eade3280e04b6fdf72e5c8e6e67093ed57f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-un-hombre-que-se-movilizaba-en-moto-por-la-avenida-circunvalar/",
+        "titular": "Asesinan a un hombre que se movilizaba en moto por la avenida Circunvalar - Diario La Libertad.",
+        "nota": "5b8e1eade3280e04b6fdf72e5c8e6e67093ed57f"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "6f9c2079a740"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "2c44db6a0cc7",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "9930bff5a4e3452385754baf6e23470cc23f90a2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/crimen-en-portal-de-las-moras-los-pepes-estaban-exigiendo-dinero-ocupantes-del-inmueble",
+        "titular": "Crimen en Portal de Las Moras: 'Los Pepes' estaban exigiendo dinero a ocupantes del inmueble",
+        "nota": "9930bff5a4e3452385754baf6e23470cc23f90a2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "229f321bf9b2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla",
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "379ff6606da6d019fbb03ae109751d1071026122",
+      "a80e11882c0c8ae4b0ebb305d60698e7f83a8f54",
+      "dc1482cbeb1f04ad022ad3f65efcf4e784cf8c26"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/celebracion-de-grado-termino-en-tragedia-joven-murio-por-inmersion-en-salgar",
+        "titular": "Celebración de grado terminó en tragedia: joven murió por inmersión en Salgar",
+        "nota": "379ff6606da6d019fbb03ae109751d1071026122"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/se-graduo-el-sabado-y-murio-al-dia-siguiente-tragedia-en-las-playas-de-salgar/",
+        "titular": "Se graduó el sábado y murió al día siguiente: tragedia en las playas de Salgar - Diario La Libertad.",
+        "nota": "dc1482cbeb1f04ad022ad3f65efcf4e784cf8c26"
+      },
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/tragedia-en-playas-de-salgar-joven-de-19-a-os-muri-por-inmersi-n-mientras-celebraba-su-graduaci-n",
+        "titular": "Tragedia en playas de Salgar: joven de 19 aÃ±os muriÃ³ por inmersiÃ³n mientras celebraba su graduaciÃ³n",
+        "nota": "a80e11882c0c8ae4b0ebb305d60698e7f83a8f54"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3633aed61bfc"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "1f4acc26b760",
+    "tipo": "hurto_residencias",
+    "tipos": [
+      "hurto_residencias"
+    ],
+    "fecha": "2026-12-07",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "6ed383328ce53979a889845c31a7657a0244bd66"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/delincuente-atraco-hombre-cuando-estaba-en-la-puerta-de-una-vivienda-en-cevillar",
+        "titular": "Delincuente atracó a hombre cuando estaba en la puerta de una vivienda en Cevillar",
+        "nota": "6ed383328ce53979a889845c31a7657a0244bd66"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "69b6c0a86c22",
     "tipo": "homicidio",
     "tipos": [
@@ -56,6 +580,75 @@
     "posible_duplicado_de": [],
     "lat": 10.97732,
     "lon": -74.8014,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "3f288c0bc7e0",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-06",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "07f7e814c163add227bb1645c88ccbf0518dfd9d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/masacre-numero-114-de-2026-asesinan-tres-personas-en-zona-rural-de-palmira",
+        "titular": "Masacre número 114 de 2026: asesinan a tres personas en zona rural de Palmira",
+        "nota": "07f7e814c163add227bb1645c88ccbf0518dfd9d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "3633aed61bfc",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-06",
+    "municipio": "Barranquilla",
+    "barrio": "Los Girasoles",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "5f1fa1c8cf16b062dfdaf7da3ca5974a12e41f50",
+      "bac79b4ca09115a245e4bf06e2c3bbed75d03b8b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-joven-de-19-anos-en-lavadero-del-barrio-los-girasoles",
+        "titular": "Asesinan a joven de 19 años en lavadero del barrio Los Girasoles",
+        "nota": "bac79b4ca09115a245e4bf06e2c3bbed75d03b8b"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-joven-de-19-anos-dentro-de-un-lavadero-de-motos-en-los-girasoles/",
+        "titular": "Asesinan a joven de 19 años dentro de un lavadero de motos en Los Girasoles - Diario La Libertad.",
+        "nota": "5f1fa1c8cf16b062dfdaf7da3ca5974a12e41f50"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "229f321bf9b2"
+    ],
+    "municipio_deducido": true,
+    "lat": 10.92486,
+    "lon": -74.805,
     "confianza_ubicacion": "alta"
   },
   {

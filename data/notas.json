@@ -1,5 +1,724 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tragedia-en-la-via-oriental-motociclista-murio-tras-accidentarse-entre-campo-de-la-cruz-y-suan/",
+    "titular": "Tragedia en la vía Oriental: motociclista murió tras accidentarse entre Campo de la Cruz y Suan",
+    "fecha_publicacion": "2026-12-07T15:54:01-05:00",
+    "resumen": "El hombre habría perdido el control de su vehículo y terminó estrellándose. La vía Oriental vuelve a ser escenario de una tragedia. Luis Alfredo de la Hoz Leiva, de 30 años, perdió la vida en un accidente de tránsito ocurrido en el tramo que comunica a los municipios de Campo de la Cruz y Suan,…",
+    "fecha_captura": "2026-12-07T19:25:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "144a3cc68b155d99d97a9eb98c7bb65db633c3a2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/accidente-de-transito-en-gaira-deja-un-hombre-muerto-y-a-su-hija-herida/",
+    "titular": "Accidente de tránsito en Gaira deja un hombre muerto y a su hija herida - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T15:36:54-05:00",
+    "resumen": "Un nuevo accidente de tránsito cobró la vida de un hombre en el sector de Gaira, en Santa Marta. La víctima fue identificada como Miguel Ángel Meza Flores,",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1282839206c52d7917a723019d5975a7ddad80d0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/sicarios-asesinaron-a-un-motociclista-e-hirieron-a-una-mujer-en-la-avenida-circunvalar-de-barranquilla/",
+    "titular": "Sicarios asesinaron a un motociclista e hirieron a una mujer en la avenida Circunvalar de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T14:52:29-05:00",
+    "resumen": "La violencia volvió a cobrar una vida en Barranquilla. Un hombre fue asesinado a tiros y una mujer resultó herida durante un ataque armado registrado la noche",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "901e288eb4162d681db9b991f84b4c09140332c4"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/cierran-tres-establecimientos-en-el-norte-de-barranquilla-por-irregularidades-en-venta-de-licores-y-cigarrillos/",
+    "titular": "Cierran tres establecimientos en el norte de Barranquilla por irregularidades en venta de licores y cigarrillos",
+    "fecha_publicacion": "2026-12-07T14:47:51-05:00",
+    "resumen": "Tres establecimientos comerciales fueron cerrados temporalmente en el norte de Barranquilla, tras detectarse irregularidades en la comercialización de bebidas alcohólicas y cigarrillos durante operativos de control anticontrabando. Los procedimientos fueron adelantados por funcionarios de la…",
+    "fecha_captura": "2026-12-07T19:25:07-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1193db57a2f6b1881617239604ef6c3a067ea242"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/mas-detalles-del-presunto-taquillazo-en-davivienda-agentes-de-la-sijin-sorprendieron-a-los-sospechosos-y-se-produjo-un-intercambio-de-disparos/",
+    "titular": "Más detalles del presunto taquillazo en Davivienda: agentes de la SIJIN sorprendieron a los sospechosos y se produjo un intercambio de disparos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T14:46:40-05:00",
+    "resumen": "Nuevos detalles se conocen del presunto taquillazo que fue frustrado durante la mañana de este lunes 7 de diciembre en una sede del banco Davivienda, ubicada",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6b484a8d105d28bfc7095c648e49e8452a92acc1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/panico-en-la-ruta-barranquilla-galapa-siete-hombres-con-arma-artesanal-despojaron-de-sus-pertenencias-a-los-pasajeros/",
+    "titular": "Pánico en la ruta Barranquilla–Galapa: siete hombres con arma artesanal despojaron de sus pertenencias a los pasajeros - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T14:43:09-05:00",
+    "resumen": "La inseguridad volvió a golpear a los usuarios del transporte público en el Atlántico. Esta vez, los afectados fueron los pasajeros de un bus de Cootragal que",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "eeedcec474f2070d64be7ae604a6af21528bdc84"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/abatido-alias-chejo-cabecilla-del-frente-36-de-las-disidencias-de-las-farc-en-operativo-militar-en-antioquia/",
+    "titular": "Abatido alias ‘Chejo’, cabecilla del Frente 36 de las disidencias de las Farc, en operativo militar en Antioquia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T14:09:37-05:00",
+    "resumen": "Un importante resultado operacional contra las disidencias de las Farc fue reportado en Antioquia. Óscar Javier Cuadros Zea, conocido con el alias de ‘Chejo’",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fdb51e51a32fdcbdf3dbcc5225b7595469fc3795"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuente-atraco-hombre-cuando-estaba-en-la-puerta-de-una-vivienda-en-cevillar",
+    "titular": "Delincuente atracó a hombre cuando estaba en la puerta de una vivienda en Cevillar",
+    "fecha_publicacion": "2026-12-07T14:06:00-05:00",
+    "resumen": "El hecho de inseguridad ocurrió el pasado 5 de diciembre.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "hurto_residencias"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6ed383328ce53979a889845c31a7657a0244bd66"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/capturan-en-antioquia-a-alias-orejas-uno-de-los-mas-buscados-por-homicidio-y-senalado-de-asesinar-a-un-patrullero/",
+    "titular": "Capturan en Antioquia a alias ‘Orejas’, uno de los más buscados por homicidio y señalado de asesinar a un patrullero - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T13:56:11-05:00",
+    "resumen": "Un nuevo golpe contra las estructuras criminales del Clan del Golfo se registró en el municipio de Tarazá, Antioquia, donde tropas del Ejército Nacional, en",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8be30587d674550f051840b2db4928cfa74d8252"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/atentado-contra-un-dirigente-campesino/",
+    "titular": "ATENTADO, CONTRA UN DIRIGENTE CAMPESINO - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T13:50:16-05:00",
+    "resumen": "Por: Frank Epalza Jiménez 3-12-2026 El Presidente de la Asociación Campesina \" Juana Julia Guzmán\" Dr Rafael Guerrero, recibió vários impactos de vala en el",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f96a386e828a1717926c11d2688087db0eca1056"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/abatido-alias-chejo-cabecilla-del-frente-36-de-las-disidencias-de-las-farc",
+    "titular": "Abatido alias ‘Chejo’, cabecilla del Frente 36 de las disidencias de las FARC",
+    "fecha_publicacion": "2026-12-07T13:43:00-05:00",
+    "resumen": "En Anorí, Antioquia.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "90b1a7dd78f80cb9a1fa232670b8d233cc49bf80"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/no-llegaron-a-la-fiesta-de-velitas-incautan-300-botellas-de-whisky-en-bolivar/",
+    "titular": "¡No llegaron a la fiesta de Velitas! Incautan 300 botellas de whisky en Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T13:33:40-05:00",
+    "resumen": "En plena celebración del Día de las Velitas, cuando aumenta el consumo de bebidas embriagantes, la Policía Nacional logró la incautación de 300 botellas de",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0c1b63c731f5b090a6e09fc6f0868eda8aeea732"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/el-apoyo-ciudadano-fue-vital-detalles-del-presunto-intento-de-robo-a-entidad-bancaria-en-el-norte-de-barranquilla/",
+    "titular": "“El apoyo ciudadano fue vital”: detalles del presunto intento de robo a entidad bancaria en el norte de Barranquilla",
+    "fecha_publicacion": "2026-12-07T13:28:53-05:00",
+    "resumen": "La alto mando policial en Barranquilla y su área metropolitana recordó a la ciudadanía que está dispuesta, con total reserva, la línea 3183499905 para que alerten a la Policía Nacional sobre situaciones anómalas y esta actúe así con rapidez. La brigadier general Sandra Liliana Rodríguez Castro,…",
+    "fecha_captura": "2026-12-07T19:25:07-05:00",
+    "tipos_delito": [
+      "hurto_entidades"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c4fd4b99c2add8212f04b010fbd020bc23a22359"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-tecnico-en-camaras-de-seguridad-y-hieren-a-su-hermano-en-portal-de-las-moras-soledad/",
+    "titular": "Asesinan a técnico en cámaras de seguridad y hieren a su hermano en Portal de Las Moras, Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T13:10:07-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió al municipio de Soledad, Atlántico, durante la madrugada de este lunes 7 de diciembre. Un técnico instalador de cámaras de",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "13eacb799ba010d24995bc2ff655051a871bba52"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuentes-alcanzaron-asaltar-davivienda-y-se-enfrentaron-bala-con-la-policia",
+    "titular": "Delincuentes alcanzaron a asaltar Davivienda y se enfrentaron a bala con la Policía",
+    "fecha_publicacion": "2026-12-07T13:07:00-05:00",
+    "resumen": "Las autoridades incautaron un arma traumática e inmovilizaron una motocicleta.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "hurto_motos"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2e30066d53fa105afdc0669fa53ccfae349b584d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/siete-delincuentes-asaltaron-pasajeros-de-bus-en-la-cordialidad",
+    "titular": "Siete delincuentes asaltaron a pasajeros de bus en La Cordialidad",
+    "fecha_publicacion": "2026-12-07T12:46:00-05:00",
+    "resumen": "El hecho de inseguridad ocurrió entre Barranquilla y Galapa.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0fed5af7267e93e44f111d7e854c5b18b574d292"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/iban-asaltar-sucursal-de-davivienda-y-se-formo-balacera-tras-ser-repelidos-por-la-sijin",
+    "titular": "Iban a asaltar sucursal de Davivienda y se formó balacera tras ser repelidos por la Sijin",
+    "fecha_publicacion": "2026-12-07T12:19:00-05:00",
+    "resumen": "En el operativo policial hubo cuatro capturados.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "hurto_personas",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a8abfe2f4dd3f3f8f12363466596a1c129ef8c5a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/un-capturado-tras-intento-de-atraco-sede-de-davivienda-en-la-carrera-54-con-calle-55-de-barranquilla/",
+    "titular": "Un capturado tras intento de atraco sede de Davivienda en la carrera 54 con calle 55 de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T12:00:07-05:00",
+    "resumen": "El frustrado atraco a una sede del banco Davivienda, ubicada en la carrera 54 con calle 55, terminó con una persona capturada luego de la reacción de un",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_entidades"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f049b4eaf010ea5f07cfcf8c16e37760de75f15f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/gobernacion-del-atlantico-refuerza-controles-y-suspende-tres-establecimientos-por-irregularidades-en-la-venta-de-licores-y-cigarrillos/",
+    "titular": "Gobernación del Atlántico refuerza controles y suspende tres establecimientos por irregularidades en la venta de licores y cigarrillos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T11:40:22-05:00",
+    "resumen": "En las acciones participaron funcionarios de la Gobernación del Atlántico, adscritos a la Secretaría de Hacienda y a su Programa Anticontrabando, así como de",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "78d5b6c5ce9b96b50765e7dee9ef5b68a3dd4bb5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/crimen-en-portal-de-las-moras-los-pepes-estaban-exigiendo-dinero-ocupantes-del-inmueble",
+    "titular": "Crimen en Portal de Las Moras: 'Los Pepes' estaban exigiendo dinero a ocupantes del inmueble",
+    "fecha_publicacion": "2026-12-07T11:30:00-05:00",
+    "resumen": "En el hecho un hombre resultó muerto y su hermano herido.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9930bff5a4e3452385754baf6e23470cc23f90a2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/siete-hombres-armados-asaltaron-un-bus-de-galapa-y-golpearon-a-un-pasajero/",
+    "titular": "Siete hombres armados asaltaron un bus de Galapa y golpearon a un pasajero - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T11:06:31-05:00",
+    "resumen": "El asalto ocurrió después de las 8:00 de la noche del domingo 6 de diciembre. Según los testimonios, los delincuentes abordaron el vehículo en el centro de",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "hurto_carros"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9a441c34efb785ce1e17cd5eb05317cd4892037b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/mas-de-1-500-policias-estaran-desplegados-en-santa-marta-durante-navidad/",
+    "titular": "Más de 1.500 policías estarán desplegados en Santa Marta durante Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T10:55:13-05:00",
+    "resumen": "El operativo incluye presencia policial en espacios públicos, parques y centros comerciales, además de actividades preventivas lideradas por los grupos de",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f13d15dbb5c73521fa0bbbc95208ee67bffd59a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/mujer-asesinada-en-el-barrio-fatima-tenia-28-anotaciones-por-presunta-estafa/",
+    "titular": "Mujer asesinada en el barrio Fátima tenía 28 anotaciones por presunta estafa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T10:39:16-05:00",
+    "resumen": "Los antecedentes judiciales de Leidy Lorena Flórez Osorio salieron a relucir tras el homicidio registrado en el barrio Fátima en Manizales, donde la mujer fue",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Fátima",
+    "estado": "pendiente",
+    "id": "b7341219fd8676915517e84670397c2a9221fec9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/motociclista-lo-mataron-balazos-en-plena-circunvalar-la-altura-de-villa-san-carlos",
+    "titular": "A motociclista lo mataron a balazos en plena Circunvalar, a la altura de Villa San Carlos",
+    "fecha_publicacion": "2026-12-07T10:35:00-05:00",
+    "resumen": "Una mujer que iba de parrillera resultó herida.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5270c8f9dc479fea0897b9c3940fcd8e288c0e70"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/con-feretro-simbolico-guardias-del-inpec-protestan-por-los-atentados-contra-ellos",
+    "titular": "Con féretro simbólico, guardias del Inpec protestan por los atentados contra ellos",
+    "fecha_publicacion": "2026-12-07T10:28:00-05:00",
+    "resumen": "El último ataque criminal contra el personal del Inpec ocurrió el pasado sábado en Cordialidad.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aab71c7687693c6385694ef495db0d86eaae96f9"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/tragedia-en-playas-de-salgar-joven-de-19-a-os-muri-por-inmersi-n-mientras-celebraba-su-graduaci-n",
+    "titular": "Tragedia en playas de Salgar: joven de 19 aÃ±os muriÃ³ por inmersiÃ³n mientras celebraba su graduaciÃ³n",
+    "fecha_publicacion": "2026-12-07T10:15:00-05:00",
+    "resumen": "Lo que debÃ­a ser una jornada de celebraciÃ³n terminÃ³ en tragedia en las playas de Salgar, en el municipio de Puerto Colombia. Didier David Altamar Montero, de 19 aÃ±os, falleciÃ³ por inmersiÃ³n mientras compartÃ­a con sus compaÃ±eros de estudio.",
+    "fecha_captura": "2026-12-07T19:25:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a80e11882c0c8ae4b0ebb305d60698e7f83a8f54"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/dos-jovenes-murieron-en-accidentes-de-moto-y-cesar-reporta-tres-quemados-con-polvora-en-diciembre/",
+    "titular": "Dos jóvenes murieron en accidentes de moto y Cesar reporta tres quemados con pólvora en diciembre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T10:13:30-05:00",
+    "resumen": "El inicio de diciembre de 2026 deja un preocupante balance en el departamento del Cesar. Dos jóvenes menores de 25 años murieron en accidentes de tránsito y",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "489c8bf98843c684f28623bba1dbe31abc2e3ee7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/mas-de-400-soldados-refuerzan-la-seguridad-en-barranquilla-con-operativos-nocturnos/",
+    "titular": "Más de 400 soldados refuerzan la seguridad en Barranquilla con operativos nocturnos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T10:10:48-05:00",
+    "resumen": "El dispositivo se desarrolló durante la noche e incluyó patrullajes, puestos de control mixtos y actividades de prevención dirigidas a contrarrestar amenazas",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e533973c74d2b340de19b05cdda6f3c3b20f18cf"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-sin-vida-hombre-reportado-como-desaparecido-era-de-ponedera",
+    "titular": "Hallan sin vida a hombre reportado como desaparecido: era de Ponedera",
+    "fecha_publicacion": "2026-12-07T09:54:46-05:00",
+    "resumen": "Su cuerpo se encontraba en avanzado estado de descomposición.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "09f6ecb9578349a21910a34e12466f44b2d34853"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-joven-de-19-anos-dentro-de-un-lavadero-de-motos-en-los-girasoles/",
+    "titular": "Asesinan a joven de 19 años dentro de un lavadero de motos en Los Girasoles - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T09:18:11-05:00",
+    "resumen": "Según el reporte preliminar de las autoridades, el joven había comprado un producto y se dirigía hacia el baño cuando un hombre ingresó caminando al",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5f1fa1c8cf16b062dfdaf7da3ca5974a12e41f50"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/reportan-desaparicion-de-un-hombre-en-el-norte-de-barranquilla",
+    "titular": "Reportan desaparición de un hombre en el norte de Barranquilla",
+    "fecha_publicacion": "2026-12-07T08:57:00-05:00",
+    "resumen": "Alain Monroy Roca fue visto por última vez el pasado 2 de diciembre.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f8c96506b448e8e9766e8e796bbd30a27a61075d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-motociclista-fue-asesinado-con-una-piedra-en-aparente-caso-de-atraco",
+    "titular": "Un motociclista fue asesinado con una piedra en aparente caso de atraco",
+    "fecha_publicacion": "2026-12-07T08:52:33-05:00",
+    "resumen": "En la trocha que conecta a la vereda Las Nubes con la urbanización Alameda del Río.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "hurto_motos"
+    ],
+    "municipio": null,
+    "barrio": "Alameda",
+    "estado": "pendiente",
+    "id": "a7e514ee9c2c6b919e33a3f4c7b879ada083f32a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/explosion-en-san-jose-del-guaviare-cerca-de-la-sede-de-la-cruz-roja-causa-danos",
+    "titular": "Explosión en San José del Guaviare cerca de la sede de la Cruz Roja causa daños materiales",
+    "fecha_publicacion": "2026-12-07T08:43:00-05:00",
+    "resumen": "Las autoridades no reportan heridos por este nuevo hecho de violencia.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "26f52449375ca35eaa35d60b9d9a6ca22d487bfe"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/se-graduo-el-sabado-y-murio-al-dia-siguiente-tragedia-en-las-playas-de-salgar/",
+    "titular": "Se graduó el sábado y murió al día siguiente: tragedia en las playas de Salgar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T07:29:52-05:00",
+    "resumen": "La celebración por su grado terminó en tragedia para Didier David Altamar Montero, un joven de 19 años que murió por inmersión en las playas de Salgar, en",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dc1482cbeb1f04ad022ad3f65efcf4e784cf8c26"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/se-les-aguo-la-navidad-caen-dos-presuntos-expendedores-de-droga-en-magangue/",
+    "titular": "¡Se les aguó la Navidad! Caen dos presuntos expendedores de droga en Magangué - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T07:26:12-05:00",
+    "resumen": "En vísperas de la celebración del Día de las Velitas, dos presuntos expendedores de sustancias estupefacientes terminaron en manos de las autoridades, en",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f0752e6b6b09254e9e79cc546789b35abb68abfd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/se-perderan-las-velitas-caen-tres-presuntos-expendedores-de-droga-en-villanueva/",
+    "titular": "¡Se perderán las velitas! Caen tres presuntos expendedores de droga en Villanueva - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T07:01:18-05:00",
+    "resumen": "Los sujetos fueron sorprendidos en el barrio El Bronx, donde, al parecer, se dedicaban a la comercialización de estupefacientes bajo la modalidad de expendios",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "El Bronx",
+    "estado": "pendiente",
+    "id": "0a857bc41c75aaeba5a4414a9c5fa765cc16ec97"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/asesinan-a-un-hombre-que-se-movilizaba-en-moto-por-la-avenida-circunvalar/",
+    "titular": "Asesinan a un hombre que se movilizaba en moto por la avenida Circunvalar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T07:00:20-05:00",
+    "resumen": "De acuerdo con la información preliminar, la víctima habría sido interceptada por desconocidos que la atacaron cuando transitaba por el sector. El hombre",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5b8e1eade3280e04b6fdf72e5c8e6e67093ed57f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/celebracion-de-grado-termino-en-tragedia-joven-murio-por-inmersion-en-salgar",
+    "titular": "Celebración de grado terminó en tragedia: joven murió por inmersión en Salgar",
+    "fecha_publicacion": "2026-12-07T06:25:39-05:00",
+    "resumen": "Cuando compartía con compañeros en las playas del corregimiento.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "379ff6606da6d019fbb03ae109751d1071026122"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/07/reconocen-al-motociclista-que-murio-en-accidente-en-la-via-bosconia-valledupar/",
+    "titular": "Reconocen al motociclista que murió en accidente en la vía Bosconia–Valledupar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-07T06:16:55-05:00",
+    "resumen": "Como Jorge Luis Pérez fue identificado el motociclista que perdió la vida en un grave accidente de tránsito ocurrido en la carretera que comunica a Bosconia",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1522b89fc274059bace67bfd301c61d26b392906"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/julian-triana-y-duvalier-sanchez-cuestionan-la-hoja-de-vida-de-la-directora-del-icbf-por-presuntas-inconsistencias/",
+    "titular": "Julián Triana y Duvalier Sánchez cuestionan la hoja de vida de la directora del ICBF por presuntas inconsistencias - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T21:59:41-05:00",
+    "resumen": "La directora del Instituto Colombiano de Bienestar Familiar (ICBF), María Carolina Restrepo Cañavera, enfrenta nuevos cuestionamientos por los documentos con",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1ab618959743e6c3b200a33fa54e856a74fb15c4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/nuevo-ataque-con-drones-contra-estacion-de-policia-en-arenal-bolivar-un-uniformado-resulto-herido/",
+    "titular": "Nuevo ataque con drones contra estación de Policía en Arenal, Bolívar: un uniformado resultó herido - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T21:53:59-05:00",
+    "resumen": "La estación policial de Arenal del Sur volvió a ser blanco de un ataque con explosivos lanzados desde drones este domingo 6 de diciembre. El hecho dejó un",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "42e4e1359bb74b6b14f83a0f0c031aa38c667238"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/polemica-en-barrancabermeja-universidad-externado-confirma-que-el-alcalde-no-tiene-titulo-de-magister/",
+    "titular": "Polémica en Barrancabermeja: Universidad Externado confirma que el alcalde no tiene título de magíster - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T21:46:50-05:00",
+    "resumen": "El alcalde de Barrancabermeja, Jonathan Stivel Vásquez Gómez, enfrenta cuestionamientos por la presentación de su trayectoria académica, luego de conocerse",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "909c4e0ef23a57f3d4505e11773d30a12e8eba70"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/golpe-a-la-extorsion-en-atlantico-capturan-a-dos-presuntos-integrantes-de-los-pepes-y-aprehenden-a-dos-menores/",
+    "titular": "Golpe a la extorsión en Atlántico: capturan a dos presuntos integrantes de ‘Los Pepes’ y aprehenden a dos menores - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T21:21:23-05:00",
+    "resumen": "Los procedimientos se realizaron en Malambo y Barranquilla. La Policía incautó un arma de fuego calibre 38, dinero en efectivo y teléfonos celulares. Los",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f00f48ec18f059afc9dc094256f2804f06113c52"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/tension-en-el-debate-del-icbf-pacto-historico-cuestiona-a-maria-carolina-restrepo-y-su-gestion/",
+    "titular": "Tensión en el debate del ICBF: Pacto Histórico cuestiona a María Carolina Restrepo y su gestión - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T20:45:08-05:00",
+    "resumen": "El enfrentamiento entre la representante María Fernanda Carrascal y la directora del ICBF, Carolina Restrepo, volvió a poner en el centro de la discusión las",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "234c85d8c05359aa8f88a76bc87cdaadf89d471d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/yannai-kadamani-anuncia-acciones-judiciales-contra-director-del-dapre-por-senalamientos-contra-su-madre/",
+    "titular": "Yannai Kadamani anuncia acciones judiciales contra director del DAPRE por señalamientos contra su madre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T19:52:39-05:00",
+    "resumen": "La controversia por los denominados ‘sexocontratos’ durante el Gobierno de Gustavo Petro sumó un nuevo capítulo. La exministra de Cultura Yannai Kadamani",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "baf3fde7709e057de1d93094b521f4a166f3437f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/alejandro-ocampo-cuestiona-a-la-fiscalia-por-archivar-investigacion-contra-la-primera-dama-y-anuncia-nuevas-acciones/",
+    "titular": "Alejandro Ocampo cuestiona a la Fiscalía por archivar investigación contra la primera dama y anuncia nuevas acciones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T19:33:50-05:00",
+    "resumen": "El senador del Pacto Histórico aseguró que la Fiscalía cerró la indagación sin escucharlo ni tomarle declaración. Anunció que solicitará las pruebas de la",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1f6086515109e787779504c80b26ebab152f358f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/06/primera-condena-por-zoofilia-en-colombia-y-no-es-en-la-costa-hombre-ira-a-prision-por-agredir-sexualmente-a-la-perrita-luna/",
+    "titular": "Primera condena por zoofilia en Colombia y no es en la Costa: hombre irá a prisión por agredir sexualmente a la perrita Luna - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-06T19:08:27-05:00",
+    "resumen": "Colombia acaba de registrar un fallo judicial sin precedentes en materia de protección animal. Un juez condenó a un hombre por el delito de acceso carnal a",
+    "fecha_captura": "2026-12-07T19:19:56-05:00",
+    "tipos_delito": [
+      "captura",
+      "violencia_sexual"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8b2b517dba71e317ba888bb5862c94866d44c9df"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/masacre-numero-114-de-2026-asesinan-tres-personas-en-zona-rural-de-palmira",
+    "titular": "Masacre número 114 de 2026: asesinan a tres personas en zona rural de Palmira",
+    "fecha_publicacion": "2026-12-06T18:20:52-05:00",
+    "resumen": "El hecho de sangre ocurrió en un establecimiento público.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "07f7e814c163add227bb1645c88ccbf0518dfd9d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-joven-de-19-anos-en-lavadero-del-barrio-los-girasoles",
+    "titular": "Asesinan a joven de 19 años en lavadero del barrio Los Girasoles",
+    "fecha_publicacion": "2026-12-06T15:50:00-05:00",
+    "resumen": "Un sicario le propinó varios disparos.",
+    "fecha_captura": "2026-12-07T19:18:40-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Los Girasoles",
+    "estado": "pendiente",
+    "id": "bac79b4ca09115a245e4bf06e2c3bbed75d03b8b"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/06/mas-de-400-soldados-llegan-a-barranquilla-tras-escalada-de-homicidios-de-la-espriella-anuncia-refuerzo-militar/",
     "titular": "Más de 400 soldados llegan a Barranquilla tras escalada de homicidios: De la Espriella anuncia refuerzo militar - Diario La Libertad.",
