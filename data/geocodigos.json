@@ -15,6 +15,11 @@
     "nombre_osm": "Alto Prado, 59-59, Localidad Riomar, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
   "barrio prado|Barranquilla": null,
+  "bello horizonte|Soledad": {
+    "lat": 10.90033,
+    "lon": -74.79521,
+    "nombre_osm": "Bello Horizonte, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
+  },
   "buenos aires|Barranquilla": {
     "lat": 10.94081,
     "lon": -74.79921,
@@ -203,6 +208,12 @@
     "lon": -74.81161,
     "nombre_osm": "Los Robles, Soledad, Atlántico, RAP Caribe, Colombia"
   },
+  "manuela beltran|Malambo": null,
+  "manuela beltran|Soledad": {
+    "lat": 10.90531,
+    "lon": -74.77951,
+    "nombre_osm": "Manuela Beltrán, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
+  },
   "mesolandia|Malambo": {
     "lat": 10.88704,
     "lon": -74.76679,
@@ -237,6 +248,11 @@
     "lat": 10.97028,
     "lon": -74.79435,
     "nombre_osm": "San Isidro, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
+  "san luis|Barranquilla": {
+    "lat": 10.94009,
+    "lon": -74.82621,
+    "nombre_osm": "San Luis, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
   "san roque|Barranquilla": {
     "lat": 10.97115,

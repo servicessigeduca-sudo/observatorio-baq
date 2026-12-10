@@ -176,9 +176,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.90531,
+    "lon": -74.77951,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "4566471767b0",
@@ -205,9 +205,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.94009,
+    "lon": -74.82621,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "ec25bd7728ab",
@@ -450,9 +450,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.90033,
+    "lon": -74.79521,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "8bda1c4d57a5",
