@@ -1,5 +1,215 @@
 [
   {
+    "caso_id": "f648ed79523b",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Malambo",
+    "barrio": "Manuela Beltrán",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8929ad8f9ea24a5a2a404cc977665c7f90832d36"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dan-muerte-venezolano-en-manuela-beltran-y-hieren-otro-hombre-en-malambo",
+        "titular": "Dan muerte a venezolano en Manuela Beltrán y hieren a otro hombre en Malambo",
+        "nota": "8929ad8f9ea24a5a2a404cc977665c7f90832d36"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "c14788849163",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "3dc36947cb6251c7944f465d144f1ff2670de366"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/09/en-soledad-y-malambo-un-venezolano-fue-asesinado-y-otro-hombre-lucha-por-su-vida/",
+        "titular": "En Soledad y Malambo: un venezolano fue asesinado y otro hombre lucha por su vida - Diario La Libertad.",
+        "nota": "3dc36947cb6251c7944f465d144f1ff2670de366"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "b8b8e2fea07b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "33524334ce45ad147b2c9b19781e4d1f5e72724d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/de-la-espriella-denuncio-un-atentado-con-dron-en-su-contra-cuando-llegaba-pasto",
+        "titular": "De La Espriella denunció un atentado con dron en su contra cuando llegaba a Pasto",
+        "nota": "33524334ce45ad147b2c9b19781e4d1f5e72724d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "b1ddd917bd59",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "6284b5079e2e09739954dffd96cc62937fc36abd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/con-heridas-de-arma-blanca-hallan-muerto-un-hombre-en-su-apartamento-en-villa-serena",
+        "titular": "Con heridas de arma blanca hallan muerto a un hombre en su apartamento en Villa Serena",
+        "nota": "6284b5079e2e09739954dffd96cc62937fc36abd"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "ad0b1e4d347b"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "ad0b1e4d347b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "97490fc5a50cb1ae063a4d966b2695d5c95c6c3c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/hallan-a-hombre-sin-vida-y-con-signos-de-violencia-en-un-apartamento-del-conjunto-residencial-villa-serena-soledad/",
+        "titular": "Hallan a hombre sin vida y con signos de violencia en un apartamento del conjunto residencial Villa Serena, Soledad",
+        "nota": "97490fc5a50cb1ae063a4d966b2695d5c95c6c3c"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b1ddd917bd59"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4b54eb3eec49",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Soledad",
+    "barrio": "Manuela Beltrán",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "33d6c86e1f0f6832bc2a79d49877139d421513ba"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/ciudadano-extranjero-fue-ultimado-a-bala-en-horas-de-la-madrugada-en-una-calle-del-barrio-manuela-beltran-soledad/",
+        "titular": "Ciudadano extranjero fue ultimado a bala en horas de la madrugada en una calle del barrio Manuela Beltrán, Soledad",
+        "nota": "33d6c86e1f0f6832bc2a79d49877139d421513ba"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4566471767b0",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Barranquilla",
+    "barrio": "San Luis",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "eae39ad5fb4813c8dbffcb8f7ec415d286a899eb"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/soldado-profesional-resulto-herido-bala-por-su-suegro-en-el-barrio-san-luis",
+        "titular": "Soldado profesional resultó herido a bala por su suegro en el barrio San Luis",
+        "nota": "eae39ad5fb4813c8dbffcb8f7ec415d286a899eb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "ec25bd7728ab",
     "tipo": "homicidio",
     "tipos": [
@@ -200,6 +410,51 @@
     "confianza_ubicacion": "baja"
   },
   {
+    "caso_id": "8cf6f7ec4d23",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Soledad",
+    "barrio": "Bello Horizonte",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "3e7475933b0bcd1138460d3faae05b6929a05336",
+      "6c9b710d15e86d0ba3c783cc718717f18c9ffcd3",
+      "735e6e41e866489eba8d0bb051dbbe5cc08e2d5f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/disparan-contra-barberia-en-soledad-dos-muertos-y-dos-heridos",
+        "titular": "Disparan contra barbería en Soledad: dos muertos y dos heridos",
+        "nota": "6c9b710d15e86d0ba3c783cc718717f18c9ffcd3"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/doble-crimen-en-bello-horizonte-una-de-las-victimas-mortales-recibio-10-balazos",
+        "titular": "Doble crimen en Bello Horizonte: una de las víctimas mortales recibió 10 balazos",
+        "nota": "3e7475933b0bcd1138460d3faae05b6929a05336"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/era-un-alma-bondadosa-y-servicial-asi-recuerdan-a-amilcar-uno-de-los-hombres-asesinados-en-bello-horizonte-soledad/",
+        "titular": "“Era un alma bondadosa y servicial”: así recuerdan a Amílcar, uno de los hombres asesinados en Bello Horizonte, Soledad",
+        "nota": "735e6e41e866489eba8d0bb051dbbe5cc08e2d5f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "8bda1c4d57a5",
     "tipo": "homicidio",
     "tipos": [
@@ -229,6 +484,36 @@
     "confianza_ubicacion": "municipio"
   },
   {
+    "caso_id": "6f9c1a0bec9a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-08",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "94fabc39534458b2fb6c70f1f5e4e7d78a7acedb"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-adolescente-herida-en-un-ataque-criminal-el-28-de-noviembre-en-malambo",
+        "titular": "Murió adolescente herida en un ataque criminal el 28 de noviembre en Malambo",
+        "nota": "94fabc39534458b2fb6c70f1f5e4e7d78a7acedb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "029f687bfda9",
     "tipo": "homicidio",
     "tipos": [
@@ -244,7 +529,8 @@
     ],
     "notas": [
       "7564993bdc796bbace1978a7d95b5c1b503a48f8",
-      "a2ef5ee9651b0f64e5fc65ed1ffa76bb625e3046"
+      "a2ef5ee9651b0f64e5fc65ed1ffa76bb625e3046",
+      "d54f0e06ab6e51d4668bfbb1fbdbfca6895901f2"
     ],
     "fuentes": [
       {
@@ -258,6 +544,12 @@
         "url": "https://zonacero.com/judiciales/asesinan-un-hombre-cuando-departia-en-la-celebracion-de-velitas-en-la-sierrita",
         "titular": "Asesinan a un hombre cuando departía en la celebración de velitas, en La Sierrita",
         "nota": "7564993bdc796bbace1978a7d95b5c1b503a48f8"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/09/sicarios-asesinaron-a-eddie-garcia-mientras-departia-en-una-esquina-de-la-sierrita/",
+        "titular": "Sicarios asesinaron a Eddie García mientras departía en una esquina de La Sierrita - Diario La Libertad.",
+        "nota": "d54f0e06ab6e51d4668bfbb1fbdbfca6895901f2"
       }
     ],
     "estado": "pendiente",

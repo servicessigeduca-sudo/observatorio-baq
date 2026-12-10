@@ -1,6 +1,665 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/procurador-gregorio-eljach-felicita-a-german-bahamon-por-su-eleccion-como-presidente-del-consejo-gremial-nacional/",
+    "titular": "Procurador Gregorio Eljach felicita a Germán Bahamón por su elección como presidente del Consejo Gremial Nacional - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T20:00:20-05:00",
+    "resumen": "El procurador general de la Nación, Gregorio Eljach Pacheco, expresó sus felicitaciones a Germán Bahamón tras su elección como nuevo presidente del Consejo",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4281aabe39ba373cd3e62d41a426b02c54d0e8af"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/procuraduria-lanzara-procura-mi-libertad-para-combatir-el-reclutamiento-de-menores-en-colombia/",
+    "titular": "Procuraduría lanzará ‘Procura mi Libertad’ para combatir el reclutamiento de menores en Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T19:56:49-05:00",
+    "resumen": "Ante las alarmantes cifras de reclutamiento de niños, niñas y adolescentes por parte de grupos armados ilegales en Colombia, la Procuraduría General de la",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "15709ab618d5853ed53a84c9d4dcde3af5581061"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/cartagena-tendra-pico-y-placa-de-24-horas-en-sectores-turisticos-durante-la-temporada-de-fin-de-ano/",
+    "titular": "Cartagena tendrá pico y placa de 24 horas en sectores turísticos durante la temporada de fin de año - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T19:52:05-05:00",
+    "resumen": "La administración distrital de Cartagena implementará una nueva modificación a las restricciones de movilidad durante la temporada turística de fin de año e",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "017dcf6ebbf668e86add64c38cb08274c453c842"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/hallan-cuatro-cuerpos-incinerados-dentro-de-un-vehiculo-abandonado-en-caloto-cauca/",
+    "titular": "Hallan cuatro cuerpos incinerados dentro de un vehículo abandonado en Caloto, Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T19:08:36-05:00",
+    "resumen": "Un nuevo hecho de violencia genera preocupación entre las comunidades indígenas del norte del Cauca, luego del hallazgo de cuatro personas incineradas dentro",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "295a513380a156efc562458cf8a74876d043fc1c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/plan-navidad-en-barranquilla-85-capturas-y-cinco-estructuras-criminales-afectadas-en-los-primeros-ocho-dias-de-diciembre/",
+    "titular": "Plan Navidad en Barranquilla: 85 capturas y cinco estructuras criminales afectadas en los primeros ocho días de diciembre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T17:49:34-05:00",
+    "resumen": "Un total de 85 personas capturadas, cinco estructuras delincuenciales afectadas y millonarias incautaciones hacen parte del balance operativo entregado por la",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "146305e9ee530513aa40bb5a8a096ed2f06bdc2f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/en-soledad-y-malambo-un-venezolano-fue-asesinado-y-otro-hombre-lucha-por-su-vida/",
+    "titular": "En Soledad y Malambo: un venezolano fue asesinado y otro hombre lucha por su vida - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T17:45:58-05:00",
+    "resumen": "Dos nuevos hechos de violencia registrados este miércoles 9 de diciembre encendieron las alertas en el área metropolitana de Barranquilla. Los ataques,",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3dc36947cb6251c7944f465d144f1ff2670de366"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dron-con-explosivo-que-iba-contra-helicoptero-presidencial-cayo-en-un-barrio-de-pasto",
+    "titular": "Dron con explosivo que iba contra helicóptero presidencial cayó en un barrio de Pasto",
+    "fecha_publicacion": "2026-12-09T17:41:00-05:00",
+    "resumen": "El objetivo era atentar en el helipuerto donde iba a aterrizar el mandatario de los colombianos.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b91450176a7810409d20d0773cb85478eeac6da"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/ciudadano-extranjero-fue-ultimado-a-bala-en-horas-de-la-madrugada-en-una-calle-del-barrio-manuela-beltran-soledad/",
+    "titular": "Ciudadano extranjero fue ultimado a bala en horas de la madrugada en una calle del barrio Manuela Beltrán, Soledad",
+    "fecha_publicacion": "2026-12-09T17:32:48-05:00",
+    "resumen": "Este nuevo caso de sicariato notificado se suma a una seguidilla de muertes a bala que se registraron entre el pasado lunes 7 de diciembre y las primeras horas de la mañana de este miércoles. En las últimas horas, se conoció otra acción violenta reportada en el Área Metropolitana de Barranquilla,…",
+    "fecha_captura": "2026-12-09T20:22:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Manuela Beltrán",
+    "estado": "pendiente",
+    "id": "33d6c86e1f0f6832bc2a79d49877139d421513ba"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/alias-negro-ober-envio-carta-a-de-la-espriella-pidio-perdon-y-manifesto-su-intencion-de-reinsertarse-a-la-sociedad/",
+    "titular": "Alias ‘Negro Ober’ envió carta a De La Espriella: pidió perdón y manifestó su intención de reinsertarse a la sociedad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T17:15:05-05:00",
+    "resumen": "Óber Ricardo Martínez Gutiérrez, conocido como alias ‘Negro Ober’ y señalado de liderar la estructura criminal ‘Los Rastrojos-Costeños’, sorprendió al enviar",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3c75d8354b1846872709a0246a794c61891ed851"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dan-muerte-venezolano-en-manuela-beltran-y-hieren-otro-hombre-en-malambo",
+    "titular": "Dan muerte a venezolano en Manuela Beltrán y hieren a otro hombre en Malambo",
+    "fecha_publicacion": "2026-12-09T16:55:00-05:00",
+    "resumen": "En hechos aislados.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Manuela Beltrán",
+    "estado": "pendiente",
+    "id": "8929ad8f9ea24a5a2a404cc977665c7f90832d36"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/pido-perdon-y-asumo-mi-responsabilidad-negro-ober-en-carta-de-la-espriella",
+    "titular": "“Pido perdón y asumo mi responsabilidad”: ‘Negro Ober’ en carta a De La Espriella",
+    "fecha_publicacion": "2026-12-09T16:37:00-05:00",
+    "resumen": "El señalado cabecilla de ‘Los Rastrojos-Costeños’ está privado de la libertad en Girón, Santander.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "63f205eb94cf5719979d333e2be059f187430c09"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/de-la-espriella-denuncio-un-atentado-con-dron-en-su-contra-cuando-llegaba-pasto",
+    "titular": "De La Espriella denunció un atentado con dron en su contra cuando llegaba a Pasto",
+    "fecha_publicacion": "2026-12-09T15:58:47-05:00",
+    "resumen": "El mandatario informó que una mujer murió y un ciudadano permanece en estado crítico. Ordenó a la Fuerza Pública desplegar un operativo para identificar y capturar a los responsables.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "33524334ce45ad147b2c9b19781e4d1f5e72724d"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/de-manera-directa-perdon-la-carta-de-alias-negro-ober-al-presidente-abelardo-de-la-espriella/",
+    "titular": "«De manera directa, perdón»: la carta de alias ‘Negro Ober’ al presidente Abelardo de la Espriella",
+    "fecha_publicacion": "2026-12-09T15:49:48-05:00",
+    "resumen": "Óber Ricardo Martínez Gutiérrez, alias ‘Negro Ober’, señalado por las autoridades como cabecilla de la estructura criminal Los Costeños, le envió una carta manuscrita al presidente Abelardo de la Espriella en la que pide perdón por sus actuaciones y manifiesta su intención de someterse a la…",
+    "fecha_captura": "2026-12-09T20:22:30-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a7b77a8382ce322e3da9ddd71f5e14e04c8b01e9"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/era-un-alma-bondadosa-y-servicial-asi-recuerdan-a-amilcar-uno-de-los-hombres-asesinados-en-bello-horizonte-soledad/",
+    "titular": "“Era un alma bondadosa y servicial”: así recuerdan a Amílcar, uno de los hombres asesinados en Bello Horizonte, Soledad",
+    "fecha_publicacion": "2026-12-09T15:14:10-05:00",
+    "resumen": "Justo el día que lo mataron estaba descansando y horas antes había pintando su vivienda. Cuando sucedió el ataque, él departía con unos vecinos, quienes también fueron alcanzados por las balas. La acción dejó dos muertos y dos heridos. Amílcar Rodríguez Rodríguez aprovechó su día de descanso el 7…",
+    "fecha_captura": "2026-12-09T20:22:31-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "735e6e41e866489eba8d0bb051dbbe5cc08e2d5f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/con-heridas-de-arma-blanca-hallan-muerto-un-hombre-en-su-apartamento-en-villa-serena",
+    "titular": "Con heridas de arma blanca hallan muerto a un hombre en su apartamento en Villa Serena",
+    "fecha_publicacion": "2026-12-09T14:43:00-05:00",
+    "resumen": "La víctima trabajaba con la plataforma InDrive.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6284b5079e2e09739954dffd96cc62937fc36abd"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/hallan-a-hombre-sin-vida-y-con-signos-de-violencia-en-un-apartamento-del-conjunto-residencial-villa-serena-soledad/",
+    "titular": "Hallan a hombre sin vida y con signos de violencia en un apartamento del conjunto residencial Villa Serena, Soledad",
+    "fecha_publicacion": "2026-12-09T14:21:58-05:00",
+    "resumen": "Las autoridades correspondientes deberán determinar si sería responsable su compañera sentimental, como se dice extraoficialmente en el sector, de haberlo matado. Anonadados se encuentran los habitantes del conjunto residencial Villa Serena, en el municipio de Soledad, en el departamento del…",
+    "fecha_captura": "2026-12-09T20:22:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "97490fc5a50cb1ae063a4d966b2695d5c95c6c3c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/daniel-briceno-cuestiona-crisis-en-organismos-de-control-y-celebra-renuncia-de-jaime-luis-lacouture-en-la-procuraduria/",
+    "titular": "Daniel Briceño cuestiona crisis en organismos de control y celebra renuncia de Jaime Luis Lacouture en la Procuraduría - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T14:12:03-05:00",
+    "resumen": "El dirigente Daniel Briceño se pronunció sobre la situación de los organismos de control en el país, asegurando que «la podredumbre» dentro de entidades como",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f268a4f5c2e234cfc863154e3e9a85b9515cbac4"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/alias-negro-ober-habria-enviado-carta-al-presidente-de-la-espriella-pidiendo-perdon-y-ofreciendo-su-sometimiento-a-la-justicia/",
+    "titular": "Alias Negro Óber habría enviado carta al presidente De la Espriella pidiendo perdón y ofreciendo su sometimiento a la justicia",
+    "fecha_publicacion": "2026-12-09T13:38:07-05:00",
+    "resumen": "La misiva, que aseguraron periodistas del medio Caracol Radio obtuvieron en exclusiva, la habría escrito desde el centro de reclusión de Palogordo, en Santander, donde está bajo estrictas medidas de seguridad. De acuerdo con una revelación que se dio en el informativo noticioso de mediodía en la…",
+    "fecha_captura": "2026-12-09T20:22:31-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6b17f3b6a6a6ab77a3d048fb5887c67e44d2d182"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-la-exfiscal-angelica-monsalve-por-un-proceso-en-su-contra-en-venezuela",
+    "titular": "Capturan a la exfiscal Angélica Monsalve por un proceso en su contra en Venezuela",
+    "fecha_publicacion": "2026-12-09T13:35:00-05:00",
+    "resumen": "Por los delitos de hurto calificado y estafa.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dd643cc7cba68f7ce1f1d4fa59c3c2f9938f11f7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/dos-jovenes-fueron-capturados-cuando-supuestamente-entregaban-panfleto-extorsivo-en-tienda-en-el-barrio-el-recreo-barranquilla/",
+    "titular": "Dos jóvenes fueron capturados cuando, supuestamente, entregaban panfleto extorsivo en tienda en el barrio El Recreo, Barranquilla",
+    "fecha_publicacion": "2026-12-09T12:58:16-05:00",
+    "resumen": "El aviso ciudadano fue vital para alertar sobre los dos sujetos que, al parecer, ya habían repartido este tipo de misivas hostiles a otros negocios del sector. Con las “manos en la masa”, o más bien con el supuesto panfleto extorsivo que habían entregado a una tienda, fueron aprehendidos por…",
+    "fecha_captura": "2026-12-09T20:22:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Recreo",
+    "estado": "pendiente",
+    "id": "a01a00875f395a4d3ed5e62eb582649daa5b12ea"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/doble-crimen-en-bello-horizonte-una-de-las-victimas-mortales-recibio-10-balazos",
+    "titular": "Doble crimen en Bello Horizonte: una de las víctimas mortales recibió 10 balazos",
+    "fecha_publicacion": "2026-12-09T11:42:00-05:00",
+    "resumen": "CTI de la Fiscalía asumió la investigación de este caso que también dejó dos heridos.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3e7475933b0bcd1138460d3faae05b6929a05336"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/soldado-profesional-resulto-herido-bala-por-su-suegro-en-el-barrio-san-luis",
+    "titular": "Soldado profesional resultó herido a bala por su suegro en el barrio San Luis",
+    "fecha_publicacion": "2026-12-09T11:17:00-05:00",
+    "resumen": "Estaba de permiso por 10 días en Barranquilla.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "San Luis",
+    "estado": "pendiente",
+    "id": "eae39ad5fb4813c8dbffcb8f7ec415d286a899eb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/sicario-asesino-a-un-hombre-en-la-terraza-de-su-casa-durante-la-noche-de-velitas-en-la-sierrita/",
+    "titular": "Sicario asesinó a un hombre en la terraza de su casa durante la Noche de Velitas en La Sierrita - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T10:57:21-05:00",
+    "resumen": "El crimen ocurrió en la calle 55C con carrera 3F. Según la información preliminar, el sicario sorprendió a Batista Vega en la entrada de la casa, accionó un",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "La Sierrita",
+    "estado": "pendiente",
+    "id": "781284d952f4f9576310eb4980e99dab31ab82a8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/abatidos-10-del-clan-del-golfo-tras-bombardeo-de-la-fuerza-aeroespacial-en-antioquia",
+    "titular": "Abatidos 10 del ‘Clan del Golfo', tras bombardeo de la Fuerza Aeroespacial, en Antioquia",
+    "fecha_publicacion": "2026-12-09T10:51:00-05:00",
+    "resumen": "El Presidente Abelardo De La Espriella autorizó el martes el bombardeo, sin embargo, no ha dado mayor información de los resultados.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4edcdccbb6adb6a791ea32165b9a9d04a77d3560"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/trasladan-a-alias-pata-de-palo-senalado-segundo-cabecilla-de-la-estructura-roberto-vargas-gutierrez-del-clan-del-golfo-a-la-carcel-la-picota-en-bogota/",
+    "titular": "Trasladan a alias ‘Pata de Palo’, señalado segundo cabecilla de la estructura Roberto Vargas Gutiérrez del Clan del Golfo, a la cárcel La Picota en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T10:30:02-05:00",
+    "resumen": "El presidente Abelardo De La Espriella confirmó el traslado penitenciario de Francisco Miguel Pacheco Argel, capturado el pasado 14 de noviembre en Montería",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d24e8c91ce31a1fb2dd89dabf81e862c5a5a1575"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sociedad-de-pediatria-del-atlantico-denuncia-subregistro-en-cifra-de-quemados",
+    "titular": "Sociedad de Pediatría del Atlántico denuncia “subregistro” en cifra de quemados",
+    "fecha_publicacion": "2026-12-09T10:28:32-05:00",
+    "resumen": "Tras conocerse cifras oficiales de personas lesionadas con pólvora.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b1f9fd9622326e2c250e7ec7feb2955841cd1b3e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-patrullero-muerto-y-otro-herido-en-enfrentamiento-con-delincuentes-en-riohacha",
+    "titular": "Un patrullero muerto y otro herido en enfrentamiento con delincuentes en Riohacha",
+    "fecha_publicacion": "2026-12-09T09:53:00-05:00",
+    "resumen": "Los antisociales fueron sorprendidos por los uniformados cuando robaban una camioneta.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e9b5c27d33d00d2c350cdc181d75ee1ee7864f7f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/sicarios-asesinaron-a-eddie-garcia-mientras-departia-en-una-esquina-de-la-sierrita/",
+    "titular": "Sicarios asesinaron a Eddie García mientras departía en una esquina de La Sierrita - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T09:45:17-05:00",
+    "resumen": "El ataque ocurrió alrededor de las 3:15 a. m., en la carrera 3F con calle 51. Según la información preliminar, dos hombres que se movilizaban en una",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "La Sierrita",
+    "estado": "pendiente",
+    "id": "d54f0e06ab6e51d4668bfbb1fbdbfca6895901f2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/tres-en-una-moto-robada-policia-los-capturo-en-vias-de-magangue/",
+    "titular": "Tres en una moto robada: Policía los capturó en vías de Magangué - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T09:32:50-05:00",
+    "resumen": "Lo que parecía un recorrido habitual por las carreteras de Magangué terminó en un procedimiento judicial para tres personas que se movilizaban a bordo de una",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f250c0c44e409610254ba9b2bbc07c5a3966a5c0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/tres-hombres-murieron-en-accidente-entre-una-camioneta-y-una-moto-en-santander/",
+    "titular": "Tres hombres murieron en accidente entre una camioneta y una moto en Santander - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T08:48:03-05:00",
+    "resumen": "Tres hombres perdieron la vida en un grave accidente de tránsito ocurrido en la vía San Gil-Bogotá, en inmediaciones del municipio de Puente Nacional,",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "54ba870c5ed42eebfb196874c8693d4c46bf4953"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/policia-intervino-11-puntos-criticos-en-el-suroccidente-de-barranquilla/",
+    "titular": "Policía intervino 11 puntos críticos en el suroccidente de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T08:08:56-05:00",
+    "resumen": "La jornada incluyó recorridos por sectores afectados por problemas de inseguridad, acercamientos con comerciantes, familias y líderes comunitarios, y acciones",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "513185004ba1ee083c2c0e1254171f9ed7026cd5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cuatro-militares-heridos-en-ataque-con-drones-en-pelaya-cesar",
+    "titular": "Cuatro militares heridos en ataque con drones en Pelaya, Cesar",
+    "fecha_publicacion": "2026-12-09T08:08:00-05:00",
+    "resumen": "El Presidente Abelardo De La Espriella indicó que todos están fuera de peligro.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "240f92ba65ba3a4ec2287c7387743ba107c70e64"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/policia-incauto-mas-de-26-toneladas-de-polvora-durante-el-dia-de-las-velitas/",
+    "titular": "Policía incautó más de 2,6 toneladas de pólvora durante el Día de las Velitas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T07:49:10-05:00",
+    "resumen": "La Policía Nacional desplegó 10.995 planes de control en Colombia durante el Día de las Velitas, celebrado el pasado 7 de diciembre. Como resultado de los",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bb8264fdc6457dd6e7894f07812a6908fb2643fc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/alerta-por-uso-de-polvora-en-el-ferry-menores-en-medio-de-la-quema/",
+    "titular": "Alerta por uso de pólvora en El Ferry: menores en medio de la quema - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T07:05:44-05:00",
+    "resumen": "Un video grabado en el barrio El Ferry, muestra a varias personas encendiendo una gran cantidad de pólvora mientras se obervan a algunos menores corriendo en",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "4443bb69934c2bed61cbeac2c04ef473a7f61f48"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/capturan-en-soledad-a-presunto-integrante-de-los-costenos-con-municion-y-panfleto/",
+    "titular": "Capturan en Soledad a presunto integrante de ‘Los Costeños’ con munición y panfleto - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T07:00:35-05:00",
+    "resumen": "El procedimiento fue realizado por unidades del GAULA de la Policía Metropolitana de Barranquilla, en coordinación con la Fiscalía General de la Nación. El",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "captura",
+      "amenazas"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "78cffc7e6afed1976ce687f59f6d5924d423b961"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/jorge-mora-responde-a-petro-y-rechaza-pronostico-de-derrota-estrategica-del-ejercito/",
+    "titular": "Jorge Mora responde a Petro y rechaza pronóstico de derrota estratégica del Ejército - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T22:21:41-05:00",
+    "resumen": "Un nuevo enfrentamiento entre el expresidente Gustavo Petro y el ministro de Defensa, general (r) Jorge Mora, se produjo por la situación de seguridad de las",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4fd84859d775a98242661df09d4871c896e0ed00"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/ataque-con-drones-explosivos-deja-cuatro-soldados-heridos-en-zona-rural-de-pelaya-cesar/",
+    "titular": "Ataque con drones explosivos deja cuatro soldados heridos en zona rural de Pelaya, Cesar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T22:11:33-05:00",
+    "resumen": "Cuatro integrantes del Ejército Nacional resultaron heridos luego de un ataque con drones cargados con explosivos durante un operativo militar en zona rural",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b5f541930bdec0a3bf4a2305346afb97498e825a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/policia-nacional-lleva-un-mensaje-de-solidaridad-y-esperanza-a-habitantes-de-calle-en-barranquilla/",
+    "titular": "POLICÍA NACIONAL LLEVA UN MENSAJE DE SOLIDARIDAD Y ESPERANZA A HABITANTES DE CALLE EN BARRANQUILLA - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T21:26:42-05:00",
+    "resumen": "Barranquilla, Atlántico. En desarrollo del Plan Navidad “Servir es estar presentes”, la Policía Nacional, a través de la Estación de Policía Norte y los",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6af824e7df60214226fc58648ef58e05d7eb0612"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/tristeza-en-el-banco-mujer-de-33-anos-fallecio-tras-sufrir-un-desmayo/",
+    "titular": "Tristeza en El Banco: mujer de 33 años falleció tras sufrir un desmayo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T20:23:29-05:00",
+    "resumen": "Yesenia Arrieta Gutiérrez murió en el Hospital La Candelaria, en El Banco, Magdalena, luego de presentar un fuerte dolor de cabeza y sufrir un desmayo. Las",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7da7e822e029693c38f658fd48d815604909ae78"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/policia-despliega-intervencion-integral-en-cuatro-barrios-del-suroccidente-de-barranquilla-para-reforzar-la-seguridad/",
+    "titular": "Policía despliega intervención integral en cuatro barrios del suroccidente de Barranquilla para reforzar la seguridad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T20:13:13-05:00",
+    "resumen": "Plan Navidad en Barranquilla",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e064ece9ec54b40f083cb268441d15d3b15e9a22"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/motociclistas-anuncian-movilizacion-nacional-contra-eliminacion-del-descuento-del-soat/",
+    "titular": "Motociclistas anuncian movilización nacional contra eliminación del descuento del SOAT - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T19:57:16-05:00",
+    "resumen": "Los motociclistas colombianos preparan una nueva jornada de movilización nacional para expresar su rechazo a la posible eliminación del descuento del 50 % en",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "de46b6db05593019c026a5dfef2dd4e5edab2000"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/incautan-seis-toneladas-de-drogas-de-los-comandos-de-frontera-en-putumayo",
+    "titular": "Incautan seis toneladas de drogas de los Comandos de Frontera, en Putumayo",
+    "fecha_publicacion": "2026-12-08T19:10:00-05:00",
+    "resumen": "La operación fue desarrollada por tropas de la Brigada 27 del Ejército, en coordinación con la Armada y la Policía.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0c02d0f87bd103fc403592e2b992d283595a3428"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/barranquilla-duplica-el-numero-de-menores-de-edad-quemados-con-polvora",
+    "titular": "Barranquilla duplica el número de menores de edad quemados con pólvora",
+    "fecha_publicacion": "2026-12-08T19:00:00-05:00",
+    "resumen": "El Distrito presenta un total de 16 casos.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4f25a826f97237696acd569e3d4b140ad5ee8967"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/08/seguridad-en-la-gran-parada-de-la-luz-policia-despliega-dispositivo-especial-en-la-carrera-44/",
+    "titular": "SEGURIDAD EN LA GRAN PARADA DE LA LUZ: POLICÍA DESPLIEGA DISPOSITIVO ESPECIAL EN LA CARRERA 44 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-08T18:50:21-05:00",
+    "resumen": "La Policía Metropolitana de Barranquilla desplegó un dispositivo especial de seguridad para acompañar el desarrollo de la Gran Parada de la Luz, evento",
+    "fecha_captura": "2026-12-09T20:18:16-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "La Luz",
+    "estado": "pendiente",
+    "id": "30179009b3262001f0a58706d6cc21cc20207f50"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/disparan-contra-barberia-en-soledad-dos-muertos-y-dos-heridos",
+    "titular": "Disparan contra barbería en Soledad: dos muertos y dos heridos",
+    "fecha_publicacion": "2026-12-08T18:48:02-05:00",
+    "resumen": "En el barrio Bello Horizonte.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Bello Horizonte",
+    "estado": "pendiente",
+    "id": "6c9b710d15e86d0ba3c783cc718717f18c9ffcd3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/murio-adolescente-herida-en-un-ataque-criminal-el-28-de-noviembre-en-malambo",
+    "titular": "Murió adolescente herida en un ataque criminal el 28 de noviembre en Malambo",
+    "fecha_publicacion": "2026-12-08T18:40:00-05:00",
+    "resumen": "El deceso se registró en la Clínica Santa Ana.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "94fabc39534458b2fb6c70f1f5e4e7d78a7acedb"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/08/capturan-en-florencia-a-presunto-cabecilla-del-eln-que-se-encontraba-prestando-servicio-militar/",
     "titular": "Capturan en Florencia a presunto cabecilla del ELN que se encontraba prestando servicio militar - Diario La Libertad.",
     "fecha_publicacion": "2026-12-08T16:15:58-05:00",
@@ -187,6 +846,22 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "0d325487c695dea98fc412e27cd1aaf67622c7a9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-medio-de-la-celebracion-de-velitas-asesinan-un-hombre-en-sabanalarga",
+    "titular": "En medio de la celebración de velitas asesinan a un hombre en Sabanalarga",
+    "fecha_publicacion": "2026-12-08T10:39:39-05:00",
+    "resumen": "En 2025 fue capturado como presunto integrante del 'Clan del Golfo'.",
+    "fecha_captura": "2026-12-09T20:16:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7d0eeae3db72ce1489573838139334578451dbdb"
   },
   {
     "medio": "Diario La Libertad",
