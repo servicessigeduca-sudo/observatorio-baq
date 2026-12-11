@@ -1,5 +1,254 @@
 [
   {
+    "caso_id": "ecf35235009e",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "4318ac323e455cd9256dce71f6473a849562e77e",
+      "81b6e8033a4654b7f076e5f9163dee52ad7d377d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/10/adulta-mayor-murio-tras-sufrir-un-infarto-cuando-esperaba-un-vuelo-en-el-aeropuerto-ernesto-cortissoz/",
+        "titular": "Adulta mayor murió tras sufrir un infarto cuando esperaba un vuelo en el aeropuerto Ernesto Cortissoz - Diario La Libertad.",
+        "nota": "81b6e8033a4654b7f076e5f9163dee52ad7d377d"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/adulta-mayor-murio-de-un-infarto-en-el-aeropuerto-ernesto-cortissoz",
+        "titular": "Adulta mayor murió de un infarto en el aeropuerto Ernesto Cortissoz",
+        "nota": "4318ac323e455cd9256dce71f6473a849562e77e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "dfb0a7bfdc5b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Malambo",
+    "barrio": "El Tesoro",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8b9b060d5bb0db95ab1aee2e2022759b22ee914f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-hombre-herido-bala-en-el-barrio-el-tesoro-en-malambo",
+        "titular": "Murió hombre herido a bala en el barrio El Tesoro, en Malambo",
+        "nota": "8b9b060d5bb0db95ab1aee2e2022759b22ee914f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8c03672b109a",
+    "tipo": "secuestro",
+    "tipos": [
+      "secuestro",
+      "amenazas"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "f0bf65ccf64d20ea8e23c1b6d4aa62e23843bedb"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/barranquilla-fortalece-la-seguridad-mar-tima-y-portuaria-con-simulacro-de-amenazas",
+        "titular": "Barranquilla fortalece la seguridad marÃ­tima y portuaria con simulacro de amenazas",
+        "nota": "f0bf65ccf64d20ea8e23c1b6d4aa62e23843bedb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8b445d4312e8",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "d3fbd01058a8f7f5c4a60b2361dec60736064c86"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinado-en-villa-serena-recibio-seis-heridas-de-arma-cortopunzante",
+        "titular": "Asesinado en Villa Serena recibió seis heridas de arma cortopunzante",
+        "nota": "d3fbd01058a8f7f5c4a60b2361dec60736064c86"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b1ddd917bd59"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "7a14a2139824",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "30b5ff5c4d5d4b3b4c2c3f8f8758090f25842524"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/atentado-a-bala-en-estacion-de-gasolina-contra-hombre-que-se-movilizaba-en-un-taxi/",
+        "titular": "Atentado a bala en estación de gasolina contra hombre que se movilizaba en un taxi",
+        "nota": "30b5ff5c4d5d4b3b4c2c3f8f8758090f25842524"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "6ab8b7944087",
+    "tipo": "feminicidio",
+    "tipos": [
+      "feminicidio",
+      "homicidio"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "8f366a06513675891150638161fa4488806b5cea"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/10/policia-confirma-tres-feminicidios-en-barranquilla-y-entrega-detalles-de-las-investigaciones/",
+        "titular": "Policía confirma tres feminicidios en Barranquilla y entrega detalles de las investigaciones - Diario La Libertad.",
+        "nota": "8f366a06513675891150638161fa4488806b5cea"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4435d598d567",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "d927741d59346df8b44b33ad4c3d624475f27f70"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/bandas-criminales-estan-atacando-al-inpec-porque-hay-mas-controles-fiscalia",
+        "titular": "Bandas criminales están atacando al Inpec porque hay más controles: Fiscalía",
+        "nota": "d927741d59346df8b44b33ad4c3d624475f27f70"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "0f34d1c15acf",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-10",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "3c4dc1232d74801c03644e93e9b56e0af6ac344e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/10/dos-sicarios-en-moto-asesinaron-a-un-vendedor-de-choripanes-en-soledad/",
+        "titular": "Dos sicarios en moto asesinaron a un vendedor de choripanes en Soledad - Diario La Libertad.",
+        "nota": "3c4dc1232d74801c03644e93e9b56e0af6ac344e"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "029f687bfda9"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "f648ed79523b",
     "tipo": "lesiones",
     "tipos": [
@@ -114,7 +363,8 @@
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
-      "ad0b1e4d347b"
+      "ad0b1e4d347b",
+      "8b445d4312e8"
     ],
     "lat": null,
     "lon": null,
@@ -150,6 +400,35 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "812c38112f33",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "ec4d879a0bb9e96276e9bc6a13a2211821f82120"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/no-nos-doblegaran-mininterior-tras-atentado-en-pasto-que-estaria-dirigido-al-presidente",
+        "titular": "“No nos doblegarán”: MinInterior tras atentado en Pasto que estaría dirigido al Presidente",
+        "nota": "ec4d879a0bb9e96276e9bc6a13a2211821f82120"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "4b54eb3eec49",
@@ -210,6 +489,37 @@
     "confianza_ubicacion": "alta"
   },
   {
+    "caso_id": "404a95e9c6f3",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-09",
+    "municipio": "Soledad",
+    "barrio": "Nuevo Horizonte",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "7f9f97dadcb63143a23f331af3e95d33fa8019c6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/09/video-asesinan-a-adolescente-de-17-anos-en-el-barrio-nuevo-horizonte-de-soledad-atlantico/",
+        "titular": "Video: Asesinan a adolescente de 17 años en el barrio Nuevo Horizonte de Soledad, Atlántico - Diario La Libertad.",
+        "nota": "7f9f97dadcb63143a23f331af3e95d33fa8019c6"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "2c44db6a0cc7"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "ec25bd7728ab",
     "tipo": "homicidio",
     "tipos": [
@@ -249,11 +559,14 @@
     "municipio": "Barranquilla",
     "barrio": "El Valle",
     "medios": [
+      "Diario La Libertad",
       "Impacto News",
       "Zona Cero"
     ],
     "notas": [
+      "1910c7dd3aa4c28fa447f603b60f87b30f1ee189",
       "d3c7449efeb26e84e5d329c85fdb55a80667207e",
+      "dcbca846f5a3311106eeb6f77b38dcfa9aa6bac3",
       "de540b7ebbc994c5d975e719be3d14433f0eaa5c"
     ],
     "fuentes": [
@@ -268,6 +581,18 @@
         "url": "https://zonacero.com/judiciales/en-medio-de-una-discusion-por-una-deuda-de-120000-asesinan-un-hombre-en-el-barrio-el",
         "titular": "En medio de una discusión por una deuda de $120.000 asesinan a un hombre en el barrio El Valle",
         "nota": "d3c7449efeb26e84e5d329c85fdb55a80667207e"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/bala-asesinan-un-taxista-en-el-barrio-el-valle",
+        "titular": "A bala asesinan a un taxista en el barrio El Valle",
+        "nota": "1910c7dd3aa4c28fa447f603b60f87b30f1ee189"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/10/asesinan-a-taxista-en-el-barrio-el-valle-de-barranquilla-durante-ataque-armado/",
+        "titular": "Asesinan a taxista en el barrio El Valle de Barranquilla durante ataque armado - Diario La Libertad.",
+        "nota": "dcbca846f5a3311106eeb6f77b38dcfa9aa6bac3"
       }
     ],
     "estado": "pendiente",
@@ -552,8 +877,10 @@
         "nota": "d54f0e06ab6e51d4668bfbb1fbdbfca6895901f2"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "0f34d1c15acf"
+    ],
     "lat": 10.94771,
     "lon": -74.81146,
     "confianza_ubicacion": "alta"
@@ -1025,8 +1352,10 @@
         "nota": "70bba723de19d8bab4cd0e707a5cd14e65c74461"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "404a95e9c6f3"
+    ],
     "lat": 10.91832,
     "lon": -74.78649,
     "confianza_ubicacion": "alta"

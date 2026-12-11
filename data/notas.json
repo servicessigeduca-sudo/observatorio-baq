@@ -1,5 +1,514 @@
 [
   {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/organizacion-criminal-estaria-detras-de-la-desaparicion-de-sonia-sanjuan-y-kelly-acosta-en-barranquilla/",
+    "titular": "Organización criminal estaría detrás de la desaparición de Sonia Sanjuan y Kelly Acosta en Barranquilla",
+    "fecha_publicacion": "2026-12-10T22:07:01-05:00",
+    "resumen": "El director seccional de Fiscalías en el Atlántico, Romel David Arévalo González, aseguró este jueves que una organización criminal estaría detrás de la desaparición de Sonia Sanjuan Peñaranda y Kelly Johana Acosta, de quienes no se tiene información sobre su paradero desde el pasado 6 de…",
+    "fecha_captura": "2026-12-10T23:11:27-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5d60eb26951ad1106394cc283693a1f2678f5b45"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/fiscalia-alerta-sobre-financiacion-de-campanas-politicas-por-bandas-criminales-en-el-atlantico/",
+    "titular": "Fiscalía alerta sobre financiación de campañas políticas por bandas criminales en el Atlántico",
+    "fecha_publicacion": "2026-12-10T21:54:11-05:00",
+    "resumen": "El director seccional de Fiscalías en el Atlántico, Romel David Arévalo, alertó sobre la presunta financiación de campañas políticas por parte de bandas criminales que buscarían ejercer influencia en las elecciones territoriales de 2027. La advertencia se conoce en momentos en que el ente…",
+    "fecha_captura": "2026-12-10T23:11:27-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d08872b02ac2381117628a49b80ebb4173f61791"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/fiscalia-advierte-sobre-instrumentalizacion-de-mujeres-por-bandas-criminales-ante-aumento-de-homicidios-en-atlantico/",
+    "titular": "Fiscalía advierte sobre instrumentalización de mujeres por bandas criminales ante aumento de homicidios en Atlántico",
+    "fecha_publicacion": "2026-12-10T21:43:45-05:00",
+    "resumen": "El Atlántico registra 1.186 homicidios en lo corrido de 2026, frente a los 843 reportados en 2025, lo que representa un incremento del 40,7 % y evidencia el deterioro de las condiciones de seguridad en el departamento. El panorama también es preocupante en materia de violencia contra las mujeres.…",
+    "fecha_captura": "2026-12-10T23:11:27-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3ca48133ddb9a76f34bafcf062d534d1f7908bb1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/bandas-criminales-estan-financiando-campanas-electorales-en-atlantico-fiscalia",
+    "titular": "“Bandas criminales están financiando campañas electorales en Atlántico”: Fiscalía",
+    "fecha_publicacion": "2026-12-10T21:30:00-05:00",
+    "resumen": "Director seccional de fiscalías advierte que las bandas criminales en el Atlántico están cooptando con el poder municipal local para mandar en sus candidatos.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a9d5ef1b272b5323c2cba0170751949395fcad38"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/crimenes-de-mujeres-priorizados-por-la-fiscalia-en-el-atlantico-van-86-este-ano",
+    "titular": "Crímenes de mujeres, priorizados por la Fiscalía en el Atlántico: van 86 este año",
+    "fecha_publicacion": "2026-12-10T21:22:00-05:00",
+    "resumen": "Cifra disparada teniendo en cuenta que en 2025 hubo 53.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f6dfc509c457f5cf5c790df9bbb77ba609494cfb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/asesinan-a-taxista-en-el-barrio-el-valle-de-barranquilla-durante-ataque-armado/",
+    "titular": "Asesinan a taxista en el barrio El Valle de Barranquilla durante ataque armado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T21:15:50-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró en el suroccidente de Barranquilla. Un conductor de taxi fue asesinado durante un ataque armado ocurrido en el barrio",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Valle",
+    "estado": "pendiente",
+    "id": "dcbca846f5a3311106eeb6f77b38dcfa9aa6bac3"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/el-miedo-cambio-de-bando-char-agradece-a-de-la-espriella-por-despliegue-militar-en-barranquilla/",
+    "titular": "«El miedo cambió de bando»: Char agradece a De la Espriella por despliegue militar en Barranquilla",
+    "fecha_publicacion": "2026-12-10T21:12:31-05:00",
+    "resumen": "El alcalde de Barranquilla, Alejandro Char, agradeció al presidente Abelardo De la Espriella el despliegue de más de 400 soldados de la Segunda Brigada del Ejército en la ciudad. A través de su cuenta en X, el mandatario distrital aseguró que en Barranquilla «el miedo cambió de bando» y que la…",
+    "fecha_captura": "2026-12-10T23:11:27-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e28a54998b5dfcac4271f552f6e4282991419c31"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/la-polvora-no-es-un-regalo-autoridades-reportan-mas-de-200-kilos-incautados-y-destruidos/",
+    "titular": "“La pólvora no es un regalo”: autoridades reportan más de 200 kilos incautados y destruidos",
+    "fecha_publicacion": "2026-12-10T20:58:14-05:00",
+    "resumen": "El material explosivo fue destruido por el Cuerpo Oficial de Bomberos de Barranquilla. La Alcaldía de Barranquilla continúa fortaleciendo los operativos de prevención y control para combatir la comercialización ilegal de pólvora en la ciudad. En estas acciones fueron incautados más de 200…",
+    "fecha_captura": "2026-12-10T23:11:28-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cb04c9bd1eaf0ef2efb8ba736b26d9635e35d315"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/atentado-a-bala-en-estacion-de-gasolina-contra-hombre-que-se-movilizaba-en-un-taxi/",
+    "titular": "Atentado a bala en estación de gasolina contra hombre que se movilizaba en un taxi",
+    "fecha_publicacion": "2026-12-10T20:23:51-05:00",
+    "resumen": "Dos sujetos a bordo de una motocicleta dispararon sin mediar palabras con el taxista. Un nuevo hecho de sangre se registró en Barranquilla, donde un hombre fue asesinado a bala mientras se movilizaba en un vehículo de servicio público, tipo taxi, de placa WGD 030 de Barranquilla. El homicidio…",
+    "fecha_captura": "2026-12-10T23:11:28-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "30b5ff5c4d5d4b3b4c2c3f8f8758090f25842524"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/bala-asesinan-un-taxista-en-el-barrio-el-valle",
+    "titular": "A bala asesinan a un taxista en el barrio El Valle",
+    "fecha_publicacion": "2026-12-10T19:49:40-05:00",
+    "resumen": "El cuerpo quedó dentro del vehículo.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Valle",
+    "estado": "pendiente",
+    "id": "1910c7dd3aa4c28fa447f603b60f87b30f1ee189"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/temblor-de-magnitud-50-sacudio-a-venezuela-y-se-sintio-en-caracas/",
+    "titular": "Temblor de magnitud 5,0 sacudió a Venezuela y se sintió en Caracas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T18:53:50-05:00",
+    "resumen": "El temblor también fue sentido en Caracas, capital venezolana, donde generó preocupación entre los habitantes. Reportes de medios locales e internacionales",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8dd6a22513899642896aac1f559155b2621e0654"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/mas-de-200-kilos-de-polvora-incautados-y-destruidos/",
+    "titular": "Más de 200 kilos de pólvora incautados y destruidos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T17:11:10-05:00",
+    "resumen": "La Alcaldía de Barranquilla continúa fortaleciendo los operativos de prevención y control para combatir la comercialización ilegal de pólvora en la ciudad.",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9a510e4abf99ea54d65eb2fdfd44e35b82c82332"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cayo-alias-el-cachaco-en-malambo-lo-senalan-de-estar-vinculado-con-homicidios-en-el-area-metropolitana/",
+    "titular": "Cayó alias el Cachaco en Malambo: lo señalan de estar vinculado con homicidios en el área metropolitana",
+    "fecha_publicacion": "2026-12-10T16:50:30-05:00",
+    "resumen": "Al individuo le fue incautado un arma de fuego y varios cartuchos. La Policía capturó en el barrio Villa Esperanza, de Malambo, a un hombre conocido con el alias de el Cachaco, a quien las autoridades señalan de presuntamente estar vinculado con homicidios bajo la modalidad de sicariato en el área…",
+    "fecha_captura": "2026-12-10T23:11:28-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Villa Esperanza",
+    "estado": "pendiente",
+    "id": "70cec5256b2e624b5a3185debcd30e6ef323d038"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/fiscalia-asegura-que-no-tiene-reportes-que-eln-este-fraguando-plan-terrorista-en",
+    "titular": "Fiscalía asegura que no tiene reportes que ELN esté fraguando plan terrorista en Barranquilla",
+    "fecha_publicacion": "2026-12-10T15:46:00-05:00",
+    "resumen": "El hallazgo de un cilindro con banderas de esa guerrilla en el puente Murillo era para intimidar.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "14b5dd1a098a2e5f0445ea1320c03583ffb11eb5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/tres-personas-murieron-tras-ser-alcanzadas-por-un-rayo-mientras-se-refugiaban-de-la-lluvia-en-cauca/",
+    "titular": "Tres personas murieron tras ser alcanzadas por un rayo mientras se refugiaban de la lluvia en Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T15:23:13-05:00",
+    "resumen": "Una emergencia provocada por las fuertes lluvias terminó en tragedia en el departamento del Cauca, donde tres personas perdieron la vida luego de ser",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ccbbb39dc87c96e7fb7b4e8e036d4275e14d6736"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/bandas-criminales-estan-atacando-al-inpec-porque-hay-mas-controles-fiscalia",
+    "titular": "Bandas criminales están atacando al Inpec porque hay más controles: Fiscalía",
+    "fecha_publicacion": "2026-12-10T15:17:00-05:00",
+    "resumen": "Cuatro guardianes han resultado heridos a bala.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d927741d59346df8b44b33ad4c3d624475f27f70"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/ataque-con-drones-en-el-tarra-deja-tres-muertos-y-15-heridos-entre-las-victimas-hay-un-nino/",
+    "titular": "Ataque con drones en El Tarra deja tres muertos y 15 heridos; entre las víctimas hay un niño - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T15:12:41-05:00",
+    "resumen": "La violencia volvió a golpear a la población del Catatumbo. Un ataque con drones en una zona residencial del municipio de El Tarra, Norte de Santander, dejó",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "262cf560d4b8cff1220a64d2e7e5d29954b945a6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/tragedia-en-la-guajira-joven-samaria-de-24-anos-murio-en-accidente-de-transito/",
+    "titular": "Tragedia en La Guajira: joven samaria de 24 años murió en accidente de tránsito - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T15:02:40-05:00",
+    "resumen": "Una profunda tristeza embarga a una familia samaria tras la muerte de Mónica Vives Saravia, una joven de 24 años que falleció en un accidente de tránsito",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2973566fcf4fd114d96893d0efdb681cee6b9880"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/organizacion-criminal-estaria-detras-de-la-desaparicion-de-dos-mujeres-en-el-norte",
+    "titular": "Organización criminal estaría detrás de la desaparición de dos mujeres en el norte: Fiscalía",
+    "fecha_publicacion": "2026-12-10T14:10:00-05:00",
+    "resumen": "Fiscal seccional se pronunció sobre desaparición de Sonia Sanjuan Peñaranda y Kelly Johana Acosta Restrepo.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f5fd568a4cfd172b9e14e8f9e3b6f6ad229a971e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/adulta-mayor-murio-de-un-infarto-en-el-aeropuerto-ernesto-cortissoz",
+    "titular": "Adulta mayor murió de un infarto en el aeropuerto Ernesto Cortissoz",
+    "fecha_publicacion": "2026-12-10T13:39:21-05:00",
+    "resumen": "Se desvaneció en una de las salas del terminal aéreo.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4318ac323e455cd9256dce71f6473a849562e77e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/capturan-a-presunto-encargado-de-las-finanzas-del-clan-del-golfo-en-el-magdalena-medio/",
+    "titular": "Capturan a presunto encargado de las finanzas del Clan del Golfo en el Magdalena Medio - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T13:13:23-05:00",
+    "resumen": "Un golpe a la estructura financiera del Clan del Golfo fue reportado tras la captura de un hombre señalado de administrar los recursos de una comisión de esa",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6b5bd67fe9fbc9d52a7e676cff8effac51a418ed"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/mas-capturas-mas-operativos-pero-tambien-mas-homicidios-el-examen-de-la-policia-metropolitana-de-barranquilla-en-2026/",
+    "titular": "Más capturas, más operativos, pero también más homicidios: el examen de la Policía Metropolitana de Barranquilla en 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T12:29:44-05:00",
+    "resumen": "El balance no permite hablar de un fracaso absoluto, pero tampoco de una gestión que pueda calificarse exclusivamente como exitosa por el número de capturas.",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "de9e767ce69e30a87fd041c32b15b815e853ebd0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/adulta-mayor-murio-tras-sufrir-un-infarto-cuando-esperaba-un-vuelo-en-el-aeropuerto-ernesto-cortissoz/",
+    "titular": "Adulta mayor murió tras sufrir un infarto cuando esperaba un vuelo en el aeropuerto Ernesto Cortissoz - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T12:18:25-05:00",
+    "resumen": "Una emergencia médica registrada en el interior del Aeropuerto Internacional Ernesto Cortissoz, ubicado en jurisdicción del municipio de Soledad, terminó en",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "81b6e8033a4654b7f076e5f9163dee52ad7d377d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/casos-por-venta-de-lotes-en-el-atlantico-hasta-un-parque-vendieron-en-un-municipio",
+    "titular": "Casos por venta de lotes en el Atlántico: hasta un parque vendieron en un municipio",
+    "fecha_publicacion": "2026-12-10T11:43:00-05:00",
+    "resumen": "Señaló el director seccional de Fiscalía en Atlántico Romel Arévalo. Anunció imputaciones por estas 'cesiones a título gratuito' en Puerto Colombia.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4944588267dd04096c84b7711a5c00b2c22843e4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/policia-confirma-tres-feminicidios-en-barranquilla-y-entrega-detalles-de-las-investigaciones/",
+    "titular": "Policía confirma tres feminicidios en Barranquilla y entrega detalles de las investigaciones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T10:21:06-05:00",
+    "resumen": "La comandante de la Policía Metropolitana de Barranquilla, brigadier general Sandra Ramírez, se pronunció sobre los recientes asesinatos de mujeres",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "feminicidio",
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8f366a06513675891150638161fa4488806b5cea"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/adulta-mayor-asesinada-en-villa-karla-habia-llegado-la-ciudad-hacer-unos-tramites",
+    "titular": "Adulta mayor asesinada en Villa Karla había llegado a la ciudad a hacer unos “trámites especiales”",
+    "fecha_publicacion": "2026-12-10T10:19:00-05:00",
+    "resumen": "Procedente de Medellín.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "38cea1acff7c8ed864c864b3ed0789af40ae0306"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/barranquilla-fortalece-la-seguridad-mar-tima-y-portuaria-con-simulacro-de-amenazas",
+    "titular": "Barranquilla fortalece la seguridad marÃ­tima y portuaria con simulacro de amenazas",
+    "fecha_publicacion": "2026-12-10T09:57:00-05:00",
+    "resumen": "La DIMAR, la Armada de Colombia y autoridades portuarias realizaron un ejercicio de respuesta ante escenarios simultÃ¡neos de secuestro de una embarcaciÃ³n, ataques a infraestructura y retenciÃ³n de personal de seguridad.",
+    "fecha_captura": "2026-12-10T23:11:28-05:00",
+    "tipos_delito": [
+      "secuestro",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f0bf65ccf64d20ea8e23c1b6d4aa62e23843bedb"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinado-en-villa-serena-recibio-seis-heridas-de-arma-cortopunzante",
+    "titular": "Asesinado en Villa Serena recibió seis heridas de arma cortopunzante",
+    "fecha_publicacion": "2026-12-10T09:36:31-05:00",
+    "resumen": "El homicida está identificado por las autoridades y es buscado para ser capturado.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d3fbd01058a8f7f5c4a60b2361dec60736064c86"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/camaras-captaron-a-dos-ladrones-de-adornos-navidenos-en-la-madrugada-en-puerto-colombia/",
+    "titular": "Cámaras captaron a dos ladrones de adornos navideños en la madrugada en Puerto Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T08:51:30-05:00",
+    "resumen": "Los dueños de lo ajeno (Una Pareja) en la madrugada de hoy se dieron a la tarea de robarse varios adornos navideños en la frachada de una casa que los",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a7db3743b3b67e63b9e2d4198d7603700023bf8f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/dos-sicarios-en-moto-asesinaron-a-un-vendedor-de-choripanes-en-soledad/",
+    "titular": "Dos sicarios en moto asesinaron a un vendedor de choripanes en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T08:47:19-05:00",
+    "resumen": "La jornada laboral de Anderson David Silva Pérez terminó en tragedia. El joven, conocido como Andy, fue asesinado a tiros la noche del martes 8 de diciembre",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3c4dc1232d74801c03644e93e9b56e0af6ac344e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/murio-hombre-herido-bala-en-el-barrio-el-tesoro-en-malambo",
+    "titular": "Murió hombre herido a bala en el barrio El Tesoro, en Malambo",
+    "fecha_publicacion": "2026-12-10T08:17:58-05:00",
+    "resumen": "Un sicario le propinó tres disparos cuando se encontraba lavando un vehículo.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Tesoro",
+    "estado": "pendiente",
+    "id": "8b9b060d5bb0db95ab1aee2e2022759b22ee914f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/85-capturas-de-cinco-estructuras-criminales-en-barranquilla-y-area-metropolitana",
+    "titular": "85 capturas de cinco estructuras criminales en Barranquilla y área metropolitana",
+    "fecha_publicacion": "2026-12-09T21:37:48-05:00",
+    "resumen": "En el inicio del ‘Plan Navidad'.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "899aea48ece58d8832c6cfa8c1f1e8f3b19983ab"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/09/video-asesinan-a-adolescente-de-17-anos-en-el-barrio-nuevo-horizonte-de-soledad-atlantico/",
+    "titular": "Video: Asesinan a adolescente de 17 años en el barrio Nuevo Horizonte de Soledad, Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-09T21:11:23-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró durante la noche del martes 8 de diciembre de 2026 en el barrio Nuevo Horizonte, municipio de Soledad, Atlántico,",
+    "fecha_captura": "2026-12-10T23:09:11-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Nuevo Horizonte",
+    "estado": "pendiente",
+    "id": "7f9f97dadcb63143a23f331af3e95d33fa8019c6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/no-nos-doblegaran-mininterior-tras-atentado-en-pasto-que-estaria-dirigido-al-presidente",
+    "titular": "“No nos doblegarán”: MinInterior tras atentado en Pasto que estaría dirigido al Presidente",
+    "fecha_publicacion": "2026-12-09T21:00:49-05:00",
+    "resumen": "Dijo que “los violentos serán derrotados”.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ec4d879a0bb9e96276e9bc6a13a2211821f82120"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/tres-muertos-y-quince-heridos-dejo-un-ataque-con-drones-en-el-tarra-norte-de-santander",
+    "titular": "Tres muertos y quince heridos dejó un ataque con drones en El Tarra, Norte de Santander",
+    "fecha_publicacion": "2026-12-09T20:40:03-05:00",
+    "resumen": "El Alcalde pide la evacuación aérea de la población.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "92009f8fd9538a1e7895974082d524d52cec8a57"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/09/procurador-gregorio-eljach-felicita-a-german-bahamon-por-su-eleccion-como-presidente-del-consejo-gremial-nacional/",
     "titular": "Procurador Gregorio Eljach felicita a Germán Bahamón por su elección como presidente del Consejo Gremial Nacional - Diario La Libertad.",
@@ -502,6 +1011,19 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "78cffc7e6afed1976ce687f59f6d5924d423b961"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-menores-de-edad-en-uci-por-intoxicacion-con-fosforo-blanco-en-barranquilla",
+    "titular": "Dos menores de edad en UCI por intoxicación con fósforo blanco en Barranquilla",
+    "fecha_publicacion": "2026-12-09T06:16:00-05:00",
+    "resumen": "Son los únicos dos casos en el país.",
+    "fecha_captura": "2026-12-10T23:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fd7b96c55584c009d80c1a12ede1a04fff578a91"
   },
   {
     "medio": "Diario La Libertad",
