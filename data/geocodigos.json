@@ -107,6 +107,11 @@
     "lon": -74.80224,
     "nombre_osm": "C. P. Jesús El Buen Pastor, Calle 47, Santuario, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, A"
   },
+  "el tesoro|Malambo": {
+    "lat": 10.84884,
+    "lon": -74.77225,
+    "nombre_osm": "El Teosoro, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
   "el valle|Barranquilla": {
     "lat": 10.96627,
     "lon": -74.81026,
@@ -228,6 +233,11 @@
     "lat": 10.97094,
     "lon": -74.81759,
     "nombre_osm": "Nueva Colombia, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
+  "nuevo horizonte|Soledad": {
+    "lat": 10.91284,
+    "lon": -74.80347,
+    "nombre_osm": "Tienda Villa Nuevo Horizonte, 14A-05, Calle 69, Villa Estadio, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
   },
   "portal de las moras|Soledad": {
     "lat": 10.91832,

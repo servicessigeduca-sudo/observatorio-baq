@@ -62,9 +62,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.84884,
+    "lon": -74.77225,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "8c03672b109a",
@@ -515,9 +515,9 @@
     "posible_duplicado_de": [
       "2c44db6a0cc7"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.91284,
+    "lon": -74.80347,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "ec25bd7728ab",
