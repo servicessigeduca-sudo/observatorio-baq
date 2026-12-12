@@ -1,5 +1,415 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/admiten-accion-popular-contra-sitionuevo-y-sitisem-por-presuntas-irregularidades-en-el-manejo-de-recursos-publicos/",
+    "titular": "Admiten acción popular contra Sitionuevo y SITISEM por presuntas irregularidades en el manejo de recursos públicos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T22:39:42-05:00",
+    "resumen": "El Juzgado Tercero Administrativo del Circuito de Santa Marta admitió una acción popular contra el municipio de Sitionuevo, Magdalena, y la empresa SITISEM",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "081588c740f17d5978012c61831bff8fee43e4ad"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/asesinan-al-subintendente-bryan-smith-dorado-en-los-patios/",
+    "titular": "Asesinan al subintendente Bryan Smith Dorado en Los Patios - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T22:27:15-05:00",
+    "resumen": "El subintendente Bryan Smith Dorado Caldón fue asesinado durante un ataque armado contra unidades de la Policía Nacional en el municipio de Los Patios, en",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4aa89adb6659b336bce79175e03651053a08b4c3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/motociclista-sufrio-amputacion-tras-accidente-en-la-calle-30/",
+    "titular": "Motociclista sufrió amputación tras accidente en la calle 30 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T22:20:53-05:00",
+    "resumen": "El siniestro involucró a dos motocicletas y un vehículo que transitaba por el corredor vial entre Barranquilla y Malambo. Según las primeras versiones, una",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d3b35d1ebc74213d7c27bcaddc6c4c780cacbec0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/jep-ordena-un-dia-de-arresto-contra-la-ministra-de-minas-por-no-asistir-a-audiencia/",
+    "titular": "JEP ordena un día de arresto contra la ministra de Minas por no asistir a audiencia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T21:32:01-05:00",
+    "resumen": "La Jurisdicción Especial para la Paz (JEP) ordenó un día de arresto inconmutable contra la ministra de Minas y Energía, María Nohemí Arboleda Arango, por no",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ee97db58fd6f45d76eeb817822786e65ab5af569"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/minminas-pide-apagar-alumbrados-navidenos-tres-dias-a-la-semana-para-ahorrar-energia/",
+    "titular": "MinMinas pide apagar alumbrados navideños tres días a la semana para ahorrar energía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T21:15:43-05:00",
+    "resumen": "El Gobierno estableció horarios de 7:00 p. m. a 11:00 p. m. y recomendó priorizar luces LED, reducir las figuras en movimiento y retirar la decoración antes",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "73eb4a9cfb47e91300e902778a92215209283be7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/hombre-murio-tras-caer-de-una-escalera-mientras-manipulaba-redes-electricas-en-riohacha/",
+    "titular": "Hombre murió tras caer de una escalera mientras manipulaba redes eléctricas en Riohacha - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T20:59:11-05:00",
+    "resumen": "Un hombre falleció luego de sufrir una caída desde una escalera mientras presuntamente manipulaba redes eléctricas en inmediaciones de la calle 14 con carrera",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3492bf847b071cd0cbc77a2b3030f8ee0fdf5f29"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/la-policia-nacional-hace-un-llamado-a-la-comunidad-para-evitar-disparos-al-aire-durante-la-temporada-navidena/",
+    "titular": "LA POLICÍA NACIONAL HACE UN LLAMADO A LA COMUNIDAD PARA EVITAR DISPAROS AL AIRE DURANTE LA TEMPORADA NAVIDEÑA - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T19:13:05-05:00",
+    "resumen": "La Policía Nacional de Colombia, en el marco del Plan Navidad, Servir es Estar Presente, adelanta actividades de prevención y sensibilización en Barranquilla",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8edd9fda34a82b773cce763895a90cd8e077c4e6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/cayo-alias-juve-con-952-dosis-de-base-de-coca-en-mompox/",
+    "titular": "Cayó alias ‘Juve’ con 952 dosis de base de coca en Mompox - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T17:59:03-05:00",
+    "resumen": "Un cargamento de base de coca que, al parecer, tenía como destino las redes de microtráfico de la depresión momposina quedó en manos de las autoridades, tras",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8c3405e4bca59546ecf46544c0644ff315c15a1d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/sicario-asesino-a-un-hombre-en-plena-zona-comercial-del-mercado-de-soledad/",
+    "titular": "Sicario asesinó a un hombre en plena zona comercial del mercado de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T16:49:17-05:00",
+    "resumen": "Un hombre fue asesinado a tiros en la tarde de este viernes en el mercado de Soledad, Atlántico, en un ataque ocurrido en la calle 10 con carrera 20, un",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f349019d588fdae5f65add4b2a1ce3ff94100573"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-bala-en-el-mercado-de-soledad-dejo-un-hombre-muerto",
+    "titular": "Ataque a bala en el mercado de Soledad dejó un hombre muerto",
+    "fecha_publicacion": "2026-12-11T15:25:00-05:00",
+    "resumen": "En medio de la congestión del sector.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a0564c1253d6863e6c48dbf51551792ee2aa1846"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/accidente-en-la-via-galapa-barranquilla-camion-de-cemento-quedo-volcado-cerca-de-zofia/",
+    "titular": "Accidente en la vía Galapa-Barranquilla: camión de cemento quedó volcado cerca de Zofía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T15:00:09-05:00",
+    "resumen": "El vehículo quedó volcado sobre la carretera y generó alerta entre los conductores que circulaban por este corredor vial.",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c7be113b88a32a5c42237d2409bead6a9b8b5212"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/ataque-sicarial-en-rebolo-deja-heridos-a-cuatro-integrantes-de-una-misma-familia/",
+    "titular": "Ataque sicarial en Rebolo deja heridos a cuatro integrantes de una misma familia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T14:49:14-05:00",
+    "resumen": "Las víctimas departían en la terraza de una vivienda cuando dos hombres en motocicleta llegaron al lugar y abrieron fuego. Una de las mujeres heridas es madre",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "1836cbc24a11b026f9490af5c38acbfa1113707f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-sicarial-en-el-barrio",
+    "titular": "Cuatro integrantes de una familia resultaron heridos en ataque sicarial en el barrio Rebolo",
+    "fecha_publicacion": "2026-12-11T14:29:00-05:00",
+    "resumen": "Son familiares de una adolescente asesinada el pasado 1o. de agosto en ese mismo barrio.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "30dfe6d6a8d6f7d42311ae9ffbc85c6f1a21fb93"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/francotirador-mato-un-patrullero-de-la-policia-en-gonzalez-cesar",
+    "titular": "Francotirador mató a un patrullero de la Policía en González, Cesar",
+    "fecha_publicacion": "2026-12-11T13:32:00-05:00",
+    "resumen": "Mientras cumplía labores de vigilancia en la estación del municipio.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b79e1da92dd36c64ba09c29e968a4636703cfb12"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/al-menos-12-heridos-en-atentado-con-motocicleta-bomba-contra-estacion-de-policia-en",
+    "titular": "Al menos 12 heridos en atentado con motocicleta bomba contra estación de Policía, en Caquetá",
+    "fecha_publicacion": "2026-12-11T12:56:00-05:00",
+    "resumen": "Hay dos personas heridas con lesiones de consideración, al igual que un patrullero.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "65890e224dd38ee61fe5ba305ba1cc0f9c2b3b0f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/hermana-de-kelly-acosta-cuestiona-a-la-fiscalia-por-declaraciones-sobre-su-desaparicion/",
+    "titular": "Hermana de Kelly Acosta cuestiona a la Fiscalía por declaraciones sobre su desaparición - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T12:48:24-05:00",
+    "resumen": "La mujer cuestionó que el funcionario mencionara la posible participación de una organización criminal en la desaparición de las dos mujeres y consideró que",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1c05ff684299228510a5af94ff639a29475acad0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/alias-pinky-cae-en-operativo-contra-el-microtrafico-en-el-barrio-el-rebolo/",
+    "titular": "Alias ‘Pinky’ cae en operativo contra el microtráfico en el barrio El Rebolo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T12:35:40-05:00",
+    "resumen": "La detención se produjo durante un allanamiento realizado en el barrio El Rebolo, donde los uniformados encontraron e incautaron aproximadamente 400 gramos de",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "El Rebolo",
+    "estado": "pendiente",
+    "id": "9ab1b9c41fe559c90da72e5d880c71529afc77a2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-asesinado-dentro-de-taxi-habia-sido-capturado-por-crimen-de-patrullero-de-la",
+    "titular": "Hombre asesinado dentro de taxi había sido capturado por crimen de patrullero de la Sijin",
+    "fecha_publicacion": "2026-12-11T11:36:00-05:00",
+    "resumen": "En hechos ocurridos el pasado 26 de abril en el barrio 7 de Abril de Barranquilla. Su detención se dio el 25 de mayo de 2018 y con él se completaron 11 capturas por ese caso.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "7 de Abril",
+    "estado": "pendiente",
+    "id": "7250b8d10324151bda45317b5c2ab618c56a6d44"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/asesinan-a-bala-a-alias-el-chino-en-la-v-a-entre-baranoa-y-polonuevo",
+    "titular": "Asesinan a bala a alias âEl Chinoâ en la vÃ­a entre Baranoa y Polonuevo",
+    "fecha_publicacion": "2026-12-11T09:42:00-05:00",
+    "resumen": "Un nuevo hecho de violencia se registrÃ³ en el departamento del AtlÃ¡ntico. VÃ­ctor AndrÃ©s de la Rosa Caballero, de 22 aÃ±os, conocido con el alias de âEl Chinoâ, fue asesinado a tiros en la noche del jueves 10 de diciembre.",
+    "fecha_captura": "2026-12-11T23:01:39-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fc666d72891c42ea11a2057c3af759b94097e394"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/reaparece-alias-silvana-guerrero-senalada-cabecilla-del-eln-tras-rumores-sobre-su-presunta-muerte/",
+    "titular": "Reaparece alias ‘Silvana Guerrero’, señalada cabecilla del ELN, tras rumores sobre su presunta muerte - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T09:29:46-05:00",
+    "resumen": "Después de varios días de versiones sobre su supuesta muerte, Luz Amanda Pallares, conocida con el alias de ‘Silvana Guerrero’ y señalada como presunta",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d793da014ad530e820e829687eadd080a30874fa"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/a-bala-asesinan-a-taxista-en-el-barrio-el-valle-de-barranquilla-tenia-cuatro-anotaciones-judiciales/",
+    "titular": "A bala asesinan a taxista en el barrio El Valle de Barranquilla: tenía cuatro anotaciones judiciales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T08:15:03-05:00",
+    "resumen": "Un ataque sicarial acabó con la vida de Anthony Jendry Peña Marimón, de 32 años, quien fue asesinado a tiros mientras permanecía dentro de su taxi en una",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Valle",
+    "estado": "pendiente",
+    "id": "6bf49b885580c8a14c33aaa6635decd5cf4e8fcd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/hallan-restos-oseos-durante-trabajos-de-excavacion-en-la-universidad-libre-de-barranquilla/",
+    "titular": "Hallan restos óseos durante trabajos de excavación en la Universidad Libre de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T08:03:26-05:00",
+    "resumen": "Un hallazgo que generó preocupación se registró en la sede Centro de la Universidad Libre de Barranquilla, luego de que trabajadores encontraran restos óseos",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3b8518f05159c4cbebc3d8b8f66d7f11d55a563f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/joven-de-22-anos-fue-encontrado-sin-vida-en-la-via-hacia-baranoa-polonuevo/",
+    "titular": "Joven de 22 años fue encontrado sin vida en la vía hacia Baranoa - Polonuevo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T07:56:04-05:00",
+    "resumen": "Una tragedia enluta a una familia del corregimiento de Pitalito, jurisdicción de Polonuevo, tras el hallazgo sin vida de Víctor De la Rosa, un joven de 22",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "27f605ee967e811c548f77a85f5d69f39e898b02"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/camaras-de-seguridad-registraron-a-una-pareja-robando-adornos-navidenos-de-una-vivienda-en-puerto-colombia/",
+    "titular": "Cámaras de seguridad registraron a una pareja robando adornos navideños de una vivienda en Puerto Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T07:47:41-05:00",
+    "resumen": "Un nuevo caso de hurto quedó registrado en cámaras de seguridad en el municipio de Puerto Colombia, Atlántico, donde una pareja fue captada cuando",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [
+      "hurto_residencias"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ec31c10a2c2f01715c616c06b5cef1126353eee1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/santiago-osorio-lanza-fuertes-criticas-contra-el-gobierno-y-cuestiona-su-gestion-economica-y-de-seguridad/",
+    "titular": "Santiago Osorio lanza fuertes críticas contra el Gobierno y cuestiona su gestión económica y de seguridad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T07:38:07-05:00",
+    "resumen": "Un fuerte cuestionamiento al Gobierno nacional realizó Santiago Osorio M. a través de su cuenta en X, donde arremetió contra la gestión del presidente y puso",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2aa9868d46cb46b2cca662055749688c9b621756"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/identifican-taxista-asesinado-en-el-valle-policia-dice-que-tenia-anotaciones-judiciales",
+    "titular": "Identifican a taxista asesinado en El Valle: Policía dice que tenía anotaciones judiciales",
+    "fecha_publicacion": "2026-12-11T07:28:07-05:00",
+    "resumen": "Por los presuntos delitos de falsedad marcaria, receptación, homicidio y concierto para delinquir.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Valle",
+    "estado": "pendiente",
+    "id": "8afea7f217971096fbe78c0c883c238c91bd64b6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/11/motociclista-de-20-anos-denuncia-brutal-agresion-tras-incidente-vial-en-la-avenida-boyaca-de-bogota/",
+    "titular": "Motociclista de 20 años denuncia brutal agresión tras incidente vial en la avenida Boyacá de Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-11T06:37:37-05:00",
+    "resumen": "Un nuevo caso de presunta intolerancia en las vías de Bogotá quedó registrado en video y ha generado preocupación entre los ciudadanos. Un motociclista de 20",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c89c05f6b509b385f6c69039fb6fe68dd40fc2fa"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/macabro-hallan-restos-oseos-en-la-carrera-46-con-calle-48",
+    "titular": "¡Macabro!: Hallan restos óseos en la carrera 46 con calle 48",
+    "fecha_publicacion": "2026-12-11T06:34:52-05:00",
+    "resumen": "Cuando se realizaban trabajos de excavación para remodelación.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "af8f8ee3ad81372ed87e6deaa89f59b7ff8e52a1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/10/viceprocurador-julian-fernandez-suspende-al-alcalde-de-sabanalarga-medida-favorece-a-contratista-del-alumbrado-publico/",
+    "titular": "Alcalde Chams: pide al Tigre no ser suspendido, ya que esta haciendo es un proceso legal de incumplimiento del alumbrado público - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-10T23:07:18-05:00",
+    "resumen": "Viceprocurador Julián Fernández suspende al alcalde de Sabanalarga; medida favorece a contratista del alumbrado público",
+    "fecha_captura": "2026-12-11T22:57:41-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0c47be041323fe8592d2567025161f3698582cd7"
+  },
+  {
     "medio": "Emisora Atlántico",
     "url": "https://emisoraatlantico.com.co/judiciales/organizacion-criminal-estaria-detras-de-la-desaparicion-de-sonia-sanjuan-y-kelly-acosta-en-barranquilla/",
     "titular": "Organización criminal estaría detrás de la desaparición de Sonia Sanjuan y Kelly Acosta en Barranquilla",
@@ -461,6 +871,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "899aea48ece58d8832c6cfa8c1f1e8f3b19983ab"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/presidente-revela-videos-de-reuniones-previas-de-secuestradores-del-exito-cartagena",
+    "titular": "Presidente revela videos de “reuniones previas” de secuestradores del Éxito Cartagena",
+    "fecha_publicacion": "2026-12-09T21:31:12-05:00",
+    "resumen": "Jailer Humberto Muñetón Zapata no era “un pobre hombre que estaba comprando unos buñuelos”.",
+    "fecha_captura": "2026-12-11T22:57:00-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6fc113601ebb5f522f43b5b10b39ee43c2c7b925"
   },
   {
     "medio": "Diario La Libertad",

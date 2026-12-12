@@ -1,5 +1,161 @@
 [
   {
+    "caso_id": "f8cb8e032c22",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a0564c1253d6863e6c48dbf51551792ee2aa1846"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-bala-en-el-mercado-de-soledad-dejo-un-hombre-muerto",
+        "titular": "Ataque a bala en el mercado de Soledad dejó un hombre muerto",
+        "nota": "a0564c1253d6863e6c48dbf51551792ee2aa1846"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "ef27005fadb3",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "f349019d588fdae5f65add4b2a1ce3ff94100573"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/11/sicario-asesino-a-un-hombre-en-plena-zona-comercial-del-mercado-de-soledad/",
+        "titular": "Sicario asesinó a un hombre en plena zona comercial del mercado de Soledad - Diario La Libertad.",
+        "nota": "f349019d588fdae5f65add4b2a1ce3ff94100573"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "dc88772bac66",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "4aa89adb6659b336bce79175e03651053a08b4c3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/11/asesinan-al-subintendente-bryan-smith-dorado-en-los-patios/",
+        "titular": "Asesinan al subintendente Bryan Smith Dorado en Los Patios - Diario La Libertad.",
+        "nota": "4aa89adb6659b336bce79175e03651053a08b4c3"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "c60a191374b9",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "1836cbc24a11b026f9490af5c38acbfa1113707f",
+      "30dfe6d6a8d6f7d42311ae9ffbc85c6f1a21fb93"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-sicarial-en-el-barrio",
+        "titular": "Cuatro integrantes de una familia resultaron heridos en ataque sicarial en el barrio Rebolo",
+        "nota": "30dfe6d6a8d6f7d42311ae9ffbc85c6f1a21fb93"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/11/ataque-sicarial-en-rebolo-deja-heridos-a-cuatro-integrantes-de-una-misma-familia/",
+        "titular": "Ataque sicarial en Rebolo deja heridos a cuatro integrantes de una misma familia - Diario La Libertad.",
+        "nota": "1836cbc24a11b026f9490af5c38acbfa1113707f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.96307,
+    "lon": -74.77469,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "6dcced926f99",
+    "tipo": "hurto_residencias",
+    "tipos": [
+      "hurto_residencias"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "ec31c10a2c2f01715c616c06b5cef1126353eee1"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/11/camaras-de-seguridad-registraron-a-una-pareja-robando-adornos-navidenos-de-una-vivienda-en-puerto-colombia/",
+        "titular": "Cámaras de seguridad registraron a una pareja robando adornos navideños de una vivienda en Puerto Colombia - Diario La Libertad.",
+        "nota": "ec31c10a2c2f01715c616c06b5cef1126353eee1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "ecf35235009e",
     "tipo": "homicidio",
     "tipos": [
@@ -565,6 +721,8 @@
     ],
     "notas": [
       "1910c7dd3aa4c28fa447f603b60f87b30f1ee189",
+      "6bf49b885580c8a14c33aaa6635decd5cf4e8fcd",
+      "8afea7f217971096fbe78c0c883c238c91bd64b6",
       "d3c7449efeb26e84e5d329c85fdb55a80667207e",
       "dcbca846f5a3311106eeb6f77b38dcfa9aa6bac3",
       "de540b7ebbc994c5d975e719be3d14433f0eaa5c"
@@ -593,6 +751,18 @@
         "url": "https://diariolalibertad.com/2026/12/10/asesinan-a-taxista-en-el-barrio-el-valle-de-barranquilla-durante-ataque-armado/",
         "titular": "Asesinan a taxista en el barrio El Valle de Barranquilla durante ataque armado - Diario La Libertad.",
         "nota": "dcbca846f5a3311106eeb6f77b38dcfa9aa6bac3"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/identifican-taxista-asesinado-en-el-valle-policia-dice-que-tenia-anotaciones-judiciales",
+        "titular": "Identifican a taxista asesinado en El Valle: Policía dice que tenía anotaciones judiciales",
+        "nota": "8afea7f217971096fbe78c0c883c238c91bd64b6"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/11/a-bala-asesinan-a-taxista-en-el-barrio-el-valle-de-barranquilla-tenia-cuatro-anotaciones-judiciales/",
+        "titular": "A bala asesinan a taxista en el barrio El Valle de Barranquilla: tenía cuatro anotaciones judiciales - Diario La Libertad.",
+        "nota": "6bf49b885580c8a14c33aaa6635decd5cf4e8fcd"
       }
     ],
     "estado": "pendiente",
