@@ -71,7 +71,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Soledad,Villa Soledad,hom,Arma de fuego,1,08758,08758-villa-soledad
 2026-12,,,ext,Sin dato,1,,
 2026-12,,,hom,Arma de fuego,6,,
-2026-12,,,hom,Sin dato,7,,
+2026-12,,,hom,Sin dato,8,,
 2026-12,,,hur,Arma de fuego,3,,
 2026-12,,,hur,Sin dato,5,,
 2026-12,,,les,Arma de fuego,1,,
@@ -95,6 +95,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,La Sierrita,hom,Arma de fuego,2,08001,08001-la-sierrita
 2026-12,Barranquilla,Los Andes,hur,Sin dato,1,08001,08001-los-andes
 2026-12,Barranquilla,Miramar,hom,Sin dato,1,08001,08001-miramar
+2026-12,Barranquilla,Rebolo,hom,Arma de fuego,1,08001,08001-rebolo
 2026-12,Barranquilla,San Luis,les,Arma de fuego,1,08001,08001-san-luis
 2026-12,Barranquilla,Santo Domingo,hom,Sin dato,1,08001,08001-santo-domingo-de-guzman
 2026-12,Galapa,,hur,Sin dato,1,08296,
@@ -103,8 +104,9 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Malambo,El Tesoro,hom,Arma de fuego,1,08433,
 2026-12,Malambo,Manuela Beltrán,les,Sin dato,1,08433,
 2026-12,Puerto Colombia,,hom,Arma de fuego,1,08573,
+2026-12,Puerto Colombia,,hur,Sin dato,1,08573,
 2026-12,Soledad,,hom,Arma blanca,1,08758,
-2026-12,Soledad,,hom,Arma de fuego,1,08758,
+2026-12,Soledad,,hom,Arma de fuego,3,08758,
 2026-12,Soledad,,hom,Sin dato,3,08758,
 2026-12,Soledad,Bello Horizonte,hom,Arma de fuego,1,08758,08758-bello-horizonte
 2026-12,Soledad,Manuela Beltrán,hom,Arma de fuego,1,08758,08758-manuela-beltran
