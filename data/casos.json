@@ -1,5 +1,190 @@
 [
   {
+    "caso_id": "e6e16ba8a585",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "956bc972a9b82a0d6abc47246dacec479a37216d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/asesinan-a-alias-carnal-en-la-picota-durante-examenes-de-ingreso/",
+        "titular": "Asesinan a alias ‘Carnal’ en La Picota durante exámenes de ingreso - Diario La Libertad.",
+        "nota": "956bc972a9b82a0d6abc47246dacec479a37216d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "bb4b96d899af",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": "Soledad",
+    "barrio": "Cachimbero",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "912b167ca02d750e6835c71b65ae6baace3e3b5d",
+      "f4502591fe04b52e7855cfbf16d075f16168bd82"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/identifican-hombre-asesinado-en-el-mercado-de-soledad-recibio-6-balazos",
+        "titular": "Identifican a hombre asesinado en el mercado de Soledad: recibió 6 balazos",
+        "nota": "f4502591fe04b52e7855cfbf16d075f16168bd82"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/naider-asi-se-llamaba-el-joven-asesinado-en-el-mercado-de-soledad-autoridades-manejan-una-hipotesis/",
+        "titular": "Naider, así se llamaba el joven asesinado en el mercado de Soledad: autoridades manejan una hipótesis",
+        "nota": "912b167ca02d750e6835c71b65ae6baace3e3b5d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.91749,
+    "lon": -74.76108,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "a78b3cc7691b",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones",
+      "desaparicion"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "098732fd88ee375a670029a975d56218429b2fd0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/madre-de-jhordil-rodriguez-clama-por-su-regreso-lleva-mas-de-un-mes-desaparecido-junto-a-su-amigo-yeiner-guerrero/",
+        "titular": "Madre de Jhordil Rodríguez clama por su regreso: lleva más de un mes desaparecido junto a su amigo Yeiner Guerrero",
+        "nota": "098732fd88ee375a670029a975d56218429b2fd0"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "a0874f932dc8",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "1629187152ccbf3a1dd45a766a3c09df294d960d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/policia-y-alcaldia-refuerzan-campana-para-prevenir-atracos-en-medio-de-primas-navidenas",
+        "titular": "Policía y Alcaldía refuerzan campaña para prevenir atracos en medio de primas navideñas",
+        "nota": "1629187152ccbf3a1dd45a766a3c09df294d960d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "798029d8f646",
+    "tipo": "desaparicion",
+    "tipos": [
+      "desaparicion"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "0afbc737d9880d3f873fa1cdd0c166f8d0e8888d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/mas-de-un-mes-desaparecidos-madre-de-jhordil-rodriguez-pide-respuestas-sobre-su-hijo-y-su-amigo-yeiner-guerrero/",
+        "titular": "Más de un mes desaparecidos: madre de Jhordil Rodríguez pide respuestas sobre su hijo y su amigo Yeiner Guerrero - Diario La Libertad.",
+        "nota": "0afbc737d9880d3f873fa1cdd0c166f8d0e8888d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "0748f8b8cd3a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "212b2e4bdfb133cf331c7ca5ff0c92ec4eb21756"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/en-la-pradera-hallan-muerto-cobradiario-con-varios-impactos-de-bala",
+        "titular": "En La Pradera hallan muerto a cobradiario con varios impactos de bala",
+        "nota": "212b2e4bdfb133cf331c7ca5ff0c92ec4eb21756"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "f8cb8e032c22"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "f8cb8e032c22",
     "tipo": "homicidio",
     "tipos": [
@@ -23,8 +208,10 @@
         "nota": "a0564c1253d6863e6c48dbf51551792ee2aa1846"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "0748f8b8cd3a"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -99,11 +286,14 @@
     "barrio": "Rebolo",
     "medios": [
       "Diario La Libertad",
+      "Emisora Atlántico",
       "Zona Cero"
     ],
     "notas": [
       "1836cbc24a11b026f9490af5c38acbfa1113707f",
-      "30dfe6d6a8d6f7d42311ae9ffbc85c6f1a21fb93"
+      "30dfe6d6a8d6f7d42311ae9ffbc85c6f1a21fb93",
+      "4d1dfb40e1e8fe12cb70a431d2fb66f4ebe34bfe",
+      "5416d1259b922a9ee6bbe55f0192aef6d2c31e9e"
     ],
     "fuentes": [
       {
@@ -117,14 +307,83 @@
         "url": "https://diariolalibertad.com/2026/12/11/ataque-sicarial-en-rebolo-deja-heridos-a-cuatro-integrantes-de-una-misma-familia/",
         "titular": "Ataque sicarial en Rebolo deja heridos a cuatro integrantes de una misma familia - Diario La Libertad.",
         "nota": "1836cbc24a11b026f9490af5c38acbfa1113707f"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-sicarial-en-rebolo/",
+        "titular": "Cuatro integrantes de una familia resultaron heridos en ataque sicarial en Rebolo",
+        "nota": "5416d1259b922a9ee6bbe55f0192aef6d2c31e9e"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-a-bala-en-rebolo-una-de-sus-hijas-habia-sido-asesinada-en-agosto/",
+        "titular": "Cuatro integrantes de una familia resultaron heridos en ataque a bala en Rebolo; una de sus hijas había sido asesinada en agosto - Diario La Libertad.",
+        "nota": "4d1dfb40e1e8fe12cb70a431d2fb66f4ebe34bfe"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "municipio_deducido": true,
     "lat": 10.96307,
     "lon": -74.77469,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "acfecbf15111",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "aa249d57d6fdf0838a23d7199095af0eb4c6cc67"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-un-hombre-a-tiros-en-el-mercado-de-soledad/",
+        "titular": "Asesinan a un hombre a tiros en el mercado de Soledad",
+        "nota": "aa249d57d6fdf0838a23d7199095af0eb4c6cc67"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9b483be993c5",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-11",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "1b1e6d7af67e13ebb951d11741df6ba3c01ace12"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/policia-alerta-sobre-riesgos-de-disparos-al-aire-durante-las-fiestas-decembrinas-en-barranquilla/",
+        "titular": "Policía alerta sobre riesgos de disparos al aire durante las fiestas decembrinas en Barranquilla",
+        "nota": "1b1e6d7af67e13ebb951d11741df6ba3c01ace12"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "6dcced926f99",
@@ -1915,16 +2174,19 @@
     "caso_id": "90ccdf5c2a10",
     "tipo": "homicidio",
     "tipos": [
-      "homicidio"
+      "homicidio",
+      "extorsion"
     ],
     "fecha": "2026-12-04",
     "municipio": "Barranquilla",
     "barrio": "Miramar",
     "medios": [
+      "Impacto News",
       "Zona Cero"
     ],
     "notas": [
-      "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0"
+      "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0",
+      "afdb040c5fc8386e44b58b21c076b158cf5a4120"
     ],
     "fuentes": [
       {
@@ -1932,6 +2194,12 @@
         "url": "https://zonacero.com/judiciales/cae-en-el-norte-alias-mono-stiven-investigado-por-homicidios-y-concierto-para-delinquir",
         "titular": "Cae en el norte alias 'Mono Stiven', investigado por homicidios y concierto para delinquir",
         "nota": "0d4ef8ceeb38dd06f5115f1c6170c14d90f4aed0"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/conceden-detencion-domiciliaria-para-alias-mono-stiven-presunto-cabecilla-de-los-pepes-fiscalia-apelo-la-decision/",
+        "titular": "Conceden detención domiciliaria para alias Mono Stiven, presunto cabecilla de los Pepes: Fiscalía apeló la decisión",
+        "nota": "afdb040c5fc8386e44b58b21c076b158cf5a4120"
       }
     ],
     "estado": "pendiente",

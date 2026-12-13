@@ -1,6 +1,463 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/explosion-sacudio-cai-de-la-policia-en-ipiales-dos-civiles-heridos-y-una-patrullera-afectada/",
+    "titular": "Explosión sacudió CAI de la Policía en Ipiales: dos civiles heridos y una patrullera afectada - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T21:07:38-05:00",
+    "resumen": "La detonación se registró en el barrio El Centenario, en Ipiales, Nariño. Una uniformada habría sufrido una lesión auditiva por la onda explosiva. Las",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "El Centenario",
+    "estado": "pendiente",
+    "id": "3a4baeae10d0bf7d2055cbae4095db443fe6ae76"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/defensoria-alerta-por-deterioro-del-conflicto-el-gobierno-no-esta-mejorando-la-situacion/",
+    "titular": "Defensoría alerta por deterioro del conflicto: “El Gobierno no está mejorando la situación” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T20:34:25-05:00",
+    "resumen": "La funcionaria advirtió que diez municipios de Norte de Santander se encuentran en la categoría de riesgo denominada neutralización, considerada por la",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d1ab7169eba64cbd8bbe508397e45bb1bcc1851c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/envian-a-prision-a-cuatro-presuntos-implicados-en-atentado-contra-de-la-espriella-en-pasto/",
+    "titular": "Envían a prisión a cuatro presuntos implicados en atentado contra De La Espriella en Pasto - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T20:28:06-05:00",
+    "resumen": "La investigación por el atentado contra el presidente Abelardo De La Espriella en Pasto, Nariño, registró un avance judicial con la captura, imputación y",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "266d7442b4c599a3964ff5b543b9e2516656c417"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/violencia-y-accidentes-golpean-a-turistas-en-cartagena-aleman-baleado-y-banista-arrollado-por-lancha/",
+    "titular": "Violencia y accidentes golpean a turistas en Cartagena: alemán baleado y bañista arrollado por lancha - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T19:43:38-05:00",
+    "resumen": "Dos hechos que comprometen la seguridad de visitantes extranjeros y turistas encendieron las alarmas en Cartagena. El sábado 12 de diciembre, un ciudadano",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "09f93845c82399cb74e65785c06a348546b56e44"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/capturan-al-quinto-policia-investigado-por-la-muerte-de-donovan-balanta-en-soacha/",
+    "titular": "Capturan al quinto policía investigado por la muerte de Donovan Balanta en Soacha - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T19:35:53-05:00",
+    "resumen": "La investigación por la muerte de Donovan Balanta Paz, ocurrida el 20 de septiembre de 2026, sumó un nuevo capítulo judicial. Las autoridades capturaron al",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dbe9783f1a7e042f99c96f90a9f7bda1b39a0ef7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/asesinan-a-alias-carnal-en-la-picota-durante-examenes-de-ingreso/",
+    "titular": "Asesinan a alias ‘Carnal’ en La Picota durante exámenes de ingreso - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T19:30:38-05:00",
+    "resumen": "El ministro de Justicia, Iván Cancino, rechazó el homicidio de Jorge Enrique Rincón Riaño, señalado como cabecilla de la estructura delincuencial Los del Sur.",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "956bc972a9b82a0d6abc47246dacec479a37216d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/ordonez-arremete-contra-la-jep-por-arresto-a-la-ministra-de-minas-gravisima-arbitrariedad/",
+    "titular": "Ordóñez arremete contra la JEP por arresto a la ministra de Minas: “Gravísima arbitrariedad” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T19:13:21-05:00",
+    "resumen": "El ministro del Interior rechazó la orden de 24 horas de arresto contra María Noemí Arboleda, quien no asistió a una audiencia sobre desaparición forzada. El",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "423b8dd622185295dbb2119049efa303a6e0b46a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/carcel-4-capturados-por-atentado-contra-de-la-espriella-en-pasto",
+    "titular": "Cárcel a 4 capturados por atentado contra De La Espriella en Pasto",
+    "fecha_publicacion": "2026-12-12T18:48:00-05:00",
+    "resumen": "El hecho sucedió en Pasto el 9 de diciembre.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6333abbe988bb85e6dc85551104eb4ca0fc6663a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/armada-nacional-y-marina-real-de-paises-bajos-incautaron-15-toneladas-de-cocaina-en-el",
+    "titular": "Armada Nacional y Marina Real de Países Bajos incautaron 1.5 toneladas de cocaína en el mar Caribe",
+    "fecha_publicacion": "2026-12-12T18:30:00-05:00",
+    "resumen": "Dos personas fueron capturadas y entregadas a la Guardia Costera de Estados Unidos.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2c816501d70d0074cab19aca20358ff433b71ad7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-incauto-120-kilos-de-material-pirotecnico-en-una-casa-en-rebolo",
+    "titular": "Policía incautó 120 kilos de material pirotécnico en una casa, en Rebolo",
+    "fecha_publicacion": "2026-12-12T18:27:00-05:00",
+    "resumen": "Se hallaron voladores, bengalas, martillos, volcanes, ametralladoras pirotécnicas, mechas y totes.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "c699438c2f8a8f5527e80edaeff020f370425b3a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/extraditan-de-colombia-ecuador-expareja-del-lider-criminal-jr-asesinado-en-2023",
+    "titular": "Extraditan de Colombia a Ecuador a expareja del líder criminal ‘JR’, asesinado en 2023",
+    "fecha_publicacion": "2026-12-12T16:34:03-05:00",
+    "resumen": "Tenía alerta roja de captura de Interpol.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "122d41e90027987bb557968824992de6749b88dd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/autoridades-investigan-la-muerte-de-tres-mujeres-antioquenas-en-medellin-concordia-y-soledad/",
+    "titular": "Autoridades investigan la muerte de tres mujeres antioqueñas en Medellín, Concordia y Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T16:22:17-05:00",
+    "resumen": "La muerte de tres mujeres oriundas de Antioquia ha generado consternación entre sus familiares y comunidades. Los casos, registrados de manera independiente",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cb25762a1ff7d84525a5f81b0c5949c18fb4ce50"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-y-alcaldia-refuerzan-campana-para-prevenir-atracos-en-medio-de-primas-navidenas",
+    "titular": "Policía y Alcaldía refuerzan campaña para prevenir atracos en medio de primas navideñas",
+    "fecha_publicacion": "2026-12-12T16:11:18-05:00",
+    "resumen": "En el Centro de Barranquilla.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1629187152ccbf3a1dd45a766a3c09df294d960d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/video-motociclista-pierde-un-brazo-y-tendria-comprometido-el-otro-en-aparatoso-accidente-en-la-calle-30/",
+    "titular": "Video: Motociclista pierde un brazo y tendría comprometido el otro en aparatoso accidente en la calle 30 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T14:10:53-05:00",
+    "resumen": "Se encienden las alarmas por dos graves siniestros viales registrados en menos de 24 horas en la calle 30, a la altura de la entrada al barrio Manuela",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Manuela",
+    "estado": "pendiente",
+    "id": "f412877040f7595353a0b5674198779e1f57e717"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-mujer-murio-al-ser-arrollada-por-una-tractomula-en-palermo-magdalena",
+    "titular": "Una mujer murió al ser arrollada por una tractomula en Palermo, Magdalena",
+    "fecha_publicacion": "2026-12-12T13:20:33-05:00",
+    "resumen": "La víctima se acaba de bajar de un bus intermunicipal.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "95ff120c4429dd2c72ebd96830fc67720bb87aff"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/naider-asi-se-llamaba-el-joven-asesinado-en-el-mercado-de-soledad-autoridades-manejan-una-hipotesis/",
+    "titular": "Naider, así se llamaba el joven asesinado en el mercado de Soledad: autoridades manejan una hipótesis",
+    "fecha_publicacion": "2026-12-12T12:16:47-05:00",
+    "resumen": "La víctima residía en el barrio Cachimbero y se dedicaba a oficios varios. Nuevos detalles se conocen del homicidio que sacudió la tarde del viernes al mercado público de Soledad. La víctima fue identificada como Naider David Navarro Cabrera, de 24 años, quien murió tras recibir seis impactos de…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Cachimbero",
+    "estado": "pendiente",
+    "id": "912b167ca02d750e6835c71b65ae6baace3e3b5d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-la-pradera-hallan-muerto-cobradiario-con-varios-impactos-de-bala",
+    "titular": "En La Pradera hallan muerto a cobradiario con varios impactos de bala",
+    "fecha_publicacion": "2026-12-12T12:06:28-05:00",
+    "resumen": "El hecho ocurrió a las 4:40 a.m. de este sábado.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "212b2e4bdfb133cf331c7ca5ff0c92ec4eb21756"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/conceden-detencion-domiciliaria-para-alias-mono-stiven-presunto-cabecilla-de-los-pepes-fiscalia-apelo-la-decision/",
+    "titular": "Conceden detención domiciliaria para alias Mono Stiven, presunto cabecilla de los Pepes: Fiscalía apeló la decisión",
+    "fecha_publicacion": "2026-12-12T11:24:50-05:00",
+    "resumen": "Las autoridades lo señalan como tercer cabecilla de ese grupo delincuencial organizado y le atribuyen homicidios, extorsiones y actividades de microtráfico. La decisión judicial que dejó a Stiven Javier Márquez Pertuz, alias Mono Stiven, bajo detención domiciliaria, pese a que la Fiscalía pidió…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "afdb040c5fc8386e44b58b21c076b158cf5a4120"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/comitiva-de-indigenas-fue-atacada-bala-en-zona-rural-de-cajibio-cauca",
+    "titular": "Comitiva de indígenas fue atacada a bala en zona rural de Cajibío, Cauca",
+    "fecha_publicacion": "2026-12-12T11:00:00-05:00",
+    "resumen": "Los integrantes del grupo que se movilizaba en una camioneta salieron ilesos.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4989677e5c559fb4a7156c5aa091b75e80fd8724"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/alias-mono-stiven-presunto-cabecilla-de-los-pepes-le-dieron-detencion-domiciliaria",
+    "titular": "A alias 'Mono Stiven', presunto cabecilla de 'Los Pepes', le dieron detención domiciliaria",
+    "fecha_publicacion": "2026-12-12T10:48:00-05:00",
+    "resumen": "La persona que lo acompañaba al momento de su captura quedó en libertad.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6c3453d2a8f85ec602e65887bb9f2f2763f98378"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/capturan-a-31-personas-en-operacion-contra-el-clan-del-golfo-y-cordillera-en-el-eje-cafetero/",
+    "titular": "Capturan a 31 personas en operación contra el Clan del Golfo y Cordillera en el Eje Cafetero - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T10:07:08-05:00",
+    "resumen": "Con esta segunda fase de la Operación Tridente Cafetero 2.0, las autoridades buscan debilitar las redes criminales que operan en el Eje Cafetero y avanzar en",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2aa7f5dbb6644b5b1260f9d846babf395878ceaa"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/identifican-hombre-asesinado-en-el-mercado-de-soledad-recibio-6-balazos",
+    "titular": "Identifican a hombre asesinado en el mercado de Soledad: recibió 6 balazos",
+    "fecha_publicacion": "2026-12-12T09:38:00-05:00",
+    "resumen": "Residía en el barrio Cachimbero.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Cachimbero",
+    "estado": "pendiente",
+    "id": "f4502591fe04b52e7855cfbf16d075f16168bd82"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/capturan-en-bocagrande-a-alias-arana-cuando-presuntamente-intentaba-hurtar-una-moto-electrica/",
+    "titular": "Capturan en Bocagrande a alias ‘Araña’ cuando presuntamente intentaba hurtar una moto eléctrica - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T09:21:43-05:00",
+    "resumen": "Un nuevo procedimiento contra el hurto se registró en el sector turístico de Bocagrande, en Cartagena, donde unidades de la Policía Metropolitana capturaron a",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_motos"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a6057f509d64e048aa7a910012326d4a86eccb18"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/incautan-tres-toneladas-de-clorhidrato-de-cocaina-camufladas-en-exportaciones-de",
+    "titular": "Incautan tres toneladas de clorhidrato de cocaína camufladas en exportaciones de electroimanes",
+    "fecha_publicacion": "2026-12-12T09:00:00-05:00",
+    "resumen": "Su destino era Europa. Hay tres capturados por este hecho.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cdb7d7bbd36b2db876d25999f681103544fe1356"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policia-advierte-sobre-el-peligro-de-los-disparos-al-aire-en-navidad-pueden-apagar-una-vida/",
+    "titular": "Policía advierte sobre el peligro de los disparos al aire en Navidad: “Pueden apagar una vida”",
+    "fecha_publicacion": "2026-12-12T08:55:09-05:00",
+    "resumen": "“Una acción que para algunos puede parecer una celebración inofensiva puede convertirse en una tragedia irreparable en cuestión de segundos, arrebatando la tranquilidad y dejando profundas consecuencias en una familia”, advierte la institución. La Policía Nacional encendió las alarmas en…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b8ea457be73261bdda9a51347dd91e82d5f07f1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentan-con-explosivos-contra-empresa-de-servicios-publicos-en-campoalegre-huila",
+    "titular": "Atentan con explosivos contra empresa de servicios públicos en Campoalegre, Huila",
+    "fecha_publicacion": "2026-12-12T08:31:00-05:00",
+    "resumen": "No se reportan personas heridas por este ataque.",
+    "fecha_captura": "2026-12-12T21:33:36-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "45be6864b9d12ef9a73ba0899b45e98f7eb43ec9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/mas-de-un-mes-desaparecidos-madre-de-jhordil-rodriguez-pide-respuestas-sobre-su-hijo-y-su-amigo-yeiner-guerrero/",
+    "titular": "Más de un mes desaparecidos: madre de Jhordil Rodríguez pide respuestas sobre su hijo y su amigo Yeiner Guerrero - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T07:38:12-05:00",
+    "resumen": "La angustia y la incertidumbre acompañan a dos familias que desde hace más de un mes desconocen el paradero de Jhordil Rodríguez Polo y Yeiner Guerrero",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0afbc737d9880d3f873fa1cdd0c166f8d0e8888d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-a-bala-en-rebolo-una-de-sus-hijas-habia-sido-asesinada-en-agosto/",
+    "titular": "Cuatro integrantes de una familia resultaron heridos en ataque a bala en Rebolo; una de sus hijas había sido asesinada en agosto - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T07:21:43-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió al barrio Rebolo, en el suroriente de Barranquilla, donde cuatro integrantes de una misma familia resultaron heridos",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "4d1dfb40e1e8fe12cb70a431d2fb66f4ebe34bfe"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/madre-de-jhordil-rodriguez-clama-por-su-regreso-lleva-mas-de-un-mes-desaparecido-junto-a-su-amigo-yeiner-guerrero/",
+    "titular": "Madre de Jhordil Rodríguez clama por su regreso: lleva más de un mes desaparecido junto a su amigo Yeiner Guerrero",
+    "fecha_publicacion": "2026-12-12T06:50:16-05:00",
+    "resumen": "Según relató su madre, Jhordil habría sido víctima de dos atentados con arma de fuego antes de desaparecer. Hoy, la mujer pide a las autoridades respuestas sobre su paradero y el de su amigo Yeiner Guerrero. Por: Yeinner Garcés. Karina Polo asegura que no ha recibido información clara sobre el…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "desaparicion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "098732fd88ee375a670029a975d56218429b2fd0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/ataque-armado-en-los-patios-deja-un-subintendente-de-la-policia-muerto-y-dos-uniformados-heridos/",
+    "titular": "Ataque armado en Los Patios deja un subintendente de la Policía muerto y dos uniformados heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T06:34:10-05:00",
+    "resumen": "Un nuevo hecho de violencia contra la Fuerza Pública se registró en el municipio de Los Patios, Norte de Santander, donde un subintendente de la Policía",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f2880f1b8b0927f05b9624e70eae70c0fb42f5be"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/camion-cargado-de-cemento-termino-volcado-en-la-via-galapa-barranquilla/",
+    "titular": "Camión cargado de cemento terminó volcado en la vía Galapa-Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T06:20:08-05:00",
+    "resumen": "Un accidente de tránsito generó preocupación entre los conductores que se movilizaban este viernes por la vía que comunica a Galapa con Barranquilla, luego de",
+    "fecha_captura": "2026-12-12T21:34:37-05:00",
+    "tipos_delito": [],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "13c5dd0d03c1e55c6f329cc31c5b65d249a47459"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/11/admiten-accion-popular-contra-sitionuevo-y-sitisem-por-presuntas-irregularidades-en-el-manejo-de-recursos-publicos/",
     "titular": "Admiten acción popular contra Sitionuevo y SITISEM por presuntas irregularidades en el manejo de recursos públicos - Diario La Libertad.",
     "fecha_publicacion": "2026-12-11T22:39:42-05:00",
@@ -95,6 +552,34 @@
     "id": "8edd9fda34a82b773cce763895a90cd8e077c4e6"
   },
   {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/policia-alerta-sobre-riesgos-de-disparos-al-aire-durante-las-fiestas-decembrinas-en-barranquilla/",
+    "titular": "Policía alerta sobre riesgos de disparos al aire durante las fiestas decembrinas en Barranquilla",
+    "fecha_publicacion": "2026-12-11T18:19:40-05:00",
+    "resumen": "La Policía Metropolitana de Barranquilla hizo un llamado a la ciudadanía para que se abstenga de realizar disparos al aire durante las celebraciones de Navidad y fin de año, ante el riesgo de que estas prácticas ocasionen lesiones graves o muertes por balas perdidas. Como parte del Plan Navidad,…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1b1e6d7af67e13ebb951d11741df6ba3c01ace12"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/emergencia-en-la-circunvalar-tras-choque-entre-chevrolet-spark-y-camion-mezclador-de-concreto/",
+    "titular": "Emergencia en la Circunvalar tras choque entre Chevrolet Spark y camión mezclador de concreto",
+    "fecha_publicacion": "2026-12-11T18:06:01-05:00",
+    "resumen": "Un accidente de tránsito se registró hacia las 8:45 de la mañana de este viernes 11 de diciembre en la avenida Circunvalar, a la altura de la entrada al sector de Caribe Verde, en Barranquilla. En el siniestro estuvieron involucrados un automóvil Chevrolet Spark de color azul, de placas KJH-809, y…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0bed2a7aafaea0035e652d798046116f23814a5d"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/11/cayo-alias-juve-con-952-dosis-de-base-de-coca-en-mompox/",
     "titular": "Cayó alias ‘Juve’ con 952 dosis de base de coca en Mompox - Diario La Libertad.",
@@ -108,6 +593,51 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "8c3405e4bca59546ecf46544c0644ff315c15a1d"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/cuatro-integrantes-de-una-familia-resultaron-heridos-en-ataque-sicarial-en-rebolo/",
+    "titular": "Cuatro integrantes de una familia resultaron heridos en ataque sicarial en Rebolo",
+    "fecha_publicacion": "2026-12-11T17:21:07-05:00",
+    "resumen": "Cuatro integrantes de una misma familia resultaron heridos durante un ataque sicarial registrado hacia las 11:10 de la noche del jueves en la calle 14 con carrera 29, en el barrio Rebolo, en el suroriente de Barranquilla. Según la información recopilada por las autoridades, varias personas se…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "5416d1259b922a9ee6bbe55f0192aef6d2c31e9e"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-un-hombre-a-tiros-en-el-mercado-de-soledad/",
+    "titular": "Asesinan a un hombre a tiros en el mercado de Soledad",
+    "fecha_publicacion": "2026-12-11T17:15:43-05:00",
+    "resumen": "Un nuevo homicidio se registró en la tarde de este viernes 11 de diciembre en el mercado de Soledad. El hecho ocurrió en la calle 10 con carrera 20, donde, según versiones de testigos, un hombre que caminaba por el sector se acercó a la víctima y le disparó en repetidas ocasiones. El hombre murió…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aa249d57d6fdf0838a23d7199095af0eb4c6cc67"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/capturan-a-alias-pinky-presunto-integrante-de-la-nueva-generacion-del-freseo-en-rebolo/",
+    "titular": "Capturan a alias ‘Pinky’, presunto integrante de ‘La Nueva Generación del Freseo’, en Rebolo",
+    "fecha_publicacion": "2026-12-11T17:12:29-05:00",
+    "resumen": "Un presunto integrante del grupo delincuencial ‘La Nueva Generación del Freseo’ fue capturado en flagrancia por unidades de la Sijín de la Policía Metropolitana de Barranquilla durante una diligencia de allanamiento y registro en el barrio Rebolo, en el suroriente de la ciudad. El detenido,…",
+    "fecha_captura": "2026-12-12T21:37:14-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "0216ba8a542fbed162f0dc72054e5a01205beb47"
   },
   {
     "medio": "Diario La Libertad",
