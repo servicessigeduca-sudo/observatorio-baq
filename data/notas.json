@@ -1,6 +1,553 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/nuevo-atentado-contra-el-ejercito-en-cauca-explosivos-dejaron-varios-uniformados-heridos/",
+    "titular": "Nuevo atentado contra el Ejército en Cauca: explosivos dejaron varios uniformados heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T20:58:09-05:00",
+    "resumen": "La violencia contra la Fuerza Pública volvió a encender las alarmas en el suroccidente colombiano. Un ataque con explosivos contra unidades del Ejército",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b279a08c4a41b880b4366e4b26334a400ca1881"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/patricia-caicedo-cinco-meses-en-el-senado-con-una-agenda-centrada-en-el-agua-y-el-medioambiente/",
+    "titular": "Patricia Caicedo: cinco meses en el Senado con una agenda centrada en el agua y el medioambiente - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T20:50:37-05:00",
+    "resumen": "El balance de los primeros cinco meses de gestión de Carmen Patricia Caicedo Omar está marcado por una agenda territorial y ambiental. Desde su llegada al",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a14c4021b4ef28173bb6e292adad3810d7acdfcd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/mama-acompana-o-es-demasiado-alcahueta/",
+    "titular": "¿MAMÁ ACOMPAÑA O ES DEMASIADO ALCahuETA? - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T20:26:35-05:00",
+    "resumen": "Por Juana de Arco",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2aafe6019f76d26a52fe7863dddbd72d20c11b58"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/detonan-camion-acondicionado-con-tatucos-en-cauca-al-menos-5-soldados-heridos",
+    "titular": "Detonan camión acondicionado con tatucos en Cauca: al menos 5 soldados heridos",
+    "fecha_publicacion": "2026-12-13T19:59:00-05:00",
+    "resumen": "La vía Panamericana se encuentra cerrada por este hecho.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1dcb9d554b19837001da4f59a799f51d39a46df1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/petro-reta-al-director-de-la-dea-a-debatir-sobre-narcotrafico-tras-sus-criticas-a-la-lucha-antidrogas/",
+    "titular": "Petro reta al director de la DEA a debatir sobre narcotráfico tras sus críticas a la lucha antidrogas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T19:10:50-05:00",
+    "resumen": "Un nuevo enfrentamiento alrededor de la política antidrogas colombiana quedó planteado tras las declaraciones del director de la Administración para el",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c72891f889b5d5ff168f43e958aef27dfbc9274e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/por-que-los-barberos-en-barranquilla-y-el-am-son-victimas-de-las-bandas-criminales",
+    "titular": "¿Por qué los barberos en Barranquilla y el AM son víctimas de las bandas criminales?",
+    "fecha_publicacion": "2026-12-13T19:00:00-05:00",
+    "resumen": "¿Extorsión contra los negocios o ajustes de cuentas entre bandas delincuenciales?: 4 ataques a bala en diciembre.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f9bd99e0ba5dfbdcbe41a7228c184d8a85f51112"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/oleada-de-ataques-en-colombia-seis-muertos-y-al-menos-20-heridos-es-el-balance-del-fin",
+    "titular": "Oleada de ataques en Colombia: seis muertos y al menos 20 heridos es el balance del fin de semana",
+    "fecha_publicacion": "2026-12-13T19:00:00-05:00",
+    "resumen": "Los que perdieron la vida son seis militares que fueron víctimas de un atentado en Ábrego, Norte de Santander.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1f8debf2579be091895f907e26a5bb54ae6a5481"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/colombia-recibio-cinco-helicopteros-black-hawk-de-estados-unidos-para-reforzar-a-la-policia/",
+    "titular": "Colombia recibió cinco helicópteros Black Hawk de Estados Unidos para reforzar a la Policía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T18:25:50-05:00",
+    "resumen": "La Policía Nacional de Colombia recibió cinco helicópteros Black Hawk UH-60 provenientes de Estados Unidos, en una entrega que busca fortalecer la capacidad",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4fc96a8ddaa4c2b90197afff5c95710316d7848d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/continuan-robos-de-bicicletas-electricas-tres-casos-en-la-noche-del-sabado-en-soledad-y",
+    "titular": "Continúan robos de bicicletas eléctricas: tres casos en la noche del sábado en Soledad y Barranquilla",
+    "fecha_publicacion": "2026-12-13T18:15:00-05:00",
+    "resumen": "Solo una logró ser recuperada al tener GPS. La comunidad se pregunta cuándo la Policía Metropolitana dará un golpe a estos grupos criminales.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ca93d6847126c77f2f31b8de6d6d92ba390a9469"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/wendy-meza-murio-tras-atentado-sufrido-en-negocio-de-sopas-en-malambo/",
+    "titular": "Wendy Meza murió tras atentado sufrido en negocio de sopas en Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T17:55:53-05:00",
+    "resumen": "El atentado ocurrió este domingo 13 de diciembre, en el sector de la cancha La Bumanguesa. De acuerdo con los primeros reportes, hombres armados llegaron al",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3db008a87362230e030893aa5e5026cc7659eeb4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/capturan-a-cuatro-directivos-de-empresas-de-vigilancia-por-armas-sin-autorizacion-en-bogota/",
+    "titular": "Capturan a cuatro directivos de empresas de vigilancia por armas sin autorización en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T17:43:14-05:00",
+    "resumen": "Cuatro directivos de dos empresas de vigilancia privada fueron capturados en Bogotá durante operativos de la Dijín, luego de que la Fiscalía detectara",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "557e1b0bd856b4b206c15151450b50679de8bd8e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/capturan-a-presunto-sicario-de-los-costenos-senalado-de-ejecutar-ataques-contra-establecimientos-comerciales/",
+    "titular": "Capturan a presunto sicario de Los Costeños señalado de ejecutar ataques contra establecimientos comerciales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T17:37:05-05:00",
+    "resumen": "Redacción Judicial",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "88308318b55441371c6fc755ea1d1b885a02b2a7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/policia-frustro-robo-de-bicicleta-de-15-millones-y-capturo-a-dos-hombres-en-puerto-colombia/",
+    "titular": "Policía frustró robo de bicicleta de $15 millones y capturó a dos hombres en Puerto Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T17:21:44-05:00",
+    "resumen": "El caso se registró sobre la carrera 46, a la altura de una estación de servicio. Según el reporte de las autoridades, los uniformados de la Policía de Puerto",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_comercio"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8e41d2d5d2ba99b431f201e03ab36ecc142586e5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-una-mujer-mientras-vendia-almuerzos-frente-una-cancha-de-futbol-en-malambo",
+    "titular": "Asesinan a una mujer mientras vendía almuerzos frente a una cancha de fútbol, en Malambo",
+    "fecha_publicacion": "2026-12-13T17:19:24-05:00",
+    "resumen": "Gravemente herida fue llevada a un centro asistencial, pero falleció.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ae732f5719575ff22c6accd4c96ca7a5dc2e986e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/capturan-en-medellin-a-frances-senalado-de-enviar-cinco-toneladas-de-cocaina-al-mes/",
+    "titular": "Capturan en Medellín a francés señalado de enviar cinco toneladas de cocaína al mes - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T16:38:10-05:00",
+    "resumen": "Un ciudadano francés identificado como Bamady Diaby, de 30 años, fue retenido en Medellín por investigadores de la DIJIN, luego de que INTERPOL emitiera una",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6130cb503de07ba65cb8cbdd0d235699270a4d22"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-en-medellin-un-frances-acusado-de-liderar-una-red-de-narcotrafico",
+    "titular": "Capturan en Medellín a un francés acusado de liderar una red de narcotráfico",
+    "fecha_publicacion": "2026-12-13T15:29:05-05:00",
+    "resumen": "Fue detenido un día después de que la Interpol publicara \"el requerimiento internacional a solicitud de la Oficina Central Nacional París\"",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9fcab543e3a57ec54cd62cbb2637b82f36779138"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/accidente-entre-carro-y-motocicleta-deja-un-lesionado-en-la-via-40-con-calle-77-en-barranquilla/",
+    "titular": "Accidente entre carro y motocicleta deja un lesionado en la Vía 40 con calle 77, en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T15:18:46-05:00",
+    "resumen": "Un accidente de tránsito se registró durante la mañana de este domingo 13 de diciembre de 2026 en la intersección de la Vía 40 con calle 77, en Barranquilla.",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1e12efe138aed4ba759aec5c3f350b40928a35dd"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/fiscalia-identifica-dos-empresas-de-vigilancia-que-tendrian-armas-y-municiones-sin",
+    "titular": "Fiscalía identifica dos empresas de vigilancia que tendrían armas y municiones sin autorización en Bogotá",
+    "fecha_publicacion": "2026-12-13T13:58:29-05:00",
+    "resumen": "Capturan a directivos.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d4753d9c8cf927e854e4fc17214308daf21734c1"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/alcaldesa-alcira-sandoval-exige-mas-policias-y-jueces-para-soledad-estrategia-de-seguridad-arrancara-este-lunes/",
+    "titular": "Alcaldesa Alcira Sandoval exige más policías y jueces para Soledad: estrategia de seguridad arrancará este lunes",
+    "fecha_publicacion": "2026-12-13T13:36:44-05:00",
+    "resumen": "En Consejo de Seguridad instalado este 11 de diciembre, la mandataria envió mensaje especial al nuevo comandante del Distrito 6 de Policía, teniente coronel Germán Gómez. La estrategia Soledad Segura 360° comenzará a implementarse este lunes 14 de diciembre. Más policías en las calles, mayor…",
+    "fecha_captura": "2026-12-13T21:24:35-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3ecf6f304d4f07c28e8f3bc1291d03ef90265e34"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/suroriente-caliente-dos-homicidios-en-la-noche-del-sabado-uno-en-rebolo-y-otro-en-las",
+    "titular": "Suroriente caliente: dos homicidios en la noche del sábado, uno en Rebolo y otro en Las Nieves",
+    "fecha_publicacion": "2026-12-13T13:24:59-05:00",
+    "resumen": "No se conocen detalles de los móviles de los dos asesinatos.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Las Nieves",
+    "estado": "pendiente",
+    "id": "8ce44fe083d3bfdf0bf8ee9a0e0a4cd4a3412343"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/identifican-a-los-seis-militares-asesinados-en-ataque-con-drones-atribuido-al-eln-en-abrego/",
+    "titular": "Identifican a los seis militares asesinados en ataque con drones atribuido al ELN en Ábrego - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T13:20:55-05:00",
+    "resumen": "Las autoridades revelaron los nombres de los seis integrantes del Ejército Nacional que murieron durante un ataque con drones cargados de explosivos,",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7d1f5a043b07c5c45105ac2ba0485d4e80d6a9b1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/policia-alerta-por-estafas-virtuales-durante-las-compras-de-navidad-en-barranquilla/",
+    "titular": "Policía alerta por estafas virtuales durante las compras de Navidad en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T12:45:28-05:00",
+    "resumen": "Las jornadas hacen parte del Plan Navidad Servir es estar presentes y se desarrollan en establecimientos comerciales y sectores con alta afluencia de público.",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cdea2792f83992820af36b551498028293759d66"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/me-quieren-muerto-de-la-espriella-acusa-a-petro-de-estar-detras-del-clima-de-amenazas/",
+    "titular": "“Me quieren muerto”: De la Espriella acusa a Petro de estar detrás del clima de amenazas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T12:05:10-05:00",
+    "resumen": "En una carta publicada este domingo 13 de diciembre y dirigida tanto a los colombianos como al propio Petro, el mandatario aseguró que el exjefe de Estado lo",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b7dbae11f1a0cbe4bde2e90f4cebebf64f7a096c"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tras-ataque-contra-hermanos-de-un-dragoneante-funcionarios-del-inpec-en-barranquilla-piden-proteccion-para-ellos-y-sus-familias/",
+    "titular": "Tras ataque contra hermanos de un dragoneante, funcionarios del Inpec en Barranquilla piden protección para ellos y sus familias",
+    "fecha_publicacion": "2026-12-13T11:11:21-05:00",
+    "resumen": "Los integrantes del cuerpo de custodia recuerdan que van siete atentados este año contra varios compañeros o sus familias en Barranquilla y señalan con precisión a un grupo denominado ‘la Nueva Alianza’, que estaría integrada por varios reclusos de la Cárcel de Girón, Santander. La exigencia de…",
+    "fecha_captura": "2026-12-13T21:24:35-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5a909d708be076ee84bafa43ca52d8a5dc47f6b5"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cinco-soldados-heridos-en-ataque-contra-canton-militar-en-santa-rosa-del-sur-bolivar-eln-seria-el-responsable/",
+    "titular": "Cinco soldados heridos en ataque contra cantón militar en Santa Rosa del Sur, Bolívar: ELN sería el responsable",
+    "fecha_publicacion": "2026-12-13T10:35:11-05:00",
+    "resumen": "Es el segundo ataque con drones cargados de explosivos, tras la acción perpetrada hace algunas horas contra otra unidad del Ejército en Ábrego, Norte de Santander, donde asesinaron a seis militares. Un nuevo ataque contra instalaciones militares sacudió al sur de Bolívar y dejó cinco soldados…",
+    "fecha_captura": "2026-12-13T21:24:35-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "888587a48d8753ab235156a307f68de6c835b335"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/bala-le-quitan-la-vida-un-hombre-en-la-urbanizacion-mundo-feliz-galapa",
+    "titular": "A bala le quitan la vida a un hombre en la urbanización Mundo Feliz, Galapa",
+    "fecha_publicacion": "2026-12-13T10:32:00-05:00",
+    "resumen": "Al momento del ataque, la víctima estaba conversando con otra persona.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [],
+    "municipio": "Galapa",
+    "barrio": "Mundo Feliz",
+    "estado": "pendiente",
+    "id": "49878faa8261bfe82150f624c39f74099f6a8434"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-ataque-con-drones-hieren-cinco-militares-en-santa-rosa-del-sur-bolivar",
+    "titular": "En ataque con drones hieren a cinco militares en Santa Rosa del Sur, Bolívar",
+    "fecha_publicacion": "2026-12-13T09:36:00-05:00",
+    "resumen": "Uno de los uniformados está heridos de gravedad y fue remitido a Bucaramanga. El Ejército atribuyó este hecho al ELN.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "77afc10201e3dbaf47dc2a15b4f9eb6d1cf8cb3d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/adolescente-fue-asesinado-por-comunidad-despues-de-atentar-contra-otro-joven-en",
+    "titular": "Adolescente fue asesinado por comunidad después de atentar contra otro joven, en Sabanalarga",
+    "fecha_publicacion": "2026-12-13T09:22:00-05:00",
+    "resumen": "Sucedió en el barrio Santa Rosa hacia las 7 de la noche del sábado.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Santa Rosa",
+    "estado": "pendiente",
+    "id": "4af661612012ad800545fcf7e71aaf614b4bb3f9"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policia-descubre-deposito-ilegal-de-polvora-en-rebolo-incautan-120-kilos-de-material-pirotecnico-en-barranquilla/",
+    "titular": "Policía descubre depósito ilegal de pólvora en Rebolo: incautan 120 kilos de material pirotécnico en Barranquilla",
+    "fecha_publicacion": "2026-12-13T09:15:28-05:00",
+    "resumen": "El material fue hallado durante un allanamiento en una vivienda y estaría destinado a su comercialización durante las festividades decembrinas. Un nuevo golpe contra la comercialización ilegal de pólvora sacudió al barrio Rebolo, en el suroriente de Barranquilla. La Policía Metropolitana incautó…",
+    "fecha_captura": "2026-12-13T21:24:35-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "8b17cc67540d204d8a7d754efc886d96666e1281"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/video-nuevo-atentado-contra-funcionario-de-la-carcel-el-bosque-deja-una-mujer-muerta-y-dos-heridos-en-barranquilla/",
+    "titular": "Video: Nuevo atentado contra funcionario de la cárcel El Bosque deja una mujer muerta y dos heridos en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T08:33:34-05:00",
+    "resumen": "Un nuevo hecho de violencia relacionado con funcionarios de la Penitenciaría El Bosque se registró en el barrio Santa María, en el suroccidente de",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "7bce4f4aa61de992da51a0689d73a9151a27f7a4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-mujer-muerta-y-un-hombre-herido-dejo-atentado-contra-casa-de-dragoneante-en-el",
+    "titular": "Una mujer muerta y un hombre herido dejó atentado contra casa de dragoneante, en el barrio Santa María",
+    "fecha_publicacion": "2026-12-13T08:33:00-05:00",
+    "resumen": "El funcionario del Inpec no estaba en su residencia cuando llegaron los criminales.",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Santa María",
+    "estado": "pendiente",
+    "id": "7120bd5b3eb476e8f3fd8aea5a657f6c39e8890e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/asesinan-al-lider-comunitario-pablo-bolanos-en-caucasia-antioquia-indepaz-reporta-147-lideres-sociales-asesinados-en-2026/",
+    "titular": "Asesinan al líder comunitario Pablo Bolaños en Caucasia, Antioquia: Indepaz reporta 147 líderes sociales asesinados en 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T07:59:23-05:00",
+    "resumen": "Pablo Bolaños, reconocido líder comunitario del sector Santa Elena, en el municipio de Caucasia, Bajo Cauca antioqueño, fue asesinado este sábado 12 de",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Santa Elena",
+    "estado": "pendiente",
+    "id": "2a9e09d9e03a4675d0754d6dce74b4e769bd3d0e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/encuentran-sin-vida-a-tres-campesinos-de-cajibio-cauca-que-habian-sido-secuestrados-en-octubre/",
+    "titular": "Encuentran sin vida a tres campesinos de Cajibío, Cauca, que habían sido secuestrados en octubre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T07:55:32-05:00",
+    "resumen": "Tres campesinos del municipio de Cajibío, Cauca, que habían sido secuestrados el pasado 12 de octubre de 2026, fueron encontrados sin vida en diferentes",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "290dc8172691633a949c7955ea651d4ba2bc390c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/policia-activa-campana-prima-segura-para-prevenir-hurtos-y-fleteos-en-barranquilla/",
+    "titular": "Policía activa campaña ‘Prima Segura’ para prevenir hurtos y fleteos en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T22:12:26-05:00",
+    "resumen": "Con el pago de la prima navideña aumenta la circulación de dinero en efectivo y también los riesgos de hurto y fleteo. Frente a este panorama, la Policía",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e4ad466e8484273eb41bc89bf47893db7ed64a8d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/asi-fue-el-asesinato-de-alias-carnal-en-la-picota-dos-reclusos-fueron-identificados/",
+    "titular": "Así fue el asesinato de alias ‘Carnal’ en La Picota: dos reclusos fueron identificados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T22:03:31-05:00",
+    "resumen": "Nuevos detalles se conocieron sobre el homicidio de Jorge Enrique Rincón Riaño, conocido con los alias de ‘Carnal’ o ‘Kike’, ocurrido el viernes 11 de",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "62d7607a512827801ffeb82af3b8a5e948705559"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/defensoria-suspende-labores-en-el-catatumbo-por-amenazas-a-la-seguridad-de-sus-funcionarios/",
+    "titular": "Defensoría suspende labores en el Catatumbo por amenazas a la seguridad de sus funcionarios - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T21:48:27-05:00",
+    "resumen": "La crisis de seguridad en la región del Catatumbo alcanzó también las labores humanitarias e institucionales. La Defensoría del Pueblo anunció la suspensión",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f8643f23599716ce3f04d50e71f52eb88606ad29"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/12/hallaron-muertos-a-tres-campesinos-secuestrados-en-cajibio-senalan-al-frente-jaime-martinez/",
+    "titular": "Hallaron muertos a tres campesinos secuestrados en Cajibío: señalan al frente Jaime Martínez - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-12T21:36:25-05:00",
+    "resumen": "La violencia contra las comunidades campesinas volvió a estremecer al departamento del Cauca. Tres hombres que habían sido secuestrados en el municipio de",
+    "fecha_captura": "2026-12-13T21:20:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e100d8e1f7ebeb5e4b072e627662b6990dd7d816"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/12/explosion-sacudio-cai-de-la-policia-en-ipiales-dos-civiles-heridos-y-una-patrullera-afectada/",
     "titular": "Explosión sacudió CAI de la Policía en Ipiales: dos civiles heridos y una patrullera afectada - Diario La Libertad.",
     "fecha_publicacion": "2026-12-12T21:07:38-05:00",
@@ -379,6 +926,19 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "45be6864b9d12ef9a73ba0899b45e98f7eb43ec9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-aumenta-recompensa-por-pinocho-hasta-los-5300-millones",
+    "titular": "Gobierno aumenta recompensa por ‘Pinocho’ hasta los $5.300 millones",
+    "fecha_publicacion": "2026-12-12T07:43:00-05:00",
+    "resumen": "Es el máximo líder de las Autodefensas Conquistadoras de la Sierra Nevada (ACSN).",
+    "fecha_captura": "2026-12-13T21:19:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "34c1a453b4ee96ed1361a4c38655cfba7f777c46"
   },
   {
     "medio": "Diario La Libertad",

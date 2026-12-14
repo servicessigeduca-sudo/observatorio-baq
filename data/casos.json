@@ -1,5 +1,273 @@
 [
   {
+    "caso_id": "f46ae347887c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "ae732f5719575ff22c6accd4c96ca7a5dc2e986e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-una-mujer-mientras-vendia-almuerzos-frente-una-cancha-de-futbol-en-malambo",
+        "titular": "Asesinan a una mujer mientras vendía almuerzos frente a una cancha de fútbol, en Malambo",
+        "nota": "ae732f5719575ff22c6accd4c96ca7a5dc2e986e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "eb7bf8ab2b7a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "7d1f5a043b07c5c45105ac2ba0485d4e80d6a9b1"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/13/identifican-a-los-seis-militares-asesinados-en-ataque-con-drones-atribuido-al-eln-en-abrego/",
+        "titular": "Identifican a los seis militares asesinados en ataque con drones atribuido al ELN en Ábrego - Diario La Libertad.",
+        "nota": "7d1f5a043b07c5c45105ac2ba0485d4e80d6a9b1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "d7d1ad242d6f",
+    "tipo": "extorsion",
+    "tipos": [
+      "extorsion"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "f9bd99e0ba5dfbdcbe41a7228c184d8a85f51112"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/por-que-los-barberos-en-barranquilla-y-el-am-son-victimas-de-las-bandas-criminales",
+        "titular": "¿Por qué los barberos en Barranquilla y el AM son víctimas de las bandas criminales?",
+        "nota": "f9bd99e0ba5dfbdcbe41a7228c184d8a85f51112"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "d5993c3360cb",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "amenazas"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "b7dbae11f1a0cbe4bde2e90f4cebebf64f7a096c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/13/me-quieren-muerto-de-la-espriella-acusa-a-petro-de-estar-detras-del-clima-de-amenazas/",
+        "titular": "“Me quieren muerto”: De la Espriella acusa a Petro de estar detrás del clima de amenazas - Diario La Libertad.",
+        "nota": "b7dbae11f1a0cbe4bde2e90f4cebebf64f7a096c"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "b947f2d46d72",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Barranquilla",
+    "barrio": "Santa María",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "7120bd5b3eb476e8f3fd8aea5a657f6c39e8890e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/una-mujer-muerta-y-un-hombre-herido-dejo-atentado-contra-casa-de-dragoneante-en-el",
+        "titular": "Una mujer muerta y un hombre herido dejó atentado contra casa de dragoneante, en el barrio Santa María",
+        "nota": "7120bd5b3eb476e8f3fd8aea5a657f6c39e8890e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.93227,
+    "lon": -74.82409,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "b91774b86492",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "3db008a87362230e030893aa5e5026cc7659eeb4"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/13/wendy-meza-murio-tras-atentado-sufrido-en-negocio-de-sopas-en-malambo/",
+        "titular": "Wendy Meza murió tras atentado sufrido en negocio de sopas en Malambo - Diario La Libertad.",
+        "nota": "3db008a87362230e030893aa5e5026cc7659eeb4"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "5a5d8cbc3285",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Barranquilla",
+    "barrio": "Las Nieves",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8ce44fe083d3bfdf0bf8ee9a0e0a4cd4a3412343"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/suroriente-caliente-dos-homicidios-en-la-noche-del-sabado-uno-en-rebolo-y-otro-en-las",
+        "titular": "Suroriente caliente: dos homicidios en la noche del sábado, uno en Rebolo y otro en Las Nieves",
+        "nota": "8ce44fe083d3bfdf0bf8ee9a0e0a4cd4a3412343"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.95257,
+    "lon": -74.77918,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "0d7c1bea90de",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "5a909d708be076ee84bafa43ca52d8a5dc47f6b5"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/tras-ataque-contra-hermanos-de-un-dragoneante-funcionarios-del-inpec-en-barranquilla-piden-proteccion-para-ellos-y-sus-familias/",
+        "titular": "Tras ataque contra hermanos de un dragoneante, funcionarios del Inpec en Barranquilla piden protección para ellos y sus familias",
+        "nota": "5a909d708be076ee84bafa43ca52d8a5dc47f6b5"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "07d71b47d68a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-13",
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "7bce4f4aa61de992da51a0689d73a9151a27f7a4"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/13/video-nuevo-atentado-contra-funcionario-de-la-carcel-el-bosque-deja-una-mujer-muerta-y-dos-heridos-en-barranquilla/",
+        "titular": "Video: Nuevo atentado contra funcionario de la cárcel El Bosque deja una mujer muerta y dos heridos en Barranquilla - Diario La Libertad.",
+        "nota": "7bce4f4aa61de992da51a0689d73a9151a27f7a4"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.95276,
+    "lon": -74.81664,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "e6e16ba8a585",
     "tipo": "homicidio",
     "tipos": [
@@ -12,6 +280,7 @@
       "Diario La Libertad"
     ],
     "notas": [
+      "62d7607a512827801ffeb82af3b8a5e948705559",
       "956bc972a9b82a0d6abc47246dacec479a37216d"
     ],
     "fuentes": [
@@ -20,6 +289,12 @@
         "url": "https://diariolalibertad.com/2026/12/12/asesinan-a-alias-carnal-en-la-picota-durante-examenes-de-ingreso/",
         "titular": "Asesinan a alias ‘Carnal’ en La Picota durante exámenes de ingreso - Diario La Libertad.",
         "nota": "956bc972a9b82a0d6abc47246dacec479a37216d"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/asi-fue-el-asesinato-de-alias-carnal-en-la-picota-dos-reclusos-fueron-identificados/",
+        "titular": "Así fue el asesinato de alias ‘Carnal’ en La Picota: dos reclusos fueron identificados - Diario La Libertad.",
+        "nota": "62d7607a512827801ffeb82af3b8a5e948705559"
       }
     ],
     "estado": "pendiente",
@@ -96,6 +371,37 @@
     "confianza_ubicacion": "baja"
   },
   {
+    "caso_id": "a513352e7300",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "e4ad466e8484273eb41bc89bf47893db7ed64a8d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/policia-activa-campana-prima-segura-para-prevenir-hurtos-y-fleteos-en-barranquilla/",
+        "titular": "Policía activa campaña ‘Prima Segura’ para prevenir hurtos y fleteos en Barranquilla - Diario La Libertad.",
+        "nota": "e4ad466e8484273eb41bc89bf47893db7ed64a8d"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "a0874f932dc8"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "a0874f932dc8",
     "tipo": "hurto_personas",
     "tipos": [
@@ -118,8 +424,10 @@
         "nota": "1629187152ccbf3a1dd45a766a3c09df294d960d"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "a513352e7300"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -145,6 +453,35 @@
         "url": "https://diariolalibertad.com/2026/12/12/mas-de-un-mes-desaparecidos-madre-de-jhordil-rodriguez-pide-respuestas-sobre-su-hijo-y-su-amigo-yeiner-guerrero/",
         "titular": "Más de un mes desaparecidos: madre de Jhordil Rodríguez pide respuestas sobre su hijo y su amigo Yeiner Guerrero - Diario La Libertad.",
         "nota": "0afbc737d9880d3f873fa1cdd0c166f8d0e8888d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "1e51f3ee9e3e",
+    "tipo": "amenazas",
+    "tipos": [
+      "amenazas"
+    ],
+    "fecha": "2026-12-12",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "f8643f23599716ce3f04d50e71f52eb88606ad29"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/12/defensoria-suspende-labores-en-el-catatumbo-por-amenazas-a-la-seguridad-de-sus-funcionarios/",
+        "titular": "Defensoría suspende labores en el Catatumbo por amenazas a la seguridad de sus funcionarios - Diario La Libertad.",
+        "nota": "f8643f23599716ce3f04d50e71f52eb88606ad29"
       }
     ],
     "estado": "pendiente",
