@@ -1,5 +1,390 @@
 [
   {
+    "caso_id": "f7e1b3655b29",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "2f596b9dd51a5523f75292dec6d1f3ec8dd8e1b6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/doble-homicidio-en-malambo-matan-a-vendedora-de-sopa-y-a-su-acompanante-en-bellavista/",
+        "titular": "Doble homicidio en Malambo: matan a vendedora de sopa y a su acompañante en Bellavista - Diario La Libertad.",
+        "nota": "2f596b9dd51a5523f75292dec6d1f3ec8dd8e1b6"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "e171a8327f53",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "0c12cc16ee2c88ceb3d286704e5c729e7d3ed4ba"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-adolescente-de-17-anos-fue-asesinado-bala-en-el-barrio-el-ferry",
+        "titular": "Un adolescente, de 17 años, fue asesinado a bala en el barrio El Ferry",
+        "nota": "0c12cc16ee2c88ceb3d286704e5c729e7d3ed4ba"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.9459,
+    "lon": -74.76568,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "c4dc1cd47f05",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "22027949b37bfaa2474c51fac688fc7d37376008"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/jaime-saade-podria-salir-de-prision-por-72-horas-y-la-familia-mestre-cuestiona-la-decision/",
+        "titular": "Jaime Saade podría salir de prisión por 72 horas y la familia Mestre cuestiona la decisión - Diario La Libertad.",
+        "nota": "22027949b37bfaa2474c51fac688fc7d37376008"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "a5a19429cb3a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones",
+      "amenazas",
+      "extorsion"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Barranquilla",
+    "barrio": "Los Olivos",
+    "medios": [
+      "CTV Barranquilla",
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "2a5ac6ebc7486956baab7ff382f8dc7e8103da34",
+      "5e663d6dcdaaf914d5b65ab0f1a14de700941a0a",
+      "abd5df0ffc0238261c2e522273d453560789d449",
+      "b744b1028a37f1f86d4f058d9b303410648527ac"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/ataque-a-bala-en-el-barrio-los-olivos-dej-un-joven-muerto-y-otro-herido",
+        "titular": "Ataque a bala en el barrio Los Olivos dejÃ³ un joven muerto y otro herido",
+        "nota": "b744b1028a37f1f86d4f058d9b303410648527ac"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/disparan-contra-local-de-granizados-en-los-olivos-i-un-muerto-y-un-herido",
+        "titular": "Disparan contra local de granizados en Los Olivos I: un muerto y un herido",
+        "nota": "abd5df0ffc0238261c2e522273d453560789d449"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/vigilante-asesinado-en-los-olivos-i-llevaba-una-semana-laborando-en-local-para-sostener",
+        "titular": "Vigilante asesinado en Los Olivos I llevaba una semana laborando en local para sostener a hijo recién nacido",
+        "nota": "5e663d6dcdaaf914d5b65ab0f1a14de700941a0a"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/extorsion-cobra-la-vida-de-un-joven-vigilante-en-los-olivos-i-trabajaba-para-sostener-a-su-hijo-recien-nacido/",
+        "titular": "Extorsión cobra la vida de un joven vigilante en Los Olivos I: trabajaba para sostener a su hijo recién nacido - Diario La Libertad.",
+        "nota": "2a5ac6ebc7486956baab7ff382f8dc7e8103da34"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9f9bc636c1ac",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "bb0d9df2e0e34e26fc35be91d410e4ec296643b3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/colombia-enfrenta-escalada-de-ataques-con-drones-y-explosivos-seis-militares-muertos-y-decenas-de-heridos/",
+        "titular": "Colombia enfrenta escalada de ataques con drones y explosivos: seis militares muertos y decenas de heridos - Diario La Libertad.",
+        "nota": "bb0d9df2e0e34e26fc35be91d410e4ec296643b3"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "985738059f40",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "2792f8b1b7d7fbdd657687c6065603853abd4c6a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/policia-refuerza-la-vigilancia-en-el-malecon-del-rio-para-frenar-el-hurto-de-vehiculos-durante-la-navidad/",
+        "titular": "Policía refuerza la vigilancia en el Malecón del Río para frenar el hurto de vehículos durante la Navidad",
+        "nota": "2792f8b1b7d7fbdd657687c6065603853abd4c6a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8a7ac7e5ed6a",
+    "tipo": "desaparicion",
+    "tipos": [
+      "desaparicion"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "653b5e373dd9283ae7bf14d3cbe9d68bce00cd0b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/urgente-buscan-desesperadamente-a-valentina-salas-joven-de-22-anos-desaparecida-en-barranquilla/",
+        "titular": "¡URGENTE! Buscan desesperadamente a Valentina Salas, joven de 22 años desaparecida en Barranquilla - Diario La Libertad.",
+        "nota": "653b5e373dd9283ae7bf14d3cbe9d68bce00cd0b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "89a6fffed3df",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "2b548f058fa3957d2140ddb04c6050c4ba0c3515"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asciende-dos-el-numero-de-muertos-tras-ataque-sicarial-en-venta-de-comidas-en-malambo",
+        "titular": "Asciende a dos el número de muertos tras ataque sicarial en venta de comidas en Malambo",
+        "nota": "2b548f058fa3957d2140ddb04c6050c4ba0c3515"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "6b390ea0d6ce",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "85ed28c9de66c69fd693472fa8deb51b152ed3dd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/victimas-de-masacre-en-padilla-fueron-atacadas-cuando-departian-en-una-fiesta",
+        "titular": "Víctimas de masacre en Padilla fueron atacadas cuando departían en una fiesta",
+        "nota": "85ed28c9de66c69fd693472fa8deb51b152ed3dd"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "220bdb1d2a29",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Soledad",
+    "barrio": "Los Cusules",
+    "medios": [
+      "CTV Barranquilla",
+      "Impacto News"
+    ],
+    "notas": [
+      "5f6450269fb6dd9a365e9ad0ad5da5cf6353d340",
+      "ec3a8805ee01be7eedb762bddf11526995b131b0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/murio-nino-de-8-anos-que-habria-consumido-un-traki-traki-en-soledad-las-autoridades-investigan-el-caso/",
+        "titular": "Murió niño de 8 años que habría consumido un “traki traki” en Soledad: las autoridades investigan el caso",
+        "nota": "5f6450269fb6dd9a365e9ad0ad5da5cf6353d340"
+      },
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/falleci-ni-o-de-8-a-os-en-soledad-tras-presunta-intoxicaci-n-con-f-sforo-blanco-de-un-traki-traqui",
+        "titular": "FalleciÃ³ niÃ±o de 8 aÃ±os en Soledad tras presunta intoxicaciÃ³n con fÃ³sforo blanco de un traki-traqui",
+        "nota": "ec3a8805ee01be7eedb762bddf11526995b131b0"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "11db941d2190",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "cc36860aba8b0e232b5fcc3d3f5ac54a15c667ca"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/en-soledad-muere-nino-de-ocho-anos-tras-intoxicarse-con-fosforo-blanco-de-un-traki-traki/",
+        "titular": "En Soledad: muere niño de ocho años tras intoxicarse con fósforo blanco de un ‘traki-traki’ - Diario La Libertad.",
+        "nota": "cc36860aba8b0e232b5fcc3d3f5ac54a15c667ca"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "0413d43bc4ca",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-14",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "62b1fe50645ae6ca798325dc3b094f0443768119"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/14/gobierno-ofrece-recompensa-de-4-000-millones-por-alias-el-zarco-aldinever-senalado-en-el-asesinato-de-miguel-uribe-turbay/",
+        "titular": "Gobierno ofrece recompensa de $4.000 millones por alias ‘El Zarco Aldinever’, señalado en el asesinato de Miguel Uribe Turbay - Diario La Libertad.",
+        "nota": "62b1fe50645ae6ca798325dc3b094f0443768119"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "f46ae347887c",
     "tipo": "homicidio",
     "tipos": [

@@ -1,6 +1,692 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/de-la-espriella-endurece-su-discurso-austeridad-soberania-maritima-y-seguridad-en-el-centro-de-su-gobierno/",
+    "titular": "De La Espriella endurece su discurso: austeridad, soberanía marítima y seguridad en el centro de su Gobierno - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T22:23:40-05:00",
+    "resumen": "El presidente Abelardo De La Espriella llegó a su alocución nacional del lunes 14 de diciembre con tres asuntos que concentran buena parte de las discusiones",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8328594f176b68583af0a2e6bd1a175c317432e0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/ley-de-rescate-economico-llega-al-senado-debate-arranca-a-las-1000-a-m/",
+    "titular": "Ley de Rescate Económico llega al Senado: debate arranca a las 10:00 a.m. - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T22:22:51-05:00",
+    "resumen": "La plenaria del Senado discutirá este martes 15 de diciembre el proyecto de Ley de Rescate Económico. El presidente del Congreso, Honorio Henríquez, aseguró",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5e7d7a5ccb207dadde6d49d3237f75b51bc8f825"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/latam-le-cierra-la-puerta-a-petro-restringe-la-venta-de-tiquetes-por-la-lista-clinton/",
+    "titular": "LATAM le cierra la puerta a Petro: restringe la venta de tiquetes por la Lista Clinton - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T22:03:25-05:00",
+    "resumen": "La inclusión del expresidente Gustavo Petro en la lista de Nacionales Especialmente Designados (SDN), administrada por la Oficina de Control de Activos",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8e5fa63546fd0169f0164a9beb82c39b458a0476"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/jueza-le-reconocio-jaime-saade-1-mes-y-16-dias-de-redencion-de-pena-por-488-horas-de",
+    "titular": "Jueza le reconoció a Jaime Saade 1 mes y 16 días de redención de pena \"por 488 horas de trabajo\" en la cárcel",
+    "fecha_publicacion": "2026-12-14T21:27:02-05:00",
+    "resumen": "Fue la misma togada que le otorgó el beneficio de salir de la prisión por 72 horas y sin vigilancia.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f3798793b0ef34c31a648e94aaf683f0a1b5d3a2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/jueza-de-ejecucion-de-penas-de-valledupar-omitio-tiempo-que-jaime-saade-estuvo-fugado",
+    "titular": "Jueza de ejecución de penas de Valledupar omitió tiempo que Jaime Saade estuvo fugado: Procuraduría",
+    "fecha_publicacion": "2026-12-14T20:57:24-05:00",
+    "resumen": "El Ministerio Público presentó recurso de reposición en subsidio de apelación.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ab20b6a2068be0aefc80d2d1fe1ce3122a784ded"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/capturan-a-presunto-expendedor-vinculado-a-los-pepes-con-660-dosis-de-droga-en-malambo/",
+    "titular": "Capturan a presunto expendedor vinculado a ‘Los Pepes’ con 660 dosis de droga en Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T20:23:36-05:00",
+    "resumen": "Un nuevo golpe contra las redes de distribución de estupefacientes se registró en el municipio de Malambo, Atlántico, donde unidades de la Policía Nacional",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "64d360334337f9bcf8b653330df7adde7d797edf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/en-solo-96-horas-cayo-la-red-detras-del-atentado-con-drones-contra-de-la-espriella-en-pasto-cuatro-capturados/",
+    "titular": "En solo 96 horas cayó la red detrás del atentado con drones contra De La Espriella en Pasto: cuatro capturados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T19:20:27-05:00",
+    "resumen": "En apenas 96 horas, las autoridades colombianas lograron identificar y capturar a cuatro personas señaladas de participar en la planeación y ejecución del",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1e81bd4dd037bade3f31ccfce602207f9311927b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/urgente-buscan-desesperadamente-a-valentina-salas-joven-de-22-anos-desaparecida-en-barranquilla/",
+    "titular": "¡URGENTE! Buscan desesperadamente a Valentina Salas, joven de 22 años desaparecida en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T19:00:23-05:00",
+    "resumen": "La angustia crece entre los familiares de Valentina Salas Villanueva, de 22 años, quien se encuentra desaparecida desde el pasado domingo 13 de diciembre de",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "653b5e373dd9283ae7bf14d3cbe9d68bce00cd0b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/la-memoria-de-nancy-mestre-merece-respeto",
+    "titular": "“La memoria de Nancy Mestre merece respeto”",
+    "fecha_publicacion": "2026-12-14T19:00:00-05:00",
+    "resumen": "Abogado de la familia de Nancy Mestre pide intervención el permiso de 72 horas que podría significar fuga del condenado Jaime Saade.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "345b8a01737b057789cf0d29a2503f270a9e572e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/fiscalia-archiva-investigacion-contra-cielo-gnecco-por-secuestro-y-asesinato-de-dos-contratistas-en-el-cesar/",
+    "titular": "Fiscalía archiva investigación contra Cielo Gnecco por secuestro y asesinato de dos contratistas en el Cesar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T18:56:30-05:00",
+    "resumen": "El exparamilitar aseguró que Cielo Gnecco habría acudido a integrantes de las autodefensas para recuperar aproximadamente 2.500 millones de pesos relacionados",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "851eafe165baf76a2e68915159f787abac145888"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/estados-unidos-enviara-tecnologia-antidrones-a-colombia-ante-escalada-de-ataques-de-grupos-criminales/",
+    "titular": "Estados Unidos enviará tecnología antidrones a Colombia ante escalada de ataques de grupos criminales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T18:36:41-05:00",
+    "resumen": "La administración de Donald Trump anunció el envío de equipos especializados para detectar y neutralizar aeronaves no tripuladas utilizadas por organizaciones",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5a76b624752953ce040dec00d6b36116a367f253"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/en-soledad-muere-nino-de-ocho-anos-tras-intoxicarse-con-fosforo-blanco-de-un-traki-traki/",
+    "titular": "En Soledad: muere niño de ocho años tras intoxicarse con fósforo blanco de un ‘traki-traki’ - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T17:41:47-05:00",
+    "resumen": "La pólvora cobró una nueva víctima infantil en el municipio de Soledad. Un niño de ocho años falleció este lunes 14 de diciembre, luego de sufrir una",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cc36860aba8b0e232b5fcc3d3f5ac54a15c667ca"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/masacre-en-padilla-cauca-deja-15-jovenes-muertos-gobernacion-ofrece-100-millones-de-recompensa/",
+    "titular": "Masacre en Padilla, Cauca, deja 15 jóvenes muertos: Gobernación ofrece $100 millones de recompensa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T17:30:32-05:00",
+    "resumen": "La violencia volvió a golpear al departamento del Cauca. La masacre ocurrida en el municipio de Padilla dejó un saldo de 15 personas asesinadas, luego de que",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "04396043f58c7aa3488a2edc8fc7157f96969724"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/falleci-ni-o-de-8-a-os-en-soledad-tras-presunta-intoxicaci-n-con-f-sforo-blanco-de-un-traki-traqui",
+    "titular": "FalleciÃ³ niÃ±o de 8 aÃ±os en Soledad tras presunta intoxicaciÃ³n con fÃ³sforo blanco de un traki-traqui",
+    "fecha_publicacion": "2026-12-14T17:26:00-05:00",
+    "resumen": "El menor, residente del barrio Los Cusules, muriÃ³ en un centro asistencial de Barranquilla por una falla hepÃ¡tica fulminante. Las autoridades deberÃ¡n establecer las circunstancias en las que habrÃ­a ingerido la sustancia.",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Los Cusules",
+    "estado": "pendiente",
+    "id": "ec3a8805ee01be7eedb762bddf11526995b131b0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policia-refuerza-la-vigilancia-en-el-malecon-del-rio-para-frenar-el-hurto-de-vehiculos-durante-la-navidad/",
+    "titular": "Policía refuerza la vigilancia en el Malecón del Río para frenar el hurto de vehículos durante la Navidad",
+    "fecha_publicacion": "2026-12-14T16:53:02-05:00",
+    "resumen": "Acciones preventivas buscan brindar seguridad y acompañamiento a propios y visitantes durante la temporada de Navidad. Con el incremento de visitantes al Malecón del Río durante la temporada navideña, la Policía Metropolitana de Barranquilla intensificó los controles para prevenir el hurto de…",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2792f8b1b7d7fbdd657687c6065603853abd4c6a"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/murio-nino-de-8-anos-que-habria-consumido-un-traki-traki-en-soledad-las-autoridades-investigan-el-caso/",
+    "titular": "Murió niño de 8 años que habría consumido un “traki traki” en Soledad: las autoridades investigan el caso",
+    "fecha_publicacion": "2026-12-14T16:28:25-05:00",
+    "resumen": "Es el segundo menor de edad que muere por el presunto consumo de fósforo blanco en esta temporada decembrina, ya que hace un día se había reportado el fallecimiento de una niña en Bogotá por comerse un tote. La celebración de la Navidad será triste para una familia del barrio Los Cusules, en…",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Los Cusules",
+    "estado": "pendiente",
+    "id": "5f6450269fb6dd9a365e9ad0ad5da5cf6353d340"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/autoridades-buscan-por-cielo-y-tierra-a-18-hombres-que-se-fugaron-de-un-centro-de-detencion-en-riohacha/",
+    "titular": "Autoridades buscan por cielo y tierra a 18 hombres que se fugaron de un centro de detención en Riohacha",
+    "fecha_publicacion": "2026-12-14T16:01:52-05:00",
+    "resumen": "Los privados de la libertad habrían hecho un hueco en las postrimerías de la celda en la que estaban y por ahí escaparon. Un total de 18 personas que estaban privadas de la libertad se fugaron durante la madrugada de este lunes 14 de diciembre del Centro de Detención Transitorio de Riohacha, en La…",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2cb38943ad0e3c52f6a322230169a61c3c6efe4f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/ataque-con-drones-sacudio-a-guamalito-norte-de-santander-explosivos-cayeron-sobre-vivienda-donde-estaban-alojados-policias/",
+    "titular": "Ataque con drones sacudió a Guamalito, Norte de Santander: explosivos cayeron sobre vivienda donde estaban alojados policías - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T14:05:16-05:00",
+    "resumen": "Un nuevo ataque con drones cargados de explosivos encendió las alarmas de seguridad en la región del Catatumbo. Esta vez, el blanco fue el personal de la",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ca824d91fd34dc7280dc960082430d85197aac43"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/gobierno-ofrece-recompensa-de-4-000-millones-por-alias-el-zarco-aldinever-senalado-en-el-asesinato-de-miguel-uribe-turbay/",
+    "titular": "Gobierno ofrece recompensa de $4.000 millones por alias ‘El Zarco Aldinever’, señalado en el asesinato de Miguel Uribe Turbay - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T13:56:31-05:00",
+    "resumen": "El Gobierno nacional anunció una recompensa de hasta 4.000 millones de pesos por información que permita localizar y capturar a José Aldinever Sierra Sabogal,",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "62b1fe50645ae6ca798325dc3b094f0443768119"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/tensi-n-en-riohacha-por-fuga-masiva-de-18-privados-de-libertad-del-antiguo-caimeg-revelan-identidades-de-varios-de-los-evadidos",
+    "titular": "TensiÃ³n en Riohacha por fuga masiva de 18 privados de libertad del antiguo CAIMEG: revelan identidades de varios de los evadidos",
+    "fecha_publicacion": "2026-12-14T13:35:00-05:00",
+    "resumen": "Las autoridades mantienen un operativo de bÃºsqueda y recaptura en la capital de La Guajira. FotografÃ­as y datos de varios de los hombres que habrÃ­an escapado comenzaron a circular para facilitar su identificaciÃ³n.",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dfb3800e19fae6ecc81168ef1603c3784c310e6e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/colombia-enfrenta-escalada-de-ataques-con-drones-y-explosivos-seis-militares-muertos-y-decenas-de-heridos/",
+    "titular": "Colombia enfrenta escalada de ataques con drones y explosivos: seis militares muertos y decenas de heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T13:23:53-05:00",
+    "resumen": "Una serie de ataques armados con explosivos y aeronaves no tripuladas puso nuevamente en evidencia el deterioro de la seguridad en varias regiones de",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bb0d9df2e0e34e26fc35be91d410e4ec296643b3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/gobierno-anuncia-extradicion-a-estados-unidos-de-cuatro-capturados-por-presunto-atentado-contra-de-la-espriella/",
+    "titular": "Gobierno anuncia extradición a Estados Unidos de cuatro capturados por presunto atentado contra De La Espriella - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T12:45:23-05:00",
+    "resumen": "El Gobierno Nacional anunció que solicitará la extradición a Estados Unidos de cuatro personas capturadas por su presunta participación en el atentado contra",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "637f7828b6557f8452084670dbb7d9d3f5109cb8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/extorsion-cobra-la-vida-de-un-joven-vigilante-en-los-olivos-i-trabajaba-para-sostener-a-su-hijo-recien-nacido/",
+    "titular": "Extorsión cobra la vida de un joven vigilante en Los Olivos I: trabajaba para sostener a su hijo recién nacido - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T12:30:44-05:00",
+    "resumen": "La violencia extorsiva volvió a golpear a Barranquilla y dejó una familia sumida en el dolor. Eduardo Junior Romero Alba, de 21 años, fue asesinado a tiros",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Los Olivos",
+    "estado": "pendiente",
+    "id": "2a5ac6ebc7486956baab7ff382f8dc7e8103da34"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/adolescente-de-17-anos-fue-asesinado-en-el-ferry-barranquilla-dos-personas-fueron-capturadas/",
+    "titular": "Adolescente de 17 años fue asesinado en El Ferry, Barranquilla: dos personas fueron capturadas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T11:50:47-05:00",
+    "resumen": "El ataque ocurrió en la calle 5 con carrera 8, donde, según el reporte de las autoridades, dos hombres que se movilizaban en una motocicleta interceptaron al",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "8ba9b5cd23ae9eeb4c2989cf4a2ccb2527061cfa"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/buscan-en-riohacha-a-18-internos-que-habrian-escapado-del-caimeg-revelan-17-nombres/",
+    "titular": "Buscan en Riohacha a 18 internos que habrían escapado del CAIMEG: revelan 17 nombres - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T11:45:11-05:00",
+    "resumen": "Las autoridades adelantan operativos de búsqueda en distintos sectores de Riohacha tras el reporte de una presunta fuga masiva registrada durante la madrugada",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7c1683fc1b6057ece8c11399ba7cab4ac92f69ce"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/vigilante-asesinado-en-los-olivos-i-llevaba-una-semana-laborando-en-local-para-sostener",
+    "titular": "Vigilante asesinado en Los Olivos I llevaba una semana laborando en local para sostener a hijo recién nacido",
+    "fecha_publicacion": "2026-12-14T11:42:55-05:00",
+    "resumen": "Hombres en moto dispararon contra local de granizados y lanzaron un panfleto.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": "Los Olivos",
+    "estado": "pendiente",
+    "id": "5e663d6dcdaaf914d5b65ab0f1a14de700941a0a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/santa-marta-busca-a-los-mas-buscados-policia-solicita-apoyo-ciudadano-para-ubicarlos/",
+    "titular": "Santa Marta busca a los más buscados: Policía solicita apoyo ciudadano para ubicarlos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T11:36:59-05:00",
+    "resumen": "Para recibir datos sobre el paradero de los señalados, la institución habilitó dos números de contacto: 321 394 5126 y 321 426 4895.",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2b4865cd709763e5e3cf0507b53cc16d81251a55"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-adolescente-de-17-anos-fue-asesinado-bala-en-el-barrio-el-ferry",
+    "titular": "Un adolescente, de 17 años, fue asesinado a bala en el barrio El Ferry",
+    "fecha_publicacion": "2026-12-14T11:34:00-05:00",
+    "resumen": "Por el hecho hubo dos capturados.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "0c12cc16ee2c88ceb3d286704e5c729e7d3ed4ba"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/buscan-joven-mujer-en-el-barrio-villa-carolina-de-barranquilla",
+    "titular": "Buscan a joven mujer en el barrio Villa Carolina de Barranquilla",
+    "fecha_publicacion": "2026-12-14T11:28:00-05:00",
+    "resumen": "Fue vista por última vez saliendo en una camioneta marca Toyota de color gris.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Villa Carolina",
+    "estado": "pendiente",
+    "id": "fb455bbcc5f7109b797f796e5b1c81504612f6ea"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/disparan-contra-local-de-granizados-en-los-olivos-i-un-muerto-y-un-herido",
+    "titular": "Disparan contra local de granizados en Los Olivos I: un muerto y un herido",
+    "fecha_publicacion": "2026-12-14T11:21:00-05:00",
+    "resumen": "La víctima mortal era el vigilante del lugar.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Los Olivos",
+    "estado": "pendiente",
+    "id": "abd5df0ffc0238261c2e522273d453560789d449"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/el-riesgo-detras-de-las-72-horas-sin-vigilancia-para-jaime-saade-antecedentes-de-evasion-y-fallas-de-custodia-en-la-mira/",
+    "titular": "El riesgo detrás de las 72 horas sin vigilancia para Jaime Saade: antecedentes de evasión y fallas de custodia en la mira - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T11:15:09-05:00",
+    "resumen": "El punto más sensible del análisis radica en los antecedentes de evasión del condenado. Tras el crimen de Nancy Mestre en enero de 1994, Saade permaneció",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "de536ecffce01cc7b460ed0c02317ee2c18456c2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/jaime-saade-pidio-permiso-de-72-horas-sin-vigilancia-para-estar-en-lujoso-apartamento-en",
+    "titular": "Jaime Saade pidió permiso de 72 horas sin vigilancia para estar en lujoso apartamento en Santa Marta",
+    "fecha_publicacion": "2026-12-14T11:12:00-05:00",
+    "resumen": "La propuesta fue enviada por el director de la cárcel la Tramacúa al Juzgado Tercero de Ejecución de Penas y Medidas de Seguridad de Valledupar.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3a707d6ea7e66663124b82bb6443a0c86ebfe2a3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/tragedia-en-padilla-identifican-a-nueve-de-las-13-personas-asesinadas-en-una-fiesta/",
+    "titular": "Tragedia en Padilla: identifican a nueve de las 13 personas asesinadas en una fiesta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T10:51:09-05:00",
+    "resumen": "El saldo preliminar da cuenta de 12 personas muertas en el sitio y una más fallecida posteriormente en un centro asistencial de Cali. Más de 10 personas",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "eaf474f0831e8a400ec4c00d5e0d29aab5e098a7"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/pol-mica-por-permiso-de-72-horas-sin-vigilancia-para-jaime-saade-condenado-por-el-feminicidio-de-nancy-mestre",
+    "titular": "PolÃ©mica por permiso de 72 horas sin vigilancia para Jaime Saade, condenado por el feminicidio de Nancy Mestre",
+    "fecha_publicacion": "2026-12-14T10:15:00-05:00",
+    "resumen": "El Juzgado Tercero de EjecuciÃ³n de Penas de Valledupar emitiÃ³ concepto favorable para que el condenado pueda salir temporalmente de prisiÃ³n. La familia Mestre cuestiona la decisiÃ³n y busca frenar el beneficio.",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "captura",
+      "feminicidio",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ca8fa9f345c37481f11186e14326678015e6f227"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asciende-dos-el-numero-de-muertos-tras-ataque-sicarial-en-venta-de-comidas-en-malambo",
+    "titular": "Asciende a dos el número de muertos tras ataque sicarial en venta de comidas en Malambo",
+    "fecha_publicacion": "2026-12-14T10:00:19-05:00",
+    "resumen": "Además de Wendy Johana Meza Bolaños, también murió Rubén Darío Rebolledo De la Cruz.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2b548f058fa3957d2140ddb04c6050c4ba0c3515"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/ataque-a-bala-en-el-barrio-los-olivos-dej-un-joven-muerto-y-otro-herido",
+    "titular": "Ataque a bala en el barrio Los Olivos dejÃ³ un joven muerto y otro herido",
+    "fecha_publicacion": "2026-12-14T09:53:00-05:00",
+    "resumen": "El hecho se registrÃ³ en la noche del domingo 13 de diciembre, en la calle 108 con carrera 26A, en Barranquilla. Las vÃ­ctimas fueron identificadas como Eduardo Junior Romero Alba, de 20 aÃ±os, e Isac Jesith Tordecilla Argel, de 23.",
+    "fecha_captura": "2026-12-15T03:22:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Los Olivos",
+    "estado": "pendiente",
+    "id": "b744b1028a37f1f86d4f058d9b303410648527ac"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/sarita-de-27-anos-fue-detenida-durante-controles-adelantados-en-playa-hollywood/",
+    "titular": "Sarita”, de 27 años, fue detenida durante controles adelantados en Playa Hollywood - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T09:16:37-05:00",
+    "resumen": "Cartagena de Indias, D. T. y C. En desarrollo de las acciones preventivas y operativas del Plan Navidad bajo el lema, en Navidad, servir es estar presentes,",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5fc6a2e39c7b8fff2ed49ce8ff6f2e899ad3bc7d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/caravana-por-la-seguridad-recorrio-las-calles-de-arroyohondo/",
+    "titular": "Caravana por la seguridad recorrió las calles de Arroyohondo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T09:14:54-05:00",
+    "resumen": "Entre las calles adornadas con luces navideñas y la alegría propia de diciembre, Arroyohondo fue escenario de una jornada en la que la seguridad, la",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6bba24dc77544baf5bce46f0b105c38343856c55"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/fiscalia-destapa-entramados-que-habrian-lavado-303-000-millones-del-narcotrafico-y-el-paramilitarismo/",
+    "titular": "Fiscalía destapa entramados que habrían lavado $303.000 millones del narcotráfico y el paramilitarismo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T09:06:18-05:00",
+    "resumen": "Cinco personas fueron capturadas e imputadas por su presunta participación en dos redes empresariales que habrían utilizado negocios simulados y compras de",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e09cf8dfcc4cec47c6ddae0c5c8364564c1b87e1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/policia-reporta-37-capturas-y-15-armas-de-fuego-incautadas-durante-el-fin-de-semana-en-barranquilla-y-su-area-metropolitana/",
+    "titular": "Policía reporta 37 capturas y 15 armas de fuego incautadas durante el fin de semana en Barranquilla y su Área Metropolitana - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T08:56:44-05:00",
+    "resumen": "Barranquilla, Atlántico. En el marco del Plan Navidad “Servir es estar presentes”, la Policía Nacional, presentó un balance de los resultados operacionales y",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4cfff4b9a6692cb691f24a7afc94bcb66205567d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/doble-homicidio-en-malambo-matan-a-vendedora-de-sopa-y-a-su-acompanante-en-bellavista/",
+    "titular": "Doble homicidio en Malambo: matan a vendedora de sopa y a su acompañante en Bellavista - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T08:42:26-05:00",
+    "resumen": "El hecho estaría relacionado con presiones extorsivas contra la actividad comercial de la mujer, aunque esta hipótesis deberá ser confirmada por las",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f596b9dd51a5523f75292dec6d1f3ec8dd8e1b6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/victimas-de-masacre-en-padilla-fueron-atacadas-cuando-departian-en-una-fiesta",
+    "titular": "Víctimas de masacre en Padilla fueron atacadas cuando departían en una fiesta",
+    "fecha_publicacion": "2026-12-14T08:15:34-05:00",
+    "resumen": "En varios videos se ven a los jóvenes bailando. El ataque armado dejó al menos 13 muertos, uno de los fallecidos era hijo de un concejal de Padilla.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "85ed28c9de66c69fd693472fa8deb51b152ed3dd"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-extraditara-eeuu-los-4-senalados-del-presunto-atentado-contra-de-la-espriella",
+    "titular": "Gobierno extraditará a EE.UU. a los 4 señalados del presunto atentado contra De La Espriella",
+    "fecha_publicacion": "2026-12-14T08:00:05-05:00",
+    "resumen": "\"Que sepan los narcoterroristas que atentar contra la vida del Presidente de Colombia tiene consecuencias inmediatas y sin fronteras\", indicó el Ministro de Justicia.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6be347349ed89a0ac3819c3ef8a15bf105b302f7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/emergencia-en-playas-de-puerto-colombia-corriente-arrastro-a-un-hombre-y-una-mujer/",
+    "titular": "¡Emergencia en playas de Puerto Colombia! Corriente arrastró a un hombre y una mujer - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T07:30:16-05:00",
+    "resumen": "De acuerdo con la información preliminar, los dos bañistas fueron auxiliados inicialmente por otras personas que se encontraban en la playa y que lograron",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": "Puerto Colombia",
+    "barrio": "La Playa",
+    "estado": "pendiente",
+    "id": "20fbaafe27fa5d565d1e9043191c3c37ca319107"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/14/jaime-saade-podria-salir-de-prision-por-72-horas-y-la-familia-mestre-cuestiona-la-decision/",
+    "titular": "Jaime Saade podría salir de prisión por 72 horas y la familia Mestre cuestiona la decisión - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-14T07:19:08-05:00",
+    "resumen": "El permiso de hasta 72 horas sin vigilancia que podría recibir Jaime Enrique Saade Cormane, condenado por el asesinato de Nancy Mestre, desató",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "22027949b37bfaa2474c51fac688fc7d37376008"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/juez-concede-jaime-saade-condenado-por-crimen-de-nancy-mestre-permiso-de-salida-por-72",
+    "titular": "Juez concede a Jaime Saade, condenado por crimen de Nancy Mestre, permiso de salida por 72 horas sin vigilancia",
+    "fecha_publicacion": "2026-12-14T06:40:19-05:00",
+    "resumen": "Pese a que estuvo fugado por 26 años.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2a2f1baac110c78dd4d93f6e1ea58d051d518db5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/13/ministra-de-minas-cuestiona-arresto-ordenado-por-la-jep-me-sancionaron-sin-escucharme/",
+    "titular": "Ministra de Minas cuestiona arresto ordenado por la JEP: “Me sancionaron sin escucharme” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-13T21:27:23-05:00",
+    "resumen": "María Nohemí Arboleda afirmó que se vulneró su derecho a la defensa y calificó de política y desproporcionada la decisión de imponerle un día de arresto. La",
+    "fecha_captura": "2026-12-15T03:17:54-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6165ea99a7c5707f6488b1617b77ac8cb3bbad2f"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/13/nuevo-atentado-contra-el-ejercito-en-cauca-explosivos-dejaron-varios-uniformados-heridos/",
     "titular": "Nuevo atentado contra el Ejército en Cauca: explosivos dejaron varios uniformados heridos - Diario La Libertad.",
     "fecha_publicacion": "2026-12-13T20:58:09-05:00",
@@ -484,6 +1170,22 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "290dc8172691633a949c7955ea651d4ba2bc390c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/seis-militares-muertos-y-cuatro-heridos-dejo-ataque-con-drones-en-norte-de-santander",
+    "titular": "Seis militares muertos y cuatro heridos dejó ataque con drones en Norte de Santander",
+    "fecha_publicacion": "2026-12-13T06:31:00-05:00",
+    "resumen": "El atentado terrorista sucedió en el municipio de Ábrego, en la región del Catatumbo.",
+    "fecha_captura": "2026-12-15T03:16:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fa70920a8c4a84a1097dce961f7eaa1282e6d091"
   },
   {
     "medio": "Diario La Libertad",
