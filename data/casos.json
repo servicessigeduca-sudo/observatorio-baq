@@ -95,9 +95,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.84392,
+    "lon": -74.79057,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "92b81f156024",
@@ -276,7 +276,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Barranquilla",
+    "municipio": "Soledad",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -326,9 +326,9 @@
       "48bbabe4a047"
     ],
     "varios_hechos": true,
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.91463,
+    "lon": -74.79982,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "b51b5d25941b",

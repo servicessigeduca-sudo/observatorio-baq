@@ -75,6 +75,11 @@
     "lon": -74.81664,
     "nombre_osm": "El Bosque, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "el carmen|Malambo": {
+    "lat": 10.84392,
+    "lon": -74.79057,
+    "nombre_osm": "Vereda El Carmen, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
   "el ferry|Barranquilla": {
     "lat": 10.9459,
     "lon": -74.76568,
@@ -126,6 +131,11 @@
     "lat": 10.84818,
     "lon": -74.77769,
     "nombre_osm": "Parque Galán, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
+  "galan|Soledad": {
+    "lat": 10.91463,
+    "lon": -74.79982,
+    "nombre_osm": "Pacho Galán, Carrera 16, Villa Estadio, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
   },
   "industrial via 40|Barranquilla": null,
   "la chinita|Barranquilla": {
