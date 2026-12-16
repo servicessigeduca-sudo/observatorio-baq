@@ -1,5 +1,207 @@
 [
   {
+    "caso_id": "f04af643cf3e",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "18b1b174493e0f334253aa62ad24a5f9f071e565"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/ataque-armado-contra-cuatro-jovenes-en-soledad-asesinaron-a-un-barbero-de-18-anos-y-dejaron-a-tres-heridos/",
+        "titular": "¡Ataque armado contra cuatro jóvenes en Soledad! Asesinaron a un barbero de 18 años y dejaron a tres heridos",
+        "nota": "18b1b174493e0f334253aa62ad24a5f9f071e565"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "48bbabe4a047",
+      "92b81f156024"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9b12960cb34c",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "601af8b9fb592146ffb56a918617666e95108170",
+      "e872e0c0018e1d0c9f16a7390c1dc59f5c0e1053"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/delincuencia-desbordada-en-barranquilla-un-hombre-fue-atracado-en-el-parque-raquetas",
+        "titular": "Delincuencia desbordada en Barranquilla: un hombre fue atracado en el Parque Raquetas",
+        "nota": "601af8b9fb592146ffb56a918617666e95108170"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/atraco-con-arma-de-fuego-en-el-parque-raquetas-de-barranquilla/",
+        "titular": "Atraco con arma de fuego en el Parque Raquetas de Barranquilla - Diario La Libertad.",
+        "nota": "e872e0c0018e1d0c9f16a7390c1dc59f5c0e1053"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "98790ead4b66",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Malambo",
+    "barrio": "El Carmen",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "45e3edbf1a7eb0a9c0007936c121aada5043edce"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-hombre-herido-bala-frente-una-tienda-en-el-barrio-el-carmen-de-malambo",
+        "titular": "Murió hombre herido a bala frente a una tienda en el barrio El Carmen de Malambo",
+        "nota": "45e3edbf1a7eb0a9c0007936c121aada5043edce"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "92b81f156024",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "3664be1a957d6b46f997215a82d82fa851fd217e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/joven-barbero-de-18-anos-fue-asesinado-a-tiros-en-soledad-alcanzo-a-llegar-herido-hasta-su-casa/",
+        "titular": "Joven barbero de 18 años fue asesinado a tiros en Soledad: alcanzó a llegar herido hasta su casa - Diario La Libertad.",
+        "nota": "3664be1a957d6b46f997215a82d82fa851fd217e"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "04611f57e546",
+      "f04af643cf3e"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "04611f57e546",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "127db590a9bca25425e269fae649fffc29c29622",
+      "368c1ef8c995aef7cf26c8de4753699492cbacda"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/mami-no-me-dejes-morir-joven-asesinado-en-vista-hermosa-alcanzo-correr-hasta-su-casa",
+        "titular": "\"Mami, no me dejes morir\": joven asesinado en Vista Hermosa alcanzó a correr hasta su casa",
+        "nota": "368c1ef8c995aef7cf26c8de4753699492cbacda"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/mami-no-me-dejes-morir-las-ultimas-palabras-de-un-joven-barbero-asesinado-por-sicarios-en-villa-hermosa-soledad/",
+        "titular": "“¡Mami, no me dejes morir!”: las últimas palabras de un joven barbero asesinado por sicarios en Vista Hermosa, Soledad",
+        "nota": "127db590a9bca25425e269fae649fffc29c29622"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "92b81f156024"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "039d006a3a13",
+    "tipo": "violencia_intrafamiliar",
+    "tipos": [
+      "violencia_intrafamiliar"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "a3f6706f4c7017cc0ebb082481c2f240a40c5322"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/patrulla-purpura-refuerza-prevencion-de-la-violencia-de-genero-en-barranquilla/",
+        "titular": "Patrulla Púrpura refuerza prevención de la violencia de género en Barranquilla - Diario La Libertad.",
+        "nota": "a3f6706f4c7017cc0ebb082481c2f240a40c5322"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "f0ba57a82504",
     "tipo": "lesiones",
     "tipos": [
@@ -74,7 +276,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Malambo",
+    "municipio": "Barranquilla",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -83,6 +285,7 @@
     "notas": [
       "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374",
       "4b28c60499d00b44127d4af0f315cf6cc5d8dbee",
+      "5c158ae77c276b9652a6bf615f41ced593ede6ee",
       "639ddbbd492da870ca88c92a0159b1e9749fcbf3",
       "ef02356f9cddd541f585b7dff07e7a9c4cd5b65a"
     ],
@@ -110,14 +313,22 @@
         "url": "https://zonacero.com/judiciales/identifican-al-asesinado-y-al-herido-en-el-barrio-galan-eran-cobradiarios",
         "titular": "Identifican al asesinado y al herido en el barrio Galán: eran cobradiarios",
         "nota": "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-muerto-y-tres-heridos-dejo-ataque-sicarial-en-vista-hermosa-en-soledad",
+        "titular": "Un muerto y tres heridos dejó ataque sicarial en Vista Hermosa, en Soledad",
+        "nota": "5c158ae77c276b9652a6bf615f41ced593ede6ee"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "48bbabe4a047"
+    ],
     "varios_hechos": true,
-    "lat": 10.84818,
-    "lon": -74.77769,
-    "confianza_ubicacion": "alta"
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "b51b5d25941b",
@@ -158,10 +369,12 @@
     "municipio": "Barranquilla",
     "barrio": "Rebolo",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
-      "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+      "a24f36ab51243d4182dae74683b43986d0cfc6cb",
+      "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
     ],
     "fuentes": [
       {
@@ -169,10 +382,19 @@
         "url": "https://zonacero.com/judiciales/nuevo-ataque-armado-en-rebolo-dejo-cuatro-heridos-uno-esta-grave",
         "titular": "Nuevo ataque armado en Rebolo dejó cuatro heridos, uno está grave",
         "nota": "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/nueva-balacera-en-rebolo-deja-cuatro-heridos-una-mujer-recibio-un-disparo-en-la-cabeza/",
+        "titular": "Nueva balacera en Rebolo deja cuatro heridos: una mujer recibió un disparo en la cabeza - Diario La Libertad.",
+        "nota": "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b73b95dfcd61",
+      "f04af643cf3e"
+    ],
     "municipio_deducido": true,
     "lat": 10.96307,
     "lon": -74.77469,
@@ -216,6 +438,43 @@
     "municipio_deducido": true,
     "lat": 10.95972,
     "lon": -74.82444,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "299f502c9f3b",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": "Barranquilla",
+    "barrio": "La Sierrita",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "2d36ba112a98ff333dc6871f04876b0a61196671",
+      "83cce3b05c71bd19bf394c6c090e993dd5a70b4a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dos-hermanos-adolescentes-resultaron-heridos-bala-en-el-barrio-la-sierrita",
+        "titular": "Dos hermanos adolescentes resultaron heridos a bala en el barrio La Sierrita",
+        "nota": "83cce3b05c71bd19bf394c6c090e993dd5a70b4a"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/dos-hermanos-de-13-y-14-anos-fueron-baleados-en-la-sierrita-uno-recibio-disparos-en-la-cabeza/",
+        "titular": "Dos hermanos de 13 y 14 años fueron baleados en La Sierrita: uno recibió disparos en la cabeza - Diario La Libertad.",
+        "nota": "2d36ba112a98ff333dc6871f04876b0a61196671"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.94771,
+    "lon": -74.81146,
     "confianza_ubicacion": "alta"
   },
   {
@@ -624,7 +883,8 @@
       "Diario La Libertad"
     ],
     "notas": [
-      "62b1fe50645ae6ca798325dc3b094f0443768119"
+      "62b1fe50645ae6ca798325dc3b094f0443768119",
+      "e2a9ba2b15651b6ff20e3f8e1e1e6eccaff7c0af"
     ],
     "fuentes": [
       {
@@ -632,6 +892,12 @@
         "url": "https://diariolalibertad.com/2026/12/14/gobierno-ofrece-recompensa-de-4-000-millones-por-alias-el-zarco-aldinever-senalado-en-el-asesinato-de-miguel-uribe-turbay/",
         "titular": "Gobierno ofrece recompensa de $4.000 millones por alias ‘El Zarco Aldinever’, señalado en el asesinato de Miguel Uribe Turbay - Diario La Libertad.",
         "nota": "62b1fe50645ae6ca798325dc3b094f0443768119"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/de-la-espriella-ofrece-4-000-millones-por-alias-zarco-aldinever-senalado-en-el-crimen-de-miguel-uribe/",
+        "titular": "De La Espriella ofrece $4.000 millones por alias ‘Zarco Aldinever’, señalado en el crimen de Miguel Uribe - Diario La Libertad.",
+        "nota": "e2a9ba2b15651b6ff20e3f8e1e1e6eccaff7c0af"
       }
     ],
     "estado": "pendiente",

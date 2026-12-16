@@ -1,5 +1,306 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/capturan-al-alcalde-de-sincelejo-yahir-acuna-por-presuntas-irregularidades-en-contratos-con-el-cuerpo-de-bomberos/",
+    "titular": "Capturan al alcalde de Sincelejo, Yahir Acuña, por presuntas irregularidades en contratos con el cuerpo de bomberos",
+    "fecha_publicacion": "2026-12-16T15:01:42-05:00",
+    "resumen": "El procedimiento de captura fue materializado por unidades de la Dijín en un hotel de la capital de Sucre. Este miércoles 16 de noviembre, fue capturado en la ciudad de Sincelejo, el alcalde de esa ciudad, Yahir Acuña. Según lo conocido de momento, su detención estaría relacionada con una denuncia…",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4e75bdf08c299e8c3078587f77a473eac9bf799c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/alias-crosty-ira-a-la-picota-por-su-presunta-participacion-en-el-atentado-contra-abelardo-de-la-espriella-en-pasto/",
+    "titular": "Alias ‘Crosty’ irá a La Picota por su presunta participación en el atentado contra Abelardo de la Espriella en Pasto - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T14:27:25-05:00",
+    "resumen": "La investigación por el atentado registrado en Pasto, Nariño, contra el presidente Abelardo de la Espriella continúa avanzando. En las últimas horas, un juez",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "af661893c4c0f362ca85759d9bb0cf19c39f581e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/de-la-espriella-ofrece-4-000-millones-por-alias-zarco-aldinever-senalado-en-el-crimen-de-miguel-uribe/",
+    "titular": "De La Espriella ofrece $4.000 millones por alias ‘Zarco Aldinever’, señalado en el crimen de Miguel Uribe - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T13:04:48-05:00",
+    "resumen": "El asesinato del senador y precandidato presidencial Miguel Uribe Turbay vuelve a generar novedades en materia judicial, luego de que el presidente Abelardo",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e2a9ba2b15651b6ff20e3f8e1e1e6eccaff7c0af"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sorprendidos-sacando-mercancia-de-un-vehiculo-dos-hombres-fueron-capturados-por-presunto-hurto-en-la-via-40/",
+    "titular": "¡Sorprendidos sacando mercancía de un vehículo! Dos hombres fueron capturados por presunto hurto en la vía 40",
+    "fecha_publicacion": "2026-12-16T12:36:50-05:00",
+    "resumen": "La oportuna alerta de la comunidad permitió la intervención policial y la captura en flagrancia de los dos presuntos delincuentes. Una alerta ciudadana frustró lo que sería una operación de hurto en el sector de la vía 40, en Barranquilla. La rápida reacción de la Policía permitió capturar en…",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_carros"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aff94c06690f480cbbcbe18cd20e0840c9d7a7d4"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/mami-no-me-dejes-morir-las-ultimas-palabras-de-un-joven-barbero-asesinado-por-sicarios-en-villa-hermosa-soledad/",
+    "titular": "“¡Mami, no me dejes morir!”: las últimas palabras de un joven barbero asesinado por sicarios en Vista Hermosa, Soledad",
+    "fecha_publicacion": "2026-12-16T12:30:30-05:00",
+    "resumen": "La violencia sigue cobrando vidas jóvenes en el área metropolitana de Barranquilla. Hay gritos que se quedan para siempre en la memoria de una familia, y mucho más en la de una madre. Palabras que, aunque el tiempo avance, jamás dejan de retumbar en el corazón de quienes las escucharon y que…",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "127db590a9bca25425e269fae649fffc29c29622"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/joven-barbero-de-18-anos-fue-asesinado-a-tiros-en-soledad-alcanzo-a-llegar-herido-hasta-su-casa/",
+    "titular": "Joven barbero de 18 años fue asesinado a tiros en Soledad: alcanzó a llegar herido hasta su casa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T12:09:22-05:00",
+    "resumen": "La violencia volvió a golpear al municipio de Soledad. Julián José De León Peña, de 18 años, fue asesinado en un ataque a bala registrado la noche del martes",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3664be1a957d6b46f997215a82d82fa851fd217e"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/ataque-armado-contra-cuatro-jovenes-en-soledad-asesinaron-a-un-barbero-de-18-anos-y-dejaron-a-tres-heridos/",
+    "titular": "¡Ataque armado contra cuatro jóvenes en Soledad! Asesinaron a un barbero de 18 años y dejaron a tres heridos",
+    "fecha_publicacion": "2026-12-16T12:02:34-05:00",
+    "resumen": "Dos hombres vestidos de negro irrumpieron cuando los jóvenes estaban sentados en un andén y dispararon contra ellos. El CTI investiga una posible venganza como móvil del atentado. La violencia volvió a sacudir al municipio de Soledad, Atlántico, durante la noche del martes 15 de diciembre. Un…",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "18b1b174493e0f334253aa62ad24a5f9f071e565"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mami-no-me-dejes-morir-joven-asesinado-en-vista-hermosa-alcanzo-correr-hasta-su-casa",
+    "titular": "\"Mami, no me dejes morir\": joven asesinado en Vista Hermosa alcanzó a correr hasta su casa",
+    "fecha_publicacion": "2026-12-16T12:00:43-05:00",
+    "resumen": "Fue atacado a bala junto con tres amigos que resultaron heridos. La víctima mortal era barbero.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "368c1ef8c995aef7cf26c8de4753699492cbacda"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/al-menos-182-menores-han-sido-reclutados-por-grupos-armados-en-2026",
+    "titular": "Al menos 182 menores han sido reclutados por grupos armados en 2026",
+    "fecha_publicacion": "2026-12-16T11:19:00-05:00",
+    "resumen": "Casi dos tercios son niños y algo más de un tercio, niñas.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cde25d74268bd4f83cf86000610151143be94f95"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-muerto-y-tres-heridos-dejo-ataque-sicarial-en-vista-hermosa-en-soledad",
+    "titular": "Un muerto y tres heridos dejó ataque sicarial en Vista Hermosa, en Soledad",
+    "fecha_publicacion": "2026-12-16T11:00:00-05:00",
+    "resumen": "Las víctimas estaban sentadas en un andén cuando les dispararon.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5c158ae77c276b9652a6bf615f41ced593ede6ee"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/usc-tegui-pide-investigar-posibles-v-nculos-de-alias-gabriela-con-los-llamados-sexocontratos",
+    "titular": "UscÃ¡tegui pide investigar posibles vÃ­nculos de alias âGabrielaâ con los llamados âsexocontratosâ",
+    "fecha_publicacion": "2026-12-16T10:11:00-05:00",
+    "resumen": "Katerine Andrea MartÃ­nez MartÃ­nez, condenada por el magnicidio de Miguel Uribe Turbay, tendrÃ­a alguna relaciÃ³n con la presunta red de prostituciÃ³n seÃ±alada en denuncias pÃºblicas durante el gobierno de Gustavo Petro.",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2b3c89986e3ae036e66891186890b64dd8200fa4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/patrulla-purpura-refuerza-prevencion-de-la-violencia-de-genero-en-barranquilla/",
+    "titular": "Patrulla Púrpura refuerza prevención de la violencia de género en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T10:08:14-05:00",
+    "resumen": "La Policía Nacional desarrolla actividades de prevención y sensibilización en Barranquilla y su área metropolitana para combatir la violencia de género, con",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "violencia_intrafamiliar"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a3f6706f4c7017cc0ebb082481c2f240a40c5322"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/capturan-en-santa-marta-a-alias-camilo-se-alado-cabecilla-de-las-autodefensas-conquistadores-de-la-sierra-nevada",
+    "titular": "Capturan en Santa Marta a alias âCamiloâ, seÃ±alado cabecilla de las Autodefensas Conquistadores de la Sierra Nevada",
+    "fecha_publicacion": "2026-12-16T10:02:00-05:00",
+    "resumen": "El detenido fue identificado como CÃ©sar Gustavo Becerra GÃ³mez, seÃ±alado de desempeÃ±arse como cabecilla polÃ­tico, vocero y referente financiero de esta organizaciÃ³n armada, conocida tambiÃ©n como âLos Pachencasâ.",
+    "fecha_captura": "2026-12-16T15:10:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "933ce4eb56e10337d854630087bff0c8f8f89c6e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/murio-hombre-herido-bala-frente-una-tienda-en-el-barrio-el-carmen-de-malambo",
+    "titular": "Murió hombre herido a bala frente a una tienda en el barrio El Carmen de Malambo",
+    "fecha_publicacion": "2026-12-16T09:36:23-05:00",
+    "resumen": "El presunto asesino, que había salido de la cárcel hace cuatro días, fue capturado por las autoridades.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "captura"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Carmen",
+    "estado": "pendiente",
+    "id": "45e3edbf1a7eb0a9c0007936c121aada5043edce"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/atraco-con-arma-de-fuego-en-el-parque-raquetas-de-barranquilla/",
+    "titular": "Atraco con arma de fuego en el Parque Raquetas de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T09:19:37-05:00",
+    "resumen": "Un delincuente intimidó a la víctima en la zona del kiosco y le quitó sus pertenencias. El asalto quedó registrado en una cámara de seguridad.",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e872e0c0018e1d0c9f16a7390c1dc59f5c0e1053"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/fiscalia-investiga-a-veronica-alcocer-por-presunto-narcotrafico-y-confirma-avances-en-atentado-contra-de-la-espriella/",
+    "titular": "Fiscalía investiga a Verónica Alcocer por presunto narcotráfico y confirma avances en atentado contra De La Espriella - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T08:13:16-05:00",
+    "resumen": "La fiscal general, Luz Adriana Camargo, confirmó la apertura de una investigación a partir de las denuncias de Eva Ferrer contra la exprimera dama. También",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a1394e8a10134bc9c6e31a184a62123c84eebf36"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuencia-desbordada-en-barranquilla-un-hombre-fue-atracado-en-el-parque-raquetas",
+    "titular": "Delincuencia desbordada en Barranquilla: un hombre fue atracado en el Parque Raquetas",
+    "fecha_publicacion": "2026-12-16T08:10:09-05:00",
+    "resumen": "El antisocial lo despojó de sus pertenencias al intimidarlo con un arma de fuego.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "601af8b9fb592146ffb56a918617666e95108170"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/nueva-balacera-en-rebolo-deja-cuatro-heridos-una-mujer-recibio-un-disparo-en-la-cabeza/",
+    "titular": "Nueva balacera en Rebolo deja cuatro heridos: una mujer recibió un disparo en la cabeza - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T07:24:30-05:00",
+    "resumen": "Las personas lesionadas fueron identificadas como Carlos Andrés Mendoza Villareal, de 23 años; Tatiana Nova Navarro, de 20; Ernesto José Herrera Pacheco, de",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/gobernacion-del-atlantico-cierra-el-2026-con-67-de-avance-acumulado-en-su-plan-de-desarrollo-y-una-vision-al-2050-proyectada-en-el-pod/",
+    "titular": "Gobernación del Atlántico cierra el 2026 con 67 % de avance acumulado en su Plan de Desarrollo y una visión al 2050 proyectada en el POD - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T07:12:04-05:00",
+    "resumen": "Este año la Gobernación presentó los resultados de la formulación del Plan de Ordenamiento Departamental (POD) ‘Atlántico 2050’, el cual propone 76 proyectos",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8bef8129237b634f5fa084f6293e7d23958d7429"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/dos-hermanos-de-13-y-14-anos-fueron-baleados-en-la-sierrita-uno-recibio-disparos-en-la-cabeza/",
+    "titular": "Dos hermanos de 13 y 14 años fueron baleados en La Sierrita: uno recibió disparos en la cabeza - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T06:08:36-05:00",
+    "resumen": "El ataque ocurrió en el sur de Barranquilla. El menor de 13 años permanece bajo pronóstico reservado, mientras su hermano sufrió una herida en una pierna.",
+    "fecha_captura": "2026-12-16T15:09:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "La Sierrita",
+    "estado": "pendiente",
+    "id": "2d36ba112a98ff333dc6871f04876b0a61196671"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/15/el-comunismo-es-un-cancer-y-la-vacuna-es-la-democracia-de-la-espriella-tras-salida-del-embajador-de-cuba/",
     "titular": "“El comunismo es un cáncer y la vacuna es la democracia”: De La Espriella tras salida del embajador de Cuba - Diario La Libertad.",
@@ -459,6 +760,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "65513e87201d763aad06b0414d1099bf399611c9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-hermanos-adolescentes-resultaron-heridos-bala-en-el-barrio-la-sierrita",
+    "titular": "Dos hermanos adolescentes resultaron heridos a bala en el barrio La Sierrita",
+    "fecha_publicacion": "2026-12-15T11:33:00-05:00",
+    "resumen": "Uno recibió una bala en la cabeza y el otro un impacto en una de sus piernas.",
+    "fecha_captura": "2026-12-16T15:08:30-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "La Sierrita",
+    "estado": "pendiente",
+    "id": "83cce3b05c71bd19bf394c6c090e993dd5a70b4a"
   },
   {
     "medio": "CTV Barranquilla",
