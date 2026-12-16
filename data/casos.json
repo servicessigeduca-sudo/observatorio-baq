@@ -1,5 +1,253 @@
 [
   {
+    "caso_id": "f0ba57a82504",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "5ba1ac266151f245d67957a2c14c419c4f6c8cef"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/al-menos-un-militar-herido-en-ataque-con-drones-en-zona-rural-de-jamundi",
+        "titular": "Al menos un militar herido en ataque con drones en zona rural de Jamundí",
+        "nota": "5ba1ac266151f245d67957a2c14c419c4f6c8cef"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "ce47dd459307",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "781b32802a24d04aaf9da79e92894c14c00a1fe5",
+      "9b7076d74b7ae4437d403564f9e0c6e58293a982"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nina-de-11-anos-fallecio-7-dias-despues-de-un-ataque-contra-su-familia-en-el-centro",
+        "titular": "Niña de 11 años falleció 7 días después de un ataque contra su familia en el Centro",
+        "nota": "781b32802a24d04aaf9da79e92894c14c00a1fe5"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/15/muere-nina-de-11-anos-tras-quedar-en-medio-de-un-ataque-sicarial-contra-su-familia-en-barranquilla/",
+        "titular": "Muere niña de 11 años tras quedar en medio de un ataque sicarial contra su familia en Barranquilla - Diario La Libertad.",
+        "nota": "9b7076d74b7ae4437d403564f9e0c6e58293a982"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "b73b95dfcd61",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": "Barranquilla",
+    "barrio": "Galán",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374",
+      "4b28c60499d00b44127d4af0f315cf6cc5d8dbee",
+      "639ddbbd492da870ca88c92a0159b1e9749fcbf3",
+      "ef02356f9cddd541f585b7dff07e7a9c4cd5b65a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-villa-carmen-ii-dejo-un-hombre-muerto-y-una-mujer-herida",
+        "titular": "Ataque sicarial en Villa Carmen II dejó un hombre muerto y una mujer herida",
+        "nota": "ef02356f9cddd541f585b7dff07e7a9c4cd5b65a"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-muerto-y-un-herido-dejo-incursion-sicarial-en-el-barrio-galan",
+        "titular": "Un muerto y un herido dejó incursión sicarial en el barrio Galán",
+        "nota": "639ddbbd492da870ca88c92a0159b1e9749fcbf3"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/15/ataque-sicarial-en-el-barrio-galan-de-barranquilla-dejo-un-hombre-muerto-y-otro-herido/",
+        "titular": "Ataque sicarial en el barrio Galán de Barranquilla dejó un hombre muerto y otro herido - Diario La Libertad.",
+        "nota": "4b28c60499d00b44127d4af0f315cf6cc5d8dbee"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/identifican-al-asesinado-y-al-herido-en-el-barrio-galan-eran-cobradiarios",
+        "titular": "Identifican al asesinado y al herido en el barrio Galán: eran cobradiarios",
+        "nota": "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "b51b5d25941b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "080ada299d02f8f9eda80f2113ad2dacc62b3199"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/15/asesinan-a-dos-hombres-en-la-via-hatillo-de-loba-san-miguel-les-dejaron-un-cartel-con-un-mensaje/",
+        "titular": "Asesinan a dos hombres en la vía Hatillo de Loba-San Miguel: les dejaron un cartel con un mensaje - Diario La Libertad.",
+        "nota": "080ada299d02f8f9eda80f2113ad2dacc62b3199"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "48bbabe4a047",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nuevo-ataque-armado-en-rebolo-dejo-cuatro-heridos-uno-esta-grave",
+        "titular": "Nuevo ataque armado en Rebolo dejó cuatro heridos, uno está grave",
+        "nota": "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.96307,
+    "lon": -74.77469,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "43c597b3e7a2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones",
+      "amenazas"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": "Barranquilla",
+    "barrio": "Evaristo Sourdis",
+    "medios": [
+      "CTV Barranquilla",
+      "Zona Cero"
+    ],
+    "notas": [
+      "8ed2523850ea5544ca8cb2d5620cff6159890461",
+      "98a0ced70ed45ec93eff0a34c0b2d7e92d0a53ae"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/ataque-a-bala-en-evaristo-sourdis-dej-un-joven-muerto-y-otro-herido",
+        "titular": "Ataque a bala en Evaristo Sourdis dejÃ³ un joven muerto y otro herido",
+        "nota": "8ed2523850ea5544ca8cb2d5620cff6159890461"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/joven-de-23-anos-fue-asesinado-de-dos-disparos-en-la-cabeza-en-evaristo-sourdis",
+        "titular": "Joven de 23 años fue asesinado de dos disparos en la cabeza en Evaristo Sourdís",
+        "nota": "98a0ced70ed45ec93eff0a34c0b2d7e92d0a53ae"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.95972,
+    "lon": -74.82444,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "167b300fd1e7",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-15",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "9a79a644f704c53c57adf716a7427b0c428c1014"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/no-sabemos-si-fue-contra-la-poblacion-civil-o-contra-mi-alcalde-de-inza-estaba-en-el",
+        "titular": "\"No sabemos si fue contra la población civil o contra mí\": Alcalde de Inzá estaba en el sitio del atentado",
+        "nota": "9a79a644f704c53c57adf716a7427b0c428c1014"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "f7e1b3655b29",
     "tipo": "homicidio",
     "tipos": [
@@ -300,10 +548,12 @@
     "barrio": "Los Cusules",
     "medios": [
       "CTV Barranquilla",
-      "Impacto News"
+      "Impacto News",
+      "Zona Cero"
     ],
     "notas": [
       "5f6450269fb6dd9a365e9ad0ad5da5cf6353d340",
+      "895b28323e40319e392f5ad870c91b4905bbec03",
       "ec3a8805ee01be7eedb762bddf11526995b131b0"
     ],
     "fuentes": [
@@ -318,6 +568,12 @@
         "url": "https://ctvbarranquilla.com/article/falleci-ni-o-de-8-a-os-en-soledad-tras-presunta-intoxicaci-n-con-f-sforo-blanco-de-un-traki-traqui",
         "titular": "FalleciÃ³ niÃ±o de 8 aÃ±os en Soledad tras presunta intoxicaciÃ³n con fÃ³sforo blanco de un traki-traqui",
         "nota": "ec3a8805ee01be7eedb762bddf11526995b131b0"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/mami-me-duele-la-cabeza-y-la-barriga-lo-que-alcanzo-decir-el-nino-fallecido-por-consumo",
+        "titular": "\"Mami me duele la cabeza y la barriga\": lo que alcanzó a decir el niño fallecido por consumo de pólvora",
+        "nota": "895b28323e40319e392f5ad870c91b4905bbec03"
       }
     ],
     "estado": "pendiente",

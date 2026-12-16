@@ -1,6 +1,660 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/el-comunismo-es-un-cancer-y-la-vacuna-es-la-democracia-de-la-espriella-tras-salida-del-embajador-de-cuba/",
+    "titular": "“El comunismo es un cáncer y la vacuna es la democracia”: De La Espriella tras salida del embajador de Cuba - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T21:43:25-05:00",
+    "resumen": "El presidente de Colombia, Abelardo De La Espriella, volvió a pronunciarse sobre la ruptura de relaciones diplomáticas con Cuba y confirmó la salida del",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "152462cf1e959eb90e0af62642d8492864cdeede"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/colombia-enfrenta-una-nueva-escalada-de-violencia-masacre-en-cauca-y-ataques-contra-la-fuerza-publica/",
+    "titular": "Colombia enfrenta una nueva escalada de violencia: masacre en Cauca y ataques contra la Fuerza Pública - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T21:40:29-05:00",
+    "resumen": "Colombia atraviesa una nueva jornada de preocupación por el orden público, luego de una serie de hechos violentos registrados en diferentes regiones del país.",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "917c9250fc53aa093f4e08d01399bd5762d330cf"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/familia-de-jaime-saade-dice-que-el-condenado-va-contar-su-version-sobre-crimen-de-nancy",
+    "titular": "Familia de Jaime Saade dice que el condenado \"va a contar su versión\" sobre crimen de Nancy Mestre",
+    "fecha_publicacion": "2026-12-15T20:26:26-05:00",
+    "resumen": "\"No para reabrir heridas ni para ofender a nadie\", agregan.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1509045aa6cc5e3fd2b5f5c1c17000fb6db26623"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/fiscalia-asigno-a-la-direccion-contra-el-narcotrafico-la-investigacion-por-denuncias-contra-veronica-alcocer/",
+    "titular": "Fiscalía asignó a la Dirección contra el Narcotráfico la investigación por denuncias contra Verónica Alcocer - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T19:09:30-05:00",
+    "resumen": "La Fiscalía General de la Nación abrió una investigación en la Dirección Especializada contra el Narcotráfico a raíz de las denuncias presentadas por Eva",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e1c47e09cfc512f456479d272d15f8032f7c6633"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/formulan-imputacion-hombre-por-crimen-de-joven-en-la-ciudadela-20-de-julio-acepto-los",
+    "titular": "Formulan imputación a hombre por crimen de joven en la Ciudadela 20 de Julio: aceptó los cargos",
+    "fecha_publicacion": "2026-12-15T17:56:00-05:00",
+    "resumen": "La captura del imputado se produjo en el municipio de Ocaña, Norte de Santander.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "99415d7b1bca4582c51308f322e59eb81fe731a3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-capturo-alias-camilo-lider-pseudopolitico-de-las-acsn",
+    "titular": "Policía capturó a alias ‘Camilo’, líder “pseudopolítico” de las ACSN",
+    "fecha_publicacion": "2026-12-15T17:35:00-05:00",
+    "resumen": "A pesar de contar una medida de detención domiciliaria, no portaba dispositivo de vigilancia electrónica cuando fue detenido.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "08d479f64664933add9b3b1cfe39350f383f1846"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/identifican-al-asesinado-y-al-herido-en-el-barrio-galan-eran-cobradiarios",
+    "titular": "Identifican al asesinado y al herido en el barrio Galán: eran cobradiarios",
+    "fecha_publicacion": "2026-12-15T17:07:00-05:00",
+    "resumen": "El hombre que perdió la vida quedó tendido en la acera.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Galán",
+    "estado": "pendiente",
+    "id": "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/muere-nina-de-11-anos-tras-quedar-en-medio-de-un-ataque-sicarial-contra-su-familia-en-barranquilla/",
+    "titular": "Muere niña de 11 años tras quedar en medio de un ataque sicarial contra su familia en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T16:33:36-05:00",
+    "resumen": "La violencia armada cobró la vida de una niña de 11 años en Barranquilla. Disley Sofía Núñez Ortiz falleció el domingo 14 de diciembre, después de permanecer",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b7076d74b7ae4437d403564f9e0c6e58293a982"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/secuestran-a-dos-hermanos-propietarios-de-una-fonda-en-maicao-ofrecen-50-millones-de-recompensa/",
+    "titular": "Secuestran a dos hermanos propietarios de una fonda en Maicao; ofrecen $50 millones de recompensa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T16:24:31-05:00",
+    "resumen": "Un nuevo caso de secuestro mantiene en alerta a las autoridades y a la comunidad de Maicao, La Guajira, luego de que dos hermanos, identificados como Brayan y",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4f62735c59904a134d59bbf8515ad553ce091153"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/fiscal-a-inicia-tr-mite-para-extraditar-a-carlos-caicedo-desde-espa-a",
+    "titular": "FiscalÃ­a inicia trÃ¡mite para extraditar a Carlos Caicedo desde EspaÃ±a",
+    "fecha_publicacion": "2026-12-15T15:50:00-05:00",
+    "resumen": "La fiscal general, Luz Adriana Camargo, confirmÃ³ que la solicitud para iniciar el proceso de extradiciÃ³n del exgobernador del Magdalena fue radicada ante el Ministerio de Justicia. Caicedo es investigado por presuntos delitos sexuales contra una menor de edad.",
+    "fecha_captura": "2026-12-16T00:01:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dada1928346c909f81dc149a76e82c003b78b0b5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/capturan-en-santa-marta-a-alias-comando-camilo-exjefe-politico-de-los-conquistadores-de-la-sierra/",
+    "titular": "Capturan en Santa Marta a alias ‘Comando Camilo’, exjefe político de Los Conquistadores de la Sierra - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T15:35:05-05:00",
+    "resumen": "César Gustavo Becerra, conocido con el alias de ‘Comando Camilo’, fue capturado al mediodía de este martes en Santa Marta durante un operativo adelantado por",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a3091bf325aba94eb29434e94f667ae6c9cc2a07"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/cuatro-capturados-y-tres-armas-de-fuego-incautadas-en-operativos-en-barranquilla/",
+    "titular": "Cuatro capturados y tres armas de fuego incautadas en operativos en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T15:30:00-05:00",
+    "resumen": "Cuatro personas fueron capturadas y tres armas de fuego quedaron fuera de circulación durante diferentes operativos adelantados por la Policía Metropolitana",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "332c58525c8c10128a982034f1e4c57acbc7cd68"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/atl-ntico-reporta-m-s-de-4-360-millones-en-mercanc-a-incautada-por-contrabando",
+    "titular": "AtlÃ¡ntico reporta mÃ¡s de $4.360 millones en mercancÃ­a incautada por contrabando",
+    "fecha_publicacion": "2026-12-15T15:21:00-05:00",
+    "resumen": "El balance 2024-2026 tambiÃ©n registra 32 capturas, 11.316 visitas de control y un aumento del 21 % en el recaudo del impuesto al consumo.",
+    "fecha_captura": "2026-12-16T00:01:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b9c7697208f7fdf0d3cf9b4baed9c666a2ed47a5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/ejercito-frustra-atentados-contra-la-gobernacion-de-casanare-la-alcaldia-de-yopal-y-una-brigada-militar/",
+    "titular": "Ejército frustra atentados contra la Gobernación de Casanare, la Alcaldía de Yopal y una brigada militar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T15:16:31-05:00",
+    "resumen": "Una operación del Ejército Nacional permitió frustrar un presunto plan terrorista contra tres objetivos institucionales en Casanare: la Gobernación, la",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9db8a08387affa4667c8ebc8853dd569dfd06343"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nuevo-ataque-armado-en-rebolo-dejo-cuatro-heridos-uno-esta-grave",
+    "titular": "Nuevo ataque armado en Rebolo dejó cuatro heridos, uno está grave",
+    "fecha_publicacion": "2026-12-15T15:05:00-05:00",
+    "resumen": "Es el segundo hecho violento en menos de una semana en ese barrio.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/ataque-sicarial-en-el-barrio-galan-de-barranquilla-dejo-un-hombre-muerto-y-otro-herido/",
+    "titular": "Ataque sicarial en el barrio Galán de Barranquilla dejó un hombre muerto y otro herido - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T14:45:29-05:00",
+    "resumen": "Una nueva acción criminal alteró la tranquilidad del barrio Galán, en el sur de Barranquilla, donde un ataque armado registrado durante la tarde de este",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Galán",
+    "estado": "pendiente",
+    "id": "4b28c60499d00b44127d4af0f315cf6cc5d8dbee"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/permiso-de-72-horas-esta-en-la-ley-abogado-de-jaime-saade",
+    "titular": "\"Permiso de 72 horas está en la ley\": abogado de Jaime Saade",
+    "fecha_publicacion": "2026-12-15T14:42:57-05:00",
+    "resumen": "\"Este permiso no vuelve menos grave lo ocurrido. No olvida a Nancy Mestre. No le quita un solo derecho a su familia\", indicó el jurista.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "82061ee532920b7d7cc5ff9cf87aeb112deb8d66"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/ataques-con-drones-contra-estaciones-de-policia-en-valle-del-cauca-generan-alarma-y-obligan-al-cierre-de-la-via-a-buenaventura/",
+    "titular": "Ataques con drones contra estaciones de Policía en Valle del Cauca generan alarma y obligan al cierre de la vía a Buenaventura - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T14:22:38-05:00",
+    "resumen": "Una nueva jornada de violencia sacudió este martes 15 de diciembre al Valle del Cauca, donde varias instalaciones de la Policía fueron blanco de ataques con",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0b25f00f1f70d2cf169e7b0115f7c1561b022034"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/autoridades-confirman-que-son-69-los-heridos-por-atentado-en-inza-cauca",
+    "titular": "Autoridades confirman que son 69 los heridos por atentado en Inzá, Cauca",
+    "fecha_publicacion": "2026-12-15T14:14:00-05:00",
+    "resumen": "Varios fueron trasladados a Popayán y Huila por la gravedad de las heridas.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cd0620b26ea8e7541c163fc6ba650dd7c05a04ee"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/en-la-troncal-del-caribe-motociclista-murio-al-chocar-contra-una-tractomula-estacionada-cerca-de-neguanje/",
+    "titular": "En la Troncal del Caribe: motociclista murió al chocar contra una tractomula estacionada cerca de Neguanje - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T14:11:55-05:00",
+    "resumen": "Un trágico accidente de tránsito cobró la vida de Diego Andrés Mejía Vélez, un hombre de 32 años, oriundo de Bogotá, quien falleció luego de estrellarse en su",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "29ebb443c6c5b45e0808f4a21c3cdc715e91b8f1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-muerto-y-un-herido-dejo-incursion-sicarial-en-el-barrio-galan",
+    "titular": "Un muerto y un herido dejó incursión sicarial en el barrio Galán",
+    "fecha_publicacion": "2026-12-15T14:02:00-05:00",
+    "resumen": "En otro hecho, un hombre resultó herido a bala en Malambo.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Galán",
+    "estado": "pendiente",
+    "id": "639ddbbd492da870ca88c92a0159b1e9749fcbf3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/salario-minimo-en-colombia-subira-101-para-2027-trabajadores-recibiran-hasta-2-222-000-con-auxilio-de-transporte/",
+    "titular": "Salario mínimo en Colombia subirá 10,1 % para 2027: trabajadores recibirán hasta $2.222.000 con auxilio de transporte - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T13:45:43-05:00",
+    "resumen": "El salario mínimo legal mensual vigente en Colombia tendrá un incremento del 10,1 % para 2027, luego de que el Gobierno nacional anunciara un acuerdo entre",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b4b0a7c8301080324950bec10a2b4ef5ae2f5914"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asciende-15-el-numero-de-muertos-en-masacre-en-padilla-cauca",
+    "titular": "Asciende a 15 el número de muertos en masacre en Padilla, Cauca",
+    "fecha_publicacion": "2026-12-15T12:50:33-05:00",
+    "resumen": "Los cuerpos presentan “heridas de arma de fuego\" y también \"lesiones por machete o por armas cortopunzantes”, informó Medicina Legal.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b1be40353065a88b5655bc619e31e5ff13edc086"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/cayo-motociclista-que-transportaba-cocaina-y-tusi-por-las-carreteras-de-bolivar/",
+    "titular": "Cayó motociclista que transportaba cocaína y tusi por las carreteras de Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T12:39:51-05:00",
+    "resumen": "Las carreteras de Bolívar, por donde diariamente transitan cientos de familias, comerciantes y viajeros, también son utilizadas por quienes pretenden",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ebc843a532d5229d7dd21c99c6fc518b77f921bc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/ataques-con-drones-en-jamundi-y-dagua-dejan-al-menos-un-militar-herido-en-el-valle-del-cauca/",
+    "titular": "Ataques con drones en Jamundí y Dagua dejan al menos un militar herido en el Valle del Cauca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T12:39:10-05:00",
+    "resumen": "La violencia contra la Fuerza Pública volvió a encender las alarmas en el suroccidente colombiano. Al menos un militar resultó herido durante un ataque con",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "El Valle",
+    "estado": "pendiente",
+    "id": "5b3c96a18269276620f25e1039a2e68074d6e2db"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/al-menos-un-militar-herido-en-ataque-con-drones-en-zona-rural-de-jamundi",
+    "titular": "Al menos un militar herido en ataque con drones en zona rural de Jamundí",
+    "fecha_publicacion": "2026-12-15T12:27:00-05:00",
+    "resumen": "Aún se presentan hostigamientos contra la Fuerza Pública en el corregimiento de Potrerito.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5ba1ac266151f245d67957a2c14c419c4f6c8cef"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/joven-de-23-anos-fue-asesinado-de-dos-disparos-en-la-cabeza-en-evaristo-sourdis",
+    "titular": "Joven de 23 años fue asesinado de dos disparos en la cabeza en Evaristo Sourdís",
+    "fecha_publicacion": "2026-12-15T12:18:00-05:00",
+    "resumen": "Otra persona resultó herida.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Evaristo Sourdis",
+    "estado": "pendiente",
+    "id": "98a0ced70ed45ec93eff0a34c0b2d7e92d0a53ae"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/explosion-durante-concierto-en-cauca-deja-63-personas-heridas-y-genera-alarma-en-inza/",
+    "titular": "Explosión durante concierto en Cauca deja 63 personas heridas y genera alarma en Inzá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T12:15:59-05:00",
+    "resumen": "Una noche de celebración terminó en tragedia en Inzá, departamento del Cauca, luego de que una fuerte explosión interrumpiera el concierto de cierre de las",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ebdd568c9adce0d4fe31dbe8b5d5989213de593a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/corte-suprema-llama-a-juicio-al-senador-david-barguil-por-presuntas-irregularidades-en-contrato-de-3-740-millones/",
+    "titular": "Corte Suprema llama a juicio al senador David Barguil por presuntas irregularidades en contrato de $3.740 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T11:54:05-05:00",
+    "resumen": "El proceso está relacionado con un convenio para financiar obras de pavimentación en el municipio de Galeras, Sucre, durante 2017 y 2018. El contrato",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "464f94af52ee6c770db2eec540c731aaf7ae6bd4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-decomiso-495-botellas-de-licor-adulterado-en-galapa-2-capturados",
+    "titular": "Policía decomisó 495 botellas de licor adulterado en Galapa: 2 capturados",
+    "fecha_publicacion": "2026-12-15T11:53:00-05:00",
+    "resumen": "En el barrio La Florida.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Galapa",
+    "barrio": "La Florida",
+    "estado": "pendiente",
+    "id": "c83b375b36fdd9bc8b7b61e40614c399853a7efd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/capturan-a-gerente-del-dps-en-uraba-y-a-su-esposo-por-investigacion-de-lavado-de-303-000-millones/",
+    "titular": "Capturan a gerente del DPS en Urabá y a su esposo por investigación de lavado de $303.000 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T11:39:04-05:00",
+    "resumen": "Mariluz Montoya Tovar, quien se desempeñaba como gerente regional del Departamento para la Prosperidad Social (DPS) en Urabá, fue capturada junto a su esposo,",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "65513e87201d763aad06b0414d1099bf399611c9"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/gobierno-ofrece-4-000-millones-por-alias-el-cura-cabecilla-del-clan-del-golfo",
+    "titular": "Gobierno ofrece $4.000 millones por alias âEl Curaâ, cabecilla del Clan del Golfo",
+    "fecha_publicacion": "2026-12-15T11:23:00-05:00",
+    "resumen": "Elkin Casarrubia Posada, conocido como alias âJoaquÃ­nâ o âEl Curaâ, es seÃ±alado como el tercer cabecilla de esta organizaciÃ³n criminal. La recompensa busca obtener informaciÃ³n que permita ubicarlo y lograr su captura.",
+    "fecha_captura": "2026-12-16T00:01:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0cc1315a3ed24b1fb97e823d3bded549f5be8d95"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mami-me-duele-la-cabeza-y-la-barriga-lo-que-alcanzo-decir-el-nino-fallecido-por-consumo",
+    "titular": "\"Mami me duele la cabeza y la barriga\": lo que alcanzó a decir el niño fallecido por consumo de pólvora",
+    "fecha_publicacion": "2026-12-15T11:18:00-05:00",
+    "resumen": "El menor de 8 años residía con su familia en el barrio Los Cusules de Soledad.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Los Cusules",
+    "estado": "pendiente",
+    "id": "895b28323e40319e392f5ad870c91b4905bbec03"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/ataque-a-bala-en-evaristo-sourdis-dej-un-joven-muerto-y-otro-herido",
+    "titular": "Ataque a bala en Evaristo Sourdis dejÃ³ un joven muerto y otro herido",
+    "fecha_publicacion": "2026-12-15T11:01:00-05:00",
+    "resumen": "La vÃ­ctima fue identificada como Luis Carlos MÃ©ndez Altamar, de 23 aÃ±os. SegÃºn informaciÃ³n preliminar, habrÃ­a recibido amenazas tras una riÃ±a durante un baile de pickup el dÃ­a anterior.",
+    "fecha_captura": "2026-12-16T00:01:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": "Evaristo Sourdis",
+    "estado": "pendiente",
+    "id": "8ed2523850ea5544ca8cb2d5620cff6159890461"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/el-mejor-amigo-del-hombre-tambien-merece-una-navidad-feliz/",
+    "titular": "El mejor amigo del hombre también merece una Navidad feliz - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T10:31:57-05:00",
+    "resumen": "No saben de calendarios, desconocen el significado de la Navidad y tampoco esperan regalos debajo de un árbol iluminado. Su mayor felicidad consiste en",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "db413fab030b8976ce5ac8debe04d8ff32b67ad5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/dos-capturados-y-490-botellas-de-licor-adulterado-incautadas-en-galapa/",
+    "titular": "Dos capturados y 490 botellas de licor adulterado incautadas en Galapa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T10:30:04-05:00",
+    "resumen": "Los procedimientos se realizaron mediante dos allanamientos en el barrio La Florida. Las autoridades encontraron maquinaria, tapas, sellos de seguridad y",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Galapa",
+    "barrio": "La Florida",
+    "estado": "pendiente",
+    "id": "f8c61e2edbe0935affdd41a3c84e04296c71662f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/huyeron-en-moto-y-dejaron-abandonadas-91-dosis-de-bazuco-en-norosi/",
+    "titular": "Huyeron en moto y dejaron abandonadas 91 dosis de bazuco en Norosí - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T10:21:45-05:00",
+    "resumen": "La presencia de una patrulla de la Policía Nacional les cambió los planes a dos presuntos delincuentes que se movilizaban en una motocicleta por las calles de",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4aa5931557363db0dfaef550f2bcdcd28e6e50db"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/de-la-espriella-confirma-que-ataque-en-inza-fue-perpetrado-con-drones",
+    "titular": "De La Espriella confirma que ataque en Inzá fue perpetrado con drones",
+    "fecha_publicacion": "2026-12-15T10:03:42-05:00",
+    "resumen": "\"Atacar a familias y civiles inocentes es la mayor expresión de cobardía\", expresó.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d1c4361060f84be8c2c6bbbb008a43a21d49b94c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-villa-carmen-ii-dejo-un-hombre-muerto-y-una-mujer-herida",
+    "titular": "Ataque sicarial en Villa Carmen II dejó un hombre muerto y una mujer herida",
+    "fecha_publicacion": "2026-12-15T09:52:34-05:00",
+    "resumen": "Estaban dentro de una vivienda.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ef02356f9cddd541f585b7dff07e7a9c4cd5b65a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nina-de-11-anos-fallecio-7-dias-despues-de-un-ataque-contra-su-familia-en-el-centro",
+    "titular": "Niña de 11 años falleció 7 días después de un ataque contra su familia en el Centro",
+    "fecha_publicacion": "2026-12-15T09:18:35-05:00",
+    "resumen": "La menor recibió un disparo en la cabeza. Dos de sus familiares están heridos.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "781b32802a24d04aaf9da79e92894c14c00a1fe5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/asesinan-al-influencer-el-seras-durante-una-transmision-en-directo-en-mexico/",
+    "titular": "Asesinan al influencer ‘El Seras’ durante una transmisión en directo en México - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T08:55:47-05:00",
+    "resumen": "El creador de contenido conocido como ‘El Seras’ fue asesinado mientras realizaba una transmisión en directo en el estado de Guanajuato, México. El homicidio",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4df0b60c618712c6bf11c657a45283cb2ee13439"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/no-sabemos-si-fue-contra-la-poblacion-civil-o-contra-mi-alcalde-de-inza-estaba-en-el",
+    "titular": "\"No sabemos si fue contra la población civil o contra mí\": Alcalde de Inzá estaba en el sitio del atentado",
+    "fecha_publicacion": "2026-12-15T08:24:30-05:00",
+    "resumen": "El ataque dejó más de 50 heridos.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9a79a644f704c53c57adf716a7427b0c428c1014"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentado-con-explosivos-durante-concierto-en-inza-cauca-mas-de-50-heridos",
+    "titular": "Atentado con explosivos durante concierto en Inzá, Cauca: más de 50 heridos",
+    "fecha_publicacion": "2026-12-15T06:40:41-05:00",
+    "resumen": "El terrorismo sigue azotando al país.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "394ae587d468da95143ab4bd233e7204c0069479"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/15/asesinan-a-dos-hombres-en-la-via-hatillo-de-loba-san-miguel-les-dejaron-un-cartel-con-un-mensaje/",
+    "titular": "Asesinan a dos hombres en la vía Hatillo de Loba-San Miguel: les dejaron un cartel con un mensaje - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-15T06:19:37-05:00",
+    "resumen": "Las víctimas se movilizaban en motocicleta y, de acuerdo con la información conocida, a uno de los cuerpos le dejaron un cartón con la inscripción “Por",
+    "fecha_captura": "2026-12-15T23:57:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "080ada299d02f8f9eda80f2113ad2dacc62b3199"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/14/de-la-espriella-endurece-su-discurso-austeridad-soberania-maritima-y-seguridad-en-el-centro-de-su-gobierno/",
     "titular": "De La Espriella endurece su discurso: austeridad, soberanía marítima y seguridad en el centro de su Gobierno - Diario La Libertad.",
     "fecha_publicacion": "2026-12-14T22:23:40-05:00",
@@ -671,6 +1325,22 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "2a2f1baac110c78dd4d93f6e1ea58d051d518db5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/masacre-en-el-municipio-de-padilla-cauca-al-menos-13-personas-asesinadas",
+    "titular": "Masacre en el municipio de Padilla, Cauca: al menos 13 personas asesinadas",
+    "fecha_publicacion": "2026-12-14T06:20:27-05:00",
+    "resumen": "Secretario de Gobierno municipal habla de al menos 9 heridos.",
+    "fecha_captura": "2026-12-15T23:56:09-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3f9d16e60724e0c0350c11a454919e3033fa5414"
   },
   {
     "medio": "Diario La Libertad",
