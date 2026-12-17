@@ -1,5 +1,65 @@
 [
   {
+    "caso_id": "92d0b0e97e01",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-17",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "c84137b3b0c6e6b9d4f28d046c0ef67eb2c5a2cc"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/atentado-con-explosivo-contra-patrulla-del-ejercito-deja-un-muerto-y-al-menos-tres",
+        "titular": "Atentado con explosivo contra patrulla del Ejército deja un muerto y al menos tres heridos, en Yumbo",
+        "nota": "c84137b3b0c6e6b9d4f28d046c0ef67eb2c5a2cc"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "5e3818e5fc7c",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones",
+      "amenazas"
+    ],
+    "fecha": "2026-12-17",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "5ca75fff1223685014f8d3ea35c342088dceca57"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/barranquilla-activa-nueve-estrategias-para-proteger-a-funcionarios-del-inpec-y-sus-familias",
+        "titular": "Barranquilla activa nueve estrategias para proteger a funcionarios del INPEC y sus familias",
+        "nota": "5ca75fff1223685014f8d3ea35c342088dceca57"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "f04af643cf3e",
     "tipo": "homicidio",
     "tipos": [
@@ -131,6 +191,67 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3a6c92270cb2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": null,
+    "barrio": "Ciudad Cortissoz",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8e5241c163f87ed67713bd8acad4879aa9ec15d8"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-ciudad-cortissoz-un-muerto-y-un-herido",
+        "titular": "Ataque sicarial en el barrio Ciudad Cortissoz: un muerto y un herido",
+        "nota": "8e5241c163f87ed67713bd8acad4879aa9ec15d8"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b73b95dfcd61"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "2153137a386a",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-16",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "39fef965ed418eb986ee4b413f09c02ad6f95bac"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/carcel-para-quinto-implicado-en-atentado-contra-de-la-espriella-en-pasto",
+        "titular": "Cárcel para quinto implicado en atentado contra De La Espriella, en Pasto",
+        "nota": "39fef965ed418eb986ee4b413f09c02ad6f95bac"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "04611f57e546",
@@ -276,7 +397,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Soledad",
+    "municipio": "Malambo",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -323,11 +444,12 @@
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
+      "3a6c92270cb2",
       "48bbabe4a047"
     ],
     "varios_hechos": true,
-    "lat": 10.91463,
-    "lon": -74.79982,
+    "lat": 10.84818,
+    "lon": -74.77769,
     "confianza_ubicacion": "alta"
   },
   {

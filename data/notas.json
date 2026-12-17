@@ -1,5 +1,270 @@
 [
   {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/barranquilla-activa-nueve-estrategias-para-proteger-a-funcionarios-del-inpec-y-sus-familias",
+    "titular": "Barranquilla activa nueve estrategias para proteger a funcionarios del INPEC y sus familias",
+    "fecha_publicacion": "2026-12-17T11:46:00-05:00",
+    "resumen": "Ante los recientes atentados y amenazas contra funcionarios del Instituto Nacional Penitenciario y Carcelario (INPEC).",
+    "fecha_captura": "2026-12-17T12:06:30-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "amenazas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5ca75fff1223685014f8d3ea35c342088dceca57"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/hallan-en-polonuevo-el-cuerpo-de-un-hombre-que-hab-a-desaparecido-en-sabanalarga",
+    "titular": "Hallan en Polonuevo el cuerpo de un hombre que habÃ­a desaparecido en Sabanalarga",
+    "fecha_publicacion": "2026-12-17T11:31:00-05:00",
+    "resumen": "El cuerpo sin vida de un hombre que habÃ­a sido reportado como desaparecido por sus familiares fue encontrado en una zona rural del municipio de Polonuevo, AtlÃ¡ntico. Las autoridades adelantan las investigaciones para esclarecer las circunstancias de su muerte.",
+    "fecha_captura": "2026-12-17T12:06:30-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ebd4112911512a5e2a6d7100db9622b62da1de0a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/atentado-con-explosivos-contra-patrulla-del-ejercito-deja-un-soldado-muerto-y-tres-heridos-en-yumbo/",
+    "titular": "Atentado con explosivos contra patrulla del Ejército deja un soldado muerto y tres heridos en Yumbo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T11:16:32-05:00",
+    "resumen": "Un soldado murió y otros tres resultaron heridos tras un atentado con explosivos contra una patrulla del Ejército en Yumbo, Valle del Cauca, durante la mañana",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c39c2f50c827b57c6a2564a3d10e528e724a4f56"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentado-con-explosivo-contra-patrulla-del-ejercito-deja-un-muerto-y-al-menos-tres",
+    "titular": "Atentado con explosivo contra patrulla del Ejército deja un muerto y al menos tres heridos, en Yumbo",
+    "fecha_publicacion": "2026-12-17T10:50:00-05:00",
+    "resumen": "Denuncian que hay más explosiones en el sector.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c84137b3b0c6e6b9d4f28d046c0ef67eb2c5a2cc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/capturan-a-cuatro-funcionarios-de-sincelejo-junto-al-alcalde-yahir-acuna/",
+    "titular": "Capturan a cuatro funcionarios de Sincelejo junto al alcalde Yahir Acuña - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T10:45:26-05:00",
+    "resumen": "Los otros capturados fueron identificados como Lenan Jisell Díaz Iguarán, exsecretaria de Gobierno y actual secretaria de Hacienda; Juan Carlos Guzmán",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "952d9c7c8f26467d2567f21acd9f26e37e657cfd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/uso-de-polvora-podria-traerle-problemas-legales-policia-bolivar-advierte-a-padres-de-familia/",
+    "titular": "Uso de pólvora podría traerle problemas legales: Policía Bolívar advierte a padres de familia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T10:35:38-05:00",
+    "resumen": "Una celebración que debería estar llena de abrazos, sonrisas y encuentros familiares puede terminar en la sala de urgencias de un hospital por una decisión",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d1b28dfaac4a257cdabafa51f32594fbf6b9c81a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/hijo-de-carla-figueroa-asegura-que-su-madre-sufre-convulsiones-y-pide-atencion-medica/",
+    "titular": "Hijo de Carla Figueroa asegura que su madre sufre convulsiones y pide atención médica - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T10:15:37-05:00",
+    "resumen": "A través de un comunicado, el joven defendió la inocencia de Figueroa y sostuvo que ella habría sido involucrada en la investigación por haber arrendado una",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ead95f3dd9273683d46f02149e263f944197775a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/llegamos-para-hacer-posible-lo-imposible-rector-leyton-barrios-al-poner-en-servicio-el-sistema-de-acceso-a-la-universidad-del-atlantico/",
+    "titular": "“Llegamos para hacer posible lo imposible”: rector Leyton Barrios al poner en servicio el sistema de acceso a la universidad del Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T09:11:32-05:00",
+    "resumen": "En el marco de su compromiso con la seguridad y la modernización de la infraestructura institucional, el rector de la Universidad del Atlántico, Leyton",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "35a086cfbd2ceadd6746ea251f1b4fb8449e316e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/el-gaula-se-tomo-el-comercio-de-bolivar-para-prevenir-la-extorsion-en-navidad/",
+    "titular": "El GAULA se tomó el comercio de Bolívar para prevenir la extorsión en Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T08:49:34-05:00",
+    "resumen": "Entre vitrinas adornadas, establecimientos concurridos y comerciantes que esperan aumentar sus ventas durante esta temporada, los uniformados del GAULA del",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "842cb031a20574bcadd351d28458af407e6a979b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-ofrece-recompensa-de-4000-millones-por-alias-gabino-cabecilla-del-eln",
+    "titular": "Gobierno ofrece recompensa de $4.000 millones por alias 'Gabino', cabecilla del ELN",
+    "fecha_publicacion": "2026-12-17T08:42:29-05:00",
+    "resumen": "Llegó a convertirse en el máximo comandante de esa guerrilla en 1998, tras la muerte del sacerdote español Manuel Pérez, conocido como El Cura Pérez.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f5d0441df895e9d2e5cca12a0fdc97c9216142b0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/fiscalia-alerta-por-bandas-que-usan-apps-de-citas-para-drogar-y-robar-en-medellin/",
+    "titular": "Fiscalía alerta por bandas que usan apps de citas para drogar y robar en Medellín - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T06:11:53-05:00",
+    "resumen": "Las víctimas serían principalmente extranjeros y personas de la población LGBTIQ+. Un caso investigado involucra el robo de cerca de $3.000 millones en",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "32e266df5253c69106ea1b4a59ec678dc540ded7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/juzgado-anuncia-fallo-absolutorio-a-favor-de-dos-procesados-por-homicidio-del-fundador-de-surtifruver/",
+    "titular": "Juzgado anuncia fallo absolutorio a favor de dos procesados por homicidio del fundador de Surtifruver - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T22:07:58-05:00",
+    "resumen": "El Juzgado 16 Penal del Circuito con Función de Conocimiento de Bogotá anunció este miércoles 16 de diciembre de 2026 un sentido de fallo absolutorio en",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b80cda4a94c8fd5f1765b258d91ee16c19f32adb"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/con-yahir-acuna-fueron-capturados-otros-cuatro-funcionarios-de-la-alcaldia-de-sincelejo",
+    "titular": "Con Yahir Acuña fueron capturados otros cuatro funcionarios de la Alcaldía de Sincelejo",
+    "fecha_publicacion": "2026-12-16T20:13:05-05:00",
+    "resumen": "La investigación se inició en el primer semestre de 2025.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e19fd7eaa7ccb5dfd0f57960f4c614bc2424cbe4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-ciudad-cortissoz-un-muerto-y-un-herido",
+    "titular": "Ataque sicarial en el barrio Ciudad Cortissoz: un muerto y un herido",
+    "fecha_publicacion": "2026-12-16T16:43:00-05:00",
+    "resumen": "Es el crimen número 50 en lo que va de diciembre en el Atlántico.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Ciudad Cortissoz",
+    "estado": "pendiente",
+    "id": "8e5241c163f87ed67713bd8acad4879aa9ec15d8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/16/hallan-sin-vida-a-luis-eduardo-campuzano-dentro-de-una-vivienda-en-fundacion/",
+    "titular": "Hallan sin vida a Luis Eduardo Campuzano dentro de una vivienda en Fundación - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-16T16:39:09-05:00",
+    "resumen": "Un hecho que generó conmoción entre los habitantes del barrio San José, en Fundación, Magdalena, se registró este miércoles al mediodía, luego de que Luis",
+    "fecha_captura": "2026-12-17T12:04:36-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "San José",
+    "estado": "pendiente",
+    "id": "4391e2a6d11d8f037b8ca1170f95e6f99f04a95e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/edificio-del-antiguo-das-donde-funciona-una-sede-de-la-fiscalia-sin-energia-desde-hace-2",
+    "titular": "Edificio del antiguo DAS, donde funciona una sede de la Fiscalía, sin energía desde hace 2 meses",
+    "fecha_publicacion": "2026-12-16T16:29:00-05:00",
+    "resumen": "En la calle 54, entre carreras 41 y 43.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "11ad56e6d78679f0c410ae7355646526f199c58e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/carcel-para-quinto-implicado-en-atentado-contra-de-la-espriella-en-pasto",
+    "titular": "Cárcel para quinto implicado en atentado contra De La Espriella, en Pasto",
+    "fecha_publicacion": "2026-12-16T16:06:00-05:00",
+    "resumen": "Benavides Figueroa haría parte de la columna móvil 'Urías Rondón' del autodenominado frente Franco Benavides de las disidencias de las FARC.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "39fef965ed418eb986ee4b413f09c02ad6f95bac"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-al-alcalde-de-sincelejo-yahir-acuna-por-presunta-corrupcion-en-contratacion",
+    "titular": "Capturan al alcalde de Sincelejo, Yahir Acuña, por presunta corrupción en contratación",
+    "fecha_publicacion": "2026-12-16T15:20:00-05:00",
+    "resumen": "En octubre pasado el alcalde mantuvo un choque con el Presidente Abelardo De La Espriella, quien lo señaló de presuntos hechos de corrupción.",
+    "fecha_captura": "2026-12-17T12:04:00-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "92fb91d40e3e5f9adeeb26f81c4e3cadc4bb8967"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/capturan-al-alcalde-de-sincelejo-yahir-acuna-por-presuntas-irregularidades-en-contratos-con-el-cuerpo-de-bomberos/",
     "titular": "Capturan al alcalde de Sincelejo, Yahir Acuña, por presuntas irregularidades en contratos con el cuerpo de bomberos",
