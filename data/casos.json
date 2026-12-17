@@ -397,7 +397,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Malambo",
+    "municipio": "Soledad",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -448,8 +448,8 @@
       "48bbabe4a047"
     ],
     "varios_hechos": true,
-    "lat": 10.84818,
-    "lon": -74.77769,
+    "lat": 10.91463,
+    "lon": -74.79982,
     "confianza_ubicacion": "alta"
   },
   {
