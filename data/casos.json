@@ -24,9 +24,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.8559,
+    "lon": -74.78627,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "92d0b0e97e01",
@@ -466,7 +466,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Barranquilla",
+    "municipio": "Malambo",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -525,9 +525,9 @@
       "48bbabe4a047"
     ],
     "varios_hechos": true,
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.84818,
+    "lon": -74.77769,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "b51b5d25941b",

@@ -138,6 +138,11 @@
     "nombre_osm": "Pacho Galán, Carrera 16, Villa Estadio, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
   },
   "industrial via 40|Barranquilla": null,
+  "juan xxiii|Malambo": {
+    "lat": 10.8559,
+    "lon": -74.78627,
+    "nombre_osm": "Juan XXIII, El Concorde, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
   "la chinita|Barranquilla": {
     "lat": 10.95193,
     "lon": -74.77085,
