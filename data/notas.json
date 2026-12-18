@@ -1,5 +1,617 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/senado-aprueba-sobretasa-de-2525-por-kilovatio-hora-que-terminaria-encareciendo-los-recibos-de-energia/",
+    "titular": "Senado aprueba sobretasa de $25,25 por kilovatio hora que terminaría encareciendo los recibos de energía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T11:28:58-05:00",
+    "resumen": "La reducción fue planteada por el senador Juan Espinal, del Centro Democrático. Según el articulado aprobado, la medida comenzaría a aplicarse el 1.º de julio",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8742eae7301b723c28c91d453df534a143bb53f5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/cayo-presunto-homicida-en-malambo-intentaba-escapar-en-una-motocicleta/",
+    "titular": "Cayó presunto homicida en Malambo: intentaba escapar en una motocicleta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T10:50:09-05:00",
+    "resumen": "La Policía Nacional, mediante una rápida reacción de las unidades de vigilancia, logró la captura de un hombre de nacionalidad extranjera, señalado de ser el",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1a45349a204152282e95a4567734f913f1badc8b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuentes-en-moto-en-zona-prohibida-de-parrillero-atracaron-pareja-en-la-calle-99",
+    "titular": "Delincuentes en moto, en zona prohibida de parrillero, atracaron a pareja en la calle 99",
+    "fecha_publicacion": "2026-12-18T10:48:00-05:00",
+    "resumen": "El hecho ocurrió a la altura de la carrera 58.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "50c52caffb55133f8b884ce404dddc02281a27e7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/reaccion-policial-permitio-capturar-en-malambo-a-presunto-homicida-cuando-intentaba-escapar-en-motocicleta/",
+    "titular": "Reacción policial permitió capturar en Malambo a presunto homicida cuando intentaba escapar en motocicleta",
+    "fecha_publicacion": "2026-12-18T10:11:53-05:00",
+    "resumen": "El procedimiento permitió la incautación de un arma de fuego y una motocicleta que habría sido utilizada presuntamente para cometer el hecho criminal. Un homicidio ocurrido en el barrio Juan XXIII, de Malambo, Atlántico, terminó con la captura de un presunto responsable gracias a la rápida…",
+    "fecha_captura": "2026-12-18T11:42:29-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "captura"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Juan XXIII",
+    "estado": "pendiente",
+    "id": "0a2f724ee08ad1565a1a08609db21cfa6f1b2857"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/hombre-baleado-en-el-norte-de-barranquilla-hab-a-sido-capturado-por-tr-fico-internacional-de-armas",
+    "titular": "Hombre baleado en el norte de Barranquilla habÃ­a sido capturado por trÃ¡fico internacional de armas",
+    "fecha_publicacion": "2026-12-18T10:10:00-05:00",
+    "resumen": "Las autoridades identificaron al hombre que resultÃ³ gravemente herido durante un ataque armado registrado en la noche del jueves 17 de diciembre, en el norte de Barranquilla.",
+    "fecha_captura": "2026-12-18T11:42:29-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c6fdbb9a28aad091af4084ac5c49df5ab58874f2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-renacer-dejo-un-muerto-y-tres-heridos",
+    "titular": "Ataque sicarial en el barrio Renacer dejó un muerto y tres heridos",
+    "fecha_publicacion": "2026-12-18T09:48:48-05:00",
+    "resumen": "El atentado a bala fue perpetrado por dos sicarios en moto.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Renacer",
+    "estado": "pendiente",
+    "id": "1ae57890e6bb6ad6513e8a9c89cf7b2674521bd2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/fiscal-abatio-a-presunto-ladron-durante-intento-de-atraco-en-bogota/",
+    "titular": "Fiscal abatió a presunto ladrón durante intento de atraco en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T09:13:13-05:00",
+    "resumen": "De acuerdo con la información preliminar de las autoridades, el funcionario acababa de retirar dinero de una sucursal de Bancolombia cuando fue interceptado",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "45c55bd204f5e68ea5e11039b16c82830d1d14d4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/atentado-en-magangue-dejo-una-victima-mortal-en-el-sector-de-maracana/",
+    "titular": "Atentado en Magangué dejó una víctima mortal en el sector de Maracaná - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T08:30:45-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró durante la noche del jueves 17 de diciembre en Magangué, Bolívar. Un atentado ocurrido en el sector de Maracaná dejó",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "faf6bbea1966c1b83bb5bb60af53267c52d4d863"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/terror-en-el-centro-de-bogota-ataque-con-granada-dejo-un-muerto-y-cuatro-heridos/",
+    "titular": "Terror en el centro de Bogotá: ataque con granada dejó un muerto y cuatro heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T08:27:35-05:00",
+    "resumen": "Según el comandante de la Policía Metropolitana, brigadier general Giovanni Cristancho Zambrano, dos hombres que se movilizaban en una motocicleta arrojaron",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "38f7c16e7d478604c2ed54b2df39eee1108caf1b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/senado-aprueba-reforma-tributaria-de-de-la-espriella-con-nuevos-impuestos-y-cobros/",
+    "titular": "Senado aprueba reforma tributaria de De La Espriella con nuevos impuestos y cobros - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T08:23:48-05:00",
+    "resumen": "La ponencia sometida a consideración de los senadores contenía 161 artículos. De ese total, fueron aprobados 148, 42 con cambios; se eliminaron 13 y se",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dba6bb4e9e034ae5412f56f6f364508cb06e3dd3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/frenan-arresto-de-24-horas-contra-la-ministra-de-minas-por-decision-de-la-jep/",
+    "titular": "Frenan arresto de 24 horas contra la ministra de Minas por decisión de la JEP - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T08:21:41-05:00",
+    "resumen": "La orden de arresto contra la ministra de Minas y Energía, María Nohemí Arboleda, quedó suspendida provisionalmente luego de que la Sección de Revisión de la",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9173d1295d7e1a113495589cf245608a7a6604e4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentado-con-granada-dejo-un-muerto-y-cuatro-heridos-en-bogota",
+    "titular": "Atentado con granada dejó un muerto y cuatro heridos en Bogotá",
+    "fecha_publicacion": "2026-12-18T06:52:20-05:00",
+    "resumen": "Dos hombres que se desplazaban en una motocicleta lanzaron el artefacto contra una vivienda en el barrio Las Cruces.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Las Cruces",
+    "estado": "pendiente",
+    "id": "8ddcbff0631184c525445fdc5d6b510948dfc45d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/herido-en-atentado-en-el-norte-de-barranquilla-habia-sido-capturado-por-trafico-de-armas/",
+    "titular": "Herido en atentado en el norte de Barranquilla había sido capturado por tráfico de armas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T06:49:43-05:00",
+    "resumen": "César Enrique Guilhurt Reyes, uno de los hombres que resultó herido en el atentado sicarial registrado la noche de este jueves en el norte de Barranquilla,",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b201f75f6b520097a3b7706505d493b579962523"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/desmantelan-laboratorio-del-eln-con-capacidad-para-producir-dos-toneladas-de-cocaina-al-mes/",
+    "titular": "Desmantelan laboratorio del ELN con capacidad para producir dos toneladas de cocaína al mes - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T06:21:42-05:00",
+    "resumen": "El operativo fue realizado por la Dirección de Antinarcóticos de la Policía Nacional mediante la Estrategia Esmeralda. De acuerdo con el reporte oficial, la",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9d8066b2fc4b3e1ad71bd1e777c7ef5374322432"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/golpe-a-cuatro-estructuras-criminales-47-capturados-en-barranquilla-y-soledad/",
+    "titular": "Golpe a cuatro estructuras criminales: 47 capturados en Barranquilla y Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T06:04:30-05:00",
+    "resumen": "Una operación conjunta de la Policía, el Ejército y la Fiscalía dejó 47 personas capturadas y permitió intervenir presuntas redes del Clan del Golfo, Los",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "476dd15a82092c68443611dd674939a721fd324b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/legalizan-captura-de-yahir-acuna-alcalde-de-sincelejo-sigue-bajo-investigacion/",
+    "titular": "Legalizan captura de Yahir Acuña: alcalde de Sincelejo sigue bajo investigación - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T22:11:32-05:00",
+    "resumen": "Por ahora, la decisión de la juez no establece que Yahir Acuña deba permanecer detenido preventivamente durante todo el proceso. La definición sobre una",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ff10f71bb71e334e34e3696e60ad39d991e82885"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-herido-en-la-95-habia-sido-capturado-en-2021-como-presunto-zar-del-trafico-de",
+    "titular": "Hombre herido en la 95 había sido capturado en 2021 como presunto zar del tráfico de armas",
+    "fecha_publicacion": "2026-12-17T21:44:30-05:00",
+    "resumen": "César Enrique Guilhurt Reyes, introducía armas al país desde los Estados Unidos.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3de39dacfe14bcadc9e7b1ac9857e678f95d7cdc"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/video-prueba-reina-de-fiscalia-contra-imputado-por-crimen-de-joven-en-ciudadela-20-de",
+    "titular": "Video, prueba reina de Fiscalía contra imputado por crimen de joven en Ciudadela 20 de Julio",
+    "fecha_publicacion": "2026-12-17T21:39:00-05:00",
+    "resumen": "El confeso homicida aceptó los cargos y fue enviado a la cárcel.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8cf8a280aa5561a5c08d3f8f06c24d31e1e107f9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/de-la-espriella-anuncia-ofensiva-economica-contra-el-clan-del-golfo-bienes-por-700-000-millones-afectados/",
+    "titular": "De La Espriella anuncia ofensiva económica contra el Clan del Golfo: bienes por $700.000 millones afectados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T21:34:23-05:00",
+    "resumen": "“Al Clan del Golfo le vamos a quitar hasta el último peso”. Con esta declaración, el presidente Abelardo De La Espriella destacó los resultados de la",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e11f8e6dd83bc3530ec413793f935e68b5ec8d9c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/ataque-sicarial-en-el-norte-de-barranquilla-hombre-herido-tenia-antecedentes-judiciales/",
+    "titular": "Ataque sicarial en el norte de Barranquilla: hombre herido tenía antecedentes judiciales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T21:13:11-05:00",
+    "resumen": "Un atentado a bala registrado durante la tarde de este jueves 17 de diciembre en el norte de Barranquilla dejó herido a César Enrique Guihur Reyes, según la",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bafb36a2a6c1f70d1328d99d2101f4f9ca783807"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/la-graduacion-que-termino-en-tragedia-murio-joven-accidentada-en-moto-en-el-cesar/",
+    "titular": "La graduación que terminó en tragedia: murió joven accidentada en moto en el Cesar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T20:56:18-05:00",
+    "resumen": "La ilusión de celebrar uno de los logros más importantes de su vida terminó convertida en una dolorosa tragedia para la familia de Daniela Andrea Navarro",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "61a25d2d0cb41db7fa59bd95646b4549977b477e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/mato-a-su-madre-por-un-subsidio-condenado-a-22-anos-de-carcel/",
+    "titular": "Mató a su madre por un subsidio: condenado a 22 años de cárcel - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T20:17:39-05:00",
+    "resumen": "Francisco Javier Meza Guerrero fue condenado a 22 años y seis meses de prisión por asesinar a puñaladas a su madre, Alba Rubiela Guerrero Angulo, en Magangué,",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fad179af2b841bd483c7d925b8547938b1733545"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentan-bala-contra-ocupante-de-una-camioneta-en-el-norte-de-barranquilla",
+    "titular": "Atentan a bala contra ocupante de una camioneta en el norte de Barranquilla",
+    "fecha_publicacion": "2026-12-17T19:46:53-05:00",
+    "resumen": "En la Carrera 46 con la calle 95.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3b10badb6b01afaf72e0f93fd3349dea86f72d42"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/golpe-de-641-000-millones-a-las-finanzas-del-clan-del-golfo-cinco-capturados/",
+    "titular": "Golpe de $641.000 millones a las finanzas del Clan del Golfo: cinco capturados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T19:22:04-05:00",
+    "resumen": "Un importante golpe contra las estructuras financieras vinculadas al narcotráfico y al Clan del Golfo fue anunciado por el presidente Abelardo De La",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "76ef241f0ca25d58aaa0be5f14d435d798f92bf1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/sandra-ramirez-reaparece-y-niega-haberse-fugado-de-colombia/",
+    "titular": "Sandra Ramírez reaparece y niega haberse fugado de Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T19:17:53-05:00",
+    "resumen": "Después de varios días de incertidumbre sobre su paradero, la exintegrante de las antiguas Farc y exsenadora Sandra Ramírez reapareció públicamente este",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d47c6b1570ddafde8b547e43e5ba18102da6d6f0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/jep-confirma-arresto-de-un-dia-contra-la-ministra-de-minas/",
+    "titular": "JEP confirma arresto de un día contra la ministra de Minas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T19:03:59-05:00",
+    "resumen": "María Nohemí Arboleda deberá cumplir un día de arresto inconmutable en una estación de Policía de Bogotá. La jurisdicción rechazó los recursos presentados por",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b0b523d273fe3d92dc4d00d97727d59ca36cb753"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/fiscalia-va-tras-los-bienes-de-papa-pitufo-allanamientos-por-extincion-de-dominio/",
+    "titular": "Fiscalía va tras los bienes de ‘Papá Pitufo’: allanamientos por extinción de dominio - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T18:50:44-05:00",
+    "resumen": "La Fiscalía General de la Nación adelanta diligencias de allanamiento y registro sobre propiedades relacionadas con Diego Marín Buitrago, conocido como ‘Papá",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "92ec9c5a709ada5066aa98aa393235ed988a78cb"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/jep-confirmo-sancion-de-un-dia-de-arresto-contra-la-ministra-de-minas-y-energia",
+    "titular": "JEP confirmó sanción de un día de arresto contra la ministra de Minas y Energía",
+    "fecha_publicacion": "2026-12-17T18:50:00-05:00",
+    "resumen": "Ordenó a la Policía Metropolitana de Bogotá cumplir la medida en un plazo máximo de tres días.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "79fe7a9fc06005500283b61018c4a257cb2f10dd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/ejercito-desmantela-fabrica-clandestina-de-drones-explosivos-en-el-sur-de-bolivar/",
+    "titular": "Ejército desmantela fábrica clandestina de drones explosivos en el sur de Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T17:49:00-05:00",
+    "resumen": "Un importante complejo clandestino para la fabricación de drones y elementos explosivos fue desmantelado por el Ejército Nacional en el municipio de Morales,",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b3c915dec7042eff421947decbf4f693b70bbfc6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/megaoperativo-contra-cuatro-estructuras-criminales-deja-47-capturados-en-barranquilla-y-el-area-metropolitana/",
+    "titular": "Megaoperativo contra cuatro estructuras criminales deja 47 capturados en Barranquilla y el área metropolitana - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T17:29:37-05:00",
+    "resumen": "Un total de 47 personas fueron capturadas durante un amplio operativo de seguridad desplegado por la Policía Nacional en Barranquilla y municipios de su área",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fd17ad6ea08954bef66c1908391fc0b7ce0941a8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ejercito-destruyo-una-fabrica-para-la-elaboracion-de-drones-en-morales-sur-de-bolivar",
+    "titular": "Ejército destruyó una fábrica para la elaboración de drones en Morales, sur de Bolívar",
+    "fecha_publicacion": "2026-12-17T17:15:00-05:00",
+    "resumen": "Al parecer, el laboratorio sería obra de una \"alianza\" entre el ELN y las disidencias de las FARC.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2c43a21d72e38b8e2cfb593da95fa3186c7b1cb7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/capturan-en-el-atlantico-a-presunto-integrante-de-los-costenos-con-una-granada-aturdidora/",
+    "titular": "Capturan en el Atlántico a presunto integrante de ‘Los Costeños’ con una granada aturdidora - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T17:11:18-05:00",
+    "resumen": "Un presunto integrante del grupo delincuencial organizado ‘Los Costeños’ fue capturado en el departamento del Atlántico durante un operativo adelantado por",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "df0701c5c42996ac61e265166812a93b4e264185"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/jep-imputa-a-seis-exjefes-de-las-farc-por-crimenes-contra-comunidades-indigenas-y-afrodescendientes/",
+    "titular": "JEP imputa a seis exjefes de las FARC por crímenes contra comunidades indígenas y afrodescendientes - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T16:59:30-05:00",
+    "resumen": "La Jurisdicción Especial para la Paz (JEP) imputó a seis antiguos integrantes de las FARC por su presunta responsabilidad en crímenes de guerra y de lesa",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "91ae7c9597cc22781c485ccf5cd3ba8455dda74f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/golpe-al-clan-del-golfo-costenos-pepes-y-freseo-en-barranquilla-y-am-47-capturas",
+    "titular": "Golpe al ‘Clan del Golfo’, ‘Costeños’, ‘Pepes’ y 'Freseo’ en Barranquilla y AM: 47 capturas",
+    "fecha_publicacion": "2026-12-17T16:48:00-05:00",
+    "resumen": "Fueron incautadas 24 armas de fuego en diligencias de allanamientos en simultánea.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e1b100d746d7c1f8faff3f2c1c56717038eb5c30"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/hallan-sin-vida-en-zona-rural-de-polonuevo-a-hombre-desaparecido-en-sabanalarga/",
+    "titular": "Hallan sin vida en zona rural de Polonuevo a hombre desaparecido en Sabanalarga - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T16:23:32-05:00",
+    "resumen": "La búsqueda de Luis Carlos Acevedo Ramón, de 35 años, terminó en tragedia luego de que su cuerpo fuera encontrado sin vida en una zona enmontada del municipio",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "54300c6d4de472160ff271b1f2c3474f47ccb61e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/fiscalia-emitio-orden-de-detencion-con-fines-de-extradicion-contra-la-exfiscal-angelica",
+    "titular": "Fiscalía emitió orden de detención con fines de extradición contra la exfiscal Angélica Monsalve",
+    "fecha_publicacion": "2026-12-17T16:15:00-05:00",
+    "resumen": "Está siendo procesada por hurto calificado y estafa en Venezuela.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f46e6f3b2bf55eef124fd260887884722b772d4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/encuentran-cuerpo-en-descomposicion-de-un-hombre-en-zona-rural-de-polonuevo",
+    "titular": "Encuentran cuerpo en descomposición de un hombre en zona rural de Polonuevo",
+    "fecha_publicacion": "2026-12-17T16:03:00-05:00",
+    "resumen": "Al parecer, correspondería a una persona que fue reportada como desaparecida el sábado 12 de diciembre.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a03e7c04dcaa6d32a7c48799cc533021f9a6bdd0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-anuncia-acompanamiento-en-viviendas-y-entorno-laboral-de-funcionarios-del-inpec",
+    "titular": "Policía anuncia acompañamiento en viviendas y entorno laboral de funcionarios del Inpec ante ataques",
+    "fecha_publicacion": "2026-12-17T15:20:00-05:00",
+    "resumen": "Ya van siete hechos violentos en dos meses en la capital del Atlántico.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f1af0d59f87284f949f28ffdc7cf1036692efa2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/17/tras-fuga-de-18-detenidos-trasladan-a-mas-de-300-internos-a-la-megacarcel-de-riohacha/",
+    "titular": "Tras fuga de 18 detenidos, trasladan a más de 300 internos a la megacárcel de Riohacha - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-17T15:08:39-05:00",
+    "resumen": "El sistema penitenciario de Riohacha comenzó una nueva etapa con el traslado de más de 300 personas privadas de la libertad al nuevo Establecimiento de",
+    "fecha_captura": "2026-12-18T11:38:07-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "19ff10747b411efd9c8cb625ff063a0e162b2f01"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/imputan-seis-exintegrantes-de-las-farc-por-crimenes-de-guerra-contra-indigenas",
+    "titular": "Imputan a seis exintegrantes de las FARC por crímenes de guerra contra indígenas",
+    "fecha_publicacion": "2026-12-17T14:38:26-05:00",
+    "resumen": "Entre los acusados figuran el exsenador Pablo Catatumbo, quien hizo parte del último secretariado de las FARC.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3f27eaf309e3bad23a9c2368f4a79a072bfc30ee"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/murio-joven-herido-bala-el-9-de-diciembre-cuando-barria-el-frente-de-su-casa-en-malambo",
+    "titular": "Murió joven herido a bala el 9 de diciembre cuando barría el frente de su casa, en Malambo",
+    "fecha_publicacion": "2026-12-17T14:36:00-05:00",
+    "resumen": "Su deceso se produjo en la Clínica Campbell de la calle 30.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "32fb7bc1c2b53cf4e878ee5f9ef3c0286f1f6a96"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/brandon-stick-fiquitiva-el-soldado-asesinado-en-atentado-con-explosivos-en-yumbo-valle",
+    "titular": "Brandon Stick Fiquitiva, el soldado asesinado en atentado con explosivos en Yumbo, Valle del Cauca",
+    "fecha_publicacion": "2026-12-17T13:35:00-05:00",
+    "resumen": "Prestaba su servicio al Batallón de Policía Militar N° 3.",
+    "fecha_captura": "2026-12-18T11:36:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d4cf946a7fa907a6d8727933a4ff39cbf3503f4f"
+  },
+  {
     "medio": "CTV Barranquilla",
     "url": "https://ctvbarranquilla.com/article/barranquilla-activa-nueve-estrategias-para-proteger-a-funcionarios-del-inpec-y-sus-familias",
     "titular": "Barranquilla activa nueve estrategias para proteger a funcionarios del INPEC y sus familias",

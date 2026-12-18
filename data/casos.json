@@ -1,5 +1,34 @@
 [
   {
+    "caso_id": "b118e24f6ba5",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-18",
+    "municipio": "Malambo",
+    "barrio": "Juan XXIII",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "0a2f724ee08ad1565a1a08609db21cfa6f1b2857"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/reaccion-policial-permitio-capturar-en-malambo-a-presunto-homicida-cuando-intentaba-escapar-en-motocicleta/",
+        "titular": "Reacción policial permitió capturar en Malambo a presunto homicida cuando intentaba escapar en motocicleta",
+        "nota": "0a2f724ee08ad1565a1a08609db21cfa6f1b2857"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "92d0b0e97e01",
     "tipo": "homicidio",
     "tipos": [
@@ -55,6 +84,38 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "1e0ba7649f24",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-17",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "bafb36a2a6c1f70d1328d99d2101f4f9ca783807"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/17/ataque-sicarial-en-el-norte-de-barranquilla-hombre-herido-tenia-antecedentes-judiciales/",
+        "titular": "Ataque sicarial en el norte de Barranquilla: hombre herido tenía antecedentes judiciales - Diario La Libertad.",
+        "nota": "bafb36a2a6c1f70d1328d99d2101f4f9ca783807"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b73b95dfcd61",
+      "3a6c92270cb2"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -143,6 +204,7 @@
       "Zona Cero"
     ],
     "notas": [
+      "32fb7bc1c2b53cf4e878ee5f9ef3c0286f1f6a96",
       "45e3edbf1a7eb0a9c0007936c121aada5043edce"
     ],
     "fuentes": [
@@ -151,6 +213,12 @@
         "url": "https://zonacero.com/judiciales/murio-hombre-herido-bala-frente-una-tienda-en-el-barrio-el-carmen-de-malambo",
         "titular": "Murió hombre herido a bala frente a una tienda en el barrio El Carmen de Malambo",
         "nota": "45e3edbf1a7eb0a9c0007936c121aada5043edce"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-joven-herido-bala-el-9-de-diciembre-cuando-barria-el-frente-de-su-casa-en-malambo",
+        "titular": "Murió joven herido a bala el 9 de diciembre cuando barría el frente de su casa, en Malambo",
+        "nota": "32fb7bc1c2b53cf4e878ee5f9ef3c0286f1f6a96"
       }
     ],
     "estado": "pendiente",
@@ -218,7 +286,8 @@
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
-      "b73b95dfcd61"
+      "b73b95dfcd61",
+      "1e0ba7649f24"
     ],
     "lat": null,
     "lon": null,
@@ -397,13 +466,14 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Soledad",
+    "municipio": "Barranquilla",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
+      "1ae57890e6bb6ad6513e8a9c89cf7b2674521bd2",
       "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374",
       "4b28c60499d00b44127d4af0f315cf6cc5d8dbee",
       "5c158ae77c276b9652a6bf615f41ced593ede6ee",
@@ -440,17 +510,24 @@
         "url": "https://zonacero.com/judiciales/un-muerto-y-tres-heridos-dejo-ataque-sicarial-en-vista-hermosa-en-soledad",
         "titular": "Un muerto y tres heridos dejó ataque sicarial en Vista Hermosa, en Soledad",
         "nota": "5c158ae77c276b9652a6bf615f41ced593ede6ee"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-renacer-dejo-un-muerto-y-tres-heridos",
+        "titular": "Ataque sicarial en el barrio Renacer dejó un muerto y tres heridos",
+        "nota": "1ae57890e6bb6ad6513e8a9c89cf7b2674521bd2"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "3a6c92270cb2",
+      "1e0ba7649f24",
       "48bbabe4a047"
     ],
     "varios_hechos": true,
-    "lat": 10.91463,
-    "lon": -74.79982,
-    "confianza_ubicacion": "alta"
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "b51b5d25941b",
