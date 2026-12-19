@@ -1,5 +1,491 @@
 [
   {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-los-angeles-i-dejo-un-muerto-y-un-herido-0",
+    "titular": "Ataque sicarial en el barrio Los Ángeles I dejó un muerto y un herido",
+    "fecha_publicacion": "2026-12-19T10:29:33-05:00",
+    "resumen": "El crimen se presentó a tempranas horas de este sábado.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Los Ángeles I",
+    "estado": "pendiente",
+    "id": "9748e0359a74acb31a180f7ee032624725dceb85"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/bienes-en-barranquilla-bogota-y-cundinamarca-fueron-afectados-por-red-de-lavado-de-activos-ligada-a-alias-mil-caras/",
+    "titular": "Bienes en Barranquilla, Bogotá y Cundinamarca fueron afectados por red de lavado de activos ligada a alias ‘Mil Caras’ - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T10:08:32-05:00",
+    "resumen": "Propiedades y otros bienes ubicados en Barranquilla quedaron bajo medidas cautelares de embargo y secuestro dentro de una investigación de la Fiscalía General",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1a7a3501bd09e692a04a485b5e203d148a419485"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/asesinan-a-tiros-a-angel-tejera-cantillo-conocido-como-el-negro-tejera-en-juan-de-acosta/",
+    "titular": "Asesinan a tiros a Ángel Tejera Cantillo, conocido como el ‘Negro Tejera’, en Juan de Acosta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T09:48:57-05:00",
+    "resumen": "Un nuevo hecho de sangre se registró en el municipio de Juan de Acosta, Atlántico, donde fue asesinado Ángel Tejera Cantillo, conocido popularmente como el",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d69d6ebefc24931db3d219e0d3929aba37de06f4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/identifican-a-los-dos-hombres-asesinados-a-tiros-en-villa-olimpica-galapa/",
+    "titular": "Identifican a los dos hombres asesinados a tiros en Villa Olímpica, Galapa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T09:36:33-05:00",
+    "resumen": "Las autoridades identificaron a los dos hombres que fueron asesinados en un ataque armado registrado en la tarde del viernes 18 de diciembre en el barrio",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4159196eeb30a6178732e323ef7fe72816d1a8ac"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-lo-ultimaron-bala-en-el-sector-de-el-percal-en-la-ciudadela-metropolitana",
+    "titular": "A hombre lo ultimaron a bala en el sector de 'El Percal', en la Ciudadela Metropolitana",
+    "fecha_publicacion": "2026-12-19T09:25:37-05:00",
+    "resumen": "Testigos afirmaron que dos sicarios abordo de una motocicleta llegaron al sitio y le dispararon en repetidas ocasiones a la víctima.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8301474f9d59b4d73aacb3cb356a6b60289e6b0d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/fiscalia-desarticulo-grupo-delincuencial-la-iluminada-senalado-de-violencia-y-narcotrafico-en-bogota/",
+    "titular": "Fiscalía desarticuló grupo delincuencial ‘La Iluminada’, señalado de violencia y narcotráfico en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T09:05:17-05:00",
+    "resumen": "Una investigación de la Fiscalía General de la Nación permitió avanzar contra la estructura delincuencial conocida como ‘La Iluminada’, señalada de participar",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c8fe92f70c388f512a076d44b443f39637aaadb9"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/identifican-a-victimas-del-doble-homicidio-en-villa-olimpica-galapa-una-de-ellas-habria-aparecido-horas-antes-del-crimen-en-panfleto/",
+    "titular": "Identifican a víctimas del doble homicidio en Villa Olímpica, Galapa: ¡una de ellas habría aparecido horas antes del crimen en un panfleto!",
+    "fecha_publicacion": "2026-12-19T07:54:45-05:00",
+    "resumen": "Se habla en ese sector galapero de que el alias de uno de los dos asesinados había salido perfilado en una misiva mortuoria, aunque no se ha aclarado cuál de los dos. Las víctimas fatales del doble homicidio ejecutado por sicarios en moto hacia las 4:00 de la tarde del pasado viernes 18 de…",
+    "fecha_captura": "2026-12-19T10:44:34-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "74426921569e80328e4aad8665153f166c1a6f5c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/ocho-impactos-de-bala-recibio-comerciante-en-ataque-armado-en-el-barrio-el-tabor-en-barranquilla/",
+    "titular": "Ocho impactos de bala recibió comerciante en ataque armado en el barrio El Tabor, en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T07:29:38-05:00",
+    "resumen": "Una de las hipótesis que manejan las autoridades apunta a posibles extorsiones que el comerciante habría recibido durante los últimos dos meses, presuntamente",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Tabor",
+    "estado": "pendiente",
+    "id": "57d00fc5fd6eaeb197dd45367a160d5655958b03"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/condenan-a-12-anos-de-prision-a-mujer-por-abusar-sexualmente-de-su-sobrino-politico-de-14-anos-en-caqueta/",
+    "titular": "Condenan a 12 años de prisión a mujer por abusar sexualmente de su sobrino político de 14 años en Caquetá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T06:21:53-05:00",
+    "resumen": "De acuerdo con la investigación adelantada por la Fiscalía, la mujer tenía 21 años cuando ocurrieron los hechos y convivía con el menor en una vivienda de",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "401fd72957f57509f5da41e489197aac468b869d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/ecopetrol-anuncia-ahorros-pero-mantiene-una-deuda-de-1195-billones/",
+    "titular": "Ecopetrol anuncia ahorros, pero mantiene una deuda de $119,5 billones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T22:25:25-05:00",
+    "resumen": "El Gobierno del presidente Abelardo De La Espriella presentó los primeros resultados de su estrategia para reorganizar y fortalecer financieramente a",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "49e9187b17a6f50acc39abfbcd2d45f1cd2e1eee"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/profanan-la-tumba-de-joche-un-dia-despues-de-su-sepelio-en-el-banco/",
+    "titular": "Profanan la tumba de ‘Joche’ un día después de su sepelio en El Banco - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T22:06:36-05:00",
+    "resumen": "La familia de Jorge Luis Beleño Polo denunció el macabro hecho ocurrido en el Cementerio Católico de El Banco, Magdalena. El hombre había sido sepultado el",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "07b9f67ba61434ec6967df3c47984c8931d0e33c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/salamina-aqui-esta-tu-tigre-de-la-espriella-anuncia-22-872-millones-para-victimas/",
+    "titular": "“Salamina, aquí está tu Tigre”: De La Espriella anuncia $22.872 millones para víctimas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T21:46:34-05:00",
+    "resumen": "El presidente Abelardo De La Espriella encabezó una jornada de reparación en Salamina, Magdalena, donde se notificaron 1.245 indemnizaciones judiciales y",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "93ee147e896ac65f745b4f47c1e88495444bb578"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/identificados-dos-hombres-asesinados-en-villa-olimpica",
+    "titular": "Identificados dos hombres asesinados en Villa Olímpica",
+    "fecha_publicacion": "2026-12-18T21:22:54-05:00",
+    "resumen": "Uno de los jóvenes asesinados aparecía en un panfleto amenazante de 'Los Costeños'.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5103feb1a5b62e7e87eae34df5584496ff309621"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/despues-de-60-anos-arranca-el-puente-fundacion-aracataca/",
+    "titular": "Después de 60 años, arranca el puente Fundación–Aracataca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T21:12:20-05:00",
+    "resumen": "La gobernadora Margarita Guerra encabezó el inicio de una obra esperada durante seis décadas por los habitantes del centro del Magdalena. El proyecto tendrá",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bddbb306f5e51caa82d8f981f3d7a42a0f1c6ed8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/sicarios-asesinaron-a-rey-frente-a-una-tienda-en-magangue/",
+    "titular": "Sicarios asesinaron a ‘Rey’ frente a una tienda en Magangué - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T20:50:06-05:00",
+    "resumen": "La violencia volvió a sacudir al municipio de Magangué, Bolívar. Reinaldo José Oliveros Acuña, conocido como ‘Rey’, fue asesinado durante un ataque armado",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "38eecd0f31cb40de683ed3af20366e0b1961c033"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/la-carcel-presunto-costeno-capturado-con-una-granada-y-panfletos-extorsivos",
+    "titular": "A la cárcel presunto ‘Costeño’ capturado con una granada y panfletos extorsivos",
+    "fecha_publicacion": "2026-12-18T20:46:25-05:00",
+    "resumen": "\"Encaletaba\" la granada en una pared de su lugar de residencia.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "21454c7e11a7e51088fb092c29c62ca749765e7a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/corte-advierte-que-colombia-sigue-en-deuda-con-los-desplazados/",
+    "titular": "Corte advierte que Colombia sigue en deuda con los desplazados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T20:38:20-05:00",
+    "resumen": "La Corte Constitucional reiteró que Colombia no ha superado el Estado de Cosas Inconstitucional (ECI) en materia de desplazamiento forzado y advirtió que",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9938da53aaa7c8d3a35b470f4658ed37341334be"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/doble-homicidio-galapa-identidades-victimas/",
+    "titular": "Doble homicidio en Galapa: estas son las identidades de las víctimas",
+    "fecha_publicacion": "2026-12-18T19:23:11-05:00",
+    "resumen": "Andrés Buelvas Vergara estaba trabajando, como lo hacía desde hace muchos años. La tarde de este viernes 18 de diciembre reparaba una motocicleta en un taller cerca de la cancha de arena de la urbanización Villa Olímpica, en Galapa, cuando llegaron hombres armados en moto. Según la información…",
+    "fecha_captura": "2026-12-19T10:44:33-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Galapa",
+    "barrio": "Villa Olímpica",
+    "estado": "pendiente",
+    "id": "0b3ffbc643f93f94d107caec6fb4e5acd4f0f6e2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/nuevo-hecho-de-violencia-contra-el-comercio-en-malambo/",
+    "titular": "Nuevo hecho de violencia contra el comercio en Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T19:21:33-05:00",
+    "resumen": "Dispararon contra la tienda La Hora Cero en el barrio El Carmen de Malambo",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": "Malambo",
+    "barrio": "El Carmen",
+    "estado": "pendiente",
+    "id": "9aee8b8df34058e86a4bfbc12ad868aa824bcb3e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/ataque-sicarial-dejo-dos-muertos-en-villa-olimpica-dejo-dos-muertos/",
+    "titular": "Ataque sicarial dejó dos muertos en Villa Olímpica dejó dos muertos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T19:19:19-05:00",
+    "resumen": "VIOLENCIA Galapa",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e51bb5996f7dfc741c0e8047cc3833b55cd0d246"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/dos-hombres-fueron-baleados-cuando-arreglaban-una-cuatrimoto-en-villa-olimpica-galapa-fallecieron-en-el-hospital/",
+    "titular": "Dos hombres fueron baleados cuando arreglaban una cuatrimoto en Villa Olímpica, Galapa: ¡fallecieron en el hospital!",
+    "fecha_publicacion": "2026-12-18T18:33:26-05:00",
+    "resumen": "Como chismorreo, se dice en ese sector galapero que este suceso bélico se produjo horas después de que circulara un panfleto mortuorio contra varios alias. El sicariato nada que da tregua en el departamento del Atlántico, especialmente en Barranquilla y su Área Metropolitana, donde a cualquier…",
+    "fecha_captura": "2026-12-19T10:44:34-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "amenazas"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dc34acc4c11a81722c7e073b33ca26dd3ff1a31a"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/balean-a-joven-en-la-entrada-del-colegio-don-bosco-en-rebolo-agonizante-la-victima-fue-trasladada-a-un-centro-asistencial/",
+    "titular": "Balean a joven en la entrada del Colegio Don Bosco, en Rebolo: agonizante, la víctima fue trasladada a un centro asistencial",
+    "fecha_publicacion": "2026-12-18T18:11:17-05:00",
+    "resumen": "Las detonaciones del arma de fuego empleada por el esbirro generaron pánico en el sector, viéndose correr despavoridos para todos lados a varios ciudadanos. Tras un ataque sicarial registrado en horas de la tarde de este viernes 18 de diciembre, se produjo la noticia judicial relacionada con que…",
+    "fecha_captura": "2026-12-19T10:44:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "45acceb280635b2c150e571ff642458e7b20e351"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/ataque-a-bala-en-galapa-balean-a-dos-hombres-en-villa-olimpica/",
+    "titular": "Ataque a bala en Galapa: balean a dos hombres en Villa Olímpica",
+    "fecha_publicacion": "2026-12-18T18:06:05-05:00",
+    "resumen": "Dos hombres fueron atacados a bala la tarde de este viernes 18 de diciembre en la carrera 55 con calle 2B de la urbanización Villa Olímpica, en Galapa. Según la información preliminar, hombres armados que se movilizaban en una motocicleta los sorprendieron y abrieron fuego contra ellos. Las…",
+    "fecha_captura": "2026-12-19T10:44:33-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Galapa",
+    "barrio": "Villa Olímpica",
+    "estado": "pendiente",
+    "id": "683140c570a8eb96ba3855754c44b7aa213ba2f3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/doble-homicidio-en-villa-olimpica-una-de-las-victimas-era-mecanico-de-motos",
+    "titular": "Doble homicidio en Villa Olímpica: una de las víctimas era mecánico de motos",
+    "fecha_publicacion": "2026-12-18T17:52:00-05:00",
+    "resumen": "En el barrio El Ferry de Barranquilla otra persona resultó muerta.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "4f691c2e0351c9081a7679aa7c6ab8a6e26f73ff"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/ejercito-reporta-operacion-contra-disidencias-de-las-farc-en-cauca-un-integrante-murio/",
+    "titular": "Ejército reporta operación contra disidencias de las FARC en Cauca: un integrante murió - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T17:36:16-05:00",
+    "resumen": "Una operación del Ejército Nacional en el municipio de El Tambo, Cauca, dejó como resultado la muerte de un presunto integrante de las disidencias de las FARC",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "056194d413627d10082e7cd94b8720341cd55a09"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policias-capturan-a-sujeto-que-se-movilizaba-en-una-moto-y-portaba-una-pistola-por-riomar-norte-de-barranquilla/",
+    "titular": "Policías capturaron a sujeto que portaba una pistola y se movilizaba en moto por Riomar, norte de Barranquilla",
+    "fecha_publicacion": "2026-12-18T17:26:14-05:00",
+    "resumen": "Al parecer, el individuo tendría pensado cometer un hurto en un sector que ha sido bastante flagelado por la delincuencia común en el último tiempo. Agentes de la Policía Nacional, en desarrollo de las acciones operativas desplegadas para contrarrestar los diferentes delitos en Barranquilla y su…",
+    "fecha_captura": "2026-12-19T10:44:34-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_motos"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a247d0b190212b576aa47b0c6d2dddf35a879453"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aplazan-audiencia-de-imputacion-yahir-acuna-porque-se-tuvo-que-someter-una-cirugia",
+    "titular": "Aplazan audiencia de imputación a Yahir Acuña porque se tuvo que someter a una cirugía",
+    "fecha_publicacion": "2026-12-18T17:25:00-05:00",
+    "resumen": "Fue reprogramada para el 22 de diciembre.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "688c4556ec7304d90f67fb4227cbaf1964a2448e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hieren-bala-joven-frente-al-colegio-don-bosco-en-rebolo",
+    "titular": "Hieren a bala a joven frente al colegio Don Bosco, en Rebolo",
+    "fecha_publicacion": "2026-12-18T15:42:00-05:00",
+    "resumen": "Fue trasladado en un bicicoche al Hospital General de Barranquilla.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "1d0b04e6a724d8d9bed3c376818917b364f5089c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/formulan-imputacion-presunto-responsable-de-crimen-de-guardia-del-inpec-en-giron",
+    "titular": "Formulan imputación a presunto responsable de crimen de guardia del Inpec en Girón",
+    "fecha_publicacion": "2026-12-18T15:08:00-05:00",
+    "resumen": "El análisis de registros telefónicos y cámaras de seguridad aportó elementos sobre la posible participación del procesado en el ataque",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "46db894ab283f56e5684a4715487767b9e58984b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ejercito-frustro-atentado-en-el-tumbo-cauca-un-disidente-de-las-farc-abatido",
+    "titular": "Ejército frustró atentado en El Tumbo, Cauca: un disidente de las FARC abatido",
+    "fecha_publicacion": "2026-12-18T15:02:00-05:00",
+    "resumen": "Fueron incautados un fusil, seis proveedores y más de 77 cartuchos.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "96bdb64381c3bf27f9dfdd936affb185fdef9bcf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/temor-tras-bombardeo-habria-llevado-a-seis-integrantes-del-clan-del-golfo-a-entregarse-en-antioquia/",
+    "titular": "Temor tras bombardeo habría llevado a seis integrantes del Clan del Golfo a entregarse en Antioquia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T13:31:55-05:00",
+    "resumen": "La entrega se produjo en zona rural de Cáceres y fue recibida por tropas de la Fuerza de Despliegue Rápido número 7. Según información de la Séptima División",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7335f89579f13c429f8a42d3fd8eb8531d59947b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/18/investigan-atentado-contra-comerciante-en-el-norte-de-barranquilla-extorsiones-y-antecedentes-judiciales-entre-las-hipotesis/",
+    "titular": "Investigan atentado contra comerciante en el norte de Barranquilla: extorsiones y antecedentes judiciales, entre las hipótesis - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-18T12:18:00-05:00",
+    "resumen": "Las autoridades investigan los móviles del atentado a bala contra César Enrique Guihur Reyes, de 38 años, ocurrido durante la noche del jueves 17 de diciembre",
+    "fecha_captura": "2026-12-19T10:41:34-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e549ecb3f56fbdfc5c5adab28803e385d36de3b2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/extorsion-y-su-pasado-judicial-por-trafico-de-armas-hipotesis-en-atentado-hombre-en-el",
+    "titular": "Extorsión y su pasado judicial por tráfico de armas, hipótesis en atentado a hombre en el norte",
+    "fecha_publicacion": "2026-12-18T11:35:00-05:00",
+    "resumen": "La víctima del ataque corresponde al nombre de César Enrique Guihur Reyes, de 38 años. Recibió 8 disparos en diferentes partes del cuerpo.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "lesiones",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d581ad6dc6f6c9b653f875619acef7b951563517"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/18/senado-aprueba-sobretasa-de-2525-por-kilovatio-hora-que-terminaria-encareciendo-los-recibos-de-energia/",
     "titular": "Senado aprueba sobretasa de $25,25 por kilovatio hora que terminaría encareciendo los recibos de energía - Diario La Libertad.",
@@ -563,6 +1049,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "19ff10747b411efd9c8cb625ff063a0e162b2f01"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/yahir-acuna-fue-remitido-una-clinica-por-problemas-con-un-marcapaso",
+    "titular": "Yahir Acuña fue remitido a una clínica por problemas con un marcapaso",
+    "fecha_publicacion": "2026-12-17T15:04:00-05:00",
+    "resumen": "Acuña, capturado por presunta corrupción, tiene este dispositivo desde hace 14 años.",
+    "fecha_captura": "2026-12-19T10:40:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "321971a1dceb9886228f9c50c84c0cba3222c9b2"
   },
   {
     "medio": "Zona Cero",

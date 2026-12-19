@@ -1,5 +1,97 @@
 [
   {
+    "caso_id": "af50ed85bd7f",
+    "tipo": "extorsion",
+    "tipos": [
+      "extorsion"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": "Barranquilla",
+    "barrio": "El Tabor",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "57d00fc5fd6eaeb197dd45367a160d5655958b03"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/19/ocho-impactos-de-bala-recibio-comerciante-en-ataque-armado-en-el-barrio-el-tabor-en-barranquilla/",
+        "titular": "Ocho impactos de bala recibió comerciante en ataque armado en el barrio El Tabor, en Barranquilla - Diario La Libertad.",
+        "nota": "57d00fc5fd6eaeb197dd45367a160d5655958b03"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "03e311930b5b",
+    "tipo": "secuestro",
+    "tipos": [
+      "secuestro"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "1a7a3501bd09e692a04a485b5e203d148a419485"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/19/bienes-en-barranquilla-bogota-y-cundinamarca-fueron-afectados-por-red-de-lavado-de-activos-ligada-a-alias-mil-caras/",
+        "titular": "Bienes en Barranquilla, Bogotá y Cundinamarca fueron afectados por red de lavado de activos ligada a alias ‘Mil Caras’ - Diario La Libertad.",
+        "nota": "1a7a3501bd09e692a04a485b5e203d148a419485"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "016ed5af0039",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": "Barranquilla",
+    "barrio": "Los Ángeles I",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "9748e0359a74acb31a180f7ee032624725dceb85"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-los-angeles-i-dejo-un-muerto-y-un-herido-0",
+        "titular": "Ataque sicarial en el barrio Los Ángeles I dejó un muerto y un herido",
+        "nota": "9748e0359a74acb31a180f7ee032624725dceb85"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "1e0ba7649f24",
+      "0051038ba518"
+    ],
+    "municipio_deducido": true,
+    "lat": 10.97172,
+    "lon": -74.8434,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "b118e24f6ba5",
     "tipo": "homicidio",
     "tipos": [
@@ -27,6 +119,115 @@
     "lat": 10.8559,
     "lon": -74.78627,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "74d7a309436a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-18",
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "4f691c2e0351c9081a7679aa7c6ab8a6e26f73ff"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/doble-homicidio-en-villa-olimpica-una-de-las-victimas-era-mecanico-de-motos",
+        "titular": "Doble homicidio en Villa Olímpica: una de las víctimas era mecánico de motos",
+        "nota": "4f691c2e0351c9081a7679aa7c6ab8a6e26f73ff"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.9459,
+    "lon": -74.76568,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "0051038ba518",
+    "tipo": "homicidio",
+    "tipos": [
+      "lesiones",
+      "homicidio",
+      "amenazas"
+    ],
+    "fecha": "2026-12-18",
+    "municipio": "Galapa",
+    "barrio": "Villa Olímpica",
+    "medios": [
+      "Diario La Libertad",
+      "Emisora Atlántico",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "0b3ffbc643f93f94d107caec6fb4e5acd4f0f6e2",
+      "4159196eeb30a6178732e323ef7fe72816d1a8ac",
+      "5103feb1a5b62e7e87eae34df5584496ff309621",
+      "683140c570a8eb96ba3855754c44b7aa213ba2f3",
+      "74426921569e80328e4aad8665153f166c1a6f5c",
+      "dc34acc4c11a81722c7e073b33ca26dd3ff1a31a",
+      "e51bb5996f7dfc741c0e8047cc3833b55cd0d246"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/ataque-a-bala-en-galapa-balean-a-dos-hombres-en-villa-olimpica/",
+        "titular": "Ataque a bala en Galapa: balean a dos hombres en Villa Olímpica",
+        "nota": "683140c570a8eb96ba3855754c44b7aa213ba2f3"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/dos-hombres-fueron-baleados-cuando-arreglaban-una-cuatrimoto-en-villa-olimpica-galapa-fallecieron-en-el-hospital/",
+        "titular": "Dos hombres fueron baleados cuando arreglaban una cuatrimoto en Villa Olímpica, Galapa: ¡fallecieron en el hospital!",
+        "nota": "dc34acc4c11a81722c7e073b33ca26dd3ff1a31a"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/18/ataque-sicarial-dejo-dos-muertos-en-villa-olimpica-dejo-dos-muertos/",
+        "titular": "Ataque sicarial dejó dos muertos en Villa Olímpica dejó dos muertos - Diario La Libertad.",
+        "nota": "e51bb5996f7dfc741c0e8047cc3833b55cd0d246"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/doble-homicidio-galapa-identidades-victimas/",
+        "titular": "Doble homicidio en Galapa: estas son las identidades de las víctimas",
+        "nota": "0b3ffbc643f93f94d107caec6fb4e5acd4f0f6e2"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/identificados-dos-hombres-asesinados-en-villa-olimpica",
+        "titular": "Identificados dos hombres asesinados en Villa Olímpica",
+        "nota": "5103feb1a5b62e7e87eae34df5584496ff309621"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/identifican-a-victimas-del-doble-homicidio-en-villa-olimpica-galapa-una-de-ellas-habria-aparecido-horas-antes-del-crimen-en-panfleto/",
+        "titular": "Identifican a víctimas del doble homicidio en Villa Olímpica, Galapa: ¡una de ellas habría aparecido horas antes del crimen en un panfleto!",
+        "nota": "74426921569e80328e4aad8665153f166c1a6f5c"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/19/identifican-a-los-dos-hombres-asesinados-a-tiros-en-villa-olimpica-galapa/",
+        "titular": "Identifican a los dos hombres asesinados a tiros en Villa Olímpica, Galapa - Diario La Libertad.",
+        "nota": "4159196eeb30a6178732e323ef7fe72816d1a8ac"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "3a6c92270cb2",
+      "b73b95dfcd61",
+      "016ed5af0039"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "92d0b0e97e01",
@@ -92,7 +293,8 @@
     "caso_id": "1e0ba7649f24",
     "tipo": "lesiones",
     "tipos": [
-      "lesiones"
+      "lesiones",
+      "extorsion"
     ],
     "fecha": "2026-12-17",
     "municipio": "Barranquilla",
@@ -101,7 +303,8 @@
       "Diario La Libertad"
     ],
     "notas": [
-      "bafb36a2a6c1f70d1328d99d2101f4f9ca783807"
+      "bafb36a2a6c1f70d1328d99d2101f4f9ca783807",
+      "e549ecb3f56fbdfc5c5adab28803e385d36de3b2"
     ],
     "fuentes": [
       {
@@ -109,12 +312,19 @@
         "url": "https://diariolalibertad.com/2026/12/17/ataque-sicarial-en-el-norte-de-barranquilla-hombre-herido-tenia-antecedentes-judiciales/",
         "titular": "Ataque sicarial en el norte de Barranquilla: hombre herido tenía antecedentes judiciales - Diario La Libertad.",
         "nota": "bafb36a2a6c1f70d1328d99d2101f4f9ca783807"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/18/investigan-atentado-contra-comerciante-en-el-norte-de-barranquilla-extorsiones-y-antecedentes-judiciales-entre-las-hipotesis/",
+        "titular": "Investigan atentado contra comerciante en el norte de Barranquilla: extorsiones y antecedentes judiciales, entre las hipótesis - Diario La Libertad.",
+        "nota": "e549ecb3f56fbdfc5c5adab28803e385d36de3b2"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "b73b95dfcd61",
-      "3a6c92270cb2"
+      "3a6c92270cb2",
+      "016ed5af0039"
     ],
     "lat": null,
     "lon": null,
@@ -146,7 +356,7 @@
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
-      "48bbabe4a047",
+      "5a4a9df17b23",
       "92b81f156024"
     ],
     "lat": null,
@@ -287,7 +497,8 @@
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "b73b95dfcd61",
-      "1e0ba7649f24"
+      "1e0ba7649f24",
+      "0051038ba518"
     ],
     "lat": null,
     "lon": null,
@@ -522,7 +733,8 @@
     "posible_duplicado_de": [
       "3a6c92270cb2",
       "1e0ba7649f24",
-      "48bbabe4a047"
+      "5a4a9df17b23",
+      "0051038ba518"
     ],
     "varios_hechos": true,
     "lat": 10.84818,
@@ -557,47 +769,6 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
-  },
-  {
-    "caso_id": "48bbabe4a047",
-    "tipo": "lesiones",
-    "tipos": [
-      "lesiones"
-    ],
-    "fecha": "2026-12-15",
-    "municipio": "Barranquilla",
-    "barrio": "Rebolo",
-    "medios": [
-      "Diario La Libertad",
-      "Zona Cero"
-    ],
-    "notas": [
-      "a24f36ab51243d4182dae74683b43986d0cfc6cb",
-      "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
-    ],
-    "fuentes": [
-      {
-        "medio": "Zona Cero",
-        "url": "https://zonacero.com/judiciales/nuevo-ataque-armado-en-rebolo-dejo-cuatro-heridos-uno-esta-grave",
-        "titular": "Nuevo ataque armado en Rebolo dejó cuatro heridos, uno está grave",
-        "nota": "a24f36ab51243d4182dae74683b43986d0cfc6cb"
-      },
-      {
-        "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/12/16/nueva-balacera-en-rebolo-deja-cuatro-heridos-una-mujer-recibio-un-disparo-en-la-cabeza/",
-        "titular": "Nueva balacera en Rebolo deja cuatro heridos: una mujer recibió un disparo en la cabeza - Diario La Libertad.",
-        "nota": "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
-      }
-    ],
-    "estado": "posible_duplicado",
-    "posible_duplicado_de": [
-      "b73b95dfcd61",
-      "f04af643cf3e"
-    ],
-    "municipio_deducido": true,
-    "lat": 10.96307,
-    "lon": -74.77469,
-    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "43c597b3e7a2",
@@ -9023,10 +9194,13 @@
       "Zona Cero"
     ],
     "notas": [
+      "1d0b04e6a724d8d9bed3c376818917b364f5089c",
       "31389be3c64a627ac65e4c2d63c20abe80962113",
       "83f6581ac92e44d540012f6f0da35b718c02c206",
       "8e8dd403baf590f126ad38d243b46a269502c9a0",
       "9f8ed5559bfeba800f05b7de2176fd73130ee8b7",
+      "a24f36ab51243d4182dae74683b43986d0cfc6cb",
+      "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e",
       "babb6b4c29140dab49665c40c94334a00578829f"
     ],
     "fuentes": [
@@ -9059,10 +9233,31 @@
         "url": "https://diariolalibertad.com/2026/11/28/investigan-amenazas-previas-en-el-homicidio-de-un-hombre-de-31-anos-en-el-barrio-rebolo-b7arranquilla/",
         "titular": "Investigan amenazas previas en el homicidio de un hombre de 31 años en el barrio Rebolo, B7arranquilla - Diario La Libertad.",
         "nota": "9f8ed5559bfeba800f05b7de2176fd73130ee8b7"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nuevo-ataque-armado-en-rebolo-dejo-cuatro-heridos-uno-esta-grave",
+        "titular": "Nuevo ataque armado en Rebolo dejó cuatro heridos, uno está grave",
+        "nota": "a24f36ab51243d4182dae74683b43986d0cfc6cb"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/16/nueva-balacera-en-rebolo-deja-cuatro-heridos-una-mujer-recibio-un-disparo-en-la-cabeza/",
+        "titular": "Nueva balacera en Rebolo deja cuatro heridos: una mujer recibió un disparo en la cabeza - Diario La Libertad.",
+        "nota": "a631dadf36d7c0bfacf747fdd5e05f01a4b1102e"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hieren-bala-joven-frente-al-colegio-don-bosco-en-rebolo",
+        "titular": "Hieren a bala a joven frente al colegio Don Bosco, en Rebolo",
+        "nota": "1d0b04e6a724d8d9bed3c376818917b364f5089c"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "b73b95dfcd61",
+      "f04af643cf3e"
+    ],
     "lat": 10.96307,
     "lon": -74.77469,
     "confianza_ubicacion": "alta"
