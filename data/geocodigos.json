@@ -112,6 +112,11 @@
     "lon": -74.80224,
     "nombre_osm": "C. P. Jesús El Buen Pastor, Calle 47, Santuario, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, A"
   },
+  "el tabor|Barranquilla": {
+    "lat": 11.00105,
+    "lon": -74.83042,
+    "nombre_osm": "El Tabor, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080020"
+  },
   "el tesoro|Malambo": {
     "lat": 10.84884,
     "lon": -74.77225,
@@ -337,6 +342,11 @@
     "lat": 10.89269,
     "lon": -74.79475,
     "nombre_osm": "Villa María, Soledad, Atlántico, RAP Caribe, Colombia"
+  },
+  "villa olimpica|Galapa": {
+    "lat": 10.92083,
+    "lon": -74.86555,
+    "nombre_osm": "Villa Olimpica, Galapa, Atlántico, RAP Caribe, Colombia"
   },
   "villa soledad|Soledad": {
     "lat": 10.9115,

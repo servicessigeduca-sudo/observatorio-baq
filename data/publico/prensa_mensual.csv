@@ -87,13 +87,15 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,,hur,Sin dato,5,08001,
 2026-12,Barranquilla,,les,Arma de fuego,2,08001,
 2026-12,Barranquilla,,les,Sin dato,4,08001,
-2026-12,Barranquilla,,otr,Sin dato,4,08001,
+2026-12,Barranquilla,,otr,Sin dato,5,08001,
 2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
 2026-12,Barranquilla,Chiquinquirá,les,Sin dato,1,08001,08001-chiquinquira
 2026-12,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Bosque,hom,Sin dato,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Ferry,hom,Arma de fuego,1,08001,08001-el-ferry
+2026-12,Barranquilla,El Ferry,hom,Sin dato,1,08001,08001-el-ferry
 2026-12,Barranquilla,El Santuario,hom,Arma de fuego,1,08001,08001-el-santuario
+2026-12,Barranquilla,El Tabor,ext,Arma de fuego,1,08001,08001-el-tabor
 2026-12,Barranquilla,El Valle,hom,Arma de fuego,1,08001,08001-el-valle
 2026-12,Barranquilla,Evaristo Sourdis,hom,Arma de fuego,1,08001,08001-evaristo-sourdis
 2026-12,Barranquilla,La Pradera,hur,Sin dato,1,08001,08001-la-pradera
@@ -113,7 +115,6 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Malambo,,otr,Arma de fuego,1,08433,
 2026-12,Malambo,El Carmen,hom,Arma de fuego,1,08433,
 2026-12,Malambo,El Tesoro,hom,Arma de fuego,1,08433,
-2026-12,Malambo,Galán,hom,Arma de fuego,1,08433,
 2026-12,Malambo,Juan XXIII,hom,Arma de fuego,1,08433,08433-juan-xxiii
 2026-12,Malambo,Manuela Beltrán,les,Sin dato,1,08433,
 2026-12,Puerto Colombia,,hom,Arma de fuego,1,08573,
