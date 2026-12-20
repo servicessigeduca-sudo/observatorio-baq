@@ -50,6 +50,11 @@
     "lon": -74.85492,
     "nombre_osm": "Ciudad Caribe, Localidad Suroccidente, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "ciudad modesto|Barranquilla": {
+    "lat": 10.96504,
+    "lon": -74.82776,
+    "nombre_osm": "Ciudad Modesto, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "ciudad paraiso|Soledad": {
     "lat": 10.88638,
     "lon": -74.79236,
@@ -106,6 +111,11 @@
     "lat": 10.9978,
     "lon": -74.79687,
     "nombre_osm": "El Prado, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080002"
+  },
+  "el pueblo|Barranquilla": {
+    "lat": 10.96044,
+    "lon": -74.8409,
+    "nombre_osm": "El Pueblo, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
   "el santuario|Barranquilla": {
     "lat": 10.94585,
