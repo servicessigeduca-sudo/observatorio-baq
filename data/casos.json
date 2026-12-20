@@ -1,5 +1,67 @@
 [
   {
+    "caso_id": "fca7ef62e61f",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-20",
+    "municipio": "Barranquilla",
+    "barrio": "El Pueblo",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "94dce9b9246fda80ba36f529fbac70aea482c2bd"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-bala-dejo-un-mototaxista-muerto-en-el-barrio-el-pueblo",
+        "titular": "Ataque a bala dejó un mototaxista muerto en el barrio El Pueblo",
+        "nota": "94dce9b9246fda80ba36f529fbac70aea482c2bd"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "0051038ba518"
+    ],
+    "municipio_deducido": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "00205b275dfa",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-20",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "03bf696d3db978c88129abb3581ca57a2c38008e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/20/asesinan-a-un-hombre-en-malambo-atlantico-policia-investiga-posible-disputa-entre-bandas-criminales/",
+        "titular": "Asesinan a un hombre en Malambo, Atlántico: Policía investiga posible disputa entre bandas criminales - Diario La Libertad.",
+        "nota": "03bf696d3db978c88129abb3581ca57a2c38008e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "af50ed85bd7f",
     "tipo": "extorsion",
     "tipos": [
@@ -26,6 +88,94 @@
     "posible_duplicado_de": [],
     "lat": 11.00105,
     "lon": -74.83042,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "7c288c6c699c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "83362354dc062ef3be7588b38cd9c442ac55cc1b"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/homicidios-aumentaron-un-48-en-el-atl-ntico-gobernador-pide-reforzar-la-seguridad",
+        "titular": "Homicidios aumentaron un 48 % en el AtlÃ¡ntico: gobernador pide reforzar la seguridad",
+        "nota": "83362354dc062ef3be7588b38cd9c442ac55cc1b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "6bb78a702b22",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "414806a548603f73868d8769588a8bfa89d7b583"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/19/asesinan-a-tiros-a-un-hombre-de-28-anos-en-el-sector-de-el-percal-en-soledad/",
+        "titular": "Asesinan a tiros a un hombre de 28 años en el sector de El Percal, en Soledad - Diario La Libertad.",
+        "nota": "414806a548603f73868d8769588a8bfa89d7b583"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "33c599232e3f",
+    "tipo": "extorsion",
+    "tipos": [
+      "extorsion"
+    ],
+    "fecha": "2026-12-19",
+    "municipio": "Malambo",
+    "barrio": "El Carmen",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "ed3acdde29a398a153a26dddc7226aa0013ceea8"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/disparan-contra-fachada-de-tienda-en-el-barrio-el-carmen-de-malambo",
+        "titular": "Disparan contra fachada de tienda en el barrio El Carmen de Malambo",
+        "nota": "ed3acdde29a398a153a26dddc7226aa0013ceea8"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.84392,
+    "lon": -74.79057,
     "confianza_ubicacion": "alta"
   },
   {
@@ -143,8 +293,10 @@
         "nota": "4f691c2e0351c9081a7679aa7c6ab8a6e26f73ff"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "0051038ba518"
+    ],
     "lat": 10.9459,
     "lon": -74.76568,
     "confianza_ubicacion": "alta"
@@ -172,6 +324,7 @@
       "5103feb1a5b62e7e87eae34df5584496ff309621",
       "683140c570a8eb96ba3855754c44b7aa213ba2f3",
       "74426921569e80328e4aad8665153f166c1a6f5c",
+      "aeec908cd79e621db6d908e2c57bf8e1a0a98e48",
       "dc34acc4c11a81722c7e073b33ca26dd3ff1a31a",
       "e51bb5996f7dfc741c0e8047cc3833b55cd0d246"
     ],
@@ -217,13 +370,21 @@
         "url": "https://diariolalibertad.com/2026/12/19/identifican-a-los-dos-hombres-asesinados-a-tiros-en-villa-olimpica-galapa/",
         "titular": "Identifican a los dos hombres asesinados a tiros en Villa Olímpica, Galapa - Diario La Libertad.",
         "nota": "4159196eeb30a6178732e323ef7fe72816d1a8ac"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/andres-se-dedico-toda-su-vida-la-mecanica-de-motos-familia-de-uno-de-los-muertos-en",
+        "titular": "\"Andrés se dedicó toda su vida a la mecánica de motos\": familia de uno de los muertos en Villa Olímpica",
+        "nota": "aeec908cd79e621db6d908e2c57bf8e1a0a98e48"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "3a6c92270cb2",
       "b73b95dfcd61",
-      "016ed5af0039"
+      "74d7a309436a",
+      "016ed5af0039",
+      "fca7ef62e61f"
     ],
     "lat": 10.92083,
     "lon": -74.86555,
@@ -677,7 +838,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-15",
-    "municipio": "Malambo",
+    "municipio": "Soledad",
     "barrio": "Galán",
     "medios": [
       "Diario La Libertad",
@@ -685,6 +846,7 @@
     ],
     "notas": [
       "1ae57890e6bb6ad6513e8a9c89cf7b2674521bd2",
+      "307702395785ad4345194c728d2683d26c53866c",
       "3e56a5e01ea9248a0c4eaa817dd29b4e1eefb374",
       "4b28c60499d00b44127d4af0f315cf6cc5d8dbee",
       "5c158ae77c276b9652a6bf615f41ced593ede6ee",
@@ -727,6 +889,12 @@
         "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-renacer-dejo-un-muerto-y-tres-heridos",
         "titular": "Ataque sicarial en el barrio Renacer dejó un muerto y tres heridos",
         "nota": "1ae57890e6bb6ad6513e8a9c89cf7b2674521bd2"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/19/sicarios-irrumpieron-en-un-velorio-en-soledad-un-hombre-murio-y-tres-personas-resultaron-heridas/",
+        "titular": "Sicarios irrumpieron en un velorio en Soledad: un hombre murió y tres personas resultaron heridas - Diario La Libertad.",
+        "nota": "307702395785ad4345194c728d2683d26c53866c"
       }
     ],
     "estado": "posible_duplicado",
@@ -737,8 +905,8 @@
       "0051038ba518"
     ],
     "varios_hechos": true,
-    "lat": 10.84818,
-    "lon": -74.77769,
+    "lat": 10.91463,
+    "lon": -74.79982,
     "confianza_ubicacion": "alta"
   },
   {
@@ -3859,13 +4027,14 @@
       "homicidio"
     ],
     "fecha": "2026-12-04",
-    "municipio": null,
-    "barrio": null,
+    "municipio": "Barranquilla",
+    "barrio": "Ciudad Modesto",
     "medios": [
       "Zona Cero"
     ],
     "notas": [
-      "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+      "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba",
+      "ede193f4a6951ed73e8622aabb7c11ceaec55065"
     ],
     "fuentes": [
       {
@@ -3873,13 +4042,20 @@
         "url": "https://zonacero.com/judiciales/hallan-sin-vida-los-cuerpos-de-cuatro-personas-en-una-zona-rural-de-tibu",
         "titular": "Hallan sin vida los cuerpos de cuatro personas en una zona rural de Tibú",
         "nota": "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicario-asesina-un-joven-de-21-anos-en-el-barrio-ciudad-modesto",
+        "titular": "Sicario asesina a un joven de 21 años en el barrio Ciudad Modesto",
+        "nota": "ede193f4a6951ed73e8622aabb7c11ceaec55065"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
+    "municipio_deducido": true,
     "lat": null,
     "lon": null,
-    "confianza_ubicacion": "baja"
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "4aefe6d7200f",

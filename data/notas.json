@@ -1,5 +1,384 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/accidente-en-la-via-la-linea-deja-dos-muertos-y-genera-congestion-vehicular-entre-ibague-y-calarca/",
+    "titular": "Accidente en la vía La Línea deja dos muertos y genera congestión vehicular entre Ibagué y Calarcá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T10:44:12-05:00",
+    "resumen": "Como consecuencia del siniestro, el contenedor que transportaba el automotor cayó sobre la calzada contraria, en el sentido Cajamarca–Alto de la Línea, lo que",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "367dfe7ddcc34b68d42d0caffcd5af0e48d24df9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ocho-muertos-y-siete-heridos-deja-una-masacre-en-quinchia-risaralda",
+    "titular": "Ocho muertos y siete heridos deja una masacre en Quinchía, Risaralda",
+    "fecha_publicacion": "2026-12-20T10:41:00-05:00",
+    "resumen": "Según la información preliminar entregada a medios locales por el alcalde de Quinchía, Jader Clavijo, \"las víctimas serían jóvenes de entre 18 y 23 años\".",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b853471259832645cbc9d5b8f1a5e5a7f9d4b4c2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/presidente-de-la-espriella-ordena-reforzar-la-fuerza-publica-en-el-catatumbo-tras-nuevos-ataques/",
+    "titular": "Presidente De La Espriella ordena reforzar la Fuerza Pública en el Catatumbo tras nuevos ataques - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T10:33:56-05:00",
+    "resumen": "El presidente de la República, Abelardo De La Espriella, ordenó reforzar el despliegue de la Fuerza Pública en la región del Catatumbo, Norte de Santander,",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8662d6bf744b7db56a99882efdba4eaf5c55a0b8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/video-denuncian-ocupacion-del-espacio-publico-en-inmediaciones-de-la-terminal-de-transporte-de-soledad-atlantico/",
+    "titular": "Video: Denuncian ocupación del espacio público en inmediaciones de la Terminal de Transporte de Soledad, Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T10:25:43-05:00",
+    "resumen": "Una denuncia ciudadana puso en evidencia la presunta ocupación de las zonas peatonales por parte de un centro comercial ubicado en inmediaciones de la",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9264b352441fdfacbf87a1a86047bb7d0f1883ac"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/asesinan-a-un-hombre-en-malambo-atlantico-policia-investiga-posible-disputa-entre-bandas-criminales/",
+    "titular": "Asesinan a un hombre en Malambo, Atlántico: Policía investiga posible disputa entre bandas criminales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T10:12:54-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró el sábado 19 de diciembre de 2026 en el municipio de Malambo, Atlántico, donde fue asesinado Cristian Albeiro Castro",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "03bf696d3db978c88129abb3581ca57a2c38008e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-bala-dejo-un-mototaxista-muerto-en-el-barrio-el-pueblo",
+    "titular": "Ataque a bala dejó un mototaxista muerto en el barrio El Pueblo",
+    "fecha_publicacion": "2026-12-20T09:22:17-05:00",
+    "resumen": "Un sicario le propinó varios disparos.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "El Pueblo",
+    "estado": "pendiente",
+    "id": "94dce9b9246fda80ba36f529fbac70aea482c2bd"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atracaron-al-acordeonero-arturo-lanao-en-panaderia-del-norte-zona-prohibida-de",
+    "titular": "Atracaron al acordeonero Arturo Lanao en panadería del norte: zona prohibida de parrillero",
+    "fecha_publicacion": "2026-12-20T09:08:49-05:00",
+    "resumen": "Patrulleros de la Policía capturaron a los delincuentes, que habían robado objetos de valor por $61 millones.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c8e5bc010acf892f59ad9c3555e2e0cc2b23a4a2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicario-asesina-un-joven-de-21-anos-en-el-barrio-ciudad-modesto",
+    "titular": "Sicario asesina a un joven de 21 años en el barrio Ciudad Modesto",
+    "fecha_publicacion": "2026-12-20T09:03:54-05:00",
+    "resumen": "La víctima tenía dos anotaciones judiciales por los delitos de homicidio y porte de armas de uso privativo de las Fuerzas Armadas.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Ciudad Modesto",
+    "estado": "pendiente",
+    "id": "ede193f4a6951ed73e8622aabb7c11ceaec55065"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/ataque-armado-en-quinchia-risaralda-deja-ocho-personas-muertas-segun-balance-preliminar/",
+    "titular": "Ataque armado en Quinchía, Risaralda, deja ocho personas muertas, según balance preliminar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T09:03:26-05:00",
+    "resumen": "Un ataque armado registrado en el corregimiento de Irra, perteneciente al municipio de Quinchía, Risaralda, dejó un saldo preliminar de ocho personas",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3bdf7502ed9301dea6a160e9de272267cb11c670"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/alex-florez-y-su-expareja-se-enfrentan-por-gastos-escolares-de-su-hijo/",
+    "titular": "Álex Flórez y su expareja se enfrentan por gastos escolares de su hijo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T21:43:10-05:00",
+    "resumen": "Ante los señalamientos, Álex Flórez respondió mediante su cuenta de X y rechazó que esté incumpliendo sus responsabilidades económicas con el menor. El",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ec08269891410a61d478866c09160d503ece9305"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/asi-fue-el-traslado-de-angelica-monsalve-a-picalena/",
+    "titular": "Así fue el traslado de Angélica Monsalve a Picaleña - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T21:28:19-05:00",
+    "resumen": "La exfiscal Angélica María Monsalve Gaviria fue trasladada a la cárcel de máxima seguridad de Picaleña, en Ibagué, durante la madrugada del sábado 19 de",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6d6ada67610d4f52f898123356631264b4a3feac"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/sicarios-asesinan-al-negro-tejera-en-juan-de-acosta-habia-sobrevivido-a-otro-atentado/",
+    "titular": "Sicarios asesinan al ‘Negro Tejera’ en Juan de Acosta: había sobrevivido a otro atentado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T20:39:22-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió a Juan de Acosta, Atlántico, donde fue asesinado a tiros Ángel Tejera Cantillo, conocido popularmente como el ‘Negro",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ac784f0370d82fd417533466e39547bfe3cf469c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/condenan-a-12-anos-de-carcel-a-mujer-por-abusar-de-un-menor-en-florencia/",
+    "titular": "Condenan a 12 años de cárcel a mujer por abusar de un menor en Florencia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T20:30:16-05:00",
+    "resumen": "Una mujer fue condenada a 12 años de prisión por cometer actos sexuales contra un menor de 14 años en Florencia, Caquetá. Los hechos ocurrieron entre enero y",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b0ebe6f268bec29cc4dd38b537daa95fe258258"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/juez-ordena-al-general-rincon-rectificar-senalamientos-contra-salamanca/",
+    "titular": "Juez ordena al general Rincón rectificar señalamientos contra Salamanca - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T20:05:09-05:00",
+    "resumen": "Un juez de Bogotá ordenó al general retirado William Oswaldo Rincón Zambrano rectificar públicamente varias declaraciones que realizó contra el también",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f18345c5ff64da768e5c178c267f8efcfe67d0d8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/jep-imputa-a-alvaro-pacheco-y-19-militares-por-alianza-con-paramilitares/",
+    "titular": "JEP imputa a Álvaro Pacheco y 19 militares por alianza con paramilitares - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T19:52:13-05:00",
+    "resumen": "La Jurisdicción Especial para la Paz (JEP) imputó al exgobernador del Caquetá Álvaro Pacheco Álvarez, al exdirectivo de la petrolera Perenco Luis Felipe",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d1d742132d56bc5ddd7fe82cbe8464aa28f93f16"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/de-la-espriella-pide-trasladar-a-sneyder-pinilla-a-combita-y-ordena-aislarlo/",
+    "titular": "De La Espriella pide trasladar a Sneyder Pinilla a Cómbita y ordena aislarlo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T19:37:31-05:00",
+    "resumen": "El presidente Abelardo De La Espriella solicitó al Instituto Nacional Penitenciario y Carcelario (INPEC) trasladar a Sneyder Augusto Pinilla Álvarez,",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "07b0f331f469911e054e6ff4abea6b6cd3188bad"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/la-exfiscal-angelica-monsalve-fue-trasladada-la-carcel-de-maxima-seguridad-la-picalena",
+    "titular": "La exfiscal Angélica Monsalve fue trasladada a la cárcel de máxima seguridad La Picaleña",
+    "fecha_publicacion": "2026-12-19T18:48:04-05:00",
+    "resumen": "Está siendo procesada por hurto calificado y estafa en Venezuela.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9b8a5e06976cf27f3b7bbe7d40d3cb41aa51e9d1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicario-irrumpio-en-vivienda-de-villa-esperanza-y-asesino-de-varios-disparos-un-hombre",
+    "titular": "Sicario irrumpió en vivienda de Villa Esperanza y asesinó de varios disparos a un hombre",
+    "fecha_publicacion": "2026-12-19T17:28:07-05:00",
+    "resumen": "La víctima tenía 28 años.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "716c58c51ee7337a2a67d3c0fb1602e084b8ab47"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cancelan-la-fiesta-de-ano-nuevo-de-shakira-en-brasil",
+    "titular": "Cancelan la fiesta de Año Nuevo de Shakira en Brasil",
+    "fecha_publicacion": "2026-12-19T17:03:17-05:00",
+    "resumen": "Debido a que una de las tres promotoras privadas no había pagado la parte que le correspondía para la organización del evento.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a742d6fcbf5d4b824f4fc3f335ce39329bf30be8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/video-ofensiva-contra-grupos-criminales-en-buenaventura-deja-21-capturas-y-mas-de-cuatro-toneladas-de-droga-incautadas/",
+    "titular": "Video: Ofensiva contra grupos criminales en Buenaventura deja 21 capturas y más de cuatro toneladas de droga incautadas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T14:53:50-05:00",
+    "resumen": "El presidente de Colombia, Abelardo De La Espriella, anunció importantes resultados de una ofensiva conjunta de la Fuerza Pública contra organizaciones",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "14706c7c83dff26a27e15e236cf5f62c3f6f5313"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/andres-se-dedico-toda-su-vida-la-mecanica-de-motos-familia-de-uno-de-los-muertos-en",
+    "titular": "\"Andrés se dedicó toda su vida a la mecánica de motos\": familia de uno de los muertos en Villa Olímpica",
+    "fecha_publicacion": "2026-12-19T12:40:27-05:00",
+    "resumen": "No registraba anotaciones judiciales. El objetivo de los sicarios era el otro hombre.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aeec908cd79e621db6d908e2c57bf8e1a0a98e48"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/homicidios-aumentaron-un-48-en-el-atl-ntico-gobernador-pide-reforzar-la-seguridad",
+    "titular": "Homicidios aumentaron un 48 % en el AtlÃ¡ntico: gobernador pide reforzar la seguridad",
+    "fecha_publicacion": "2026-12-19T12:11:00-05:00",
+    "resumen": "Eduardo Verano alertÃ³ sobre el aumento de los homicidios y la extorsiÃ³n, y pidiÃ³ al Gobierno Nacional fortalecer las estrategias de seguridad.",
+    "fecha_captura": "2026-12-20T11:00:35-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "83362354dc062ef3be7588b38cd9c442ac55cc1b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/disparan-contra-fachada-de-tienda-en-el-barrio-el-carmen-de-malambo",
+    "titular": "Disparan contra fachada de tienda en el barrio El Carmen de Malambo",
+    "fecha_publicacion": "2026-12-19T11:50:15-05:00",
+    "resumen": "Extorsionistas estarían detrás del suceso.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "extorsion"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Carmen",
+    "estado": "pendiente",
+    "id": "ed3acdde29a398a153a26dddc7226aa0013ceea8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/conmocion-en-juan-de-acosta-asesinan-bala-el-negro-tejera",
+    "titular": "Conmoción en Juan de Acosta: asesinan a bala a 'El Negro Tejera'",
+    "fecha_publicacion": "2026-12-19T11:12:08-05:00",
+    "resumen": "Era una persona muy popular en el municipio atlanticense. Se había salvado de otro ataque a bala en 2018.",
+    "fecha_captura": "2026-12-20T10:56:46-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0c79be32db237956e20e4e1db4e87573ed7c3ca1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/sicarios-irrumpieron-en-un-velorio-en-soledad-un-hombre-murio-y-tres-personas-resultaron-heridas/",
+    "titular": "Sicarios irrumpieron en un velorio en Soledad: un hombre murió y tres personas resultaron heridas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T11:02:11-05:00",
+    "resumen": "Una noche de dolor terminó en tragedia en el barrio Renacer, del municipio de Soledad, Atlántico, luego de que un ataque sicarial dejara un hombre muerto y",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Renacer",
+    "estado": "pendiente",
+    "id": "307702395785ad4345194c728d2683d26c53866c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/19/asesinan-a-tiros-a-un-hombre-de-28-anos-en-el-sector-de-el-percal-en-soledad/",
+    "titular": "Asesinan a tiros a un hombre de 28 años en el sector de El Percal, en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-19T10:32:42-05:00",
+    "resumen": "Un nuevo homicidio se registró en el municipio de Soledad, Atlántico, durante la noche del viernes 18 de diciembre. El crimen ocurrió en la calle 54 con",
+    "fecha_captura": "2026-12-20T10:57:37-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "414806a548603f73868d8769588a8bfa89d7b583"
+  },
+  {
     "medio": "Zona Cero",
     "url": "https://zonacero.com/judiciales/ataque-sicarial-en-el-barrio-los-angeles-i-dejo-un-muerto-y-un-herido-0",
     "titular": "Ataque sicarial en el barrio Los Ángeles I dejó un muerto y un herido",
