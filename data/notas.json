@@ -1,5 +1,673 @@
 [
   {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asi-fue-el-crimen-de-pareja-en-san-jose-el-sicario-espero-sus-victimas-dentro-de-un",
+    "titular": "Así fue el crimen de pareja en San José: el sicario esperó a sus víctimas dentro de un vehículo",
+    "fecha_publicacion": "2026-12-21T14:25:00-05:00",
+    "resumen": "El hombre y la mujer pretendían montarse a un taxi cuando fueron atacados.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e1a3743393d29b06bc03ebe35f0915e4127dd813"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/asesinan-a-tiros-a-joven-de-28-anos-en-el-barrio-ciudadela-metropolitana-de-soledad/",
+    "titular": "Asesinan a tiros a joven de 28 años en el barrio Ciudadela Metropolitana de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T14:09:14-05:00",
+    "resumen": "Un ataque armado acabó con la vida de Johan David Senor Lozano, de 28 años, en un hecho ocurrido durante la noche del viernes 18 de diciembre en el barrio",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Ciudadela Metropolitana",
+    "estado": "pendiente",
+    "id": "1f3496256578bc111e09781e49e52a24f5bd9e29"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/autoridades-investigan-si-rina-con-vecinos-desencadeno-el-asesinato-de-un-joven-en-santa-ines-soledad/",
+    "titular": "Autoridades investigan si riña con vecinos desencadenó el asesinato de un joven en Santa Inés, Soledad",
+    "fecha_publicacion": "2026-12-21T14:00:08-05:00",
+    "resumen": "El altercado se habría presentado un día antes entre la víctima y varios vecinos. Un nuevo ataque sicarial estremeció al municipio de Soledad, Atlántico, durante la noche del domingo 20 de diciembre. La víctima fue Roberto Mario Córdoba Peláez, de 26 años, quien murió después de ser baleado cuando…",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b8fe415c5927fbc3c066477b71fcdcbad6946a86"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/bala-perdida-acabo-con-la-vida-de-un-hombre-de-65-anos-durante-ataque-armado-en-soledad/",
+    "titular": "Bala perdida acabó con la vida de un hombre de 65 años durante ataque armado en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T13:57:53-05:00",
+    "resumen": "Un hombre de 65 años perdió la vida tras quedar en medio de un ataque armado registrado la noche del domingo 20 de diciembre en el barrio El Carnero, en el",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": "El Carnero",
+    "estado": "pendiente",
+    "id": "165c93a043a5ce0f4c3bae6f15e67587314a3ab7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/mintransporte-alerta-sobre-deterioro-de-puentes-de-la-cordialidad-y-la-calle-30-y-plantea-intervenciones/",
+    "titular": "MinTransporte alerta sobre deterioro de puentes de La Cordialidad y la Calle 30 y plantea intervenciones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T13:48:29-05:00",
+    "resumen": "El estado de la infraestructura vial en el área metropolitana de Barranquilla volvió a quedar bajo la lupa del Gobierno nacional. Durante una visita técnica a",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1bd6b2d54f9f9c6f9c42add9bd28737d1b025699"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/acordeonero-se-salvo-de-que-presuntos-atracadores-le-robaran-mas-de-60-millones-en-prendas-en-el-norte-de-barranquilla/",
+    "titular": "Acordeonero se salvó de que presuntos atracadores le robaran más de $60 millones en prendas en el norte de Barranquilla",
+    "fecha_publicacion": "2026-12-21T13:34:13-05:00",
+    "resumen": "Entre los elementos que le habían quitado estaban un reloj de alta gama Hublot Geneve y un iPhone 14 Pro Max, los que fueron recuperados por agentes de la Policía Nacional, que actuaron con eficacia. Una persona se salvó de que dos presuntos delincuentes le sustrajeran la gruesa suma de dinero de…",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a629b7cde6253bf84700eab18204fe0a0f3c11ee"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/balacera-en-casino-de-soledad-deja-un-saldo-preliminar-de-tres-muertos-y-cuatro-heridos/",
+    "titular": "Balacera en casino de Soledad deja un saldo preliminar de tres muertos y cuatro heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T13:16:35-05:00",
+    "resumen": "Una noche de terror se vivió en el municipio de Soledad, Atlántico, luego de que hombres armados irrumpieran en el casino La Rockola y dispararan contra",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "446e485ab370ced8b75f5d0ed8994a26a0b06c8c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/asesinan-a-joven-de-22-anos-en-una-trocha-de-sabanalarga/",
+    "titular": "Asesinan a joven de 22 años en una trocha de Sabanalarga - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T13:04:12-05:00",
+    "resumen": "Un ataque a bala cobró la vida de un joven de 22 años en zona rural del municipio de Sabanalarga, Atlántico. La víctima fue identificada como Yovanis Junior",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e41e97f0948d61ea33962d9a2d02e3d6ebe539da"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/fiscalia-golpea-las-finanzas-de-papa-pitufo-capturan-a-un-presunto-colaborador-y-ocupan-bienes-por-mas-de-22-050-millones/",
+    "titular": "Fiscalía golpea las finanzas de ‘Papá Pitufo’: capturan a un presunto colaborador y ocupan bienes por más de $22.050 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T12:49:51-05:00",
+    "resumen": "Una extensa investigación financiera permitió a la Fiscalía General de la Nación avanzar contra el patrimonio y la estructura empresarial que estaría al",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "599a6dc63f4a16c40ca42cff8ae6307e70002edc"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/camara-grabo-el-momento-del-tragico-accidente-en-la-cordialidad-moto-invadio-el-carril",
+    "titular": "Cámara grabó el momento del trágico accidente en la Cordialidad: moto invadió el carril",
+    "fecha_publicacion": "2026-12-21T12:49:00-05:00",
+    "resumen": "El conductor perdió la vida en el lugar de los hechos.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "24612c9017f87063953b0ff8a4b62fd0e7581941"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/joven-lo-mataron-en-su-vivienda-en-el-barrio-santa-ines-en-soledad",
+    "titular": "A joven lo mataron en su vivienda en el barrio Santa Inés, en Soledad",
+    "fecha_publicacion": "2026-12-21T12:29:00-05:00",
+    "resumen": "La Policía investiga una riña que sostuvo la víctima un día antes.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Santa Inés",
+    "estado": "pendiente",
+    "id": "a7ebe53c581decdc816bf2fe9457d2d3f4674f01"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/escandalo-por-regalias-ambientales-minambiente-frena-243-000-millones-y-fiscalia-investiga-presuntas-irregularidades/",
+    "titular": "Escándalo por regalías ambientales: MinAmbiente frena $243.000 millones y Fiscalía investiga presuntas irregularidades - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T12:27:52-05:00",
+    "resumen": "Un millonario presupuesto destinado a proteger los ecosistemas de Colombia terminó bajo revisión. El Ministerio de Ambiente decidió cerrar las convocatorias",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "910ff2101417e9b623bd58bfa240695817b8f0bf"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/benjamin-iba-pasando-frente-al-casino-cuando-una-bala-perdida-lo-impacto",
+    "titular": "Benjamín iba \"pasando frente al casino cuando una bala 'perdida' lo impactó\"",
+    "fecha_publicacion": "2026-12-21T12:12:00-05:00",
+    "resumen": "Habló la familia de uno de los muertos en atentado en el barrio La Floresta, de Soledad.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "La Floresta",
+    "estado": "pendiente",
+    "id": "6b30e31bb51aadc4d8c668e2ab06baaf312dc545"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/la-mercanc-a-avaluada-en-cerca-de-22-millones-no-contaba-con-la-se-alizaci-n-reglamentaria-ni-con-la-tornagu-a-que-acreditara-su-movilizaci-n-legal",
+    "titular": "La mercancÃ­a, avaluada en cerca de $22 millones, no contaba con la seÃ±alizaciÃ³n reglamentaria ni con la tornaguÃ­a que acreditara su movilizaciÃ³n legal.",
+    "fecha_publicacion": "2026-12-21T12:08:00-05:00",
+    "resumen": "En medio de los operativos de control adelantados durante la temporada navideÃ±a, la GobernaciÃ³n del AtlÃ¡ntico, en coordinaciÃ³n con la PolicÃ­a Nacional, logrÃ³ la aprehensiÃ³n de 732 botellas de aguardiente Vehemente en el municipio de RepelÃ³n.",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "09510897cf2fbc3b35136fc8f2dcd0915fc38668"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/dos-hombres-fueron-capturados-en-el-suroriente-de-barranquilla-les-incautaron-dos-revolveres/",
+    "titular": "Dos hombres fueron capturados en el suroriente de Barranquilla: les incautaron dos revólveres",
+    "fecha_publicacion": "2026-12-21T11:50:35-05:00",
+    "resumen": "Dos hombres, de 19 y 32 años, fueron capturados por la Policía Metropolitana de Barranquilla durante operativos realizados en el suroriente de la ciudad, por el presunto delito de fabricación, tráfico y porte de armas de fuego. Durante los procedimientos, los uniformados incautaron dos revólveres…",
+    "fecha_captura": "2026-12-21T15:07:54-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "18dad8470882eae423af457b79d639547e704c5f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/asesinan-a-albanil-de-62-anos-cuando-se-movilizaba-en-moto-con-su-hermana-en-santa-marta/",
+    "titular": "Asesinan a albañil de 62 años cuando se movilizaba en moto con su hermana en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T11:43:19-05:00",
+    "resumen": "El ataque ocurrió frente al gimnasio Sport Top. Según las primeras versiones, la víctima fue interceptada por hombres armados que le dispararon en repetidas",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f02b6f26aa6fec39337d363ecc6a587dabf4c19a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/michelle-orejuela-la-mujer-numero-90-asesinada-este-ano-en-el-atlantico",
+    "titular": "Michelle Orejuela, la mujer número 90 asesinada este año en el Atlántico",
+    "fecha_publicacion": "2026-12-21T11:34:00-05:00",
+    "resumen": "Fue ultimada junto a un hombre el domingo en el barrio San José.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "San José",
+    "estado": "pendiente",
+    "id": "eb580d86d2245e05251c14e70958f1b341c9bed4"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tragico-benjamin-rivera-pasaba-por-un-casino-en-soledad-cuando-se-registro-un-ataque-armado-y-termino-asesinado/",
+    "titular": "¡Trágico! Benjamín Rivera pasaba por un casino en Soledad cuando se registró un ataque armado y terminó asesinado",
+    "fecha_publicacion": "2026-12-21T11:32:52-05:00",
+    "resumen": "Según sus hijas, el adulto mayor iba pasando por el sitio cuando se produjo el ataque. En medio de la acción, una bala lo impactó y le ocasionó daños en la arteria aorta. La vida de Benjamín Ricardo Rivera Galindo, de 65 años de edad, fue apagada de forma fortuita porque, según sus familiares, iba…",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a5b3256b6fdcfc7cb834df690c8e3cab18aa1a31"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/murio-ayudante-de-bus-que-habia-sido-baleado-en-un-estadero-de-puerto-colombia/",
+    "titular": "Murió ayudante de bus que había sido baleado en un estadero de Puerto Colombia",
+    "fecha_publicacion": "2026-12-21T11:31:52-05:00",
+    "resumen": "En la Clínica La Misericordia Internacional de Barranquilla falleció Luis Alfredo González Navarro, de 32 años, uno de los dos hombres que resultaron heridos en un ataque a bala registrado el pasado 13 de diciembre en el sector conocido como ‘La Vuelta del Oso’, en Puerto Colombia. De acuerdo con…",
+    "fecha_captura": "2026-12-21T15:07:54-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bec66fc3c069c14c68ca0c004f7630421028e499"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/duro-golpe-al-circulo-de-papa-pitufo-una-captura-tres-circulares-rojas-e-incautacion-de",
+    "titular": "Duro golpe al círculo de ‘Papá Pitufo’: una captura, tres circulares rojas e incautación de bienes",
+    "fecha_publicacion": "2026-12-21T11:29:00-05:00",
+    "resumen": "Los bienes incautados están avaluados preliminarmente en más de $22.050 millones.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e537a8ed3fb325da6eabe40822dc609b98cc985e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-capturo-alias-liviston-senalado-maximo-cabecilla-de-los-shottas",
+    "titular": "Policía capturó a alias ‘Liviston’, señalado máximo cabecilla de ‘Los Shottas’",
+    "fecha_publicacion": "2026-12-21T11:09:00-05:00",
+    "resumen": "Tiene una orden de captura por desaparición forzada, homicidio agravado y concierto para delinquir.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ff4c0f2a622a797822f76bf56de74f1ecf9588f0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/un-asunto-de-extorsion-familiar-de-pareja-asesinada-en-san-jose-revela-nueva-hipotesis-sobre-el-doble-crimen/",
+    "titular": "“Un asunto de extorsión”: familiar de pareja asesinada en San José revela nueva hipótesis sobre el doble crimen",
+    "fecha_publicacion": "2026-12-21T10:51:51-05:00",
+    "resumen": "Dijo que Rafael Suárez si fue capturado en 2023, pero aseguró que todo fue una “equivocación”. Explicó que el hombre y la mujer estaban saliendo y desmintió versiones que los vinculan con bandas delincuenciales. El asesinato de una pareja en el barrio San José, de Barranquilla, durante la mañana…",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion",
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "San José",
+    "estado": "pendiente",
+    "id": "c0ceae076f17deeecae151f4c7092009fb3ee406"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/caribe-verde-estrena-estaci-n-de-polic-a-para-reforzar-la-seguridad-en-el-suroccidente-de-barranquilla",
+    "titular": "Caribe Verde estrena estaciÃ³n de PolicÃ­a para reforzar la seguridad en el suroccidente de Barranquilla",
+    "fecha_publicacion": "2026-12-21T10:31:00-05:00",
+    "resumen": "Los habitantes de Caribe Verde y otros sectores del suroccidente de Barranquilla contarÃ¡n con mayor presencia policial tras la puesta en funcionamiento de una nueva estaciÃ³n de PolicÃ­a, entregada por el alcalde Alejandro Char.",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6fadf3edeabf3322be4fce74b0925b26ac3147f1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/murio-uno-de-los-hombres-heridos-bala-en-puerto-colombia-era-ayudante-de-bus",
+    "titular": "Murió uno de los hombres heridos a bala en Puerto Colombia: era ayudante de bus",
+    "fecha_publicacion": "2026-12-21T10:17:00-05:00",
+    "resumen": "Tenía 32 años de edad.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1b25b4962b8b8b20a09de68f60a044266980699e"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/ola-de-homicidios-en-el-atl-ntico-once-personas-fueron-asesinadas-durante-el-fin-de-semana",
+    "titular": "Â¡OLA DE HOMICIDIOS EN EL ATLÃNTICO! ONCE PERSONAS FUERON ASESINADAS DURANTE EL FIN DE SEMANA",
+    "fecha_publicacion": "2026-12-21T09:52:00-05:00",
+    "resumen": "Nueve hechos violentos dejaron once vÃ­ctimas mortales y una persona herida entre el 18 y el 20 de diciembre. Los homicidios se registraron en seis municipios del departamento.",
+    "fecha_captura": "2026-12-21T15:07:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a6bf561183497948d4d4f0f091d7bd71518c7c80"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-muertos-y-cuatro-heridos-deja-ataque-sicarial-en-un-casino-de-soledad",
+    "titular": "Dos muertos y cuatro heridos deja ataque sicarial en un casino de Soledad",
+    "fecha_publicacion": "2026-12-21T09:39:18-05:00",
+    "resumen": "En el barrio La Floresta.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "La Floresta",
+    "estado": "pendiente",
+    "id": "b4bbf83835056676d1a3db2317371547650ae3c0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/se-cayo-el-impuesto-a-la-riqueza-quedo-por-fuera-del-texto-final-de-la-reforma/",
+    "titular": "Se cayó el impuesto a la riqueza: quedó por fuera del texto final de la reforma - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T09:25:13-05:00",
+    "resumen": "La propuesta contemplaba cobrar el gravamen entre 2027 y 2030 a personas y entidades con patrimonios líquidos iguales o superiores a 72.000 UVT, equivalentes",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "61446eca134c071899bf5a3260346d198a7bd942"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-joven-de-22-anos-en-el-barrio-nuevo-exito-en-soledad/",
+    "titular": "Asesinan a joven de 22 años en el barrio Nuevo Éxito, en Soledad",
+    "fecha_publicacion": "2026-12-21T09:15:40-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró en el municipio de Soledad, Atlántico, donde un joven de 22 años fue asesinado a bala durante la tarde del domingo, en el barrio Nuevo Éxito. La víctima fue identificada como Edwin David Simmonds López, quien, de acuerdo con la información preliminar, se…",
+    "fecha_captura": "2026-12-21T15:07:54-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Nuevo Éxito",
+    "estado": "pendiente",
+    "id": "cd386c1a0d7644806cd2801c2655b6f8a0b52c63"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/identifican-a-las-dos-victimas-del-doble-homicidio-en-el-barrio-san-jose-de-barranquilla/",
+    "titular": "Identifican a las dos víctimas del doble homicidio en el barrio San José de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T09:13:01-05:00",
+    "resumen": "Según el relato de testigos, dos hombres que se movilizaban en una motocicleta interceptaron a la pareja y abrieron fuego en repetidas ocasiones. Las víctimas",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "San José",
+    "estado": "pendiente",
+    "id": "590209b2c8990b09ba1a830d983c1e0473f20c42"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/de-la-picota-a-combita-de-la-espriella-ordena-trasladar-a-sneyder-pinilla/",
+    "titular": "De La Picota a Cómbita: De La Espriella ordena trasladar a Sneyder Pinilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T08:33:03-05:00",
+    "resumen": "El presidente Abelardo de La Espriella ordenó al Instituto Nacional Penitenciario y Carcelario (Inpec) trasladar a Sneyder Pinilla, exsubdirector de la Unidad",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4aeee35d6fea22ca007dea309423e988dd8bc92b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-militar-muerto-y-otro-herido-dejo-atentado-con-explosivos-en-arauca",
+    "titular": "Un militar muerto y otro herido dejó atentado con explosivos, en Arauca",
+    "fecha_publicacion": "2026-12-21T08:22:00-05:00",
+    "resumen": "Los integrantes del Grupo de Caballería Liviano N° 7 realizaban una labor de escolta.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5e72b58711cb9a7eb13dbb115ae829668a96b884"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/joven-fue-asesinado-por-sicarios-en-moto-en-el-barrio-nuevo-exito-soledad",
+    "titular": "Joven fue asesinado por sicarios en moto, en el barrio Nuevo Éxito, Soledad",
+    "fecha_publicacion": "2026-12-21T07:48:00-05:00",
+    "resumen": "La víctima mortal tenía 22 años.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Nuevo Éxito",
+    "estado": "pendiente",
+    "id": "b540ebbf3f7ffa8e0b89a39febf2d56974037930"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/camaras-captaron-atraco-a-mano-armada-en-un-establecimiento-del-suroriente-de-barranquilla/",
+    "titular": "Cámaras captaron atraco a mano armada en un establecimiento del suroriente de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T07:39:01-05:00",
+    "resumen": "En las imágenes se observa a un hombre que ingresa al negocio con un arma de fuego e intimida a una persona para despojarla de sus pertenencias.",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "hurto_comercio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e19bd47fdc3001184ce574e2e0f222014b31c60a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/motin-e-intento-de-fuga-en-la-carcel-distrital-el-bosque-dejo-4-internos-heridos",
+    "titular": "Motín e intento de fuga en la Cárcel Distrital El Bosque dejó 4 internos heridos",
+    "fecha_publicacion": "2026-12-20T20:14:05-05:00",
+    "resumen": "El suceso se registró la tarde de este domingo.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "5c6387e6142f634d6fc82743d4a9578870a9adb7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/emergencia-en-la-carcel-distrital-el-bosque/",
+    "titular": "Emergencia en la Cárcel Distrital El Bosque - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T18:21:52-05:00",
+    "resumen": "Momentos de tensión y violencia se viven en la cárcel Distrital El Bosque, en Barranquilla, donde un presunto intento de fuga desencadenó un enfrentamiento",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "74de7a333f0d84b5d92599462a95e3e28b5d68d6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/asesinan-a-tiros-a-joven-de-22-anos-en-una-trocha-de-sabanalarga/",
+    "titular": "Asesinan a tiros a joven de 22 años en una trocha de Sabanalarga - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T17:39:07-05:00",
+    "resumen": "Un nuevo homicidio se registró en zona rural de Sabanalarga, Atlántico. La víctima fue identificada como Yovanis Junior De Los Reyes Pimienta, de 22 años,",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ff81829cd5391684569382fe8b173da51de95566"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/doble-homicidio-en-san-jose-asesinan-a-una-pareja-en-plena-via-publica/",
+    "titular": "Doble homicidio en San José: asesinan a una pareja en plena vía pública - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T16:57:22-05:00",
+    "resumen": "Un hombre y una mujer fueron asesinados a tiros durante la mañana de este domingo 20 de diciembre en el barrio San José, en Barranquilla. El ataque ocurrió",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "San José",
+    "estado": "pendiente",
+    "id": "80bc1b79def6e35406a9c5eff6bb1a9a1c377c6b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/hallan-a-un-hombre-muerto-en-una-trocha-cercana-a-sabanalarga-atlantico/",
+    "titular": "Hallan a un hombre muerto en una trocha cercana a Sabanalarga, Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T16:45:39-05:00",
+    "resumen": "El hallazgo de un hombre sin vida se registró durante la mañana de este domingo 20 de diciembre en una zona destapada cercana al municipio de Sabanalarga,",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "42433e5b7b9edb58d4e129b3704b42907e2146e5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-joven-fue-ultimado-de-varios-disparos-en-trocha-de-sabanalarga",
+    "titular": "Un joven fue ultimado de varios disparos en trocha de Sabanalarga",
+    "fecha_publicacion": "2026-12-20T15:51:00-05:00",
+    "resumen": "La víctima registraba anotaciones judiciales por hurto, según la Policía.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "be335f26f2129c6fcc9df965f3dfef6fd7bbfb90"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-una-pareja-en-san-jose-las-victimas-departian-en-un-estadero",
+    "titular": "Asesinan a una pareja en San José: las víctimas departían en un estadero",
+    "fecha_publicacion": "2026-12-20T15:31:00-05:00",
+    "resumen": "Dos sicarios en moto perpetraron el doble homicidio.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3aa4237804d34335c51ab45a874074cf0ddb39da"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/tres-capturados-en-el-suroriente-de-barranquilla-recuperan-mercancia-hurtada-y-una-motocicleta/",
+    "titular": "Tres capturados en el suroriente de Barranquilla: recuperan mercancía hurtada y una motocicleta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T12:26:05-05:00",
+    "resumen": "Durante los procedimientos se recuperó mercancía avaluada en aproximadamente dos millones de pesos y se incautó una motocicleta que habría sido hurtada.",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8ce8874a8e7cd2dea736000a00ea4b4cdf6abae9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/buscan-hombre-que-fue-visto-por-ultima-vez-cuando-salio-de-su-casa-en-la-pradera",
+    "titular": "Buscan a hombre que fue visto por última vez cuando salió de su casa en La Pradera",
+    "fecha_publicacion": "2026-12-20T11:31:00-05:00",
+    "resumen": "Presenta un diagnóstico de esquizofrenia y requiere medicación de manera permanente. En el momento de su desaparición, vestía suéter de color verde, bermuda azul y tenis de color negro.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3244e7d2d529093d7aa42d90c4244a456a0b80cb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/asesinan-a-mototaxista-en-el-barrio-el-pueblo-de-barranquilla-fiscalia-investiga-el-crimen/",
+    "titular": "Asesinan a mototaxista en el barrio El Pueblo de Barranquilla: Fiscalía investiga el crimen - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T11:13:45-05:00",
+    "resumen": "Un nuevo homicidio se registró durante la noche del sábado 19 de diciembre de 2026 en el barrio El Pueblo, Barranquilla, donde un hombre identificado",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Pueblo",
+    "estado": "pendiente",
+    "id": "bb73d71a16ae0172da8dddaa370334cac4187bc9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/20/ataque-armado-en-ciudad-modesto-barranquilla-deja-un-hombre-muerto-y-una-mujer-herida/",
+    "titular": "Ataque armado en Ciudad Modesto, Barranquilla, deja un hombre muerto y una mujer herida - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-20T11:08:59-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró el sábado 19 de diciembre de 2026 en el barrio Ciudad Modesto, suroccidente de Barranquilla, donde un ataque armado",
+    "fecha_captura": "2026-12-21T15:04:38-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Ciudad Modesto",
+    "estado": "pendiente",
+    "id": "81f5fd2f48bb4a3252f238e157343e74daa4b69e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/bus-intermunicipal-choco-contra-una-motocicleta-en-la-cordialidad-un-muerto",
+    "titular": "Bus intermunicipal chocó contra una motocicleta en la Cordialidad: un muerto",
+    "fecha_publicacion": "2026-12-20T10:57:43-05:00",
+    "resumen": "La víctima mortal era el conductor de la moto.",
+    "fecha_captura": "2026-12-21T15:03:16-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5f1848d42e9f10ba13f94b91ac0352114527e6a0"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/20/accidente-en-la-via-la-linea-deja-dos-muertos-y-genera-congestion-vehicular-entre-ibague-y-calarca/",
     "titular": "Accidente en la vía La Línea deja dos muertos y genera congestión vehicular entre Ibagué y Calarcá - Diario La Libertad.",

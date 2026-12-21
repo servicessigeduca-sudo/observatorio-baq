@@ -1,5 +1,308 @@
 [
   {
+    "caso_id": "a79ed7688b68",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Soledad",
+    "barrio": "Santa Inés",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "a7ebe53c581decdc816bf2fe9457d2d3f4674f01",
+      "b8fe415c5927fbc3c066477b71fcdcbad6946a86"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/joven-lo-mataron-en-su-vivienda-en-el-barrio-santa-ines-en-soledad",
+        "titular": "A joven lo mataron en su vivienda en el barrio Santa Inés, en Soledad",
+        "nota": "a7ebe53c581decdc816bf2fe9457d2d3f4674f01"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/autoridades-investigan-si-rina-con-vecinos-desencadeno-el-asesinato-de-un-joven-en-santa-ines-soledad/",
+        "titular": "Autoridades investigan si riña con vecinos desencadenó el asesinato de un joven en Santa Inés, Soledad",
+        "nota": "b8fe415c5927fbc3c066477b71fcdcbad6946a86"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8383fc6b2f93",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "a5b3256b6fdcfc7cb834df690c8e3cab18aa1a31"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/tragico-benjamin-rivera-pasaba-por-un-casino-en-soledad-cuando-se-registro-un-ataque-armado-y-termino-asesinado/",
+        "titular": "¡Trágico! Benjamín Rivera pasaba por un casino en Soledad cuando se registró un ataque armado y terminó asesinado",
+        "nota": "a5b3256b6fdcfc7cb834df690c8e3cab18aa1a31"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4a88532f1120",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Soledad",
+    "barrio": "Nuevo Éxito",
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "b540ebbf3f7ffa8e0b89a39febf2d56974037930",
+      "cd386c1a0d7644806cd2801c2655b6f8a0b52c63"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/joven-fue-asesinado-por-sicarios-en-moto-en-el-barrio-nuevo-exito-soledad",
+        "titular": "Joven fue asesinado por sicarios en moto, en el barrio Nuevo Éxito, Soledad",
+        "nota": "b540ebbf3f7ffa8e0b89a39febf2d56974037930"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-joven-de-22-anos-en-el-barrio-nuevo-exito-en-soledad/",
+        "titular": "Asesinan a joven de 22 años en el barrio Nuevo Éxito, en Soledad",
+        "nota": "cd386c1a0d7644806cd2801c2655b6f8a0b52c63"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "43f0524b1dc5",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "bec66fc3c069c14c68ca0c004f7630421028e499"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/murio-ayudante-de-bus-que-habia-sido-baleado-en-un-estadero-de-puerto-colombia/",
+        "titular": "Murió ayudante de bus que había sido baleado en un estadero de Puerto Colombia",
+        "nota": "bec66fc3c069c14c68ca0c004f7630421028e499"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "02b120d1014f"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3c07d4ff2299",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Soledad",
+    "barrio": "La Floresta",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "446e485ab370ced8b75f5d0ed8994a26a0b06c8c",
+      "6b30e31bb51aadc4d8c668e2ab06baaf312dc545",
+      "b4bbf83835056676d1a3db2317371547650ae3c0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dos-muertos-y-cuatro-heridos-deja-ataque-sicarial-en-un-casino-de-soledad",
+        "titular": "Dos muertos y cuatro heridos deja ataque sicarial en un casino de Soledad",
+        "nota": "b4bbf83835056676d1a3db2317371547650ae3c0"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/benjamin-iba-pasando-frente-al-casino-cuando-una-bala-perdida-lo-impacto",
+        "titular": "Benjamín iba \"pasando frente al casino cuando una bala 'perdida' lo impactó\"",
+        "nota": "6b30e31bb51aadc4d8c668e2ab06baaf312dc545"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/21/balacera-en-casino-de-soledad-deja-un-saldo-preliminar-de-tres-muertos-y-cuatro-heridos/",
+        "titular": "Balacera en casino de Soledad deja un saldo preliminar de tres muertos y cuatro heridos - Diario La Libertad.",
+        "nota": "446e485ab370ced8b75f5d0ed8994a26a0b06c8c"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3a16d14dd1e4",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "e19bd47fdc3001184ce574e2e0f222014b31c60a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/21/camaras-captaron-atraco-a-mano-armada-en-un-establecimiento-del-suroriente-de-barranquilla/",
+        "titular": "Cámaras captaron atraco a mano armada en un establecimiento del suroriente de Barranquilla - Diario La Libertad.",
+        "nota": "e19bd47fdc3001184ce574e2e0f222014b31c60a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "259528d12d45",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "a629b7cde6253bf84700eab18204fe0a0f3c11ee"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/acordeonero-se-salvo-de-que-presuntos-atracadores-le-robaran-mas-de-60-millones-en-prendas-en-el-norte-de-barranquilla/",
+        "titular": "Acordeonero se salvó de que presuntos atracadores le robaran más de $60 millones en prendas en el norte de Barranquilla",
+        "nota": "a629b7cde6253bf84700eab18204fe0a0f3c11ee"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "07e4ec1b3f30",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "a6bf561183497948d4d4f0f091d7bd71518c7c80"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/ola-de-homicidios-en-el-atl-ntico-once-personas-fueron-asesinadas-durante-el-fin-de-semana",
+        "titular": "Â¡OLA DE HOMICIDIOS EN EL ATLÃNTICO! ONCE PERSONAS FUERON ASESINADAS DURANTE EL FIN DE SEMANA",
+        "nota": "a6bf561183497948d4d4f0f091d7bd71518c7c80"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "7c288c6c699c"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "02b120d1014f",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "1b25b4962b8b8b20a09de68f60a044266980699e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/murio-uno-de-los-hombres-heridos-bala-en-puerto-colombia-era-ayudante-de-bus",
+        "titular": "Murió uno de los hombres heridos a bala en Puerto Colombia: era ayudante de bus",
+        "nota": "1b25b4962b8b8b20a09de68f60a044266980699e"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "43f0524b1dc5"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "fca7ef62e61f",
     "tipo": "homicidio",
     "tipos": [
@@ -10,10 +313,12 @@
     "municipio": "Barranquilla",
     "barrio": "El Pueblo",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
-      "94dce9b9246fda80ba36f529fbac70aea482c2bd"
+      "94dce9b9246fda80ba36f529fbac70aea482c2bd",
+      "bb73d71a16ae0172da8dddaa370334cac4187bc9"
     ],
     "fuentes": [
       {
@@ -21,15 +326,110 @@
         "url": "https://zonacero.com/judiciales/ataque-bala-dejo-un-mototaxista-muerto-en-el-barrio-el-pueblo",
         "titular": "Ataque a bala dejó un mototaxista muerto en el barrio El Pueblo",
         "nota": "94dce9b9246fda80ba36f529fbac70aea482c2bd"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/20/asesinan-a-mototaxista-en-el-barrio-el-pueblo-de-barranquilla-fiscalia-investiga-el-crimen/",
+        "titular": "Asesinan a mototaxista en el barrio El Pueblo de Barranquilla: Fiscalía investiga el crimen - Diario La Libertad.",
+        "nota": "bb73d71a16ae0172da8dddaa370334cac4187bc9"
       }
     ],
     "estado": "posible_duplicado",
     "posible_duplicado_de": [
       "0051038ba518"
     ],
-    "municipio_deducido": true,
     "lat": 10.96044,
     "lon": -74.8409,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "aee554245f6c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-20",
+    "municipio": "Barranquilla",
+    "barrio": "San José",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "3aa4237804d34335c51ab45a874074cf0ddb39da",
+      "590209b2c8990b09ba1a830d983c1e0473f20c42",
+      "80bc1b79def6e35406a9c5eff6bb1a9a1c377c6b",
+      "c0ceae076f17deeecae151f4c7092009fb3ee406",
+      "eb580d86d2245e05251c14e70958f1b341c9bed4"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-una-pareja-en-san-jose-las-victimas-departian-en-un-estadero",
+        "titular": "Asesinan a una pareja en San José: las víctimas departían en un estadero",
+        "nota": "3aa4237804d34335c51ab45a874074cf0ddb39da"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/20/doble-homicidio-en-san-jose-asesinan-a-una-pareja-en-plena-via-publica/",
+        "titular": "Doble homicidio en San José: asesinan a una pareja en plena vía pública - Diario La Libertad.",
+        "nota": "80bc1b79def6e35406a9c5eff6bb1a9a1c377c6b"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/21/identifican-a-las-dos-victimas-del-doble-homicidio-en-el-barrio-san-jose-de-barranquilla/",
+        "titular": "Identifican a las dos víctimas del doble homicidio en el barrio San José de Barranquilla - Diario La Libertad.",
+        "nota": "590209b2c8990b09ba1a830d983c1e0473f20c42"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/un-asunto-de-extorsion-familiar-de-pareja-asesinada-en-san-jose-revela-nueva-hipotesis-sobre-el-doble-crimen/",
+        "titular": "“Un asunto de extorsión”: familiar de pareja asesinada en San José revela nueva hipótesis sobre el doble crimen",
+        "nota": "c0ceae076f17deeecae151f4c7092009fb3ee406"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/michelle-orejuela-la-mujer-numero-90-asesinada-este-ano-en-el-atlantico",
+        "titular": "Michelle Orejuela, la mujer número 90 asesinada este año en el Atlántico",
+        "nota": "eb580d86d2245e05251c14e70958f1b341c9bed4"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4df2fbd7ef2d",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-20",
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "5c6387e6142f634d6fc82743d4a9578870a9adb7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/motin-e-intento-de-fuga-en-la-carcel-distrital-el-bosque-dejo-4-internos-heridos",
+        "titular": "Motín e intento de fuga en la Cárcel Distrital El Bosque dejó 4 internos heridos",
+        "nota": "5c6387e6142f634d6fc82743d4a9578870a9adb7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.95276,
+    "lon": -74.81664,
     "confianza_ubicacion": "alta"
   },
   {
@@ -114,8 +514,10 @@
         "nota": "83362354dc062ef3be7588b38cd9c442ac55cc1b"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "07e4ec1b3f30"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
@@ -128,11 +530,12 @@
     ],
     "fecha": "2026-12-19",
     "municipio": "Soledad",
-    "barrio": null,
+    "barrio": "Ciudadela Metropolitana",
     "medios": [
       "Diario La Libertad"
     ],
     "notas": [
+      "1f3496256578bc111e09781e49e52a24f5bd9e29",
       "414806a548603f73868d8769588a8bfa89d7b583"
     ],
     "fuentes": [
@@ -141,6 +544,12 @@
         "url": "https://diariolalibertad.com/2026/12/19/asesinan-a-tiros-a-un-hombre-de-28-anos-en-el-sector-de-el-percal-en-soledad/",
         "titular": "Asesinan a tiros a un hombre de 28 años en el sector de El Percal, en Soledad - Diario La Libertad.",
         "nota": "414806a548603f73868d8769588a8bfa89d7b583"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/21/asesinan-a-tiros-a-joven-de-28-anos-en-el-barrio-ciudadela-metropolitana-de-soledad/",
+        "titular": "Asesinan a tiros a joven de 28 años en el barrio Ciudadela Metropolitana de Soledad - Diario La Libertad.",
+        "nota": "1f3496256578bc111e09781e49e52a24f5bd9e29"
       }
     ],
     "estado": "pendiente",
@@ -4024,15 +4433,18 @@
     "caso_id": "7981ce18cd46",
     "tipo": "homicidio",
     "tipos": [
-      "homicidio"
+      "homicidio",
+      "lesiones"
     ],
     "fecha": "2026-12-04",
     "municipio": "Barranquilla",
     "barrio": "Ciudad Modesto",
     "medios": [
+      "Diario La Libertad",
       "Zona Cero"
     ],
     "notas": [
+      "81f5fd2f48bb4a3252f238e157343e74daa4b69e",
       "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba",
       "ede193f4a6951ed73e8622aabb7c11ceaec55065"
     ],
@@ -4048,11 +4460,16 @@
         "url": "https://zonacero.com/judiciales/sicario-asesina-un-joven-de-21-anos-en-el-barrio-ciudad-modesto",
         "titular": "Sicario asesina a un joven de 21 años en el barrio Ciudad Modesto",
         "nota": "ede193f4a6951ed73e8622aabb7c11ceaec55065"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/20/ataque-armado-en-ciudad-modesto-barranquilla-deja-un-hombre-muerto-y-una-mujer-herida/",
+        "titular": "Ataque armado en Ciudad Modesto, Barranquilla, deja un hombre muerto y una mujer herida - Diario La Libertad.",
+        "nota": "81f5fd2f48bb4a3252f238e157343e74daa4b69e"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "municipio_deducido": true,
     "lat": 10.96504,
     "lon": -74.82776,
     "confianza_ubicacion": "alta"
