@@ -65,6 +65,11 @@
     "lon": -74.80582,
     "nombre_osm": "Ciudadela 20 de Julio, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colo"
   },
+  "ciudadela metropolitana|Soledad": {
+    "lat": 10.90291,
+    "lon": -74.78914,
+    "nombre_osm": "Ciudadela Metropolitana, Soledad, Atlántico, RAP Caribe, 083010, Colombia"
+  },
   "colombia|Barranquilla": {
     "lat": 11.01682,
     "lon": -74.86217,
@@ -168,6 +173,7 @@
     "lon": -74.81923,
     "nombre_osm": "La Esmeralda, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "la floresta|Soledad": null,
   "la luz|Barranquilla": {
     "lat": 10.95844,
     "lon": -74.77094,
@@ -279,6 +285,11 @@
     "lon": -74.81759,
     "nombre_osm": "Nueva Colombia, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "nuevo exito|Soledad": {
+    "lat": 10.92379,
+    "lon": -74.79136,
+    "nombre_osm": "Nuevo Éxito, Soledad, Atlántico, RAP Caribe, 083001, Colombia"
+  },
   "nuevo horizonte|Soledad": {
     "lat": 10.91284,
     "lon": -74.80347,
@@ -304,6 +315,11 @@
     "lon": -74.79435,
     "nombre_osm": "San Isidro, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "san jose|Barranquilla": {
+    "lat": 10.9596,
+    "lon": -74.79265,
+    "nombre_osm": "San José, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080012, Colombia"
+  },
   "san luis|Barranquilla": {
     "lat": 10.94009,
     "lon": -74.82621,
@@ -313,6 +329,11 @@
     "lat": 10.97115,
     "lon": -74.78022,
     "nombre_osm": "San Roque, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080012, Colombia"
+  },
+  "santa ines|Soledad": {
+    "lat": 10.93228,
+    "lon": -74.77187,
+    "nombre_osm": "Santa Inés, Soledad, Atlántico, RAP Caribe, Colombia"
   },
   "santa maria|Barranquilla": {
     "lat": 10.93227,
