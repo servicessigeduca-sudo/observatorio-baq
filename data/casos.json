@@ -1,5 +1,256 @@
 [
   {
+    "caso_id": "ee3404b62bab",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Barranquilla",
+    "barrio": "Las Nieves",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "2f7dbb6d2442bac9b287932dcf8571fbe4d9b3fe",
+      "b6d09951299179ab1647d8b857eb504e0a52e009",
+      "d56548829c1857fa1ad012fb72355a8020298181",
+      "f656443eec993361f48c9465a59960a1e539b291"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/de-varios-disparos-asesinan-una-mujer-en-el-barrio-las-nieves",
+        "titular": "De varios disparos asesinan a una mujer en el barrio Las Nieves",
+        "nota": "b6d09951299179ab1647d8b857eb504e0a52e009"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/asesinan-a-tiros-a-yurainy-yepez-de-33-anos-en-el-barrio-las-nieves-de-barranquilla/",
+        "titular": "Asesinan a tiros a Yurainy Yépez, de 33 años, en el barrio Las Nieves de Barranquilla - Diario La Libertad.",
+        "nota": "2f7dbb6d2442bac9b287932dcf8571fbe4d9b3fe"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/otras-tres-personas-resultaron-heridas-en-ataque-bala-en-el-que-fue-asesinada-hermana-de",
+        "titular": "Otras tres personas resultaron heridas en ataque a bala en el que fue asesinada hermana de ‘Chema’",
+        "nota": "f656443eec993361f48c9465a59960a1e539b291"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/ataque-a-bala-en-las-nieves-dejo-tres-heridos-ademas-de-la-hermana-de-alias-chema-asesinada-en-barranquilla/",
+        "titular": "Ataque a bala en Las Nieves dejó tres heridos además de la hermana de alias ‘Chema’, asesinada en Barranquilla - Diario La Libertad.",
+        "nota": "d56548829c1857fa1ad012fb72355a8020298181"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "2d7d82d00066",
+      "a505f6db48cc"
+    ],
+    "lat": 10.95257,
+    "lon": -74.77918,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "e452edf12305",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Barranquilla",
+    "barrio": "La Luz",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "ccf42930f6bc6775b798bc422164b2c677477916"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/una-nina-de-seis-anos-resulto-herida-en-un-ataque-bala-en-el-barrio-la-luz",
+        "titular": "Una niña de seis años resultó herida en un ataque a bala en el barrio La Luz",
+        "nota": "ccf42930f6bc6775b798bc422164b2c677477916"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.95844,
+    "lon": -74.77094,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "aacc9248de4d",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "66d2bc283e8ffe3ec3ab72dcd909e9ed1681eb4f"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/revelan-video-del-ataque-en-el-que-asesinaron-a-una-pareja-cuando-iba-a-abordar-un-taxi-en-barranquilla/",
+        "titular": "Revelan video del ataque en el que asesinaron a una pareja cuando iba a abordar un taxi en Barranquilla - Diario La Libertad.",
+        "nota": "66d2bc283e8ffe3ec3ab72dcd909e9ed1681eb4f"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a505f6db48cc",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Malambo",
+    "barrio": "Villa Canal",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "27d70248eac86a60aad30322708cf212e489c6f3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/ataque-a-bala-en-villa-esperanza-malambo-deja-dos-mujeres-gravemente-heridas/",
+        "titular": "Ataque a bala en Villa Esperanza, Malambo, deja dos mujeres gravemente heridas - Diario La Libertad.",
+        "nota": "27d70248eac86a60aad30322708cf212e489c6f3"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "ee3404b62bab"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "397a420cbb94",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Malambo",
+    "barrio": "Villa Esperanza",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "7d5ed74947a838f795a9208b90dd72b63691086e",
+      "c9209ddd01b6b4b2df3f38e7f236f7f187759ea6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-una-mujer-y-hieren-otra-en-malambo-habian-estado-en-velorio-de-presunto-freseo",
+        "titular": "Asesinan a una mujer y hieren a otra en Malambo: habían estado en velorio de presunto 'Freseo'",
+        "nota": "c9209ddd01b6b4b2df3f38e7f236f7f187759ea6"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/ataque-sicarial-en-malambo-asesinan-a-una-mujer-conocida-como-cielo-en-el-barrio-villa-esperanza/",
+        "titular": "Ataque sicarial en Malambo: asesinan a una mujer conocida como Cielo en el barrio Villa Esperanza - Diario La Libertad.",
+        "nota": "7d5ed74947a838f795a9208b90dd72b63691086e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "2f07f0695e63",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "2e25cafa27a48fdf1d27f44f9a1da00c3b939708"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/en-ataque-sicarial-en-rebolo-asesinan-al-muralista-yulo-silvera-el-atentado-dejo-tambien",
+        "titular": "En ataque sicarial en Rebolo asesinan al muralista 'Yulo' Silvera: el atentado dejó también dos heridos",
+        "nota": "2e25cafa27a48fdf1d27f44f9a1da00c3b939708"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.96307,
+    "lon": -74.77469,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "b631635ef475",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": "Soledad",
+    "barrio": "Pumarejo",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "24f6e623bd2790fa34c1652ec7b54516394e0ae0",
+      "b444011ab67691e68e94700529c62e63bd5421e8"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicarios-asesinaron-una-mujer-en-el-barrio-pumarejo-en-soledad",
+        "titular": "Sicarios asesinaron a una mujer en el barrio Pumarejo, en Soledad",
+        "nota": "24f6e623bd2790fa34c1652ec7b54516394e0ae0"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/21/sicario-asesino-a-tiros-a-una-mujer-de-58-anos-en-el-barrio-pumarejo-de-soledad/",
+        "titular": "Sicario asesinó a tiros a una mujer de 58 años en el barrio Pumarejo de Soledad - Diario La Libertad.",
+        "nota": "b444011ab67691e68e94700529c62e63bd5421e8"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "a79ed7688b68",
     "tipo": "homicidio",
     "tipos": [
@@ -210,6 +461,37 @@
     "confianza_ubicacion": "municipio"
   },
   {
+    "caso_id": "2d7d82d00066",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-21",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "c6a08dcd67a70204d7dbf863ee1afe3f9660c81a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-hombre-en-las-ferias-cuando-caminaba-por-una-calle-con-su-pareja-sentimental",
+        "titular": "Asesinan a un hombre en Las Ferias cuando caminaba por una calle con su pareja sentimental",
+        "nota": "c6a08dcd67a70204d7dbf863ee1afe3f9660c81a"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "ee3404b62bab"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "259528d12d45",
     "tipo": "hurto_personas",
     "tipos": [
@@ -404,17 +686,19 @@
   },
   {
     "caso_id": "4df2fbd7ef2d",
-    "tipo": "lesiones",
+    "tipo": "homicidio",
     "tipos": [
-      "lesiones"
+      "lesiones",
+      "homicidio"
     ],
     "fecha": "2026-12-20",
-    "municipio": "Barranquilla",
+    "municipio": "Soledad",
     "barrio": "El Bosque",
     "medios": [
       "Zona Cero"
     ],
     "notas": [
+      "332eec77aef4e21fcc449bba751cca1e3459af94",
       "5c6387e6142f634d6fc82743d4a9578870a9adb7"
     ],
     "fuentes": [
@@ -423,14 +707,20 @@
         "url": "https://zonacero.com/judiciales/motin-e-intento-de-fuga-en-la-carcel-distrital-el-bosque-dejo-4-internos-heridos",
         "titular": "Motín e intento de fuga en la Cárcel Distrital El Bosque dejó 4 internos heridos",
         "nota": "5c6387e6142f634d6fc82743d4a9578870a9adb7"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/otros-dos-homicidios-en-barranquilla-en-rebolo-y-el-bosque",
+        "titular": "Otros dos homicidios en Barranquilla: en Rebolo y El Bosque",
+        "nota": "332eec77aef4e21fcc449bba751cca1e3459af94"
       }
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "municipio_deducido": true,
-    "lat": 10.95276,
-    "lon": -74.81664,
-    "confianza_ubicacion": "alta"
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "00205b275dfa",

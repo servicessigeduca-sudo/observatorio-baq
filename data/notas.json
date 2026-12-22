@@ -1,6 +1,541 @@
 [
   {
     "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/otros-dos-homicidios-en-barranquilla-en-rebolo-y-el-bosque",
+    "titular": "Otros dos homicidios en Barranquilla: en Rebolo y El Bosque",
+    "fecha_publicacion": "2026-12-22T12:15:00-05:00",
+    "resumen": "Un herido en otro ataque a bala, en Soledad.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "332eec77aef4e21fcc449bba751cca1e3459af94"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aprehenden-55972-articulos-de-contrabando-en-cartagena-avaluados-en-mas-de-751-millones",
+    "titular": "Aprehenden 55.972 artículos de contrabando en Cartagena, avaluados en más de $751 millones",
+    "fecha_publicacion": "2026-12-22T12:03:00-05:00",
+    "resumen": "La mercancía extranjera fue encontrada en una bodega del área metropolitana. Entre los productos había accesorios tecnológicos, artículos de belleza, consolas de videojuegos y elementos para el hogar.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "238ca7bbfbf6cc3ece28b15e4f3077f76b0873d2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-nina-de-seis-anos-resulto-herida-en-un-ataque-bala-en-el-barrio-la-luz",
+    "titular": "Una niña de seis años resultó herida en un ataque a bala en el barrio La Luz",
+    "fecha_publicacion": "2026-12-22T11:17:25-05:00",
+    "resumen": "Un hombre armado llegó disparando contra varias personas que se encontraban en el lugar.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "La Luz",
+    "estado": "pendiente",
+    "id": "ccf42930f6bc6775b798bc422164b2c677477916"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/reanudan-audiencias-contra-yahir-acu-a-y-funcionarios-de-su-gabinete-por-presunta-corrupci-n",
+    "titular": "Reanudan audiencias contra Yahir AcuÃ±a y funcionarios de su gabinete por presunta corrupciÃ³n",
+    "fecha_publicacion": "2026-12-22T11:07:00-05:00",
+    "resumen": "El alcalde de Sincelejo y otros cinco procesados enfrentarÃ¡n la continuaciÃ³n de las audiencias de imputaciÃ³n de cargos y la solicitud de medida de aseguramiento por presuntas irregularidades en convenios con el Cuerpo de Bomberos.",
+    "fecha_captura": "2026-12-22T12:56:00-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "686db8a771397f70b3f274907db4537a7c36c479"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/denuncias-de-la-sed-magdalena-dieron-origen-a-investigaciones-de-la-fiscalia-por-presunta-corrupcion/",
+    "titular": "Denuncias de la SED Magdalena dieron origen a investigaciones de la Fiscalía por presunta corrupción - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T10:55:42-05:00",
+    "resumen": "Respecto a las investigaciones que hoy adelanta la Fiscalía General de la Nación por presuntos hechos de corrupción en la Secretaría de Educación del",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5aa319cd70c0bd717e10d8dd5b581ab4fe2974b9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/alerta-por-polvora-con-fosforo-blanco-el-traqui-traqui-puede-causar-intoxicaciones-mortales-en-ninos/",
+    "titular": "Alerta por pólvora con fósforo blanco: el ‘traqui traqui’ puede causar intoxicaciones mortales en niños - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T10:35:08-05:00",
+    "resumen": "La sustancia puede provocar daños graves en el hígado, los riñones y otros órganos. Las autoridades sanitarias advierten que una exposición accidental,",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fc328ee03e63b47c48612acf8925f7952119b490"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/polonuevo-consolida-su-apuesta-por-la-formacion-deportiva-con-600-ninos/",
+    "titular": "Polonuevo consolida su apuesta por la formación deportiva con 600 niños - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T10:31:03-05:00",
+    "resumen": "Durante tres meses, las Escuelas de Formación Deportiva de Indeportes Atlántico promovieron el talento de niños y niñas en fútbol, patinaje, boxeo, baloncesto",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "997921876a9d32ed92be6b5474c13ad97a411ce5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-ataque-sicarial-en-rebolo-asesinan-al-muralista-yulo-silvera-el-atentado-dejo-tambien",
+    "titular": "En ataque sicarial en Rebolo asesinan al muralista 'Yulo' Silvera: el atentado dejó también dos heridos",
+    "fecha_publicacion": "2026-12-22T10:19:53-05:00",
+    "resumen": "La víctima mortal era reconocida en el sector por sus murales.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "2e25cafa27a48fdf1d27f44f9a1da00c3b939708"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/desarticulan-red-senalada-de-explotar-sexualmente-colombianas-en-europa",
+    "titular": "Desarticulan a red señalada de explotar sexualmente a colombianas en Europa",
+    "fecha_publicacion": "2026-12-22T10:15:26-05:00",
+    "resumen": "Las captaban mediante falsas ofertas de trabajo.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1e9a913d372641f4e0acb63943d181dfc0998685"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/ataque-a-bala-en-las-nieves-dejo-tres-heridos-ademas-de-la-hermana-de-alias-chema-asesinada-en-barranquilla/",
+    "titular": "Ataque a bala en Las Nieves dejó tres heridos además de la hermana de alias ‘Chema’, asesinada en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T10:00:40-05:00",
+    "resumen": "Dos de los lesionados también pertenecen a la familia Balza. El atentado ocurrió en un negocio de comidas rápidas y las autoridades investigan una posible",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Las Nieves",
+    "estado": "pendiente",
+    "id": "d56548829c1857fa1ad012fb72355a8020298181"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/otras-tres-personas-resultaron-heridas-en-ataque-bala-en-el-que-fue-asesinada-hermana-de",
+    "titular": "Otras tres personas resultaron heridas en ataque a bala en el que fue asesinada hermana de ‘Chema’",
+    "fecha_publicacion": "2026-12-22T09:43:12-05:00",
+    "resumen": "Dos son integrantes de la familia Balza.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f656443eec993361f48c9465a59960a1e539b291"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/ataque-sicarial-en-malambo-asesinan-a-una-mujer-conocida-como-cielo-en-el-barrio-villa-esperanza/",
+    "titular": "Ataque sicarial en Malambo: asesinan a una mujer conocida como Cielo en el barrio Villa Esperanza - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T09:41:46-05:00",
+    "resumen": "El homicidio ocurrió durante la noche. La muerte de la mujer generó mensajes de dolor entre familiares, amigos y conocidos, mientras las autoridades deberán",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Villa Esperanza",
+    "estado": "pendiente",
+    "id": "7d5ed74947a838f795a9208b90dd72b63691086e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-una-mujer-y-hieren-otra-en-malambo-habian-estado-en-velorio-de-presunto-freseo",
+    "titular": "Asesinan a una mujer y hieren a otra en Malambo: habían estado en velorio de presunto 'Freseo'",
+    "fecha_publicacion": "2026-12-22T08:48:30-05:00",
+    "resumen": "El ataque sicarial se perpetró en el barrio Villa Esperanza.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Villa Esperanza",
+    "estado": "pendiente",
+    "id": "c9209ddd01b6b4b2df3f38e7f236f7f187759ea6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/recompensa-de-hasta-4000-millones-por-alias-pablito-cabecilla-del-eln",
+    "titular": "Recompensa de hasta $4.000 millones por alias 'Pablito', cabecilla del ELN",
+    "fecha_publicacion": "2026-12-22T08:46:42-05:00",
+    "resumen": "Señalado tercer cabecilla del Comando Central.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ad263d90c813843d8165f87168b3540b162b9684"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/asesinan-a-tiros-a-yurainy-yepez-de-33-anos-en-el-barrio-las-nieves-de-barranquilla/",
+    "titular": "Asesinan a tiros a Yurainy Yépez, de 33 años, en el barrio Las Nieves de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T07:26:06-05:00",
+    "resumen": "La mujer fue atacada por dos hombres que se movilizaban en motocicleta. La Policía indicó que sería hermana de alias ‘Chema’, señalado integrante de ‘Los del",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Las Nieves",
+    "estado": "pendiente",
+    "id": "2f7dbb6d2442bac9b287932dcf8571fbe4d9b3fe"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/de-varios-disparos-asesinan-una-mujer-en-el-barrio-las-nieves",
+    "titular": "De varios disparos asesinan a una mujer en el barrio Las Nieves",
+    "fecha_publicacion": "2026-12-22T06:53:29-05:00",
+    "resumen": "La víctima tenía 33 años. Es la mujer 92 asesinada en el departamento del Atlántico, en 2026.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Las Nieves",
+    "estado": "pendiente",
+    "id": "b6d09951299179ab1647d8b857eb504e0a52e009"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/ataque-a-bala-en-villa-esperanza-malambo-deja-dos-mujeres-gravemente-heridas/",
+    "titular": "Ataque a bala en Villa Esperanza, Malambo, deja dos mujeres gravemente heridas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T06:51:18-05:00",
+    "resumen": "El atentado se registró en el sector Villa Canal. Las víctimas fueron trasladadas a un centro asistencial y aún no se conocen sus identidades.",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Villa Canal",
+    "estado": "pendiente",
+    "id": "27d70248eac86a60aad30322708cf212e489c6f3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/sabanalarga-llega-a-33-homicidios-en-2026-tras-asesinato-de-un-hombre-en-un-taller-mecanico/",
+    "titular": "Sabanalarga llega a 33 homicidios en 2026 tras asesinato de un hombre en un taller mecánico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T06:45:00-05:00",
+    "resumen": "Jorge Iglesia Ávila, de 34 años, fue atacado a bala cuando se encontraba trabajando en un establecimiento ubicado en el sector de La Cordialidad. Murió",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "943832e1b5159ed5d15cdd8f0eea9435c0f525e8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/22/revelan-video-del-ataque-en-el-que-asesinaron-a-una-pareja-cuando-iba-a-abordar-un-taxi-en-barranquilla/",
+    "titular": "Revelan video del ataque en el que asesinaron a una pareja cuando iba a abordar un taxi en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-22T06:26:55-05:00",
+    "resumen": "Las imágenes muestran cómo un hombre desciende de un automóvil negro y dispara contra Rafael José Suárez Londoño, de 29 años, y Michelle Valeria Orejuela",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "66d2bc283e8ffe3ec3ab72dcd909e9ed1681eb4f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/operacion-hunter-capturan-en-cali-a-alias-liviston-maximo-cabecilla-de-los-shottas/",
+    "titular": "Operación Hunter: capturan en Cali a alias ‘Liviston’, máximo cabecilla de Los Shottas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T22:08:03-05:00",
+    "resumen": "Liviston Arboleda Lerma era uno de los hombres más buscados del Valle del Cauca. Tenía órdenes de captura por desaparición forzada, homicidio agravado y",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "85a15229c90f8cb9c334f30079c8b27133a2ba60"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/fuerza-aerea-bombardeo-posicion-de-disidencias-de-las-farc-en-guainia/",
+    "titular": "Fuerza Aérea bombardeó posición de disidencias de las FARC en Guainía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T22:03:39-05:00",
+    "resumen": "La operación militar se desarrolló en el municipio de Barrancominas contra la facción Teófilo Forero. El Gobierno anunció que entregará un balance cuando se",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4e2e2c51c132f05d28e7f72a33c610aa60cc26d7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/colombia-expulsa-a-80-venezolanos-tras-operativo-en-18-municipios-del-eje-cafetero/",
+    "titular": "Colombia expulsa a 80 venezolanos tras operativo en 18 municipios del Eje Cafetero - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T21:50:14-05:00",
+    "resumen": "La operación comprendió municipios de los tres departamentos del Eje Cafetero y buscó identificar a extranjeros que, según los registros consultados por las",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8fe639dc9f51f36892eebfb328649803227b040a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/fiscalia-golpea-el-patrimonio-de-papa-pitufo-82-bienes-por-mas-de-22-000-millones/",
+    "titular": "Fiscalía golpea el patrimonio de ‘Papá Pitufo’: 82 bienes por más de $22.000 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T20:35:33-05:00",
+    "resumen": "La Fiscalía General de la Nación impuso medidas cautelares sobre 82 bienes vinculados a la investigación contra Diego Marín Buitrago, conocido como alias",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "68cebfac26baf1afb40eb3705aa6852a1301c0a9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-un-hombre-en-las-ferias-cuando-caminaba-por-una-calle-con-su-pareja-sentimental",
+    "titular": "Asesinan a un hombre en Las Ferias cuando caminaba por una calle con su pareja sentimental",
+    "fecha_publicacion": "2026-12-21T20:25:31-05:00",
+    "resumen": "La víctima tenía 34 años.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c6a08dcd67a70204d7dbf863ee1afe3f9660c81a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aprehenden-732-botellas-de-aguardiente-de-contrabando-en-repelon",
+    "titular": "Aprehenden 732 botellas de aguardiente de contrabando, en Repelón",
+    "fecha_publicacion": "2026-12-21T20:25:26-05:00",
+    "resumen": "Avaluadas comercialmente en cerca de $22 millones.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "72098171641f411e2d69bbe8c84658bd69915116"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/jep-ordena-visitas-presenciales-a-sandra-ramirez-para-verificar-su-ubicacion-y-seguridad/",
+    "titular": "JEP ordena visitas presenciales a Sandra Ramírez para verificar su ubicación y seguridad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T19:49:35-05:00",
+    "resumen": "La Fiscalía de la JEP, a través de su Unidad de Investigación y Acusación (UIA), prepara visitas presenciales para verificar que Sandra Ramírez permanezca en",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e1db5a4bfc92d395f77f181603a668c0c2642174"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/petro-exige-retractacion-a-de-la-espriella-por-graves-senalamientos/",
+    "titular": "Petro exige retractación a De La Espriella por graves señalamientos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T19:38:58-05:00",
+    "resumen": "El expresidente Gustavo Petro, a través de su abogado Pedro Alejandro Carranza, solicitó formalmente al presidente Abelardo De La Espriella retractarse de",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e73969f9724ba48080be63c2505c141e597489c9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/otro-asesinato-en-sabanalarga-segundo-en-menos-de-48-horas",
+    "titular": "Otro asesinato en Sabanalarga, segundo en menos de 48 horas",
+    "fecha_publicacion": "2026-12-21T18:44:00-05:00",
+    "resumen": "Es el cuarto crimen ocurrido en lo que va de diciembre en el municipio.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e7916a0a17357180c312191a9ec5bf369b405d6c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/sicario-asesino-a-tiros-a-una-mujer-de-58-anos-en-el-barrio-pumarejo-de-soledad/",
+    "titular": "Sicario asesinó a tiros a una mujer de 58 años en el barrio Pumarejo de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T17:24:12-05:00",
+    "resumen": "Un nuevo homicidio de una mujer sacudió al municipio de Soledad, Atlántico. Rocío del Socorro Ortega De León, de 58 años, fue asesinada a tiros durante la",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Pumarejo",
+    "estado": "pendiente",
+    "id": "b444011ab67691e68e94700529c62e63bd5421e8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/quemaron-los-restos-de-un-hombre-asesinado-en-el-banco-profanaron-su-tumba-por-tercera-vez/",
+    "titular": "¡Quemaron los restos de un hombre asesinado en El Banco! Profanaron su tumba por tercera vez - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T17:00:14-05:00",
+    "resumen": "Un hecho de extrema gravedad y que ha generado indignación entre los habitantes de El Banco, Magdalena, quedó al descubierto luego de que desconocidos",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "10e2ebd24dd3b3bc6c202e7ce302742c612f643e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/tras-accidente-de-moto-murio-gladys-giraldo-hija-del-exjefe-paramilitar-hernan-giraldo",
+    "titular": "Tras accidente de moto, murió Gladys Giraldo, hija del exjefe paramilitar Hernán Giraldo",
+    "fecha_publicacion": "2026-12-21T16:55:50-05:00",
+    "resumen": "Perdió el control de la moto al intentar evadir a un perro que cruzaba la Troncal del Caribe.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d9f9914f2a4b48e78390c7ec4c28ff4e6f517408"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/hallan-sin-vida-a-joven-de-28-anos-dentro-de-su-vivienda-en-baranoa/",
+    "titular": "Hallan sin vida a joven de 28 años dentro de su vivienda en Baranoa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T16:46:20-05:00",
+    "resumen": "Consternación ha generado en Baranoa el fallecimiento de José Ignacio Leal Pedrozo, un joven de 28 años que fue encontrado sin vida en el interior de su",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "98188e6f2da319943ad417fbab0579a940eb0f9b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-asesinaron-una-mujer-en-el-barrio-pumarejo-en-soledad",
+    "titular": "Sicarios asesinaron a una mujer en el barrio Pumarejo, en Soledad",
+    "fecha_publicacion": "2026-12-21T16:41:00-05:00",
+    "resumen": "El crimen se perpetró en la tarde de este lunes.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Pumarejo",
+    "estado": "pendiente",
+    "id": "24f6e623bd2790fa34c1652ec7b54516394e0ae0"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/alias-carla-habr-a-abandonado-su-casa-por-temor-a-los-explosivos-de-su-hijo-alias-crosty",
+    "titular": "Alias Carla habrÃ­a abandonado su casa por temor a los explosivos de su hijo, alias Crosty",
+    "fecha_publicacion": "2026-12-21T15:53:00-05:00",
+    "resumen": "Las autoridades buscan establecer el papel que habrÃ­a desempeÃ±ado cada uno en la logÃ­stica y el almacenamiento de explosivos utilizados en el plan.",
+    "fecha_captura": "2026-12-22T12:56:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ff1a9485a3b1bfa95ecc1fe87b8465dca3ce34a9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/ocho-personas-murieron-en-masacre-en-risaralda-atacantes-habrian-obligado-a-las-victimas-a-acostarse-en-el-suelo/",
+    "titular": "Ocho personas murieron en masacre en Risaralda: atacantes habrían obligado a las víctimas a acostarse en el suelo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T15:39:31-05:00",
+    "resumen": "Nuevos detalles sobre la masacre ocurrida en el corregimiento de Irra, jurisdicción del municipio de Quinchía, Risaralda, revelan la sevicia con la que",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "276f4c84a4245f310511d5ac0eefa233f878e7f9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/refuerzo-de-seguridad-en-el-atlantico-llegaran-100-nuevos-policias-a-barranquilla-70-investigadores-y-30-de-inteligencia/",
+    "titular": "REFUERZO DE SEGURIDAD EN EL ATLÁNTICO: Llegarán 100 nuevos policías a Barranquilla: 70 investigadores y 30 de Inteligencia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T15:28:27-05:00",
+    "resumen": "Un refuerzo de 100 integrantes de la Policía Nacional llegará a Barranquilla y su área metropolitana para fortalecer las estrategias contra la criminalidad y",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3eefd65183e455ba7b074691e2335183caa6ede8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/21/interpol-activa-circular-roja-contra-alias-papa-pitufo-y-capturan-a-un-expolicia-en-colombia/",
+    "titular": "Interpol activa circular roja contra alias ‘Papá Pitufo’ y capturan a un expolicía en Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-21T15:02:03-05:00",
+    "resumen": "Una nueva ofensiva judicial se adelanta contra Diego Marín Buitrago, conocido como alias ‘Papá Pitufo’, señalado de presuntamente liderar una red dedicada al",
+    "fecha_captura": "2026-12-22T12:52:01-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f9aa308084ae745f2452c24228f863d579a0d17"
+  },
+  {
+    "medio": "Zona Cero",
     "url": "https://zonacero.com/judiciales/asi-fue-el-crimen-de-pareja-en-san-jose-el-sicario-espero-sus-victimas-dentro-de-un",
     "titular": "Así fue el crimen de pareja en San José: el sicario esperó a sus víctimas dentro de un vehículo",
     "fecha_publicacion": "2026-12-21T14:25:00-05:00",
@@ -504,6 +1039,21 @@
     "barrio": "El Bosque",
     "estado": "pendiente",
     "id": "5c6387e6142f634d6fc82743d4a9578870a9adb7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ofrecen-50-millones-de-recompensa-por-autores-de-masacre-que-dejo-ocho-muertos-en",
+    "titular": "Ofrecen $50 millones de recompensa por autores de masacre que dejó ocho muertos en Risaralda",
+    "fecha_publicacion": "2026-12-20T18:50:22-05:00",
+    "resumen": "Gobernador del departamento confirmó que entre las víctimas mortales hay dos menores de edad.",
+    "fecha_captura": "2026-12-22T12:50:43-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ade3b9665720a39222f45ea5d3f2cc252bddea5b"
   },
   {
     "medio": "Diario La Libertad",
