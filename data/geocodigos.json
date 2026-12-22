@@ -85,6 +85,7 @@
     "lon": -74.81664,
     "nombre_osm": "El Bosque, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "el bosque|Soledad": null,
   "el carmen|Malambo": {
     "lat": 10.84392,
     "lon": -74.79057,
@@ -300,6 +301,11 @@
     "lon": -74.78649,
     "nombre_osm": "Portal de Las Moras, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
   },
+  "pumarejo|Soledad": {
+    "lat": 10.91361,
+    "lon": -74.76682,
+    "nombre_osm": "Pumarejo, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
+  },
   "rebolo|Barranquilla": {
     "lat": 10.96307,
     "lon": -74.77469,
@@ -357,6 +363,7 @@
     "nombre_osm": "Simón Bolívar, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 083002, Colombi"
   },
   "torre del pescado|Barranquilla": null,
+  "villa canal|Malambo": null,
   "villa carmen etapa 2|Soledad": null,
   "villa carmen ii|Soledad": {
     "lat": 10.89682,
@@ -367,6 +374,11 @@
     "lat": 10.92985,
     "lon": -74.79137,
     "nombre_osm": "Villa Cecilia, Soledad, Atlántico, RAP Caribe, 083001, Colombia"
+  },
+  "villa esperanza|Malambo": {
+    "lat": 10.84649,
+    "lon": -74.77284,
+    "nombre_osm": "Villa Esperanza, Malambo, Atlántico, RAP Caribe, Colombia"
   },
   "villa maria|Barranquilla": null,
   "villa maria|Soledad": {
