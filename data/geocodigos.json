@@ -55,6 +55,7 @@
     "lon": -74.82776,
     "nombre_osm": "Ciudad Modesto, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "ciudad modesto|Soledad": null,
   "ciudad paraiso|Soledad": {
     "lat": 10.88638,
     "lon": -74.79236,
@@ -361,6 +362,11 @@
     "lat": 10.94428,
     "lon": -74.77722,
     "nombre_osm": "Simón Bolívar, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 083002, Colombi"
+  },
+  "terranova ii|Soledad": {
+    "lat": 10.90306,
+    "lon": -74.80025,
+    "nombre_osm": "Terranova II, Soledad, Atlántico, RAP Caribe, Colombia"
   },
   "torre del pescado|Barranquilla": null,
   "villa canal|Malambo": null,
