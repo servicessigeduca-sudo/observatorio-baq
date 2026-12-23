@@ -1,5 +1,182 @@
 [
   {
+    "caso_id": "f2f70c69d260",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Soledad",
+    "barrio": "Terranova II",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "127069914ad8ecf92c063ed88915d406cd0a6b3e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/23/sicarios-en-moto-atacaron-a-bala-a-un-joven-de-25-anos-en-el-barrio-terranova-ii-de-soledad/",
+        "titular": "Sicarios en moto atacaron a bala a un joven de 25 años en el barrio Terranova II de Soledad - Diario La Libertad.",
+        "nota": "127069914ad8ecf92c063ed88915d406cd0a6b3e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "c0427ca69aea",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Soledad",
+    "barrio": "Los Almendros",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "e4b5e3f6583aa2757637b3fa6d87c9a462b68097"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-bala-un-hombre-en-local-de-comidas-rapidas-en-los-almendros",
+        "titular": "Asesinan a bala a un hombre en local de comidas rápidas en Los Almendros",
+        "nota": "e4b5e3f6583aa2757637b3fa6d87c9a462b68097"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.9201,
+    "lon": -74.81592,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "bc78d1336ee9",
+    "tipo": "hurto_personas",
+    "tipos": [
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "3bd25021fd836c030bbc220f28983517447304f7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/investigan-robo-en-tres-apartamentos-en-conjunto-de-ciudad-mallorquin",
+        "titular": "Investigan robo en tres apartamentos en conjunto de Ciudad Mallorquín",
+        "nota": "3bd25021fd836c030bbc220f28983517447304f7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "9728b1d4d1ee",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "9e434f650cbc5f60a162368d8d3cfe196eebefb1"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/23/dos-mujeres-fueron-asesinadas-en-menos-de-48-horas-en-barranquilla-y-soledad-la-violencia-golpea-al-atlantico-en-navidad/",
+        "titular": "Dos mujeres fueron asesinadas en menos de 48 horas en Barranquilla y Soledad: la violencia golpea al Atlántico en Navidad - Diario La Libertad.",
+        "nota": "9e434f650cbc5f60a162368d8d3cfe196eebefb1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "5d44dfc053ec",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "b6879ec78b87e0ae7d1fb13f4949c1926bfbef78"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/23/gobierno-ofrece-4-000-millones-por-alias-marlon-jefe-de-las-disidencias-que-reaparecio-tras-ser-dado-por-muerto/",
+        "titular": "Gobierno ofrece $4.000 millones por alias ‘Marlon’, jefe de las disidencias que reapareció tras ser dado por muerto - Diario La Libertad.",
+        "nota": "b6879ec78b87e0ae7d1fb13f4949c1926bfbef78"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "34deb6050901",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Soledad",
+    "barrio": "Ciudad Modesto",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/23/identifican-a-neyder-junior-rivera-garcia-joven-asesinado-a-bala-en-ciudad-modesto-residia-en-soledad/",
+        "titular": "Identifican a Neyder Junior Rivera García, joven asesinado a bala en Ciudad Modesto: residía en Soledad - Diario La Libertad.",
+        "nota": "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "ee3404b62bab",
     "tipo": "homicidio",
     "tipos": [
@@ -85,6 +262,35 @@
     "confianza_ubicacion": "alta"
   },
   {
+    "caso_id": "d89c7a9506a0",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "fbb757c1f7f5341df888bf9a99c6e45578d2df89"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/atlantico-cerro-el-lunes-con-tres-mujeres-asesinadas-en-ataques-a-bala/",
+        "titular": "Atlántico cerró el lunes con tres mujeres asesinadas en ataques a bala - Diario La Libertad.",
+        "nota": "fbb757c1f7f5341df888bf9a99c6e45578d2df89"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "aacc9248de4d",
     "tipo": "homicidio",
     "tipos": [
@@ -143,6 +349,102 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8eac6f911962",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "d3719f95716b04d3bbcc8bcd3cca6d0d78b4a302"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/doble-tragedia-familiar-en-soledad-asesinan-a-una-mujer-tres-meses-despues-del-homicidio-de-su-hijo/",
+        "titular": "Doble tragedia familiar en Soledad: asesinan a una mujer tres meses después del homicidio de su hijo - Diario La Libertad.",
+        "nota": "d3719f95716b04d3bbcc8bcd3cca6d0d78b4a302"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8e7d8b9a0f46",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": "Malambo",
+    "barrio": "Mesolandia",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "fccfb8acb902b50015a03c71fcec08b6ddc38b47"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nuevo-ataque-sicarial-dejo-un-hombre-muerto-en-la-entrada-mesolandia",
+        "titular": "Nuevo ataque sicarial dejó un hombre muerto en la entrada a Mesolandia",
+        "nota": "fccfb8acb902b50015a03c71fcec08b6ddc38b47"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.88704,
+    "lon": -74.76679,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "712d9631832d",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-22",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "cc58a7811f6bbe2866e030fa757950a54dd62e5b",
+      "def1dd6729f7e85293f0672da4a537bfc665e19e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/abatido-alias-mario-principal-cabecilla-armado-de-la-segunda-marquetalia",
+        "titular": "Abatido Alias ‘Mario’, principal “cabecilla armado” de la ‘Segunda Marquetalia’",
+        "nota": "def1dd6729f7e85293f0672da4a537bfc665e19e"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/22/bombardeo-en-guainia-dejo-cinco-integrantes-de-la-segunda-marquetalia-muertos-entre-ellos-alias-mario/",
+        "titular": "Bombardeo en Guainía dejó cinco integrantes de la Segunda Marquetalia muertos: entre ellos alias ‘Mario’ - Diario La Libertad.",
+        "nota": "cc58a7811f6bbe2866e030fa757950a54dd62e5b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "397a420cbb94",
@@ -4964,7 +5266,8 @@
     ],
     "notas": [
       "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7",
-      "719556126457c147ebb1eaf6bb01cdbaf2cca045"
+      "719556126457c147ebb1eaf6bb01cdbaf2cca045",
+      "f1f6ebae140b926ff271baf71553c25df066edfa"
     ],
     "fuentes": [
       {
@@ -4978,6 +5281,12 @@
         "url": "https://impactonews.co/decirle-al-sicario-que-dios-lo-perdona-yo-lo-perdono-hermano-del-hombre-asesinado-en-la-sala-de-su-casa-en-carrizal-barranquilla/",
         "titular": "“Decirle al sicario que Dios lo perdona, yo lo perdono”: hermano del hombre asesinado en la sala de su casa en Carrizal, Barranquilla",
         "nota": "719556126457c147ebb1eaf6bb01cdbaf2cca045"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/en-un-acto-de-justicia-por-mano-propia-ciudadano-mato-a-presunto-sicario-quien-murio-tras-ser-incinerado-en-tulua-valle/",
+        "titular": "En un acto de justicia por mano propia, ciudadano mató a presunto sicario al incinerarlo junto a su moto en Tuluá, Valle",
+        "nota": "f1f6ebae140b926ff271baf71553c25df066edfa"
       }
     ],
     "estado": "pendiente",
