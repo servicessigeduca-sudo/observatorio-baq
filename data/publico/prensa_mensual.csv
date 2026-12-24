@@ -70,8 +70,8 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Soledad,Villa María,hom,Arma de fuego,1,08758,08758-villa-maria
 2026-11,Soledad,Villa Soledad,hom,Arma de fuego,1,08758,08758-villa-soledad
 2026-12,,,ext,Sin dato,1,,
-2026-12,,,hom,Arma de fuego,6,,
-2026-12,,,hom,Sin dato,19,,
+2026-12,,,hom,Arma de fuego,7,,
+2026-12,,,hom,Sin dato,20,,
 2026-12,,,hur,Arma de fuego,3,,
 2026-12,,,hur,Sin dato,6,,
 2026-12,,,les,Arma de fuego,2,,
@@ -81,7 +81,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,,Fátima,hom,Sin dato,1,,
 2026-12,,La Chuscada,hom,Arma de fuego,1,,
 2026-12,Barranquilla,,ext,Arma de fuego,1,08001,
-2026-12,Barranquilla,,hom,Arma de fuego,5,08001,
+2026-12,Barranquilla,,hom,Arma de fuego,6,08001,
 2026-12,Barranquilla,,hom,Sin dato,5,08001,
 2026-12,Barranquilla,,hur,Arma de fuego,2,08001,
 2026-12,Barranquilla,,hur,Sin dato,6,08001,
@@ -90,10 +90,10 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,,otr,Sin dato,5,08001,
 2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
 2026-12,Barranquilla,Chiquinquirá,les,Sin dato,1,08001,08001-chiquinquira
-2026-12,Barranquilla,Ciudad Modesto,hom,Arma de fuego,1,08001,08001-ciudad-modesto
 2026-12,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Bosque,hom,Sin dato,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Ferry,hom,Arma de fuego,1,08001,08001-el-ferry
+2026-12,Barranquilla,El Ferry,hom,Sin dato,1,08001,08001-el-ferry
 2026-12,Barranquilla,El Santuario,hom,Arma de fuego,1,08001,08001-el-santuario
 2026-12,Barranquilla,El Tabor,ext,Arma de fuego,1,08001,08001-el-tabor
 2026-12,Barranquilla,El Valle,hom,Arma de fuego,1,08001,08001-el-valle
@@ -106,6 +106,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,Las Nieves,hom,Sin dato,1,08001,08001-las-nieves
 2026-12,Barranquilla,Los Andes,hur,Sin dato,1,08001,08001-los-andes
 2026-12,Barranquilla,Los Olivos,hom,Arma de fuego,1,08001,
+2026-12,Barranquilla,Me Quejo,hom,Arma de fuego,1,08001,08001-me-quejo
 2026-12,Barranquilla,Miramar,hom,Sin dato,1,08001,08001-miramar
 2026-12,Barranquilla,Rebolo,hom,Arma de fuego,2,08001,08001-rebolo
 2026-12,Barranquilla,San José,hom,Arma de fuego,1,08001,08001-san-jose
@@ -138,6 +139,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Soledad,Los Cusules,hom,Sin dato,1,08758,08758-los-cusules
 2026-12,Soledad,Manuela Beltrán,hom,Arma de fuego,1,08758,08758-manuela-beltran
 2026-12,Soledad,Nuevo Éxito,hom,Arma de fuego,1,08758,08758-nuevo-exito
+2026-12,Soledad,Paraíso,hur,Sin dato,1,08758,
 2026-12,Soledad,Portal de Las Moras,hom,Arma de fuego,1,08758,08758-portal-de-las-moras
 2026-12,Soledad,Pumarejo,hom,Arma de fuego,1,08758,08758-pumarejo
 2026-12,Soledad,Santa Inés,hom,Arma de fuego,1,08758,08758-santa-ines
