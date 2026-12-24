@@ -1,5 +1,439 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/fiscalia-judicializa-a-presunto-proveedor-de-explosivos-para-la-mineria-ilegal-en-boyaca/",
+    "titular": "Fiscalía judicializa a presunto proveedor de explosivos para la minería ilegal en Boyacá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T12:19:06-05:00",
+    "resumen": "La Fiscalía General de la Nación judicializó a Miguel Alfonso Rodríguez Martín, conocido con el alias de ‘Chichón’, señalado de presuntamente almacenar y",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "80f353b9e162f9f9840862e3100378a389683178"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/35-meses-de-prision-para-venezolano-condenado-por-tentativa-de-extorsion",
+    "titular": "35 meses de prisión para venezolano condenado por tentativa de extorsión",
+    "fecha_publicacion": "2026-12-24T12:07:00-05:00",
+    "resumen": "Fue capturado en abril cuando intimidaba a un comerciante en el sector de San Roque.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "captura",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": "San Roque",
+    "estado": "pendiente",
+    "id": "86144c01643aaef1431b9c7f3c8e1ce22f1406d1"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/encuentran-asesinado-a-un-taxista-junto-al-vehiculo-que-conducia-en-el-barrio-el-ferry-barranquilla/",
+    "titular": "Encuentran asesinado a un taxista junto al vehículo que conducía en el barrio El Ferry, Barranquilla",
+    "fecha_publicacion": "2026-12-24T11:22:17-05:00",
+    "resumen": "El hombre llevaba aproximadamente mes y medio manejando el vehículo de servicio público. La violencia volvió a golpear al gremio de taxistas en Barranquilla. Miguel Ángel Rojas Santiago, de 34 años, fue asesinado durante la noche del miércoles 23 de diciembre en el barrio El Ferry, donde las…",
+    "fecha_captura": "2026-12-24T12:35:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "df7f8f191f212ffea7c997be297a665b7ad57164"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/senador-ivan-cepeda-se-pronuncio-sobre-imputacion-por-presuntas-irregularidades-en-campana/",
+    "titular": "Senador Iván Cepeda se pronunció sobre imputación por presuntas irregularidades en campaña - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T11:06:54-05:00",
+    "resumen": "La Fiscalía General de la Nación imputó cargos al exgerente de la campaña presidencial de Iván Cepeda y a otras cuatro personas por presuntas irregularidades",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1451c93d2f86a4976b2ba5e3b0d336923a8e35ee"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/con-los-dos-recientes-crimenes-la-cifra-de-mujeres-asesinadas-en-el-atlantico-en-2026-se-acerca-a-las-100/",
+    "titular": "Con los dos recientes crímenes, la cifra de mujeres asesinadas en el Atlántico en 2026 se acerca a las 100",
+    "fecha_publicacion": "2026-12-24T10:55:45-05:00",
+    "resumen": "El escalofriante registro da cuenta de que, del número total de crímenes contra mujeres en lo que va del año, que casi llega a su fin, se contabilizan 16 menores de edad. Por: Iván Peña. La racha de homicidios contra mujeres en lo que va corrido del año en todo el departamento del Atlántico,…",
+    "fecha_captura": "2026-12-24T12:35:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "105813212cb8046f4cd0c9e864e00608a13811f6"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/horror-en-ponedera-hallan-asesinada-a-adolescente-de-17-anos-a-un-costado-de-la-via-oriental/",
+    "titular": "¡Horror en Ponedera! Hallan asesinada a adolescente de 17 años a un costado de la vía Oriental",
+    "fecha_publicacion": "2026-12-24T10:22:37-05:00",
+    "resumen": "Con este caso y el crimen de otra menor de edad en el centro de Barranquilla ya son 95 las mujeres asesinadas en el departamento del Atlántico durante 2026. La violencia contra las mujeres vuelve a estremecer al Atlántico. Esta vez, la víctima fue Belzi Liliana Guzmán Fontalvo, una adolescente de…",
+    "fecha_captura": "2026-12-24T12:35:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "56edede8738cede8f66781db728dfe531f10dea1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-taxista-en-el-ferry-llevaba-mes-y-medio-trabajando-con-el-vehiculo",
+    "titular": "Asesinan a taxista en El Ferry: llevaba mes y medio trabajando con el vehículo",
+    "fecha_publicacion": "2026-12-24T10:18:00-05:00",
+    "resumen": "Aunque fue llevado a un centro asistencial, llegó sin signos vitales.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "8a9555f3fc1a2cd8ce51a998c16005d405af0483"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/novena-de-navidad-dia-9-2/",
+    "titular": "Novena de Navidad- Día 9 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T09:55:23-05:00",
+    "resumen": "Oración para todos los días",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "541e5eb9e783c27fd69bcec3f5a35b3154648925"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/policia-captura-a-dos-hombres-y-aprehende-a-un-adolescente-con-un-arma-de-fuego-en-soledad/",
+    "titular": "Policía captura a dos hombres y aprehende a un adolescente con un arma de fuego en Soledad",
+    "fecha_publicacion": "2026-12-24T09:46:18-05:00",
+    "resumen": "Las tres personas se movilizaban en un motocarro y cayeron tras practicarles una requisa. Los controles de seguridad desplegados durante la temporada navideña dejaron tres personas vinculadas a un procedimiento policial en el municipio de Soledad, Atlántico. Dos adultos fueron capturados y un…",
+    "fecha_captura": "2026-12-24T12:35:00-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "47695d2085d9b71937b9ca0a8c11630e4ce80219"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/una-menor-murio-tras-recibir-disparos-cuando-intentaba-proteger-a-su-madre-de-un-ataque-criminal-en-barranquilla/",
+    "titular": "Una menor murió tras recibir disparos cuando intentaba proteger a su madre de un ataque criminal en Barranquilla",
+    "fecha_publicacion": "2026-12-24T09:31:32-05:00",
+    "resumen": "Los hechos ocurrieron cuando ayudaba a su madre a cerrar un negocio de comidas rápidas. Un caso de violencia criminal sacudió el centro de Barranquilla luego de que una adolescente de 14 años perdiera la vida al quedar en medio de un ataque armado dirigido contra su madre. La menor habría…",
+    "fecha_captura": "2026-12-24T12:35:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cd5edfe2cd9c64cf1bf6d882115ef19276f12eed"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-menor-de-14-anos-que-ayudaba-en-una-venta-de-comidas-fue-asesinada-al-intentar",
+    "titular": "Una menor de 14 años que ayudaba en una venta de comidas fue asesinada al intentar proteger a su mamá",
+    "fecha_publicacion": "2026-12-24T08:46:00-05:00",
+    "resumen": "El hecho sucedió en la carrera 39 con calle 33, en el Centro de Barranquilla.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f580964f1989f13ae83962e558c84208be2d9eaf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/murio-david-manzur-a-los-97-anos-colombia-despide-a-uno-de-sus-grandes-maestros-de-la-pintura/",
+    "titular": "Murió David Manzur a los 97 años: Colombia despide a uno de sus grandes maestros de la pintura - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T08:30:34-05:00",
+    "resumen": "El arte colombiano perdió este jueves 24 de diciembre a uno de sus representantes más reconocidos. El maestro David Manzur falleció a los 97 años, por causas",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9cb1cd713e10b03104d531bda0f9163744fd17ed"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/dos-adultos-fueron-rescatados-durante-incendio-en-una-vivienda-del-barrio-el-mayor-en-santa-marta/",
+    "titular": "Dos adultos fueron rescatados durante incendio en una vivienda del barrio El Mayor, en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T08:15:16-05:00",
+    "resumen": "La emergencia fue atendida por unidades bomberiles que ingresaron al inmueble para realizar las labores de búsqueda y rescate. Los dos ocupantes fueron",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": "El Mayor",
+    "estado": "pendiente",
+    "id": "428ccdcd7a1a89a49322098ac49416012ff1d95c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-sin-vida-una-mujer-un-costado-de-la-oriental-herida-bala",
+    "titular": "Hallan sin vida a una mujer a un costado de la vía Oriental: herida a bala",
+    "fecha_publicacion": "2026-12-24T07:51:00-05:00",
+    "resumen": "Una menor de 17 años.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "66ed6d32f003c20ff8ca962c7c58abe4da7af486"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-despliega-mas-de-800-uniformados-en-18-municipios-del-atlantico",
+    "titular": "Policía despliega más de 800 uniformados en 18 municipios del Atlántico",
+    "fecha_publicacion": "2026-12-24T07:05:50-05:00",
+    "resumen": "Para garantizar la “Nochebuena” en el departamento",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6d089016b2d72f646ecf678a254c009acfbc93e8"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/cuatro-ninos-fueron-a-pedirle-el-desayuno-a-su-mama-y-la-encontraron-muerta-en-la-sala-de-su-casa-en-santa-marta/",
+    "titular": "Cuatro niños fueron a pedirle el desayuno a su mamá y la encontraron muerta en la sala de su casa en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T07:05:21-05:00",
+    "resumen": "Una dolorosa escena vivieron cuatro niños en el barrio Ciudad Equidad, en Santa Marta, cuando al comenzar el día fueron a buscar a su mamá para pedirle el",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Ciudad Equidad",
+    "estado": "pendiente",
+    "id": "08edf85f5e840822c7158b1c4523fe568ef58888"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/fiscalia-pide-carcel-para-el-alcalde-de-sincelejo-yahir-acuna-por-presunta-corrupcion-audiencia-clave-continua-este-jueves/",
+    "titular": "Fiscalía pide cárcel para el alcalde de Sincelejo, Yahir Acuña, por presunta corrupción; audiencia clave continúa este jueves - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T06:35:29-05:00",
+    "resumen": "https://youtu.be/nOwqw0sgz-U",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7acc94f087d9934415ca55c633afad8c5800541b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/fiscalia-imputa-a-cinco-integrantes-de-la-campana-de-ivan-cepeda-por-presunto-fraude-con-gastos-de-publicidad-por-609-millones/",
+    "titular": "Fiscalía imputa a cinco integrantes de la campaña de Iván Cepeda por presunto fraude con gastos de publicidad por $609 millones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T06:18:58-05:00",
+    "resumen": "La investigación apunta a posibles irregularidades en la justificación de gastos ante el Consejo Nacional Electoral. La Fiscalía sostiene que se habrían",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "42800e5aafeb62f4d4cd4cf14551f2cf79cf0d1b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-ofrece-hasta-4000-millones-de-recompensa-por-alias-pablo-beltran-del-eln",
+    "titular": "Gobierno ofrece hasta $4.000 millones de recompensa por alias 'Pablo Beltrán', del ELN",
+    "fecha_publicacion": "2026-12-24T06:12:00-05:00",
+    "resumen": "Integrante del comando central de la organización criminal.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "13d9fe0748b4c7635e0b1518d4f1102c58d37b40"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-esta-casa-ya-no-hay-navidad-el-dolor-de-odalis-por-no-saber-nada-de-su-hija-zoey",
+    "titular": "“En esta casa ya no hay Navidad”: el dolor de Odalis por no saber nada de su hija Zoey",
+    "fecha_publicacion": "2026-12-23T20:49:00-05:00",
+    "resumen": "La pequeña fue arrastrada por la corriente del arroyo ‘El Salao’ el pasado 4 de noviembre.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d4694531ea675d5ce30b0dbb4c8d5d774e313135"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cidh-preocupada-por-la-violencia-en-colombia-pide-respuesta-integral-del-estado",
+    "titular": "CIDH, preocupada por la violencia en Colombia: pide respuesta integral del Estado",
+    "fecha_publicacion": "2026-12-23T20:47:30-05:00",
+    "resumen": "Solicita que la respuesta trascienda el enfoque militar y garantice la protección de la población civil.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0f7421c9f8aaaabbd35856952da3962817cc9ea4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/naufragio-de-una-embarcacion-en-el-pacifico-dejo-al-menos-cinco-muertos",
+    "titular": "Naufragio de una embarcación en el Pacífico dejó al menos cinco muertos",
+    "fecha_publicacion": "2026-12-23T20:31:15-05:00",
+    "resumen": "La Alcaldía de López de Micay no precisó cuántas personas viajaban en la embarcación ni si hay sobrevivientes o desaparecidos.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "desaparicion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5229f41ba7fc8da1308e3a5395f59cce64002b6b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/fiscalia-imputa-cinco-de-la-campana-de-ivan-cepeda-por-presuntas-irregularidades",
+    "titular": "Fiscalía imputa a cinco de la campaña de Iván Cepeda por presuntas irregularidades",
+    "fecha_publicacion": "2026-12-23T19:35:58-05:00",
+    "resumen": "La investigación está relacionada con gastos de publicidad por más de 609 millones de pesos, reportados ante el Consejo Nacional Electoral.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "76e28aaaa1413d476b9677322ee63a3a22f19394"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicario-subio-hasta-el-segundo-piso-de-una-vivienda-y-asesino-un-joven-en-las-colonias",
+    "titular": "Sicario subió hasta el segundo piso de una vivienda y asesinó a un joven en Las Colonias",
+    "fecha_publicacion": "2026-12-23T17:36:00-05:00",
+    "resumen": "El caso guardaría relación por disputas entre bandas delincuenciales, según las autoridades.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4e7738a8f57ea6b49563c170b3f453032dd74017"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/policia-reporto-atentado-contra-camioneta-de-seguridad-de-la-presidenta-de-la-sae",
+    "titular": "Policía reportó atentado contra camioneta de seguridad de la presidenta de la SAE",
+    "fecha_publicacion": "2026-12-23T17:02:00-05:00",
+    "resumen": "El hecho criminal ocurrió este 22 de diciembre en el sector Rosales, en Bogotá.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": "Rosales",
+    "estado": "pendiente",
+    "id": "d417357856874babb46b5fc88dac2b943096dce5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/homicidios-en-las-americas-y-me-quejo-uno-lo-ultimaron-al-lado-de-un-arroyo",
+    "titular": "Homicidios en Las Américas y Me Quejo: a uno lo ultimaron al lado de un arroyo",
+    "fecha_publicacion": "2026-12-23T16:08:00-05:00",
+    "resumen": "Ambos casos con arma de fuego.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Me Quejo",
+    "estado": "pendiente",
+    "id": "fe5ffefb2ed38a5d9ca65c2b920cfe951681bc4c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/23/ataque-contra-la-policia-en-el-tambo-cauca-deja-dos-uniformados-muertos/",
+    "titular": "Ataque contra la Policía en El Tambo, Cauca, deja dos uniformados muertos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-23T15:36:57-05:00",
+    "resumen": "La violencia contra la fuerza pública volvió a golpear al departamento del Cauca. Dos policías perdieron la vida durante un ataque armado ocurrido en la",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1d77e52b562de576f165b11c86b6f861bbcbe2b8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/aprovechando-la-soledad-de-la-madrugada-roban-restaurante-en-el-norte-de-barranquilla",
+    "titular": "Aprovechando la soledad de la madrugada, roban restaurante en el norte de Barranquilla",
+    "fecha_publicacion": "2026-12-23T14:41:00-05:00",
+    "resumen": "El negocio está ubicado en la calle 82 con carrera 70, barrio Paraíso.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "hurto_comercio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Paraíso",
+    "estado": "pendiente",
+    "id": "f6973798819633f5129b5e7874424f2260d90aa6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/23/golpe-al-narcotrafico-en-el-cauca-ejercito-incauto-33-toneladas-de-marihuana-que-tendrian-como-destino-brasil/",
+    "titular": "Golpe al narcotráfico en el Cauca: Ejército incautó 3,3 toneladas de marihuana que tendrían como destino Brasil - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-23T14:19:58-05:00",
+    "resumen": "Un importante cargamento de marihuana fue decomisado por tropas del Ejército Nacional en el departamento del Cauca. La operación permitió la incautación de",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7d3fa667bc6cbb106cad57fec12d6d4d554f5113"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/23/usaban-aplicaciones-de-citas-para-robar-tres-hombres-fueron-capturados-por-atacar-a-integrantes-de-la-comunidad-lgbtiq-en-antioquia/",
+    "titular": "Usaban aplicaciones de citas para robar: tres hombres fueron capturados por atacar a integrantes de la comunidad LGBTIQ+ en Antioquia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-23T12:52:48-05:00",
+    "resumen": "Lo que comenzaba como una conversación en plataformas digitales para conocer personas terminaba, presuntamente, en episodios de hurto y pérdidas económicas.",
+    "fecha_captura": "2026-12-24T12:33:07-05:00",
+    "tipos_delito": [
+      "captura",
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "146fb3104716ea20d0c537d870796c949ef6730a"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/jaime-saade-asesino-de-nancy-mestre-no-saldra-este-miercoles-de-carcel-en-valledupar-para-gozar-del-permiso-de-72-horas/",
     "titular": "Jaime Saade, asesino de Nancy Mestre, no saldrá este miércoles de la cárcel en Valledupar para gozar del permiso de 72 horas",
@@ -377,6 +811,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "218d4d1a60084796f672a532f4ebccfcaa08cfa7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-hombre-fue-asesinado-bala-en-ciudad-modesto-segundo-crimen-en-3-dias-en-el-barrio",
+    "titular": "Un hombre fue asesinado a bala en Ciudad Modesto: segundo crimen en 3 días en el barrio",
+    "fecha_publicacion": "2026-12-22T18:26:00-05:00",
+    "resumen": "En la calle 86 con carrera 14.",
+    "fecha_captura": "2026-12-24T12:31:50-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Ciudad Modesto",
+    "estado": "pendiente",
+    "id": "2e85fe74d7427350fb52001b8b2aeebb8fedf2f1"
   },
   {
     "medio": "Diario La Libertad",

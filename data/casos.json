@@ -1,5 +1,163 @@
 [
   {
+    "caso_id": "de83c91ae9d2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "66ed6d32f003c20ff8ca962c7c58abe4da7af486"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hallan-sin-vida-una-mujer-un-costado-de-la-oriental-herida-bala",
+        "titular": "Hallan sin vida a una mujer a un costado de la vía Oriental: herida a bala",
+        "nota": "66ed6d32f003c20ff8ca962c7c58abe4da7af486"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "c22b6be4c85f",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "8a9555f3fc1a2cd8ce51a998c16005d405af0483",
+      "df7f8f191f212ffea7c997be297a665b7ad57164"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-taxista-en-el-ferry-llevaba-mes-y-medio-trabajando-con-el-vehiculo",
+        "titular": "Asesinan a taxista en El Ferry: llevaba mes y medio trabajando con el vehículo",
+        "nota": "8a9555f3fc1a2cd8ce51a998c16005d405af0483"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/encuentran-asesinado-a-un-taxista-junto-al-vehiculo-que-conducia-en-el-barrio-el-ferry-barranquilla/",
+        "titular": "Encuentran asesinado a un taxista junto al vehículo que conducía en el barrio El Ferry, Barranquilla",
+        "nota": "df7f8f191f212ffea7c997be297a665b7ad57164"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.9459,
+    "lon": -74.76568,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "a57e502c4c89",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "cd5edfe2cd9c64cf1bf6d882115ef19276f12eed"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/una-menor-murio-tras-recibir-disparos-cuando-intentaba-proteger-a-su-madre-de-un-ataque-criminal-en-barranquilla/",
+        "titular": "Una menor murió tras recibir disparos cuando intentaba proteger a su madre de un ataque criminal en Barranquilla",
+        "nota": "cd5edfe2cd9c64cf1bf6d882115ef19276f12eed"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "1af064c8918b"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "21805af9fff6",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "9cb1cd713e10b03104d531bda0f9163744fd17ed"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/24/murio-david-manzur-a-los-97-anos-colombia-despide-a-uno-de-sus-grandes-maestros-de-la-pintura/",
+        "titular": "Murió David Manzur a los 97 años: Colombia despide a uno de sus grandes maestros de la pintura - Diario La Libertad.",
+        "nota": "9cb1cd713e10b03104d531bda0f9163744fd17ed"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "1af064c8918b",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "f580964f1989f13ae83962e558c84208be2d9eaf"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/una-menor-de-14-anos-que-ayudaba-en-una-venta-de-comidas-fue-asesinada-al-intentar",
+        "titular": "Una menor de 14 años que ayudaba en una venta de comidas fue asesinada al intentar proteger a su mamá",
+        "nota": "f580964f1989f13ae83962e558c84208be2d9eaf"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "a57e502c4c89"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "f2f70c69d260",
     "tipo": "lesiones",
     "tipos": [
@@ -27,6 +185,35 @@
     "lat": 10.90306,
     "lon": -74.80025,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "c2f487117d2a",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Soledad",
+    "barrio": "Paraíso",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "f6973798819633f5129b5e7874424f2260d90aa6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/aprovechando-la-soledad-de-la-madrugada-roban-restaurante-en-el-norte-de-barranquilla",
+        "titular": "Aprovechando la soledad de la madrugada, roban restaurante en el norte de Barranquilla",
+        "nota": "f6973798819633f5129b5e7874424f2260d90aa6"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "c0427ca69aea",
@@ -89,6 +276,37 @@
     "confianza_ubicacion": "baja"
   },
   {
+    "caso_id": "9831b0e631db",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-23",
+    "municipio": "Barranquilla",
+    "barrio": "Me Quejo",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "fe5ffefb2ed38a5d9ca65c2b920cfe951681bc4c"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/homicidios-en-las-americas-y-me-quejo-uno-lo-ultimaron-al-lado-de-un-arroyo",
+        "titular": "Homicidios en Las Américas y Me Quejo: a uno lo ultimaron al lado de un arroyo",
+        "nota": "fe5ffefb2ed38a5d9ca65c2b920cfe951681bc4c"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "varios_hechos": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "9728b1d4d1ee",
     "tipo": "homicidio",
     "tipos": [
@@ -146,35 +364,6 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
-  },
-  {
-    "caso_id": "34deb6050901",
-    "tipo": "homicidio",
-    "tipos": [
-      "homicidio"
-    ],
-    "fecha": "2026-12-23",
-    "municipio": "Soledad",
-    "barrio": "Ciudad Modesto",
-    "medios": [
-      "Diario La Libertad"
-    ],
-    "notas": [
-      "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d"
-    ],
-    "fuentes": [
-      {
-        "medio": "Diario La Libertad",
-        "url": "https://diariolalibertad.com/2026/12/23/identifican-a-neyder-junior-rivera-garcia-joven-asesinado-a-bala-en-ciudad-modesto-residia-en-soledad/",
-        "titular": "Identifican a Neyder Junior Rivera García, joven asesinado a bala en Ciudad Modesto: residía en Soledad - Diario La Libertad.",
-        "nota": "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d"
-      }
-    ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "ee3404b62bab",
@@ -5036,6 +5225,8 @@
       "Zona Cero"
     ],
     "notas": [
+      "2e85fe74d7427350fb52001b8b2aeebb8fedf2f1",
+      "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d",
       "81f5fd2f48bb4a3252f238e157343e74daa4b69e",
       "c2913ee5736773b2ce26b0e9dfeeb21bb26f6aba",
       "ede193f4a6951ed73e8622aabb7c11ceaec55065"
@@ -5058,6 +5249,18 @@
         "url": "https://diariolalibertad.com/2026/12/20/ataque-armado-en-ciudad-modesto-barranquilla-deja-un-hombre-muerto-y-una-mujer-herida/",
         "titular": "Ataque armado en Ciudad Modesto, Barranquilla, deja un hombre muerto y una mujer herida - Diario La Libertad.",
         "nota": "81f5fd2f48bb4a3252f238e157343e74daa4b69e"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-hombre-fue-asesinado-bala-en-ciudad-modesto-segundo-crimen-en-3-dias-en-el-barrio",
+        "titular": "Un hombre fue asesinado a bala en Ciudad Modesto: segundo crimen en 3 días en el barrio",
+        "nota": "2e85fe74d7427350fb52001b8b2aeebb8fedf2f1"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/23/identifican-a-neyder-junior-rivera-garcia-joven-asesinado-a-bala-en-ciudad-modesto-residia-en-soledad/",
+        "titular": "Identifican a Neyder Junior Rivera García, joven asesinado a bala en Ciudad Modesto: residía en Soledad - Diario La Libertad.",
+        "nota": "6c7cb127d598dab1cc9d66415c8d7d2eef806e5d"
       }
     ],
     "estado": "pendiente",
@@ -5265,6 +5468,7 @@
       "Impacto News"
     ],
     "notas": [
+      "105813212cb8046f4cd0c9e864e00608a13811f6",
       "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7",
       "719556126457c147ebb1eaf6bb01cdbaf2cca045",
       "f1f6ebae140b926ff271baf71553c25df066edfa"
@@ -5287,6 +5491,12 @@
         "url": "https://impactonews.co/en-un-acto-de-justicia-por-mano-propia-ciudadano-mato-a-presunto-sicario-quien-murio-tras-ser-incinerado-en-tulua-valle/",
         "titular": "En un acto de justicia por mano propia, ciudadano mató a presunto sicario al incinerarlo junto a su moto en Tuluá, Valle",
         "nota": "f1f6ebae140b926ff271baf71553c25df066edfa"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/con-los-dos-recientes-crimenes-la-cifra-de-mujeres-asesinadas-en-el-atlantico-en-2026-se-acerca-a-las-100/",
+        "titular": "Con los dos recientes crímenes, la cifra de mujeres asesinadas en el Atlántico en 2026 se acerca a las 100",
+        "nota": "105813212cb8046f4cd0c9e864e00608a13811f6"
       }
     ],
     "estado": "pendiente",
