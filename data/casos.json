@@ -1,5 +1,64 @@
 [
   {
+    "caso_id": "ac48fc6e0f91",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-25",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "9675a91f5486359b8ba557de7751237ccbd5780e"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/navidad-marcada-por-la-violencia-asesinaron-a-un-joven-en-pleno-centro-de-barranquilla/",
+        "titular": "Navidad marcada por la violencia: asesinaron a un joven en pleno centro de Barranquilla",
+        "nota": "9675a91f5486359b8ba557de7751237ccbd5780e"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8f6c7cba9ef2",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion"
+    ],
+    "fecha": "2026-12-25",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "8cc26f2783f325068e630531a3f5109a160c428d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-en-villa-concord-un-hombre-que-14-dias-atras-habia-salido-de-la-carcel",
+        "titular": "Asesinan en Villa Concord a un hombre que 14 días atrás había salido de la cárcel",
+        "nota": "8cc26f2783f325068e630531a3f5109a160c428d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "de83c91ae9d2",
     "tipo": "homicidio",
     "tipos": [
@@ -39,10 +98,12 @@
     "municipio": "Barranquilla",
     "barrio": "El Ferry",
     "medios": [
+      "Diario La Libertad",
       "Impacto News",
       "Zona Cero"
     ],
     "notas": [
+      "2c980bcff9ae509baf3e38a01f5b7c719376ba90",
       "8a9555f3fc1a2cd8ce51a998c16005d405af0483",
       "df7f8f191f212ffea7c997be297a665b7ad57164"
     ],
@@ -58,6 +119,12 @@
         "url": "https://impactonews.co/encuentran-asesinado-a-un-taxista-junto-al-vehiculo-que-conducia-en-el-barrio-el-ferry-barranquilla/",
         "titular": "Encuentran asesinado a un taxista junto al vehículo que conducía en el barrio El Ferry, Barranquilla",
         "nota": "df7f8f191f212ffea7c997be297a665b7ad57164"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/24/asesinan-a-taxista-en-el-barrio-el-ferry-de-barranquilla-llevaba-mes-y-medio-trabajando-con-el-vehiculo/",
+        "titular": "Asesinan a taxista en el barrio El Ferry de Barranquilla: llevaba mes y medio trabajando con el vehículo - Diario La Libertad.",
+        "nota": "2c980bcff9ae509baf3e38a01f5b7c719376ba90"
       }
     ],
     "estado": "pendiente",
@@ -96,6 +163,35 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "9875fd1eed8f",
+    "tipo": "secuestro",
+    "tipos": [
+      "secuestro"
+    ],
+    "fecha": "2026-12-24",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "a3eb0d283a421fd21d5bdcdba23599e4268e6227"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/24/iglesia-catolica-exige-frenar-la-violencia-y-liberar-a-los-secuestrados-en-navidad/",
+        "titular": "Iglesia católica exige frenar la violencia y liberar a los secuestrados en Navidad - Diario La Libertad.",
+        "nota": "a3eb0d283a421fd21d5bdcdba23599e4268e6227"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "21805af9fff6",
@@ -5218,7 +5314,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Soledad",
+    "municipio": "Barranquilla",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -5265,9 +5361,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.96504,
+    "lon": -74.82776,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "4aefe6d7200f",

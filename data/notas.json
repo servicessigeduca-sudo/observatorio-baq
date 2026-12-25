@@ -1,6 +1,407 @@
 [
   {
     "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/aparatoso-accidente-de-transito-dejo-vehiculo-volcado-en-una-via-de-soledad/",
+    "titular": "Aparatoso accidente de tránsito dejó vehículo volcado en una vía de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T12:22:56-05:00",
+    "resumen": "Un accidente de tránsito se registró durante la mañana de este viernes en el municipio de Soledad, Atlántico, específicamente en la calle 68 con carrera 18,",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "086036aa0feebd2e7b3f3dffdd72428e7ea8376c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/ley-de-rescate-economico-entra-en-vigor-de-la-espriella-tendra-seis-meses-para-reestructurar-entidades-del-estado/",
+    "titular": "Ley de Rescate Económico entra en vigor: De La Espriella tendrá seis meses para reestructurar entidades del Estado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T11:53:37-05:00",
+    "resumen": "La reforma, aprobada por el Senado y la Cámara de Representantes el 21 de diciembre, está compuesta por 166 artículos que introducen cambios tributarios,",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8149ca05885182b1e69a0463fabae2074a9410a0"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-en-villa-concord-un-hombre-que-14-dias-atras-habia-salido-de-la-carcel",
+    "titular": "Asesinan en Villa Concord a un hombre que 14 días atrás había salido de la cárcel",
+    "fecha_publicacion": "2026-12-25T11:47:00-05:00",
+    "resumen": "Registraba anotaciones por los delitos de extorsión y tráfico de estupefacientes.",
+    "fecha_captura": "2026-12-25T12:29:04-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8cc26f2783f325068e630531a3f5109a160c428d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/ejercito-incauto-227-explosivos-y-mas-de-10-000-cartuchos-en-zona-rural-de-caqueta/",
+    "titular": "Ejército incautó 227 explosivos y más de 10.000 cartuchos en zona rural de Caquetá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T11:37:07-05:00",
+    "resumen": "Durante el procedimiento, las tropas encontraron 227 dispositivos explosivos de alto poder, más de 10.000 cartuchos de guerra, cinco granadas de mortero,",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ea2bb8e0906250c71dcfe79fbac022cd5e1eff8b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/pinedo-responde-a-las-criticas-sobre-el-turismo-en-santa-marta-a-santa-marta-se-le-respeta-y-se-le-defiende/",
+    "titular": "Pinedo responde a las críticas sobre el turismo en Santa Marta: “A Santa Marta se le respeta y se le defiende” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T11:36:47-05:00",
+    "resumen": "A través de un mensaje publicado en su cuenta de X, el mandatario cuestionó que el debate turístico se concentre en determinar si la ciudad está llena o",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a52cd1d50c99798eab1d34fee7b439152b4af3df"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/se-cayo-la-licitacion-de-100-000-millones-que-la-anh-pretendia-adjudicar-en-nochebuena/",
+    "titular": "Se cayó la licitación de $100.000 millones que la ANH pretendía adjudicar en Nochebuena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T11:29:35-05:00",
+    "resumen": "La licitación pública de la Agencia Nacional de Hidrocarburos (ANH), cuyo presupuesto alcanzaba los $100.000 millones para estudiar el fondo y el subsuelo",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "77d48ee8b63099734e38f2a7cb78d6e393fa7381"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/asesinan-a-antonio-arrieta-rocha-expresidente-de-junta-de-accion-comunal-en-el-banco-magdalena/",
+    "titular": "Asesinan a Antonio Arrieta Rocha, expresidente de Junta de Acción Comunal en El Banco, Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T11:00:17-05:00",
+    "resumen": "El líder comunitario fue atacado a tiros en el tramo vial que comunica los barrios Pueblo Nuevo y El Carmen. La Policía adelanta las investigaciones para",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "446dec580d64a78a316a3691020124abcd183f8e"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/navidad-marcada-por-la-violencia-asesinaron-a-un-joven-en-pleno-centro-de-barranquilla/",
+    "titular": "Navidad marcada por la violencia: asesinaron a un joven en pleno centro de Barranquilla",
+    "fecha_publicacion": "2026-12-25T10:56:12-05:00",
+    "resumen": "La vida de la víctima habría acabado en medio de un ataque con arma cortopunzante. La celebración de la Navidad terminó en tragedia en el centro de Barranquilla. Durante la noche de este jueves 24 de diciembre, un joven fue asesinado en el sector del Paseo Bolívar, en circunstancias que todavía…",
+    "fecha_captura": "2026-12-25T12:33:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9675a91f5486359b8ba557de7751237ccbd5780e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/ataque-de-celos-termino-en-tragedia-en-magdalena-asesinaron-a-joven-durante-una-fiesta-de-navidad/",
+    "titular": "Ataque de celos terminó en tragedia en Magdalena: asesinaron a joven durante una fiesta de Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T10:02:46-05:00",
+    "resumen": "La celebración de Nochebuena terminó en tragedia en el corregimiento de Sábanas, jurisdicción del municipio de El Piñón, Magdalena, donde un joven",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2010de868601c6f23ddee653686dbad09839a74f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/conductor-habria-manejado-bajo-los-efectos-del-alcohol-y-termino-volcado-en-una-via-de-soledad/",
+    "titular": "Conductor habría manejado bajo los efectos del alcohol y terminó volcado en una vía de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T09:59:05-05:00",
+    "resumen": "Un accidente de tránsito se registró en horas de la mañana de este jueves 25 de diciembre en la calle 68 con carrera 18, en el sector de Las Moras, municipio",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "52594e9141ab4f5d56c1608bb8cf598fa6f19db2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/balacera-en-magangue-termino-con-la-vida-de-una-mujer-de-80-anos-que-estaba-en-la-puerta-de-su-casa/",
+    "titular": "Balacera en Magangué terminó con la vida de una mujer de 80 años que estaba en la puerta de su casa - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T09:46:54-05:00",
+    "resumen": "La violencia volvió a golpear al barrio Costa Azul, en Magangué, Bolívar. Edith Ramírez Vides, una adulta mayor de 80 años, murió después de recibir un",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Costa Azul",
+    "estado": "pendiente",
+    "id": "b12c628180fcfe1423a4f59ccf6f2a93677c7f74"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/cayo-alias-el-diablo-presunto-cabecilla-criminal-senalado-por-ataque-con-granada-en-bogota/",
+    "titular": "Cayó alias ‘El Diablo’, presunto cabecilla criminal señalado por ataque con granada en Bogotá - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T09:23:08-05:00",
+    "resumen": "Andrés Alberto Alba Suárez fue capturado en un operativo de la Policía y la Fiscalía. Es investigado por su posible participación en un atentado que dejó un",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1b6c7e88df44ab8d0df0950218956221ba170612"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tragedia-y-dolor-en-nochebuena-mujer-de-80-anos-murio-tras-ser-impactada-por-una-bala-perdida-en-magangue/",
+    "titular": "¡Tragedia y dolor en Nochebuena! Mujer de 80 años murió tras ser impactada por una bala perdida en Magangué",
+    "fecha_publicacion": "2026-12-25T07:51:59-05:00",
+    "resumen": "Los hechos habrían ocurrido en medio de un presunto enfrentamiento armado entre jóvenes de dos sectores del municipio. Una profunda consternación embarga al municipio de Magangué, en el departamento de Bolívar, tras el fallecimiento de Edith Ramírez Vides, una adulta mayor de 80 años que perdió la…",
+    "fecha_captura": "2026-12-25T12:33:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "52621a56b2e3d9d93190211b63c80b34f38f418e"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/nochebuena-en-barranquilla-policia-recorrio-barrios/",
+    "titular": "Comandante de la Policía de Barranquilla recorrió Los Barrios durante Nochebuena",
+    "fecha_publicacion": "2026-12-25T07:46:21-05:00",
+    "resumen": "La comandante de la Policía Metropolitana de Barranquilla, brigadier general Sandra Liliana Rodríguez Castro, recorrió barrios de la ciudad con los uniformados que estuvieron de turno durante la Nochebuena en Barranquilla. Según la Policía, desde las primeras horas del 24 de diciembre se puso en…",
+    "fecha_captura": "2026-12-25T12:33:18-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f7e76c71c67ec777adab28381a72c0e2a1e212bf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/de-la-espriella-ordena-a-la-ungrd-desplegar-todos-sus-recursos-para-controlar-incendio-forestal-en-sopo/",
+    "titular": "De La Espriella ordena a la UNGRD desplegar todos sus recursos para controlar incendio forestal en Sopó - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T20:38:38-05:00",
+    "resumen": "El presidente Abelardo De La Espriella anunció que ordenó a la Unidad Nacional para la Gestión del Riesgo de Desastres (UNGRD) desplegar todas las capacidades",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9bff92dc7ea3887ca1e152aec1ad94c76fcd8a24"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/farc-ep-lanzan-mensaje-de-navidad-contra-de-la-espriella-y-anuncian-que-2027-sera-de-lucha-armada/",
+    "titular": "FARC-EP lanzan mensaje de Navidad contra De La Espriella y anuncian que 2027 será de lucha armada - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T20:32:29-05:00",
+    "resumen": "Las Fuerzas Armadas Revolucionarias de Colombia - Ejército del Pueblo (FARC-EP) difundieron un mensaje de Navidad en el que combinaron un saludo a las",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "384d9754047aa5345a467b354aae601c31e38dc4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/navidad-de-gratitud-para-los-heroes-de-colombia-homenaje-a-soldados-y-policias-en-armenia/",
+    "titular": "Navidad de gratitud para los héroes de Colombia: homenaje a soldados y policías en Armenia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T20:22:24-05:00",
+    "resumen": "En una jornada cargada de reconocimiento y mensajes de solidaridad, soldados, policías y sus familias fueron homenajeados este 24 de diciembre en Armenia,",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "122c3cb96a86161d900ac5155cfae3ef747de237"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/nochebuena-bajo-explosiones-atacan-con-drones-la-subestacion-de-policia-de-campo-dos-en-tibu/",
+    "titular": "Nochebuena bajo explosiones: atacan con drones la subestación de Policía de Campo Dos, en Tibú - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T20:12:14-05:00",
+    "resumen": "La infraestructura policial quedó semidestruida tras un nuevo ataque con drones cargados con explosivos en el corregimiento de Campo Dos, zona rural de Tibú,",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f46450019b04e2bc34a1b521cde40dd47a282a87"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/caribe-colombiano-refuerza-la-seguridad-en-nochebuena-miles-de-policias-vigilan-ciudades-y-municipios/",
+    "titular": "Caribe colombiano refuerza la seguridad en Nochebuena: miles de policías vigilan ciudades y municipios - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T19:25:36-05:00",
+    "resumen": "La Nochebuena encuentra al Caribe colombiano con un amplio despliegue de la Fuerza Pública para garantizar la seguridad de residentes y visitantes durante una",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "29aec6d5557043d54b4607c68d85462facb760f9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/cancilleria-pide-investigar-22-120-millones-en-contratos-firmados-antes-de-la-ley-de-garantias/",
+    "titular": "Cancillería pide investigar $22.120 millones en contratos firmados antes de la Ley de Garantías - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T18:48:56-05:00",
+    "resumen": "El Ministerio de Relaciones Exteriores, encabezado por Omar Bula, puso bajo revisión 230 contratos suscritos el 30 de enero de 2026, por un valor superior a",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "02f6b7970661307e6f0b79ac428b15691b3c40ad"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/iglesia-catolica-exige-frenar-la-violencia-y-liberar-a-los-secuestrados-en-navidad/",
+    "titular": "Iglesia católica exige frenar la violencia y liberar a los secuestrados en Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T18:42:28-05:00",
+    "resumen": "En medio de un cierre de año marcado por nuevos hechos de violencia en diferentes regiones de Colombia, la Iglesia católica elevó su voz para pedir a los",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a3eb0d283a421fd21d5bdcdba23599e4268e6227"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/incendios-forestales-en-nochebuena-encendieron-las-alarmas-en-bogota-bomberos-atendio-emergencias-en-aguas-claras-y-gibraltar/",
+    "titular": "Incendios forestales en Nochebuena encendieron las alarmas en Bogotá: Bomberos atendió emergencias en Aguas Claras y Gibraltar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T18:36:19-05:00",
+    "resumen": "Las altas temperaturas y la reducción de las lluvias mantienen en alerta a las autoridades ambientales de la capital. Durante este 24 de diciembre, el Cuerpo",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "97fc3202fabeb891cae75fb206cfff53d36f1efc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/ejercito-busca-cerrar-contrato-por-273-535-millones-para-comprar-aviones-pese-a-reparos-tecnicos/",
+    "titular": "Ejército busca cerrar contrato por $273.535 millones para comprar aviones, pese a reparos técnicos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T18:24:16-05:00",
+    "resumen": "La adquisición de aeronaves L-410 NG a la empresa Aircraft Industries enfrenta cuestionamientos de tres integrantes del comité técnico evaluador. Las",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8d1d5f2033ce63e0114244b5a33e08e0435073ec"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ni-en-navidad-hay-tranquilidad-nuevo-ataque-con-drones-en-tibu-norte-de-santander",
+    "titular": "Ni en Navidad hay tranquilidad: nuevo ataque con drones en Tibú, Norte de Santander",
+    "fecha_publicacion": "2026-12-24T18:12:00-05:00",
+    "resumen": "Dirigido contra una subestación de Policía. Se reportan solamente daños materiales.",
+    "fecha_captura": "2026-12-25T12:29:04-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a47410c6234b0fca2094e4689329ab9001361982"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/que-no-te-amarguen-el-diciembre-los-delincuentes-tambien-alistan-maletas-para-meterse-en-apartamentos-solos-en-barranquilla/",
+    "titular": "¡Que no te amarguen el diciembre! Los delincuentes también alistan maletas para meterse en apartamentos solos en Barranquilla",
+    "fecha_publicacion": "2026-12-24T15:34:38-05:00",
+    "resumen": "Diciembre, así como es una época de amor y unión para muchos ciudadanos, también representa una gran oportunidad para que las “ratas de dos patas” hagan de las suyas y les saquen sus pertenencias de valor de los apartamentos a quienes se confían demasiado y los dejan solos para irse de vacaciones,…",
+    "fecha_captura": "2026-12-25T12:33:18-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6e8223d2399ccb4c29b27c85a2f6eae8b2533795"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/en-ponedera-encuentran-muerta-a-adolescente-de-16-anos-investigan-quien-esta-detras-del-caso/",
+    "titular": "En Ponedera encuentran muerta a adolescente de 16 años: investigan quién está detrás del caso - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T14:59:15-05:00",
+    "resumen": "Un caso que genera preocupación y tristeza sacude al municipio de Ponedera, Atlántico, tras conocerse la muerte de una adolescente de apenas 16 años, cuyo",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9a6c99a62fdadc262b4913b10c53021ec8315ec4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/muere-adolescente-de-14-anos-que-recibio-disparos-al-intentar-proteger-a-su-madre-durante-ataque-sicarial-en-barranquilla/",
+    "titular": "Muere adolescente de 14 años que recibió disparos al intentar proteger a su madre durante ataque sicarial en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T13:45:42-05:00",
+    "resumen": "De acuerdo con el reporte de las autoridades, la adolescente se encontraba acompañando a su madre, Katerine Amaríz, cuando ambas fueron interceptadas por dos",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a53b918f4ce30ca15326c8e026085cad257a76c6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/ejercito-neutraliza-78-artefactos-explosivos-hallados-en-un-furgon-abandonado-en-la-via-panamericana/",
+    "titular": "Ejército neutraliza 78 artefactos explosivos hallados en un furgón abandonado en la vía Panamericana - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T13:04:42-05:00",
+    "resumen": "El vehículo fue encontrado en el sector La Reina, en el municipio de Patía, Cauca. Según el presidente Abelardo De La Espriella, los explosivos representaban",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "La Reina",
+    "estado": "pendiente",
+    "id": "f9334578e8daf2ca4baa13686edb22f75b358e2a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/24/asesinan-a-taxista-en-el-barrio-el-ferry-de-barranquilla-llevaba-mes-y-medio-trabajando-con-el-vehiculo/",
+    "titular": "Asesinan a taxista en el barrio El Ferry de Barranquilla: llevaba mes y medio trabajando con el vehículo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-24T12:54:47-05:00",
+    "resumen": "Un nuevo hecho de violencia cobró la vida de un trabajador del transporte público en Barranquilla. El crimen se registró durante la noche del miércoles en el",
+    "fecha_captura": "2026-12-25T12:29:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Ferry",
+    "estado": "pendiente",
+    "id": "2c980bcff9ae509baf3e38a01f5b7c719376ba90"
+  },
+  {
+    "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/24/fiscalia-judicializa-a-presunto-proveedor-de-explosivos-para-la-mineria-ilegal-en-boyaca/",
     "titular": "Fiscalía judicializa a presunto proveedor de explosivos para la minería ilegal en Boyacá - Diario La Libertad.",
     "fecha_publicacion": "2026-12-24T12:19:06-05:00",
@@ -356,6 +757,19 @@
     "barrio": "Rosales",
     "estado": "pendiente",
     "id": "d417357856874babb46b5fc88dac2b943096dce5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/1200-policias-garantizaran-seguridad-durante-nochebuena-en-barranquilla-y-am",
+    "titular": "1.200 policías garantizarán seguridad durante Nochebuena en Barranquilla y AM",
+    "fecha_publicacion": "2026-12-23T16:40:00-05:00",
+    "resumen": "La operatividad se mantendrá incluso hasta el domingo 27 de diciembre.",
+    "fecha_captura": "2026-12-25T12:29:04-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4a6b5dd3336e3c4874352c275be50ad04ecd6ce8"
   },
   {
     "medio": "Zona Cero",
