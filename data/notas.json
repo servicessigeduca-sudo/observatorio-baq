@@ -1,5 +1,620 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/violencia-sin-tregua-en-el-atlantico-hallan-asesinada-a-una-adolescente-de-14-anos-en-palmar-de-varela/",
+    "titular": "¡Violencia sin tregua en el Atlántico! Hallan asesinada a una adolescente de 14 años en Palmar de Varela",
+    "fecha_publicacion": "2026-12-26T11:51:15-05:00",
+    "resumen": "Con este caso ya son 96 las mujeres que han sido asesinadas este 2026 en el Atlántico, 17 de ellas menores de edad. El terror volvió a sacudir al departamento del Atlántico tras el macabro hallazgo de una menor de edad sin vida en Palmar de Varela. Residentes del barrio Villa Carolina descubrieron…",
+    "fecha_captura": "2026-12-26T11:52:02-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Villa Carolina",
+    "estado": "pendiente",
+    "id": "668ada26987874d568da48ea8318e7fd14d23385"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-otra-menor-de-edad-muerta-estaba-tendida-en-la-publica-en-palmar-de-varela",
+    "titular": "Hallan otra menor de edad muerta: estaba tendida en la vía pública, en Palmar de Varela",
+    "fecha_publicacion": "2026-12-26T11:25:00-05:00",
+    "resumen": "Fue encontrada por residentes del sector del barrio Villa Carolina.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Villa Carolina",
+    "estado": "pendiente",
+    "id": "9a6e9b980b249ed074a2a40059a9dbc4f2bd02a3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ejercito-intervino-dos-unidades-de-produccion-de-mineria-ilegal-hay-tres-capturados",
+    "titular": "Ejército intervino dos unidades de producción de minería ilegal: hay tres capturados",
+    "fecha_publicacion": "2026-12-26T11:15:00-05:00",
+    "resumen": "Fueron inutilizadas dos dragas artesanales, motores, compresores, clasificadoras y demás equipos utilizados para esta actividad ilícita.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4c8fa6ce73bfd6de1657a99e343aa26c8f0ef9d4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/el-nino-dis-no-se-olvido-de-don-jaime/",
+    "titular": "El niño Dios no se olvidó de don Jaime - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T11:03:41-05:00",
+    "resumen": "En la mañana del 24 de diciembre, en Villanueva, Bolívar, varias manos solidarias hicieron realidad el anhelo de un hombre que, tras perder la visión y una de",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7f670d7dbf2ec5066bab6eebc70acb2f8773a165"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/con-liderazgo-del-gobernador-eduardo-verano-la-clena-aprueba-la-creacion-de-su-primera-junta-directiva/",
+    "titular": "Con liderazgo del gobernador Eduardo Verano, la CLENA aprueba la creación de su primera Junta Directiva - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T10:48:31-05:00",
+    "resumen": "Con el liderazgo del gobernador del Atlántico, Eduardo Verano, la Corporación Luis Eduardo Nieto Arteta (CLENA) dio un paso clave hacia su modernización",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7aefddb55511984fc189cf03021e372db51b1b85"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-desaparecio-el-21-de-diciembre-despues-de-salir-de-su-casa-en-cachimbero",
+    "titular": "Hombre desapareció el 21 de diciembre después de salir de su casa en Cachimbero",
+    "fecha_publicacion": "2026-12-26T10:01:00-05:00",
+    "resumen": "El día que salía vestía una camiseta de Junior, una bermuda de color azul y sandalias color beige.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a0afb54e99619daf44fccb9228ff434bf9434980"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-motocarrista-en-el-barrio-porvenir-de-soledad-habria-sido-perseguido-por-sus-atacantes/",
+    "titular": "Asesinan a motocarrista en el barrio Porvenir de Soledad: habría sido perseguido por sus atacantes - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T09:35:42-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró en el municipio de Soledad, Atlántico. Un hombre que se desempeñaba como motocarrista fue asesinado en el barrio",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Porvenir",
+    "estado": "pendiente",
+    "id": "10f2c2ab2acef1782e3e0b73ed06f2e7f8f90429"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/un-revolver-y-3-900-dosis-de-cocaina-el-hallazgo-policial-que-termino-con-un-joven-capturado-en-barranquilla/",
+    "titular": "Un revólver y 3.900 dosis de cocaína; el hallazgo policial que terminó con un joven capturado en Barranquilla",
+    "fecha_publicacion": "2026-12-26T09:32:56-05:00",
+    "resumen": "La captura se registró en el barrio Santa María, durante los planes de registro y control desplegados por la Policía Metropolitana en el marco de la Nochebuena y Navidad. Mientras las familias celebraban la llegada de la Navidad, la Policía Metropolitana de Barranquilla asestó un certero golpe en…",
+    "fecha_captura": "2026-12-26T11:52:02-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Santa María",
+    "estado": "pendiente",
+    "id": "2595b36ba74647f49359b50b8febaf0c559710ad"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-hombre-de-34-anos-mientras-departia-en-plena-via-publica-del-barrio-el-esfuerzo-en-soledad/",
+    "titular": "Asesinan a hombre de 34 años mientras departía en plena vía pública del barrio El Esfuerzo, en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T09:13:57-05:00",
+    "resumen": "La violencia volvió a golpear al municipio de Soledad, Atlántico, durante la celebración de Navidad. Un hombre identificado como Pedro Luis Sierra Castro, de",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Esfuerzo",
+    "estado": "pendiente",
+    "id": "961af0dd2be872a13c4e18c3322c73b2197a40a6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ofrecen-hasta-2000-millones-por-informacion-que-permita-la-captura-de-alias-silvana",
+    "titular": "Ofrecen hasta $2.000 millones por información que permita la captura de alias ‘Silvana’",
+    "fecha_publicacion": "2026-12-26T09:01:00-05:00",
+    "resumen": "El Presidente Abelardo De La Espriella aseguró que Pallares es \"cabecilla de masas del Frente de Guerra Nororiental del ELN\".",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "61159650b97475454edf130ebfae60449af988a1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/fiscalia-judicializa-a-10-presuntos-integrantes-de-dinastia-por-homicidios-y-trafico-de-drogas-en-villavicencio/",
+    "titular": "Fiscalía judicializa a 10 presuntos integrantes de ‘Dinastía’ por homicidios y tráfico de drogas en Villavicencio - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T08:58:04-05:00",
+    "resumen": "La Fiscalía General de la Nación logró la judicialización de 10 presuntos integrantes del grupo delincuencial organizado ‘Dinastía’, también conocido como",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ef343c2f482250e20bf35df90cdf1c74010df016"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-motocarrista-en-el-barrio-porvenir-de-soledad",
+    "titular": "Asesinan a motocarrista en el barrio Porvenir, de Soledad",
+    "fecha_publicacion": "2026-12-26T08:21:00-05:00",
+    "resumen": "Según personas del sector, los criminales venían siguiendo a su víctima.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Porvenir",
+    "estado": "pendiente",
+    "id": "b733ac002697611c7f2a84ce29c8cc44ec5f4c05"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/dos-personas-lesionadas-deja-accidente-de-transito-entre-la-calle-110-y-la-carrera-26-en-barranquilla/",
+    "titular": "Dos personas lesionadas deja accidente de tránsito entre la calle 110 y la carrera 26 en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T08:17:23-05:00",
+    "resumen": "Un accidente de tránsito registrado en el área metropolitana de Barranquilla dejó como saldo preliminar a dos personas lesionadas, quienes se movilizaban en",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d6d7683f1771367e12fd9c53d07d990579546796"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/hombres-en-moto-mataron-al-conductor-de-un-motocarro-en-el-barrio-el-porvenir-en-soledad/",
+    "titular": "Hombres en moto mataron al conductor de un motocarro en el barrio El Porvenir, en Soledad",
+    "fecha_publicacion": "2026-12-26T08:10:54-05:00",
+    "resumen": "A la víctima le figuraba una anotación judicial, según lo informado por la Policía. La jornada de Navidad se manchó nuevamente de sangre en el área urbana del municipio de Soledad durante la noche del viernes 25 de diciembre. Sicarios cegaron la vida de Alfredo José Muñoz Martínez, de 39 años, en…",
+    "fecha_captura": "2026-12-26T11:52:02-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Porvenir",
+    "estado": "pendiente",
+    "id": "2fc34f40282caf001b0293cc3c9517577883746b"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/wilbeinis-andrade-habia-salido-de-la-carcel-hace-dos-semanas-y-un-sicario-lo-asesino-en-villa-concord-malambo/",
+    "titular": "Wilbeinis Andrade había salido de la cárcel hace dos semanas y un sicario lo asesinó en Villa Concord, Malambo",
+    "fecha_publicacion": "2026-12-26T07:35:23-05:00",
+    "resumen": "En 2025 había sido capturado por presuntos cobros de extorsión a nombre del grupo delincuencial organizado los Pepes. La Nochebuena se quebró a punta de bala en el barrio Villa Concord de Malambo, Atlántico. Mientras Wilbeinis Edwar Andrade Caruci, de 47 años, departía en plena vía pública, un…",
+    "fecha_captura": "2026-12-26T11:52:02-05:00",
+    "tipos_delito": [
+      "extorsion",
+      "captura"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Villa Concord",
+    "estado": "pendiente",
+    "id": "63498d2b70706e69f74a74c9b71ecacb0bd28b7a"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicarios-asesinaron-a-presunto-integrante-de-los-del-freseo-mientras-bebia-licor-en-el-esfuerzo-soledad/",
+    "titular": "Sicarios asesinaron a presunto integrante de los del Freseo mientras bebía licor en El Esfuerzo, Soledad",
+    "fecha_publicacion": "2026-12-26T07:14:45-05:00",
+    "resumen": "Para las autoridades, los hechos guardarían relación con disputas entre bandas criminales. La celebración navideña se tiñó de sangre en el municipio de Soledad, Atlántico, el pasado viernes 25 de diciembre. Sicarios acabaron con la vida de Pedro Luis Sierra Castro, de 34 años, mientras el hombre…",
+    "fecha_captura": "2026-12-26T11:52:02-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "daff9b49a301559f8c3aa6af8ab1f75b7e224d7d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/se-desplomo-pared-del-colegio-hogar-mariano-y-cayo-sobre-una-joven-que-se-movilizaba-en-motocicleta-en-barranquilla/",
+    "titular": "Se desplomó pared del colegio Hogar Mariano y cayó sobre una joven que se movilizaba en motocicleta en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T06:46:43-05:00",
+    "resumen": "Momentos de preocupación se vivieron en el sector del colegio Hogar Mariano, en Barranquilla, luego de que una pared de la institución educativa colapsara y",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3771d609f96a44ed81e27f81832340d69c11dd82"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/cancelan-evento-en-la-calle-del-pick-up-de-barranquilla-y-crecen-las-preguntas-sobre-permisos-seguridad-y-posibles-intereses-comerciales/",
+    "titular": "Cancelan evento en la Calle del Pick Up de Barranquilla y crecen las preguntas sobre permisos, seguridad y posibles intereses comerciales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T22:05:15-05:00",
+    "resumen": "La sorpresiva cancelación de un evento que estaba previsto en la popular Calle del Pick Up, en Barranquilla, desató una controversia sobre las condiciones",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "707f2cd4816e267a92e3ffc11a8d8e6ba1b61241"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/testigo-del-caso-de-los-bomberos-de-sincelejo-dice-que-temio-ser-desaparecido-tras-citacion-del-hermano-de-yahir-acuna/",
+    "titular": "Testigo del caso de los Bomberos de Sincelejo dice que temió ser desaparecido tras citación del hermano de Yahir Acuña - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T21:57:38-05:00",
+    "resumen": "Argemiro Babilonia Alarcón aseguró ante la Fiscalía que sintió miedo luego de recibir una citación de Osnar Acuña, hermano del alcalde de Sincelejo. El",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "35acabf13d58546b4c6b4b0a5e7ae17f5dc38d3c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/fiscalia-denuncia-que-habrian-llevado-equipos-prestados-para-aparentar-cumplimiento-de-convenios-de-bomberos-en-sincelejo/",
+    "titular": "Fiscalía denuncia que habrían llevado equipos prestados para aparentar cumplimiento de convenios de bomberos en Sincelejo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T21:05:41-05:00",
+    "resumen": "Un nuevo señalamiento de la Fiscalía agravó el panorama judicial del alcalde de Sincelejo, Yahir Acuña Cardales, y de varios funcionarios y particulares",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "162902681f113ba4301166e901212fda0a1b5441"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/investigan-atropello-de-una-nina-en-monteria-conductor-habria-escapado-tras-el-accidente/",
+    "titular": "Investigan atropello de una niña en Montería: conductor habría escapado tras el accidente - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T20:59:34-05:00",
+    "resumen": "El hecho se habría registrado durante la mañana del 25 de diciembre, entre los barrios Panzenú y La Gloria. La información difundida señala que el vehículo",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5805b968bd80b8887113528addc478f70b4db86b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/capturan-en-choco-a-alias-yesica-presunta-cabecilla-financiera-del-clan-del-golfo/",
+    "titular": "Capturan en Chocó a alias Yésica, presunta cabecilla financiera del Clan del Golfo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T20:50:59-05:00",
+    "resumen": "Un nuevo golpe contra las finanzas del Clan del Golfo fue reportado por las autoridades en el departamento del Chocó. En una operación conjunta entre el",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "33c94744a9cbc73f4db80ba7ae9ff75678be1b00"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/alerta-en-playa-blanca-denuncian-nuevas-construcciones-en-terrenos-de-bajamar-en-santa-marta/",
+    "titular": "Alerta en Playa Blanca: denuncian nuevas construcciones en terrenos de bajamar en Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T20:17:41-05:00",
+    "resumen": "Una nueva alerta por la presunta ocupación irregular de terrenos de bajamar se encendió en Playa Blanca, uno de los principales atractivos turísticos de Santa",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "15fd203290cb4b9c561d2d6ee923ce9f89993b4a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/magdalena-redujo-en-833-las-lesiones-por-polvora-durante-navidad-se-registro-un-solo-caso/",
+    "titular": "Magdalena redujo en 83,3 % las lesiones por pólvora durante Navidad: se registró un solo caso - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T20:12:15-05:00",
+    "resumen": "La Gobernación atribuyó el resultado a las medidas de prevención y a la estrategia ‘Magdalena Brilla Sin Pólvora’. El balance de la temporada decembrina",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2e8db92b43c75d461397ae1ecf99a4147320cd2f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/efrain-mojica-le-responde-a-pinedo-los-intentos-de-paz-nunca-fracasan/",
+    "titular": "Efraín Mojica le responde a Pinedo: “Los intentos de paz nunca fracasan” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T19:50:21-05:00",
+    "resumen": "El pronunciamiento del dirigente samario cuestiona las declaraciones del alcalde Carlos Pinedo, quien calificó como un fracaso la política de Paz Total del",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cfcd703931f2ca623d03a3d82de5958cf8b9284e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/no-midio-la-altura-bus-intento-cruzar-el-famoso-puente-de-los-agachados-en-barranquilla/",
+    "titular": "¡No midió la altura! Bus intentó cruzar el famoso puente de los Agachados en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T19:25:22-05:00",
+    "resumen": "Un bus intentó atravesar el conocido puente de los Agachados, ubicado en la calle 48 con carrera 46, en inmediaciones de la Plaza de la Paz, en el centro de",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "57622cc36ec06b29f8a4087c6dd9b00ede21cbc0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/carlos-fernando-denuncia-contrato-de-7-231-millones-del-fondo-milagro-con-empresa-cuestionada/",
+    "titular": "Carlos Fernando denuncia contrato de $7.231 millones del Fondo Milagro con empresa cuestionada - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T19:09:07-05:00",
+    "resumen": "En un video difundido en su cuenta de Facebook, donde registra cerca de 593.000 seguidores, Carlos Fernando cuestionó que, según la denuncia, una empresa sin",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0451c8c1c23bb35d75dfd60b5d2a1a890a124a17"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/una-persona-desaparecio-por-el-volcamiento-de-una-embarcacion-en-el-cabo-de-la-vela",
+    "titular": "Una persona desapareció por el volcamiento de una embarcación en el Cabo de la Vela",
+    "fecha_publicacion": "2026-12-25T19:04:00-05:00",
+    "resumen": "Tres personas fueron rescatadas con vida.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "02e37f75ea4aaf9e2c014074909c4d8f298de3f1"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/santander-abre-convocatoria-de-apoyos-productivos-para-victimas-del-conflicto-armado/",
+    "titular": "Santander abre convocatoria de apoyos productivos para víctimas del conflicto armado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T18:57:32-05:00",
+    "resumen": "La Gobernación de Santander, a través de la Secretaría de Agricultura y Desarrollo Rural, anunció una convocatoria de apoyos productivos agropecuarios",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6f445ae5cb7fa81198f07dda863dbf42f9efefbe"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/icbf-abrio-49-procesos-de-restablecimiento-de-derechos-por-casos-relacionados-con",
+    "titular": "ICBF abrió 49 procesos de restablecimiento de derechos por casos relacionados con pólvora",
+    "fecha_publicacion": "2026-12-25T18:47:00-05:00",
+    "resumen": "Se han presentado 240 casos de menores afectados por pólvora,",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d2e99d1480ab2149cfd38789722d66bc9a1ade4c"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/barranquilla-registro-un-quemado-con-polvora-en-celebracion-de-nochebuena",
+    "titular": "Barranquilla registró un quemado con pólvora en celebración de Nochebuena",
+    "fecha_publicacion": "2026-12-25T18:36:00-05:00",
+    "resumen": "El departamento registró un nuevo caso de un menor quemado, en Tubará.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3fbafa56770494f0790be3337d8180c28d727951"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/navidad-violenta-en-barranquilla-asesinan-a-joven-con-arma-cortopunzante-en-el-paseo-bolivar/",
+    "titular": "Navidad violenta en Barranquilla: asesinan a joven con arma cortopunzante en el Paseo Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T18:17:19-05:00",
+    "resumen": "El homicidio ocurrió durante la noche del 24 de diciembre en pleno centro de la capital del Atlántico. La identidad de la víctima y las circunstancias del",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ae3221a67988a2c7bb16ce9faaed4d95d5e70d10"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-heridos-en-accidente-de-moto-con-tractomula-en-sabanalarga",
+    "titular": "Dos heridos en accidente de moto con tractomula en Sabanalarga",
+    "fecha_publicacion": "2026-12-25T18:08:00-05:00",
+    "resumen": "Sucedió a las 9 de la mañana de este viernes en el kilómetro 98+950.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "52eb4e7a22fd76b1d4331cc0c349e1eef075e0ca"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-un-presunto-integrante-de-la-banda-del-freseo-en-soledad",
+    "titular": "Asesinan a un presunto integrante de la banda del ‘Freseo’, en Soledad",
+    "fecha_publicacion": "2026-12-25T17:47:09-05:00",
+    "resumen": "En el barrio El Esfuerzo.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Esfuerzo",
+    "estado": "pendiente",
+    "id": "2adad7e39cb3e5cdd403ec0f40dae05bbf027b24"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/en-tenerife-joven-murio-tras-recibir-una-punalada-en-el-cuello-y-capturaron-al-presunto-agresor/",
+    "titular": "En Tenerife: joven murió tras recibir una puñalada en el cuello y capturaron al presunto agresor - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T17:33:15-05:00",
+    "resumen": "La celebración de Navidad terminó en tragedia en el municipio de Tenerife, Magdalena, donde José David Ospino, conocido entre sus allegados como ‘El Chamo’,",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3428360f965c6baf672e7e968894c5ec3a248766"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/capturan-en-bogota-a-alias-el-diablo-senalado-de-participar-en-atentado-con-granada-que-dejo-un-muerto/",
+    "titular": "Capturan en Bogotá a alias ‘El Diablo’, señalado de participar en atentado con granada que dejó un muerto - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T15:36:10-05:00",
+    "resumen": "Las autoridades capturaron en Bogotá a Andrés Alberto Alba Suárez, conocido con el alias de ‘El Diablo’, señalado de ser uno de los principales cabecillas del",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e11576c8393a09319b76690823ae27b80cc3fd7b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/ataque-a-bala-en-sabanagrande-deja-una-persona-herida-en-el-barrio-san-juan-bosco/",
+    "titular": "Ataque a bala en Sabanagrande deja una persona herida en el barrio San Juan Bosco - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T14:55:19-05:00",
+    "resumen": "Un ataque sicarial sacudió al barrio San Juan Bosco, en el municipio de Sabanagrande, Atlántico, donde una persona resultó herida tras ser atacada con arma de",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "San Juan Bosco",
+    "estado": "pendiente",
+    "id": "015a556d1c5bb0443daa0eeb9268632b8908310f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-el-diablo-investigado-por-atentado-con-granada-en-el-barrio-las-cruces-de",
+    "titular": "Capturan a ‘El diablo’, investigado por atentado con granada en el barrio ‘Las Cruces’ de Bogotá",
+    "fecha_publicacion": "2026-12-25T14:46:40-05:00",
+    "resumen": "Por orden judicial.",
+    "fecha_captura": "2026-12-26T11:46:23-05:00",
+    "tipos_delito": [
+      "captura",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "03ab554e5e0665b009c11949167029f5767b637f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/ejercito-desmantelo-deposito-ilegal-en-caqueta-con-227-explosivos-y-mas-de-10-000-cartuchos/",
+    "titular": "Ejército desmanteló depósito ilegal en Caquetá con 227 explosivos y más de 10.000 cartuchos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T14:32:29-05:00",
+    "resumen": "Un importante arsenal que, según las autoridades, estaría destinado a fortalecer las acciones violentas de grupos armados ilegales fue descubierto por tropas",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8df2b5d95392836c85908a3626428c69e2751004"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/sicario-asesino-a-un-hombre-en-villa-concord-malambo-habia-salido-de-prision-hace-14-dias/",
+    "titular": "Sicario asesinó a un hombre en Villa Concord, Malambo: había salido de prisión hace 14 días - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T13:07:45-05:00",
+    "resumen": "La violencia volvió a sacudir al municipio de Malambo durante la celebración de Navidad. Un hombre identificado como Wilbeinis Edwar Andrade Caruci fue",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "295115800061e3c44c2e113e268ead2872c50644"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/navidad-sangrienta-en-colombia-al-menos-35-homicidios-durante-la-celebracion/",
+    "titular": "Navidad sangrienta en Colombia: al menos 35 homicidios durante la celebración - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T12:49:30-05:00",
+    "resumen": "La celebración de Navidad dejó un balance violento en Colombia. Al menos 35 personas habrían sido asesinadas durante la Nochebuena, de acuerdo con el balance",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d379cf4f95a077721790561a4c9d42c37a3a4e76"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/dos-personas-heridas-en-aparatoso-accidente-de-motocicleta-en-la-cordialidad-a-la-altura-de-sabanalarga/",
+    "titular": "Dos personas heridas en aparatoso accidente de motocicleta en La Cordialidad, a la altura de Sabanalarga - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T12:42:08-05:00",
+    "resumen": "Un accidente de tránsito encendió las alarmas este viernes en la carretera La Cordialidad, a la altura de la Y de Sabanalarga, en el tramo que conecta a",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "37f9b7b4c5d485ac520eb958925a31a10d4e3b12"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/25/joven-de-22-anos-habria-sido-encontrado-tras-presunto-accidente-en-la-via-san-diego-codazzi/",
+    "titular": "Joven de 22 años habría sido encontrado tras presunto accidente en la vía San Diego–Codazzi - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-25T12:35:01-05:00",
+    "resumen": "Un joven de aproximadamente 22 años habría sido víctima de un accidente de tránsito en la vía que comunica a San Diego con Agustín Codazzi, en el Cesar. El",
+    "fecha_captura": "2026-12-26T11:47:19-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e6f7dd006fa2302b893008e714f56ba779dbf57d"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/25/aparatoso-accidente-de-transito-dejo-vehiculo-volcado-en-una-via-de-soledad/",
     "titular": "Aparatoso accidente de tránsito dejó vehículo volcado en una vía de Soledad - Diario La Libertad.",

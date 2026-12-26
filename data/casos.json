@@ -1,5 +1,100 @@
 [
   {
+    "caso_id": "d9da40356724",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-26",
+    "municipio": "Soledad",
+    "barrio": "Porvenir",
+    "medios": [
+      "Diario La Libertad",
+      "Zona Cero"
+    ],
+    "notas": [
+      "10f2c2ab2acef1782e3e0b73ed06f2e7f8f90429",
+      "b733ac002697611c7f2a84ce29c8cc44ec5f4c05"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-motocarrista-en-el-barrio-porvenir-de-soledad",
+        "titular": "Asesinan a motocarrista en el barrio Porvenir, de Soledad",
+        "nota": "b733ac002697611c7f2a84ce29c8cc44ec5f4c05"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-motocarrista-en-el-barrio-porvenir-de-soledad-habria-sido-perseguido-por-sus-atacantes/",
+        "titular": "Asesinan a motocarrista en el barrio Porvenir de Soledad: habría sido perseguido por sus atacantes - Diario La Libertad.",
+        "nota": "10f2c2ab2acef1782e3e0b73ed06f2e7f8f90429"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "bf36c2ec453a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-26",
+    "municipio": "Soledad",
+    "barrio": "El Porvenir",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "2fc34f40282caf001b0293cc3c9517577883746b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/hombres-en-moto-mataron-al-conductor-de-un-motocarro-en-el-barrio-el-porvenir-en-soledad/",
+        "titular": "Hombres en moto mataron al conductor de un motocarro en el barrio El Porvenir, en Soledad",
+        "nota": "2fc34f40282caf001b0293cc3c9517577883746b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "8e236f50e696",
+    "tipo": "extorsion",
+    "tipos": [
+      "extorsion"
+    ],
+    "fecha": "2026-12-26",
+    "municipio": "Malambo",
+    "barrio": "Villa Concord",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "63498d2b70706e69f74a74c9b71ecacb0bd28b7a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/wilbeinis-andrade-habia-salido-de-la-carcel-hace-dos-semanas-y-un-sicario-lo-asesino-en-villa-concord-malambo/",
+        "titular": "Wilbeinis Andrade había salido de la cárcel hace dos semanas y un sicario lo asesinó en Villa Concord, Malambo",
+        "nota": "63498d2b70706e69f74a74c9b71ecacb0bd28b7a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "ac48fc6e0f91",
     "tipo": "homicidio",
     "tipos": [
@@ -22,8 +117,10 @@
         "nota": "9675a91f5486359b8ba557de7751237ccbd5780e"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "352bb813d713"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -57,6 +154,82 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "5a4b92b274eb",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-25",
+    "municipio": "Soledad",
+    "barrio": "El Esfuerzo",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "2adad7e39cb3e5cdd403ec0f40dae05bbf027b24",
+      "961af0dd2be872a13c4e18c3322c73b2197a40a6",
+      "daff9b49a301559f8c3aa6af8ab1f75b7e224d7d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-un-presunto-integrante-de-la-banda-del-freseo-en-soledad",
+        "titular": "Asesinan a un presunto integrante de la banda del ‘Freseo’, en Soledad",
+        "nota": "2adad7e39cb3e5cdd403ec0f40dae05bbf027b24"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicarios-asesinaron-a-presunto-integrante-de-los-del-freseo-mientras-bebia-licor-en-el-esfuerzo-soledad/",
+        "titular": "Sicarios asesinaron a presunto integrante de los del Freseo mientras bebía licor en El Esfuerzo, Soledad",
+        "nota": "daff9b49a301559f8c3aa6af8ab1f75b7e224d7d"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-hombre-de-34-anos-mientras-departia-en-plena-via-publica-del-barrio-el-esfuerzo-en-soledad/",
+        "titular": "Asesinan a hombre de 34 años mientras departía en plena vía pública del barrio El Esfuerzo, en Soledad - Diario La Libertad.",
+        "nota": "961af0dd2be872a13c4e18c3322c73b2197a40a6"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "352bb813d713",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-25",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "ae3221a67988a2c7bb16ce9faaed4d95d5e70d10"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/25/navidad-violenta-en-barranquilla-asesinan-a-joven-con-arma-cortopunzante-en-el-paseo-bolivar/",
+        "titular": "Navidad violenta en Barranquilla: asesinan a joven con arma cortopunzante en el Paseo Bolívar - Diario La Libertad.",
+        "nota": "ae3221a67988a2c7bb16ce9faaed4d95d5e70d10"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "ac48fc6e0f91"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "de83c91ae9d2",
@@ -5314,7 +5487,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Soledad",
+    "municipio": "Barranquilla",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -5361,9 +5534,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.96504,
+    "lon": -74.82776,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "4aefe6d7200f",
