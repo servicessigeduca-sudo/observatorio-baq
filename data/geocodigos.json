@@ -92,6 +92,11 @@
     "lon": -74.79057,
     "nombre_osm": "Vereda El Carmen, Malambo, Atlántico, RAP Caribe, Colombia"
   },
+  "el esfuerzo|Soledad": {
+    "lat": 10.88187,
+    "lon": -74.77038,
+    "nombre_osm": "El Esfuerzo, Soledad, Atlántico, RAP Caribe, Colombia"
+  },
   "el ferry|Barranquilla": {
     "lat": 10.9459,
     "lon": -74.76568,
@@ -113,6 +118,11 @@
     "lat": 10.93202,
     "lon": -74.77603,
     "nombre_osm": "Parque El Tucán, 37, El Tucan, Soledad, Atlántico, RAP Caribe, Colombia"
+  },
+  "el porvenir|Soledad": {
+    "lat": 10.92686,
+    "lon": -74.76264,
+    "nombre_osm": "El Porvenir, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
   },
   "el prado|Barranquilla": {
     "lat": 10.9978,
@@ -312,6 +322,11 @@
     "lon": -74.78649,
     "nombre_osm": "Portal de Las Moras, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
   },
+  "porvenir|Soledad": {
+    "lat": 10.92686,
+    "lon": -74.76264,
+    "nombre_osm": "El Porvenir, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
+  },
   "pumarejo|Soledad": {
     "lat": 10.91361,
     "lon": -74.76682,
@@ -391,6 +406,7 @@
     "lon": -74.79137,
     "nombre_osm": "Villa Cecilia, Soledad, Atlántico, RAP Caribe, 083001, Colombia"
   },
+  "villa concord|Malambo": null,
   "villa esperanza|Malambo": {
     "lat": 10.84649,
     "lon": -74.77284,

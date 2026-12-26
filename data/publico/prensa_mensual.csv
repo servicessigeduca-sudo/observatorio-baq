@@ -90,6 +90,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,,otr,Sin dato,5,08001,
 2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
 2026-12,Barranquilla,Chiquinquirá,les,Sin dato,1,08001,08001-chiquinquira
+2026-12,Barranquilla,Ciudad Modesto,hom,Arma de fuego,1,08001,08001-ciudad-modesto
 2026-12,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Bosque,hom,Sin dato,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Ferry,hom,Arma de fuego,1,08001,08001-el-ferry
@@ -123,6 +124,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Malambo,Juan XXIII,hom,Arma de fuego,1,08433,08433-juan-xxiii
 2026-12,Malambo,Manuela Beltrán,les,Sin dato,1,08433,
 2026-12,Malambo,Mesolandia,hom,Arma de fuego,1,08433,08433-mesolandia
+2026-12,Malambo,Villa Concord,ext,Arma de fuego,1,08433,
 2026-12,Malambo,Villa Esperanza,hom,Arma de fuego,1,08433,08433-villa-esperanza
 2026-12,Puerto Colombia,,hom,Arma de fuego,2,08573,
 2026-12,Puerto Colombia,,hur,Sin dato,1,08573,
@@ -131,9 +133,10 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Soledad,,hom,Sin dato,6,08758,
 2026-12,Soledad,Bello Horizonte,hom,Arma de fuego,1,08758,08758-bello-horizonte
 2026-12,Soledad,Cachimbero,hom,Arma de fuego,1,08758,
-2026-12,Soledad,Ciudad Modesto,hom,Arma de fuego,1,08758,
 2026-12,Soledad,Ciudadela Metropolitana,hom,Arma de fuego,1,08758,08758-metropolitana
 2026-12,Soledad,El Bosque,hom,Arma de fuego,1,08758,
+2026-12,Soledad,El Esfuerzo,hom,Arma de fuego,1,08758,08758-el-esfuerzo
+2026-12,Soledad,El Porvenir,hom,Arma de fuego,1,08758,08758-el-porvenir
 2026-12,Soledad,La Floresta,hom,Arma de fuego,1,08758,
 2026-12,Soledad,Los Almendros,hom,Arma de fuego,1,08758,08758-los-almendros
 2026-12,Soledad,Los Cusules,hom,Sin dato,1,08758,08758-los-cusules
@@ -141,6 +144,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Soledad,Nuevo Éxito,hom,Arma de fuego,1,08758,08758-nuevo-exito
 2026-12,Soledad,Paraíso,hur,Sin dato,1,08758,
 2026-12,Soledad,Portal de Las Moras,hom,Arma de fuego,1,08758,08758-portal-de-las-moras
+2026-12,Soledad,Porvenir,hom,Sin dato,1,08758,08758-porvenir
 2026-12,Soledad,Pumarejo,hom,Arma de fuego,1,08758,08758-pumarejo
 2026-12,Soledad,Santa Inés,hom,Arma de fuego,1,08758,08758-santa-ines
 2026-12,Soledad,Terranova II,les,Arma de fuego,1,08758,08758-terranova-2
