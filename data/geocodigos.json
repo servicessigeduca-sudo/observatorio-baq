@@ -221,6 +221,11 @@
     "lon": -74.78263,
     "nombre_osm": "Las Nubes, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
   },
+  "lipaya|Barranquilla": {
+    "lat": 10.96206,
+    "lon": -74.82037,
+    "nombre_osm": "Lipaya, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "los almendros|Barranquilla": {
     "lat": 11.0451,
     "lon": -74.82789,
