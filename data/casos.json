@@ -1,5 +1,198 @@
 [
   {
+    "caso_id": "dfe2fa7ff8fb",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "amenazas"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "a0d9855d9c495b489ff832b426cc209ffa875999"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/a-cindy-la-asesinaron-por-400-mil-pesos-el-hombre-le-reclamo-y-le-dio-una-punalada-relato-su-madre/",
+        "titular": "A Cindy la asesinaron por 400 mil pesos: “El hombre le reclamó y le dio una puñalada”, relató su madre",
+        "nota": "a0d9855d9c495b489ff832b426cc209ffa875999"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "d1a17efc9332",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": "Soledad",
+    "barrio": "Renacer",
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "01bebdf42e023856dbfba47a97d670b87a955ad3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/homicidio-en-el-barrio-renacer-de-soledad-asesinan-a-joven-de-24-anos/",
+        "titular": "Homicidio en el barrio Renacer de Soledad: asesinan a joven de 24 años",
+        "nota": "01bebdf42e023856dbfba47a97d670b87a955ad3"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.89926,
+    "lon": -74.77802,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "bc0788ddf04a",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": "Barranquilla",
+    "barrio": "Santo Domingo",
+    "medios": [
+      "Emisora Atlántico",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "16ea18d40ae4076c03444361e191106cbe2aaa38",
+      "606448fcb2d0cd81f8dcefa7d1dcea4221bb9757",
+      "8d626bfcc2a4939c565d30b7a1a3762bac8b42c2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/por-un-tropiezo-se-habria-desatado-el-altercado-un-joven-asesinado-y-otro-herido-durante-rina-en-santo-domingo-barranquilla/",
+        "titular": "“Por un tropiezo se habría desatado el altercado”: un joven asesinado y otro herido durante riña en Santo Domingo, Barranquilla",
+        "nota": "606448fcb2d0cd81f8dcefa7d1dcea4221bb9757"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/en-hecho-de-intolerancia-asesinan-un-joven-y-hieren-otro-en-el-barrio-santo-domingo",
+        "titular": "En hecho de intolerancia asesinan a un joven y hieren a otro en el barrio Santo Domingo",
+        "nota": "16ea18d40ae4076c03444361e191106cbe2aaa38"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/rina-en-santo-domingo-joven-muerto-herido-barranquilla/",
+        "titular": "En Riña, murió joven de 20 años y otro quedó herido: ocurrió en Santo Domingo",
+        "nota": "8d626bfcc2a4939c565d30b7a1a3762bac8b42c2"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "varios_hechos": true,
+    "lat": 10.97732,
+    "lon": -74.8014,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "7b2e9f48f2af",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "6a8c5efdf0165f911d3066b77ead70f4dfaff429"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-bala-un-hombre-cuando-compraba-en-una-panaderia-en-ciudad-cortissoz",
+        "titular": "Asesinan a bala a un hombre cuando compraba en una panadería en Ciudad Cortissoz",
+        "nota": "6a8c5efdf0165f911d3066b77ead70f4dfaff429"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "3d96af39dc74",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": "Barranquilla",
+    "barrio": "Lipaya",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "64c0ad7bca407fa54a8e90ec33993ff4f7ffd0d3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/motociclista-perdio-el-control-y-murio-tras-estrellarse-contra-las-rejas-de-una-vivienda-en-el-suroccidente-de-barranquilla/",
+        "titular": "Motociclista perdió el control y murió tras estrellarse contra las rejas de una vivienda en el suroccidente de Barranquilla",
+        "nota": "64c0ad7bca407fa54a8e90ec33993ff4f7ffd0d3"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "25a1dd77e4b8",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-27",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/un-cobradiario-entre-las-victimas-dos-jovenes-fueron-asesinados-a-tiros-en-el-corregimiento-de-juan-mina/",
+        "titular": "“Un cobradiario entre las víctimas”: dos jóvenes fueron asesinados a tiros en el corregimiento de Juan Mina",
+        "nota": "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "d9da40356724",
     "tipo": "homicidio",
     "tipos": [
@@ -64,6 +257,35 @@
     "lat": 10.92686,
     "lon": -74.76264,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "b695325497e1",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-26",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "05bd1e2d35243012ecf6ff34a30ed1a5330d4369"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/26/homicidios-bajaron-22-durante-la-nochebuena-en-colombia-policia-reporto-13-casos-menos/",
+        "titular": "Homicidios bajaron 22 % durante la Nochebuena en Colombia: Policía reportó 13 casos menos - Diario La Libertad.",
+        "nota": "05bd1e2d35243012ecf6ff34a30ed1a5330d4369"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "8e236f50e696",

@@ -1,5 +1,439 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/gobierno-propone-derogar-decreto-que-modifico-el-servicio-de-aseo-y-la-recoleccion-de-residuos-organicos/",
+    "titular": "Gobierno propone derogar decreto que modificó el servicio de aseo y la recolección de residuos orgánicos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T11:57:06-05:00",
+    "resumen": "El Ministerio de Vivienda presentó un proyecto de decreto para derogar el Decreto 0772 de 2026, norma que introdujo cambios en la prestación del servicio",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5c05a206f5316b23974fab5801343a17260a1dcb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/contraloria-cuestiona-uso-de-3-176-millones-del-simit-para-pago-de-primas-extralegales-en-la-federacion-de-municipios/",
+    "titular": "Contraloría cuestiona uso de $3.176 millones del SIMIT para pago de primas extralegales en la Federación de Municipios - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T11:52:40-05:00",
+    "resumen": "La Contraloría General de la República cuestionó el uso de $3.176.797.380 del presupuesto de funcionamiento del Sistema Integrado de Información sobre Multas",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ae8a4fb58dcdc85a0669eb3def12564d38ba29a6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/procuraduria-formula-cargos-contra-alcalde-de-buritica-por-presunto-incumplimiento-en-pago-de-contrato-de-alumbrado-navideno/",
+    "titular": "Procuraduría formula cargos contra alcalde de Buriticá por presunto incumplimiento en pago de contrato de alumbrado navideño - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T11:48:27-05:00",
+    "resumen": "La Procuraduría General de la Nación formuló pliego de cargos contra el alcalde de Buriticá (Antioquia), Juan David Rodríguez Úsuga, y el exsecretario de",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "781232fa9637e87336fbcb4ac846b9c2c6a44e7f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-bala-un-hombre-cuando-compraba-en-una-panaderia-en-ciudad-cortissoz",
+    "titular": "Asesinan a bala a un hombre cuando compraba en una panadería en Ciudad Cortissoz",
+    "fecha_publicacion": "2026-12-27T11:09:00-05:00",
+    "resumen": "Personas cercanas a la víctima indican que se dedicaba a la venta de pescado.",
+    "fecha_captura": "2026-12-27T12:15:49-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6a8c5efdf0165f911d3066b77ead70f4dfaff429"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/homicidio-en-el-barrio-renacer-de-soledad-asesinan-a-joven-de-24-anos/",
+    "titular": "Homicidio en el barrio Renacer de Soledad: asesinan a joven de 24 años",
+    "fecha_publicacion": "2026-12-27T10:59:14-05:00",
+    "resumen": "Jerson Enrique Ortiz Barros, de 24 años, fue asesinado a tiros el sábado 26 de diciembre en el barrio Renacer, en Soledad. Según el reporte de la Policía Metropolitana de Barranquilla, el joven estaba en la calle cuando dos hombres que iban a pie se le acercaron, sacaron un arma de fuego y le…",
+    "fecha_captura": "2026-12-27T12:18:40-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Renacer",
+    "estado": "pendiente",
+    "id": "01bebdf42e023856dbfba47a97d670b87a955ad3"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/a-cindy-la-asesinaron-por-400-mil-pesos-el-hombre-le-reclamo-y-le-dio-una-punalada-relato-su-madre/",
+    "titular": "A Cindy la asesinaron por 400 mil pesos: “El hombre le reclamó y le dio una puñalada”, relató su madre",
+    "fecha_publicacion": "2026-12-27T10:29:15-05:00",
+    "resumen": "Según lo narrado por la progenitora, el sujeto estaba realizándole un trabajo a la mujer, pero no lo había terminado y aún así le exigió que se lo pagara completo. Cuando ella se negó, el la habría amenazado y luego la habría buscado para quitarle la vida. Lo que debía ser una celebración familiar…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "amenazas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a0d9855d9c495b489ff832b426cc209ffa875999"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/de-la-espriella-ordena-bombardear-carretera-construida-por-disidencias-entre-cauca-y",
+    "titular": "De La Espriella ordena bombardear carretera construida por disidencias entre Cauca y Valle del Cauca",
+    "fecha_publicacion": "2026-12-27T10:18:00-05:00",
+    "resumen": "Su extensión es de casi 14 kilómetros y es utilizada para facilitar el tráfico de drogas, según el mandatario.",
+    "fecha_captura": "2026-12-27T12:15:49-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e6fd507840cf341f462102f83c04c8321638a853"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/rina-en-santo-domingo-joven-muerto-herido-barranquilla/",
+    "titular": "En Riña, murió joven de 20 años y otro quedó herido: ocurrió en Santo Domingo",
+    "fecha_publicacion": "2026-12-27T10:01:45-05:00",
+    "resumen": "Yordi David Varela Gutiérrez, de 20 años, murió tras recibir disparos durante una riña en el barrio Santo Domingo, en el suroccidente de Barranquilla. En el mismo hecho resultó gravemente herido José Luis Navarro Herrera, un familiar suyo. La riña ocurrió hacia la 1:33 de la madrugada del sábado…",
+    "fecha_captura": "2026-12-27T12:18:40-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Santo Domingo",
+    "estado": "pendiente",
+    "id": "8d626bfcc2a4939c565d30b7a1a3762bac8b42c2"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sandra-liliana-rodriguez-la-general-que-ha-cambiado-los-despachos-por-las-calles-para-escuchar-a-barranquilla/",
+    "titular": "Sandra Liliana Rodríguez, la general que ha cambiado los despachos por las calles para escuchar a Barranquilla",
+    "fecha_publicacion": "2026-12-27T09:47:00-05:00",
+    "resumen": "En el marco del ‘Plan Navidad, Servir es Estar Presentes’, la comandante de la Policía Metropolitana de Barranquilla recorre los sectores populares y asentamientos de la ciudad, llevando prevención, acompañamiento institucional y cercanía a las comunidades. La seguridad en Barranquilla también se…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a8b21be5fc88810a6bf22c375ef3e04ae599458b"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/seguridad-en-soledad-y-malambo-caravanas-policia-ejercito/",
+    "titular": "Policía y Ejército hacen caravanas en Soledad y Malambo para fortalecer seguridad en el Atlántico",
+    "fecha_publicacion": "2026-12-27T09:24:11-05:00",
+    "resumen": "La Policía Metropolitana de Barranquilla y el Ejército están recorriendo Soledad y Malambo con caravanas de seguridad permanentes durante la temporada de fin de año. En los recorridos, uniformados de distintas especialidades visitan los sectores con más delitos, los negocios y otras zonas…",
+    "fecha_captura": "2026-12-27T12:18:40-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "12a2d5a08ec9bcf013c90ff6ba5ba3fe5163b178"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/porte-ilegal-de-armas-capturas-boston-rebolo-barranquilla/",
+    "titular": "Capturan a dos personas por porte ilegal de armas en Boston y Rebolo",
+    "fecha_publicacion": "2026-12-27T09:18:33-05:00",
+    "resumen": "La Policía Metropolitana de Barranquilla capturó a dos personas por porte ilegal de armas en los barrios Boston y Rebolo. Fueron dos procedimientos distintos, en las últimas horas. A los capturados les incautaron dos armas de fabricación industrial: un revólver con cinco cartuchos y una pistola…",
+    "fecha_captura": "2026-12-27T12:18:40-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "0c12bb833dbe1ea05a6353b683c9ee3484163887"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/un-cobradiario-entre-las-victimas-dos-jovenes-fueron-asesinados-a-tiros-en-el-corregimiento-de-juan-mina/",
+    "titular": "“Un cobradiario entre las víctimas”: dos jóvenes fueron asesinados a tiros en el corregimiento de Juan Mina",
+    "fecha_publicacion": "2026-12-27T09:07:02-05:00",
+    "resumen": "Las víctimas se movilizaban en una motocicleta cuando fueron atacadas con armas de fuego por sicarios. La violencia golpeó nuevamente a Barranquilla, pero esta vez en su zona rural. Dos hombres fueron asesinados con arma de fuego durante la madrugada de este domingo 27 de diciembre en el…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/en-violenta-rina-asesinaron-a-un-joven-en-el-corregimiento-de-santa-cruz-en-luruaco/",
+    "titular": "En violenta riña asesinaron a un joven en el corregimiento de Santa Cruz, en Luruaco",
+    "fecha_publicacion": "2026-12-27T08:55:00-05:00",
+    "resumen": "Las autoridades buscan reconstruir los hechos y dar con el responsable, que sería un hombre que reside en esa misma población. La madrugada del pasado viernes 25 de diciembre se tiñó de luto en el corregimiento de Santa Cruz, jurisdicción del municipio de Luruaco, Atlántico. Un violento altercado…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e7f34092c9dbfe679476531a2a9af9d630c3ed08"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cayeron-dos-presuntos-delincuentes-armados-en-operativos-realizados-en-boston-y-rebolo-barranquilla/",
+    "titular": "Cayeron dos presuntos delincuentes armados en operativos realizados en Boston y Rebolo, Barranquilla",
+    "fecha_publicacion": "2026-12-27T08:13:39-05:00",
+    "resumen": "En los dos procedimientos operativos fueron incautadas una pistola calibre 9 milímetros y un revólver, ambos con sus respectivos cartuchos, elementos que quedaron a disposición de las autoridades competentes. Dos procedimientos policiales realizados en distintos sectores de Barranquilla terminaron…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "97d29f4ec723a20ea5771eb141ebedcef3f7b13a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/en-hecho-de-intolerancia-asesinan-un-joven-y-hieren-otro-en-el-barrio-santo-domingo",
+    "titular": "En hecho de intolerancia asesinan a un joven y hieren a otro en el barrio Santo Domingo",
+    "fecha_publicacion": "2026-12-27T08:04:00-05:00",
+    "resumen": "Un hombre fue capturado en este hecho.",
+    "fecha_captura": "2026-12-27T12:15:49-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": "Santo Domingo",
+    "estado": "pendiente",
+    "id": "16ea18d40ae4076c03444361e191106cbe2aaa38"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/motociclista-perdio-el-control-y-murio-tras-estrellarse-contra-las-rejas-de-una-vivienda-en-el-suroccidente-de-barranquilla/",
+    "titular": "Motociclista perdió el control y murió tras estrellarse contra las rejas de una vivienda en el suroccidente de Barranquilla",
+    "fecha_publicacion": "2026-12-27T07:40:43-05:00",
+    "resumen": "Las circunstancias que provocaron que la víctima perdiera el control son materia de investigación. Un motociclista perdió la vida tras estrellarse contra las rejas de una vivienda en el barrio Lipaya, en el suroccidente de Barranquilla. El siniestro ocurrió hacia las 11:30 de la noche del viernes…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Lipaya",
+    "estado": "pendiente",
+    "id": "64c0ad7bca407fa54a8e90ec33993ff4f7ffd0d3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/asesinan-a-firmante-del-acuerdo-de-paz-en-ocana-es-el-tercero-muerto-en-norte-de-santander-durante-2026/",
+    "titular": "Asesinan a firmante del Acuerdo de Paz en Ocaña; es el tercero muerto en Norte de Santander durante 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T07:33:59-05:00",
+    "resumen": "Un firmante del Acuerdo de Paz de 2016 fue asesinado en Ocaña, Norte de Santander, luego de un ataque armado ocurrido en la tarde del 24 de diciembre. La",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f8cdf4087ed868453feb0db614bb1ce455a7e50b"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/por-un-tropiezo-se-habria-desatado-el-altercado-un-joven-asesinado-y-otro-herido-durante-rina-en-santo-domingo-barranquilla/",
+    "titular": "“Por un tropiezo se habría desatado el altercado”: un joven asesinado y otro herido durante riña en Santo Domingo, Barranquilla",
+    "fecha_publicacion": "2026-12-27T07:27:44-05:00",
+    "resumen": "Las autoridades han calificado lo sucedido como un acto de intolerancia y reportaron la captura del presunto agresor. Las víctimas son primos. La intolerancia volvió a cobrar una vida inocente en el sur de Barranquilla. Hacia la 1:33 de la madrugada del sábado 26 de diciembre, una reunión…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "captura"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "606448fcb2d0cd81f8dcefa7d1dcea4221bb9757"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-eleva-5-mil-millones-recompensa-por-alias-silvana-del-eln",
+    "titular": "Gobierno eleva a $5 mil millones recompensa por alias ‘Silvana’, del ELN",
+    "fecha_publicacion": "2026-12-27T07:17:00-05:00",
+    "resumen": "Por información que permita la captura de una de las caras más importantes de esta organización criminal.",
+    "fecha_captura": "2026-12-27T12:15:49-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "00f016674b3acbdacd829e29ef49d7cad8bb9386"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/de-la-espriella-ordena-atender-emergencia-por-erosion-costera-en-la-tola-y-anuncia-plan-nacional/",
+    "titular": "De La Espriella ordena atender emergencia por erosión costera en La Tola y anuncia plan nacional - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T21:43:58-05:00",
+    "resumen": "La emergencia por erosión costera que afecta al municipio de La Tola, en el departamento de Nariño, motivó una instrucción directa del presidente Abelardo de",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "263e4e0226edb58be0c885e1fbebf1013d0c9241"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/homicidios-bajaron-22-durante-la-nochebuena-en-colombia-policia-reporto-13-casos-menos/",
+    "titular": "Homicidios bajaron 22 % durante la Nochebuena en Colombia: Policía reportó 13 casos menos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T21:38:28-05:00",
+    "resumen": "No obstante, la jornada de Nochebuena evidenció que los problemas de convivencia continúan generando una importante demanda de atención policial.",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "05bd1e2d35243012ecf6ff34a30ed1a5330d4369"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/ataques-contra-la-fuerza-publica-en-arauca-y-boyaca-explosivos-afectaron-instalaciones-policiales-y-militares/",
+    "titular": "Ataques contra la Fuerza Pública en Arauca y Boyacá: explosivos afectaron instalaciones policiales y militares - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T20:57:46-05:00",
+    "resumen": "Tres hechos violentos fueron reportados en Saravena, Fortul y Cubará durante la jornada del 26 de diciembre. Las autoridades informaron sobre ataques con",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ce2ce6571ed17262339deb29a99ce1f33a66b141"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/de-la-espriella-descarta-treguas-con-grupos-criminales-en-mi-gobierno-no-habra-concesiones/",
+    "titular": "De La Espriella descarta treguas con grupos criminales: “En mi Gobierno no habrá concesiones” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T20:39:03-05:00",
+    "resumen": "El presidente Abelardo De La Espriella ratificó que su Gobierno no contempla conceder treguas ni establecer acuerdos con las organizaciones criminales que",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "363116986b0738887fce16d36e806b636f5f78c6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/golpe-al-eln-en-norte-de-santander-destruyen-tres-laboratorios-de-cocaina-e-incautan-15-toneladas/",
+    "titular": "Golpe al ELN en Norte de Santander: destruyen tres laboratorios de cocaína e incautan 1,5 toneladas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T19:46:29-05:00",
+    "resumen": "Un nuevo golpe contra las economías ilegales del Ejército de Liberación Nacional (ELN) fue reportado por las autoridades en Norte de Santander, donde la",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2ffc8b0a25ffe9ecdffe5e192e2f8ee3fdff2d77"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ultiman-mototaxista-que-estaba-comprando-comida-en-villa-estadio",
+    "titular": "Ultiman a mototaxista que estaba comprando comida en Villa Estadio",
+    "fecha_publicacion": "2026-12-26T19:39:00-05:00",
+    "resumen": "El crimen sucedió en la carrera 15 calle 68D-62.",
+    "fecha_captura": "2026-12-27T12:15:49-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7418961f79e5ac366cdb97daa608d4a1a5059a68"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/miller-soto-califica-de-grave-e-irresponsable-denuncia-de-ivan-cepeda-sobre-reactivacion-de-pegasus/",
+    "titular": "Miller Soto califica de «grave e irresponsable» denuncia de Iván Cepeda sobre reactivación de Pegasus - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T19:34:29-05:00",
+    "resumen": "El vocero presidencial, Miller Soto, calificó de «grave e irresponsable» la denuncia del congresista y le exigió presentar pruebas que permitan establecer si",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7225446c1f83891054be69057763837254fccb5e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/plan-antidrones-del-gobierno-de-de-la-espriella-sigue-sin-financiacion-necesita-cerca-de-7-billones/",
+    "titular": "Plan antidrones del Gobierno de De La Espriella sigue sin financiación: necesita cerca de $7 billones - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T18:32:49-05:00",
+    "resumen": "El Gobierno del presidente Abelardo De La Espriella enfrenta nuevos cuestionamientos por la falta de financiación de su estrategia para fortalecer las",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f9841a99b14086b214c016ea2fbd047c3d0934c2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-menor-de-14-anos-en-palmar-de-varela-autoridades-investigan-ataque-armado/",
+    "titular": "Asesinan a menor de 14 años en Palmar de Varela; autoridades investigan ataque armado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T14:57:32-05:00",
+    "resumen": "Un nuevo hecho de violencia contra una menor de edad generó conmoción en el departamento del Atlántico, luego de que habitantes del barrio Villa Carolina, en",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "Villa Carolina",
+    "estado": "pendiente",
+    "id": "7e9550e5f20395a63ac07d312b3324e1eaaae50e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/asesinan-a-joven-de-25-anos-en-ataque-sicarial-registrado-en-sabanagrande-atlantico/",
+    "titular": "Asesinan a joven de 25 años en ataque sicarial registrado en Sabanagrande, Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T14:51:59-05:00",
+    "resumen": "Un nuevo hecho de violencia en el Atlántico se registró durante la tarde del viernes 25 de diciembre en el municipio de Sabanagrande, donde un joven de 25",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8075493a2dfda933f0d2247c580b58a408d42941"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicarios-en-moto-asesinaron-a-joven-cobradiario-en-sabanagrande-atlantico/",
+    "titular": "Sicarios en moto asesinaron a joven cobradiario en Sabanagrande, Atlántico",
+    "fecha_publicacion": "2026-12-26T12:15:28-05:00",
+    "resumen": "Los hechos son materia de investigación por parte de las autoridades judiciales. La violencia navideña golpeó al municipio de Sabanagrande durante la tarde del viernes 25 de diciembre. Sicarios acabaron con la vida de Juan David Morales Ruiz, un joven de 25 años, en medio de una rápida incursión…",
+    "fecha_captura": "2026-12-27T12:18:41-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "473273668c6647e73a6decd65e0416aa0543e055"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/violencia-sin-tregua-en-el-atlantico-hallan-asesinada-a-una-adolescente-de-14-anos-en-palmar-de-varela/",
     "titular": "¡Violencia sin tregua en el Atlántico! Hallan asesinada a una adolescente de 14 años en Palmar de Varela",
@@ -13,6 +447,21 @@
     "barrio": "Villa Carolina",
     "estado": "pendiente",
     "id": "668ada26987874d568da48ea8318e7fd14d23385"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/26/emergencia-maritima-en-el-cabo-de-la-vela-buscan-a-una-persona-desaparecida-tras-volcamiento-de-embarcacion/",
+    "titular": "Emergencia marítima en el Cabo de la Vela: buscan a una persona desaparecida tras volcamiento de embarcación - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-26T11:45:12-05:00",
+    "resumen": "Una emergencia marítima se registró en inmediaciones de la playa Pilón de Azúcar, en el Cabo de la Vela, La Guajira, luego de que una embarcación utilizada",
+    "fecha_captura": "2026-12-27T12:16:15-05:00",
+    "tipos_delito": [
+      "desaparicion"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": "La Playa",
+    "estado": "pendiente",
+    "id": "d0ae12eed43a029297284ed48591cf4b42e77794"
   },
   {
     "medio": "Zona Cero",
