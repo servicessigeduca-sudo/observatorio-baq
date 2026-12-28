@@ -1,5 +1,781 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicarios-asesinaron-a-joven-cotero-e-hirieron-a-un-nino-de-10-anos-en-ciudad-bolivar-soledad/",
+    "titular": "Sicarios asesinaron a joven cotero e hirieron a un niño de 10 años en Ciudad Bolívar, Soledad",
+    "fecha_publicacion": "2026-12-28T15:51:52-05:00",
+    "resumen": "El menor de edad fue alcanzado por un proyectil aleatorio en medio de la acción criminal contra el joven. El estruendo de las balas quebró la calma dominical en la calle 45 con carrera 7, barrio Ciudad Bolívar del municipio de Soledad, Atlántico. Una violenta incursión sicarial acabó con la vida…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Ciudad Bolívar",
+    "estado": "pendiente",
+    "id": "db7c7313981d18a196e113e2b14855fbaece7401"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/capturan-a-dos-hombres-y-recuperan-tractocami-n-hurtado-en-la-v-a-la-prosperidad",
+    "titular": "Capturan a dos hombres y recuperan tractocamiÃ³n hurtado en la vÃ­a La Prosperidad",
+    "fecha_publicacion": "2026-12-28T15:21:00-05:00",
+    "resumen": "La rÃ¡pida reacciÃ³n de la PolicÃ­a Nacional permitiÃ³ la captura de dos hombres y la recuperaciÃ³n de un tractocamiÃ³n que habÃ­a sido reportado como hurtado, durante un operativo realizado en la vÃ­a La Prosperidad.",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cbec4602191b705455ea5e48df9ee24e6dea5d5a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-ciudad-bolivar-de-soledad-dejo-un-joven-muerto-y-un-nino-herido",
+    "titular": "Ataque sicarial en Ciudad Bolívar de Soledad dejó un joven muerto y un niño herido",
+    "fecha_publicacion": "2026-12-28T14:59:00-05:00",
+    "resumen": "La víctima mortal había llegado al sector cuando llegaron sicarios en moto.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ccd4eb1c06bb956124521abd1d3dcad47b14457e"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/llegaron-a-barranquilla-el-subdirector-de-la-policia-y-directores-de-la-dijin-dipol-y-gaula-que-hay-detras-de-este-movimiento/",
+    "titular": "Llegaron a Barranquilla el subdirector de la Policía y directores de la Dijín, Dipol y Gaula: ¿Qué hay detrás de este movimiento?",
+    "fecha_publicacion": "2026-12-28T14:56:50-05:00",
+    "resumen": "La alta dirección institucional ha llegado a liderar una intervención integral en búsqueda de devolver la tranquilidad a los barranquilleros y ciudadanos de su área metropolitana. En atención a las directrices del señor presidente de la República en materia de seguridad y protección de la vida,…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a5b7e50c07021126399d1370e0edf1b6b27a4982"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/joven-resulto-herida-en-ataque-a-bala-contra-un-vehiculo-en-caribe-verde-barranquilla/",
+    "titular": "Joven resultó herida en ataque a bala contra un vehículo en Caribe Verde, Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T14:21:31-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró en el sector de Caribe Verde, en el suroccidente de Barranquilla, donde hombres armados dispararon contra un vehículo",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7b2ad31c1bd67732fd9c7c95f5f41b01861130f4"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/tragedia-en-soledad-nina-de-un-ano-murio-ahogada-tras-caer-en-un-tanque-con-agua-en-su-vivienda/",
+    "titular": "Tragedia en Soledad: niña de un año murió ahogada tras caer en un tanque con agua en su vivienda",
+    "fecha_publicacion": "2026-12-28T14:19:10-05:00",
+    "resumen": "Una tragedia enluta a una familia en el municipio de Soledad, Atlántico, luego de que una niña de apenas un año de edad muriera por inmersión en un accidente ocurrido dentro de su vivienda. Los hechos se registraron durante la tarde del domingo en un apartamento de la torre 22 del conjunto…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "547967a2fb33b859855bc89d877075bf822e5298"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/ataque-sicarial-en-villa-olimpica-galapa-dejo-tres-heridos-entre-ellos-un-adolescente-de-16-anos/",
+    "titular": "Ataque sicarial en Villa Olímpica, Galapa, dejó tres heridos: entre ellos un adolescente de 16 años",
+    "fecha_publicacion": "2026-12-28T14:15:57-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró durante la noche del domingo en Villa Olímpica, municipio de Galapa, donde un ataque sicarial dejó tres personas heridas, entre ellas un adolescente de 16 años. De acuerdo con el reporte de las autoridades, Janner Elier Hernández Ospino, de 31 años, y el…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "162a5736f096becc0048d6a2d962197a7979efb4"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/dos-nuevos-homicidios-en-malambo-un-joven-fue-asesinado-dentro-de-un-carro-y-otro-en-una-trocha/",
+    "titular": "Dos nuevos homicidios en Malambo: un joven fue asesinado dentro de un carro y otro en una trocha",
+    "fecha_publicacion": "2026-12-28T14:13:31-05:00",
+    "resumen": "La violencia volvió a golpear al municipio de Malambo, Atlántico, donde se registraron otros dos homicidios en hechos ocurridos entre la tarde del domingo y las primeras horas de este lunes 28 de diciembre. El caso más reciente se presentó hacia las 12:30 de la madrugada, en el barrio Bellavista.…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Bellavista",
+    "estado": "pendiente",
+    "id": "c40035c9772187b015796e613fb410ac510f74f4"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/dolor-en-soledad-nina-de-un-ano-fallecio-por-inmersion-al-parecer-tras-caer-en-un-tanque-con-agua-en-su-casa/",
+    "titular": "¡Dolor en Soledad! Niña de un año falleció por inmersión, al parecer, tras caer en un tanque con agua en su casa",
+    "fecha_publicacion": "2026-12-28T13:48:18-05:00",
+    "resumen": "Como corresponde en estos tristes casos, al frente del suceso ya están las respectivas autoridades para determinar si el deceso de la pequeña fue de forma accidental. En las últimas horas se conoció una dolorosa tragedia acaecida en el barrio Normandía, en Soledad, debido al fallecimiento de una…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Normandía",
+    "estado": "pendiente",
+    "id": "b9c9a60a049feed53f1f41d186a2e7a4f25967d9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/cuerpo-desmembrado-y-hallado-en-la-circunvalar-habria-sido-lanzado-en-la-madrugada",
+    "titular": "Cuerpo desmembrado y hallado en la Circunvalar habría sido lanzado en la madrugada",
+    "fecha_publicacion": "2026-12-28T13:45:21-05:00",
+    "resumen": "Por el momento se desconoce plenamente su identidad.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e05fca46a4803e42eaa80c34654d89e2944e0c1f"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/hallan-cadaver-al-parecer-desmembrado-dentro-de-una-canaleta-frente-a-las-cayenas-en-barranquilla/",
+    "titular": "Hallan cadáver, al parecer desmembrado, dentro de una canaleta frente a Las Cayenas, en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T13:37:06-05:00",
+    "resumen": "Un macabro hallazgo se registró durante la mañana de este lunes 28 de diciembre en inmediaciones de la urbanización Las Cayenas, en Barranquilla, donde fue",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Las Cayenas",
+    "estado": "pendiente",
+    "id": "a3c36d29382554fd4ce850ede5be4a3fb696e3f4"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/comerciante-murio-por-una-bala-perdida-durante-una-rina-en-malambo-era-dueno-de-donde-mike-gourmet/",
+    "titular": "Comerciante murió por una bala perdida durante una riña en Malambo: era dueño de ‘Donde Mike Gourmet’",
+    "fecha_publicacion": "2026-12-28T13:25:51-05:00",
+    "resumen": "Una noche de domingo terminó en tragedia para el comerciante José Iván Posada Pérez, de 50 años, quien murió tras recibir una bala perdida durante un intercambio de disparos que se habría originado en medio de una riña en el barrio El Concorde, en Malambo. Los hechos ocurrieron hacia las 10:00 de…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Concorde",
+    "estado": "pendiente",
+    "id": "594e4a7f94d2e99c58575d6f5c561e4d95481c32"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/autoridades-hilvanan-doble-homicidio-en-juan-mina-con-la-labor-informal-de-cobradiarios-que-desarrollaban-los-occisos/",
+    "titular": "Autoridades investigan si el doble homicidio de ‘cobradiarios’ en Juan Mina tendría relación con su labor",
+    "fecha_publicacion": "2026-12-28T13:11:42-05:00",
+    "resumen": "Familiares de uno de los asesinados hablaron con Alexander Ojito y confirmaron que su allegado se desempeñaba en dicho oficio informal y que quien lo acompañaba sería trabajador de él. Las autoridades judiciales comienzan a tejer su hilo investigador por el asesinato de los ‘cobradiarios’ Moisés…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "38ba74465db4bacb5235c139547b4f208f105ef3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/tragedia-en-soledad-nina-de-un-ano-murio-tras-caer-en-un-tanque-con-agua-en-su-vivienda/",
+    "titular": "Tragedia en Soledad: niña de un año murió tras caer en un tanque con agua en su vivienda - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T12:36:11-05:00",
+    "resumen": "Una lamentable tragedia se registró en el municipio de Soledad, Atlántico, donde una niña de apenas un año perdió la vida en un accidente doméstico por",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3577f7bcf37f00b0110d13a96fe448b1212700c5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/investigan-posible-intoxicacion-por-fosforo-blanco-en-un-nino-de-4-anos-en-sabanagrande/",
+    "titular": "Investigan posible intoxicación por fósforo blanco en un niño de 4 años en Sabanagrande - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T12:24:20-05:00",
+    "resumen": "Un nuevo caso probable de intoxicación por fósforo blanco en un menor de edad fue reportado en el departamento del Atlántico. Esta vez, el paciente es un niño",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dfb2a0fdba940114823abf5ad08a6632aaec9ab3"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/nina-de-un-ano-murio-por-inmersion-al-caer-en-tanque-con-agua-en-bano-de-su-casa",
+    "titular": "Niña de un año murió por inmersión al caer en tanque con agua en baño de su casa",
+    "fecha_publicacion": "2026-12-28T12:09:00-05:00",
+    "resumen": "Aunque la pequeña fue llevada a un centro asistencial, los médicos confirmaron su muerte.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5b0ec8f40a299601820cfe61ae69d79f80b5b6f0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/la-sijin-adelanta-investigacion-tras-el-hallazgo-de-cadaver-en-arroyo-de-las-cayenas-barranquilla/",
+    "titular": "La Sijín adelanta investigación tras el hallazgo de cadáver en arroyo de Las Cayenas, Barranquilla",
+    "fecha_publicacion": "2026-12-28T12:00:51-05:00",
+    "resumen": "La Policía busca establecer las circunstancias en las que fue dejado el cuerpo sin vida de esta persona en el sitio. La Policía Metropolitana de Barranquilla se refirió al hallazgo del cadáver de una persona, este lunes en la mañana en un arroyo de la urbanización Las Cayenas, en la localidad…",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Las Cayenas",
+    "estado": "pendiente",
+    "id": "7ab83326d4313e27f74c0c0079967fa878d8e967"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-sicarial-en-villa-olimpica-dejo-3-heridos-entre-ellos-un-adolescente-de-16-anos",
+    "titular": "Ataque sicarial en Villa Olímpica dejó 3 heridos, entre ellos un adolescente de 16 años",
+    "fecha_publicacion": "2026-12-28T11:59:00-05:00",
+    "resumen": "En el municipio de Galapa.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Galapa",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5da9ffb00e1b8883d54d12671a9fed4282165001"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hallan-cuerpo-desmembrado-en-canaleta-de-la-circunvalar-la-altura-de-las-cayenas",
+    "titular": "Hallan cuerpo desmembrado en canaleta de la Circunvalar, a la altura de Las Cayenas",
+    "fecha_publicacion": "2026-12-28T11:14:00-05:00",
+    "resumen": "Envuelto en una sábana.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f2dd2222699e4e4ce1e35401c791bf05590fb535"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-homicidios-mas-en-malambo-uno-lo-mataron-dentro-de-un-vehiculo-y-otro-en-una-trocha",
+    "titular": "Dos homicidios más en Malambo: a uno lo mataron dentro de un vehículo y a otro en una trocha",
+    "fecha_publicacion": "2026-12-28T10:55:43-05:00",
+    "resumen": "Entre la tarde del domingo y la madrugada de este lunes.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "de71fc5a5ecaae02c549d23c8310aee8f04cfba2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/al-pupilo-lo-asesinaron-bala-cuando-iba-en-su-moto-en-salgar",
+    "titular": "Al 'Pupilo' lo asesinaron a bala cuando iba en su moto en Salgar",
+    "fecha_publicacion": "2026-12-28T10:31:00-05:00",
+    "resumen": "El crimen se presentó en la noche del domingo y recibió cuatro disparos.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "525ff96c743bfb0bd87bd289877906b5404d4c20"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/asesinan-a-dario-leiva-algarin-en-el-barrio-solimar-sector-de-salgar-en-puerto-colombia/",
+    "titular": "Asesinan a Darío Leiva Algarín en el barrio Solimar, sector de Salgar, en Puerto Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T10:11:29-05:00",
+    "resumen": "Un nuevo homicidio se registró la noche del domingo 27 de diciembre en el barrio Solimar, sector de Salgar, jurisdicción del municipio de Puerto Colombia,",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Puerto Colombia",
+    "barrio": "Solimar",
+    "estado": "pendiente",
+    "id": "53b15aefab8676442759b4b154b0de248e65c165"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/ataque-a-bala-cerca-del-parque-isolina-majul-en-malambo-reportan-varias-personas-heridas/",
+    "titular": "Ataque a bala cerca del parque Isolina Majul, en Malambo: reportan varias personas heridas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T10:10:39-05:00",
+    "resumen": "Un nuevo episodio de violencia fue reportado la noche del domingo 27 de diciembre en inmediaciones del parque Isolina Majul, ubicado en el barrio El Concord,",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Concord",
+    "estado": "pendiente",
+    "id": "69c61a628fa9e3b14ec9fe5e5b77b6c6199511cc"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/identifican-preliminarmente-a-yuset-amor-hallado-sin-vida-dentro-de-un-vehiculo-en-bellavista-malambo/",
+    "titular": "Identifican preliminarmente a Yuset Amor, hallado sin vida dentro de un vehículo en Bellavista, Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T10:10:01-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió al municipio de Malambo, Atlántico, durante la madrugada de este lunes. Un hombre fue encontrado sin vida en el interior",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "91ac06a8d542627a2a2f0943231d4cb86edccb07"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/consternacion-en-malambo-por-muerte-de-jose-ivan-posada-propietario-de-micky-gourmet-familiares-exigen-esclarecer-el-crimen/",
+    "titular": "Consternación en Malambo por muerte de José Iván Posada, propietario de Micky Gourmet: familiares exigen esclarecer el crimen - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T10:09:17-05:00",
+    "resumen": "La muerte de José Iván Posada, reconocido comerciante de Malambo y propietario del establecimiento Micky Gourmet, ha generado consternación entre sus",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5873984a72520812c1b0b2d83faa569fb7d69eab"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/ataque-a-bala-cerca-de-villa-adela-en-soledad-una-persona-habria-resultado-herida/",
+    "titular": "Ataque a bala cerca de Villa Adela, en Soledad: una persona habría resultado herida - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T10:08:36-05:00",
+    "resumen": "Un nuevo episodio de violencia fue reportado en el municipio de Soledad, Atlántico, tras escucharse varias detonaciones de arma de fuego en inmediaciones de",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a5c09dd68d58bb57a0bfb9ebe13a631825123bc1"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/fiscal-a-investiga-posible-cuarto-implicado-en-secuestro-del-xito-de-cartagena",
+    "titular": "FiscalÃ­a investiga posible cuarto implicado en secuestro del Ãxito de Cartagena",
+    "fecha_publicacion": "2026-12-28T10:02:00-05:00",
+    "resumen": "La investigaciÃ³n por la toma del supermercado Ãxito, ubicado en el sector de La Castellana, en Cartagena, dio un nuevo giro tras revelarse que las autoridades estarÃ­an tras la pista de un posible cuarto integrante de la banda delincuencial involucrada en el secuestro.",
+    "fecha_captura": "2026-12-28T16:27:18-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0d4f9a0c2d536634e2b727062e580510c6ae5406"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dueno-de-restaurante-murio-al-recibir-una-bala-perdida-en-medio-de-una-rina-en-la-que-no",
+    "titular": "Dueño de restaurante murió al recibir una bala 'perdida' en medio de una riña en la que no participaba",
+    "fecha_publicacion": "2026-12-28T09:59:25-05:00",
+    "resumen": "Hay conmoción en el municipio.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c564ef6767668d804358bd1f74c8b9f65b3bb56c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/capturan-en-el-centro-historico-de-santa-marta-a-hombre-requerido-por-homicidio-agravado/",
+    "titular": "Capturan en el Centro Histórico de Santa Marta a hombre requerido por homicidio agravado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T09:51:53-05:00",
+    "resumen": "Un hombre que tenía una orden de captura vigente por el delito de homicidio agravado fue detenido por la Policía Nacional durante un operativo de control en",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f0c26c873333a365e3554027fffcccc88e7837eb"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/dolor-e-indignacion-por-muerte-violenta-contra-dos-adolescentes-una-de-ponedera-y-otra-de-palmar-de-varela/",
+    "titular": "Dolor e indignación por muerte violenta contra dos adolescentes, una de Ponedera y otra de Palmar de Varela - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T09:47:06-05:00",
+    "resumen": "La preocupación ciudadana crece hoy en los municipios de Ponedera y Palmar de Varela tras la muerte de dos adolescentes en plena Navidad en esta zona del",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "968517d8466941d8be24a8d53ccefb73817f047e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/muere-reconocido-comerciante-tras-ataque-a-bala-en-el-barrio-el-concord-de-malambo/",
+    "titular": "Muere reconocido comerciante tras ataque a bala en el barrio El Concord de Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T09:23:36-05:00",
+    "resumen": "Un comerciante identificado como José Iván Posada, propietario del establecimiento Micky Gourmet, falleció después de resultar gravemente herido en un ataque",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "El Concord",
+    "estado": "pendiente",
+    "id": "ee91f64cbcef97ca96a643fe8e71914576d25e65"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/joven-oriundo-de-santo-tomas-murio-en-la-guerra-entre-rusia-y-ucrania-su-familia-en-malambo-recibio-la-noticia-en-navidad/",
+    "titular": "Joven oriundo de Santo Tomás murió en la guerra entre Rusia y Ucrania; su familia en Malambo recibió la noticia en Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T09:22:34-05:00",
+    "resumen": "La guerra entre Rusia y Ucrania cobró la vida de Edward José Charris Poso, un joven oriundo de Santo Tomás, Atlántico, quien falleció el pasado 24 de",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "666074432df4cb82cfa697b371dbd8711b26f616"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/ataque-armado-en-un-estadero-de-pivijay-asesinan-a-oscar-ortiz-mientras-departia/",
+    "titular": "Ataque armado en un estadero de Pivijay: asesinan a Oscar Ortiz mientras departía - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T07:47:17-05:00",
+    "resumen": "El ataque ocurrió durante la noche de este domingo en la calle 7, frente a una estación de gasolina ubicada en la salida hacia el municipio de Fundación.",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1eb03d638e08ffce873a9a4ebcea9fff89572c81"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/capturan-10-presuntos-integrantes-de-las-autodefensas-conquistadores-de-la-sierra",
+    "titular": "Capturan a 10 presuntos integrantes de las Autodefensas Conquistadores de la Sierra",
+    "fecha_publicacion": "2026-12-28T07:06:38-05:00",
+    "resumen": "En el sur del Cesar, Magdalena y Norte de Santander.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bc5639c07deb499b223e1d35c3e26bee5d5d6965"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/de-la-rumba-a-los-golpes-violenta-rina-en-estadero-cerca-del-metropolitano-deja-heridos-y-danos-materiales/",
+    "titular": "De la rumba a los golpes! Violenta riña en estadero cerca del Metropolitano deja heridos y daños materiales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T06:54:19-05:00",
+    "resumen": "De acuerdo con reportes ciudadanos, en el establecimiento se habría desatado una fuerte riña que involucró a varias personas y que dejó como resultado varios",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a9ae657c3f93941d14dcbca733c6ded2fe457a15"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/destruyen-10-dragas-dedicadas-la-mineria-ilegal-en-el-sur-de-bolivar",
+    "titular": "Destruyen 10 dragas dedicadas a la minería ilegal en el sur de Bolívar",
+    "fecha_publicacion": "2026-12-28T06:27:59-05:00",
+    "resumen": "Se logró una afectación estimada en más de 31.000 millones de pesos en maquinaria y equipos.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c03b6e5415d47482ed131a892a319dad604c83e0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/preocupacion-en-riomar-por-presunto-abandono-de-propiedad-atribuida-a-alex-saab-vecinos-piden-intervencion-de-las-autoridades/",
+    "titular": "Preocupación en Riomar por presunto abandono de propiedad atribuida a Alex Saab: vecinos piden intervención de las autoridades - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T22:00:44-05:00",
+    "resumen": "La preocupación crece entre los habitantes del barrio Riomar, en el norte de Barranquilla, por el estado de una propiedad que, según versiones de la",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Riomar",
+    "estado": "pendiente",
+    "id": "ecec9df25b17d238f5c7b6e0c2f70bbb48c71669"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/fuerza-publica-destruye-10-dragas-y-afecta-en-mas-de-31-mil-millones-de-pesos-la-mineria-ilegal-en-el-sur-de-bolivar/",
+    "titular": "Fuerza Pública destruye 10 dragas y afecta en más de 31 mil millones de pesos la minería ilegal en el Sur de Bolívar - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T21:53:41-05:00",
+    "resumen": "En desarrollo de una operación conjunta entre la Armada Nacional, el Ejército Nacional y la Fuerza Aérea Colombiana, coordinada con la Policía Nacional y el",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a6785ec632e34a3e4b5973bde3165185d1167455"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/rafael-martinez-reivindica-denuncias-de-fuerza-ciudadana-tras-avances-de-la-fiscalia-en-investigaciones-por-corrupcion-en-el-magdalena/",
+    "titular": "Rafael Martínez reivindica denuncias de Fuerza Ciudadana tras avances de la Fiscalía en investigaciones por corrupción en el Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T21:47:16-05:00",
+    "resumen": "El exgobernador del Magdalena Rafael Martínez se pronunció sobre los recientes avances de la Fiscalía General de la Nación en investigaciones relacionadas con",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f8e43dea0739433e9e21c4db5d8544c652f7e480"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/contratos-de-comedores-comunitarios-en-bogota-reavivan-polemica-por-vinculos-con-la-familia-de-carlos-ramon-gonzalez/",
+    "titular": "Contratos de comedores comunitarios en Bogotá reavivan polémica por vínculos con la familia de Carlos Ramón González - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T21:39:03-05:00",
+    "resumen": "La contratación de los comedores comunitarios de Bogotá vuelve a generar controversia por los vínculos entre organizaciones operadoras del servicio y el",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4ee5a92e4f76b52fae374ad7e59a3ca9020776ce"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/mindefensa-denuncia-discurso-del-eln-sobre-el-uso-de-drones-y-cuestiona-a-sus-cabecillas-por-justificar-la-violencia/",
+    "titular": "Mindefensa denuncia discurso del ELN sobre el uso de drones y cuestiona a sus cabecillas por justificar la violencia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T21:35:08-05:00",
+    "resumen": "El ministro de Defensa, general en retiro Jorge Eduardo Mora, lanzó un nuevo cuestionamiento contra el Ejército de Liberación Nacional (ELN), luego de",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "fab6e70686f7e5025aa9070a534b3d0718ed3bd4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/trump-acusa-a-cuba-de-fabricar-misiles-y-drones-en-todo-su-territorio-y-habla-de-una-oportunidad-para-liberarla/",
+    "titular": "Trump acusa a Cuba de fabricar misiles y drones en todo su territorio y habla de una oportunidad para “liberarla” - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T21:14:09-05:00",
+    "resumen": "La tensión entre Estados Unidos y Cuba volvió a escalar después de que el presidente Donald Trump acusara al Gobierno de La Habana de disponer de misiles y",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "3768519e1195ca28f85f783566e12a26204029a2"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/cartagena-recibe-mas-de-18-400-vehiculos-en-una-semana-y-el-datt-mantiene-los-controles-viales/",
+    "titular": "Cartagena recibe más de 18.400 vehículos en una semana y el DATT mantiene los controles viales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T20:58:45-05:00",
+    "resumen": "Entre el 14 y el 27 de diciembre, los agentes de tránsito adelantaron diferentes controles para promover el cumplimiento de las normas y prevenir los",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7f9749c2a324348286430b03a15bf4537e537f7c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/alertan-por-banistas-que-ingresan-al-mar-durante-la-noche-en-las-playas-de-muelle-88-puerto-colombia/",
+    "titular": "Alertan por bañistas que ingresan al mar durante la noche en las playas de Muelle 88, Puerto Colombia - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T20:30:17-05:00",
+    "resumen": "Las playas de Muelle 88, en el municipio de Puerto Colombia, vuelven a generar preocupación por el comportamiento de algunos bañistas que, pese a las",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "155b9178b73022954a12a89067840cc8e68faf71"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/jueza-del-caso-maduro-admite-opiniones-juridicas-a-favor-de-la-inmunidad-y-fija-plazo-hasta-el-28-de-diciembre/",
+    "titular": "Jueza del caso Maduro admite opiniones jurídicas a favor de la inmunidad y fija plazo hasta el 28 de diciembre - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T20:07:09-05:00",
+    "resumen": "La batalla jurídica por la inmunidad soberana de Nicolás Maduro y Cilia Flores sumó un nuevo capítulo en Estados Unidos. La jueza federal Analisa Torres, del",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e0d42a15f14cb4f6b34fe9ec3fd4c8251d9ee4fd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/hallan-a-una-persona-sin-vida-en-la-via-a-la-gloria-en-santa-ana-magdalena/",
+    "titular": "Hallan a una persona sin vida en la vía a La Gloria, en Santa Ana, Magdalena - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T19:51:41-05:00",
+    "resumen": "Un nuevo hecho es materia de atención en el municipio de Santa Ana, Magdalena, luego de que durante la tarde de este domingo 27 de diciembre fuera reportada",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "758605fc45fb8812c70cb11400ac24f74918a3d9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-militar-herido-en-ataque-con-drones-en-el-zulia-norte-de-santander",
+    "titular": "Un militar herido en ataque con drones en El Zulia, Norte de Santander",
+    "fecha_publicacion": "2026-12-27T18:54:00-05:00",
+    "resumen": "Los uniformados realizaban labores de registro y control de área en la población.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0953991e2779e2201d34a3728ad0f5197723f3a4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/motociclista-murio-al-estrellarse-contra-las-rejas-de-una-vivienda-en-el-barrio-lipaya-en-barranquilla/",
+    "titular": "Motociclista murió al estrellarse contra las rejas de una vivienda en el barrio Lipaya, en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T18:50:15-05:00",
+    "resumen": "Un nuevo siniestro vial cobró la vida de un motociclista en Barranquilla durante las celebraciones de Navidad. El hecho ocurrió en el barrio Lipaya, en el",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Lipaya",
+    "estado": "pendiente",
+    "id": "3d724124ef425e43f3cf7dbe9f9098d48d253392"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/licitaciones-de-vigilancia-por-mas-de-39-500-millones-bajo-la-lupa-de-la-procuraduria/",
+    "titular": "Licitaciones de vigilancia por más de $39.500 millones, bajo la lupa de la Procuraduría - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T18:36:25-05:00",
+    "resumen": "Cinco procesos de contratación de seguridad privada en la Cancillería, el INPEC y la Alcaldía de Mosquera quedaron bajo observación del Ministerio Público por",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c662816b65fae969b37d0169a9b5f297278318b6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/doble-homicidio-en-juan-mina-asesinan-a-dos-hombres-uno-de-ellos-cobradiario/",
+    "titular": "Doble homicidio en Juan Mina: asesinan a dos hombres, uno de ellos cobradiario - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T17:02:53-05:00",
+    "resumen": "Un nuevo hecho de violencia se registró en Barranquilla. Dos hombres fueron asesinados con arma de fuego en el corregimiento de Juan Mina, donde las",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c85505ba71fc46402c6491cc35fec9010a811ab6"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/llamado-a-la-tolerancia-y-la-convivencia-tras-los-actos-de-intolerancia-registrados-en-navidad/",
+    "titular": "Llamado a la tolerancia y la convivencia tras los actos de intolerancia registrados en Navidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T14:45:57-05:00",
+    "resumen": "Los hechos de intolerancia ocurridos durante la noche del pasado 24 de diciembre dejan un llamado a la reflexión sobre la necesidad de resolver las",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "aee6856ca767f937b5870d10cfaddfcd6fd92c15"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/judicializados-7-presuntos-integrantes-de-una-red-criminal-en-risaralda-por-12",
+    "titular": "Judicializados 7 presuntos integrantes de una red criminal en Risaralda, por 12 homicidios",
+    "fecha_publicacion": "2026-12-27T14:33:39-05:00",
+    "resumen": "Entre noviembre de 2024 y marzo de 2025 en las ciudades de Pereira y Dosquebradas.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "732e87c85ebdaa5ad98950041bf0d1c06bee38c7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/fiscalia-vincula-a-siete-presuntos-integrantes-de-aqueronte-con-12-homicidios-en-pereira-y-dosquebradas/",
+    "titular": "Fiscalía vincula a siete presuntos integrantes de ‘Aqueronte’ con 12 homicidios en Pereira y Dosquebradas - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T13:39:12-05:00",
+    "resumen": "La investigación relaciona a la organización delincuencial con nueve ataques armados y otros dos crímenes. Los hechos estarían asociados a disputas por el",
+    "fecha_captura": "2026-12-28T16:22:06-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cfaa653d71c103d378ec459a610ac932e7896213"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gaula-rescato-en-cesar-adolescente-secuestrado-el-sabado-en-ocana",
+    "titular": "Gaula rescató en Cesar a adolescente secuestrado el sábado en Ocaña",
+    "fecha_publicacion": "2026-12-27T12:46:00-05:00",
+    "resumen": "Había sido secuestrado el sábado por hombres armados.",
+    "fecha_captura": "2026-12-28T16:21:00-05:00",
+    "tipos_delito": [
+      "secuestro"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "96e0b52daf7173047e1de07d56e0db41eb10a6ac"
+  },
+  {
     "medio": "Diario La Libertad",
     "url": "https://diariolalibertad.com/2026/12/27/gobierno-propone-derogar-decreto-que-modifico-el-servicio-de-aseo-y-la-recoleccion-de-residuos-organicos/",
     "titular": "Gobierno propone derogar decreto que modificó el servicio de aseo y la recolección de residuos orgánicos - Diario La Libertad.",

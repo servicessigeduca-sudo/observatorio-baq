@@ -1,5 +1,459 @@
 [
   {
+    "caso_id": "f33d05100e96",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "525ff96c743bfb0bd87bd289877906b5404d4c20"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/al-pupilo-lo-asesinaron-bala-cuando-iba-en-su-moto-en-salgar",
+        "titular": "Al 'Pupilo' lo asesinaron a bala cuando iba en su moto en Salgar",
+        "nota": "525ff96c743bfb0bd87bd289877906b5404d4c20"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "f1b29676c29c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "38ba74465db4bacb5235c139547b4f208f105ef3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/autoridades-hilvanan-doble-homicidio-en-juan-mina-con-la-labor-informal-de-cobradiarios-que-desarrollaban-los-occisos/",
+        "titular": "Autoridades investigan si el doble homicidio de ‘cobradiarios’ en Juan Mina tendría relación con su labor",
+        "nota": "38ba74465db4bacb5235c139547b4f208f105ef3"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "25a1dd77e4b8"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "ef2faf276561",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Malambo",
+    "barrio": "Bellavista",
+    "medios": [
+      "Diario La Libertad",
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "91ac06a8d542627a2a2f0943231d4cb86edccb07",
+      "c40035c9772187b015796e613fb410ac510f74f4",
+      "de71fc5a5ecaae02c549d23c8310aee8f04cfba2"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/identifican-preliminarmente-a-yuset-amor-hallado-sin-vida-dentro-de-un-vehiculo-en-bellavista-malambo/",
+        "titular": "Identifican preliminarmente a Yuset Amor, hallado sin vida dentro de un vehículo en Bellavista, Malambo - Diario La Libertad.",
+        "nota": "91ac06a8d542627a2a2f0943231d4cb86edccb07"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dos-homicidios-mas-en-malambo-uno-lo-mataron-dentro-de-un-vehiculo-y-otro-en-una-trocha",
+        "titular": "Dos homicidios más en Malambo: a uno lo mataron dentro de un vehículo y a otro en una trocha",
+        "nota": "de71fc5a5ecaae02c549d23c8310aee8f04cfba2"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/dos-nuevos-homicidios-en-malambo-un-joven-fue-asesinado-dentro-de-un-carro-y-otro-en-una-trocha/",
+        "titular": "Dos nuevos homicidios en Malambo: un joven fue asesinado dentro de un carro y otro en una trocha",
+        "nota": "c40035c9772187b015796e613fb410ac510f74f4"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "d685888b2984",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Puerto Colombia",
+    "barrio": "Solimar",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "53b15aefab8676442759b4b154b0de248e65c165"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/asesinan-a-dario-leiva-algarin-en-el-barrio-solimar-sector-de-salgar-en-puerto-colombia/",
+        "titular": "Asesinan a Darío Leiva Algarín en el barrio Solimar, sector de Salgar, en Puerto Colombia - Diario La Libertad.",
+        "nota": "53b15aefab8676442759b4b154b0de248e65c165"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "bc9de5983135",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "a5c09dd68d58bb57a0bfb9ebe13a631825123bc1"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/ataque-a-bala-cerca-de-villa-adela-en-soledad-una-persona-habria-resultado-herida/",
+        "titular": "Ataque a bala cerca de Villa Adela, en Soledad: una persona habría resultado herida - Diario La Libertad.",
+        "nota": "a5c09dd68d58bb57a0bfb9ebe13a631825123bc1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a4bb7c5309fc",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Barranquilla",
+    "barrio": "Las Cayenas",
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "7ab83326d4313e27f74c0c0079967fa878d8e967"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/la-sijin-adelanta-investigacion-tras-el-hallazgo-de-cadaver-en-arroyo-de-las-cayenas-barranquilla/",
+        "titular": "La Sijín adelanta investigación tras el hallazgo de cadáver en arroyo de Las Cayenas, Barranquilla",
+        "nota": "7ab83326d4313e27f74c0c0079967fa878d8e967"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "82888feda3d9",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "a9ae657c3f93941d14dcbca733c6ded2fe457a15"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/de-la-rumba-a-los-golpes-violenta-rina-en-estadero-cerca-del-metropolitano-deja-heridos-y-danos-materiales/",
+        "titular": "De la rumba a los golpes! Violenta riña en estadero cerca del Metropolitano deja heridos y daños materiales - Diario La Libertad.",
+        "nota": "a9ae657c3f93941d14dcbca733c6ded2fe457a15"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "716576e08963",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Soledad",
+    "barrio": "Ciudad Bolívar",
+    "medios": [
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "ccd4eb1c06bb956124521abd1d3dcad47b14457e",
+      "db7c7313981d18a196e113e2b14855fbaece7401"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-ciudad-bolivar-de-soledad-dejo-un-joven-muerto-y-un-nino-herido",
+        "titular": "Ataque sicarial en Ciudad Bolívar de Soledad dejó un joven muerto y un niño herido",
+        "nota": "ccd4eb1c06bb956124521abd1d3dcad47b14457e"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicarios-asesinaron-a-joven-cotero-e-hirieron-a-un-nino-de-10-anos-en-ciudad-bolivar-soledad/",
+        "titular": "Sicarios asesinaron a joven cotero e hirieron a un niño de 10 años en Ciudad Bolívar, Soledad",
+        "nota": "db7c7313981d18a196e113e2b14855fbaece7401"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "6db8fc58c027",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "7b2ad31c1bd67732fd9c7c95f5f41b01861130f4"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/joven-resulto-herida-en-ataque-a-bala-contra-un-vehiculo-en-caribe-verde-barranquilla/",
+        "titular": "Joven resultó herida en ataque a bala contra un vehículo en Caribe Verde, Barranquilla - Diario La Libertad.",
+        "nota": "7b2ad31c1bd67732fd9c7c95f5f41b01861130f4"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "25a1dd77e4b8"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "43372c4dc4aa",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Galapa",
+    "barrio": null,
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "162a5736f096becc0048d6a2d962197a7979efb4",
+      "5da9ffb00e1b8883d54d12671a9fed4282165001"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ataque-sicarial-en-villa-olimpica-dejo-3-heridos-entre-ellos-un-adolescente-de-16-anos",
+        "titular": "Ataque sicarial en Villa Olímpica dejó 3 heridos, entre ellos un adolescente de 16 años",
+        "nota": "5da9ffb00e1b8883d54d12671a9fed4282165001"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/ataque-sicarial-en-villa-olimpica-galapa-dejo-tres-heridos-entre-ellos-un-adolescente-de-16-anos/",
+        "titular": "Ataque sicarial en Villa Olímpica, Galapa, dejó tres heridos: entre ellos un adolescente de 16 años",
+        "nota": "162a5736f096becc0048d6a2d962197a7979efb4"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4093eeff77ad",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Soledad",
+    "barrio": "Normandía",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "3577f7bcf37f00b0110d13a96fe448b1212700c5",
+      "5b0ec8f40a299601820cfe61ae69d79f80b5b6f0",
+      "b9c9a60a049feed53f1f41d186a2e7a4f25967d9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/nina-de-un-ano-murio-por-inmersion-al-caer-en-tanque-con-agua-en-bano-de-su-casa",
+        "titular": "Niña de un año murió por inmersión al caer en tanque con agua en baño de su casa",
+        "nota": "5b0ec8f40a299601820cfe61ae69d79f80b5b6f0"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/tragedia-en-soledad-nina-de-un-ano-murio-tras-caer-en-un-tanque-con-agua-en-su-vivienda/",
+        "titular": "Tragedia en Soledad: niña de un año murió tras caer en un tanque con agua en su vivienda - Diario La Libertad.",
+        "nota": "3577f7bcf37f00b0110d13a96fe448b1212700c5"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/dolor-en-soledad-nina-de-un-ano-fallecio-por-inmersion-al-parecer-tras-caer-en-un-tanque-con-agua-en-su-casa/",
+        "titular": "¡Dolor en Soledad! Niña de un año falleció por inmersión, al parecer, tras caer en un tanque con agua en su casa",
+        "nota": "b9c9a60a049feed53f1f41d186a2e7a4f25967d9"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3901928d16e8",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Malambo",
+    "barrio": "El Concord",
+    "medios": [
+      "Diario La Libertad",
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "594e4a7f94d2e99c58575d6f5c561e4d95481c32",
+      "69c61a628fa9e3b14ec9fe5e5b77b6c6199511cc",
+      "c564ef6767668d804358bd1f74c8b9f65b3bb56c",
+      "ee91f64cbcef97ca96a643fe8e71914576d25e65"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/muere-reconocido-comerciante-tras-ataque-a-bala-en-el-barrio-el-concord-de-malambo/",
+        "titular": "Muere reconocido comerciante tras ataque a bala en el barrio El Concord de Malambo - Diario La Libertad.",
+        "nota": "ee91f64cbcef97ca96a643fe8e71914576d25e65"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dueno-de-restaurante-murio-al-recibir-una-bala-perdida-en-medio-de-una-rina-en-la-que-no",
+        "titular": "Dueño de restaurante murió al recibir una bala 'perdida' en medio de una riña en la que no participaba",
+        "nota": "c564ef6767668d804358bd1f74c8b9f65b3bb56c"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/ataque-a-bala-cerca-del-parque-isolina-majul-en-malambo-reportan-varias-personas-heridas/",
+        "titular": "Ataque a bala cerca del parque Isolina Majul, en Malambo: reportan varias personas heridas - Diario La Libertad.",
+        "nota": "69c61a628fa9e3b14ec9fe5e5b77b6c6199511cc"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/comerciante-murio-por-una-bala-perdida-durante-una-rina-en-malambo-era-dueno-de-donde-mike-gourmet/",
+        "titular": "Comerciante murió por una bala perdida durante una riña en Malambo: era dueño de ‘Donde Mike Gourmet’",
+        "nota": "594e4a7f94d2e99c58575d6f5c561e4d95481c32"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "31c377be3566",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "666074432df4cb82cfa697b371dbd8711b26f616"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/joven-oriundo-de-santo-tomas-murio-en-la-guerra-entre-rusia-y-ucrania-su-familia-en-malambo-recibio-la-noticia-en-navidad/",
+        "titular": "Joven oriundo de Santo Tomás murió en la guerra entre Rusia y Ucrania; su familia en Malambo recibió la noticia en Navidad - Diario La Libertad.",
+        "nota": "666074432df4cb82cfa697b371dbd8711b26f616"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "dfe2fa7ff8fb",
     "tipo": "homicidio",
     "tipos": [
@@ -144,9 +598,11 @@
     "municipio": "Barranquilla",
     "barrio": "Lipaya",
     "medios": [
+      "Diario La Libertad",
       "Impacto News"
     ],
     "notas": [
+      "3d724124ef425e43f3cf7dbe9f9098d48d253392",
       "64c0ad7bca407fa54a8e90ec33993ff4f7ffd0d3"
     ],
     "fuentes": [
@@ -155,6 +611,12 @@
         "url": "https://impactonews.co/motociclista-perdio-el-control-y-murio-tras-estrellarse-contra-las-rejas-de-una-vivienda-en-el-suroccidente-de-barranquilla/",
         "titular": "Motociclista perdió el control y murió tras estrellarse contra las rejas de una vivienda en el suroccidente de Barranquilla",
         "nota": "64c0ad7bca407fa54a8e90ec33993ff4f7ffd0d3"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/27/motociclista-murio-al-estrellarse-contra-las-rejas-de-una-vivienda-en-el-barrio-lipaya-en-barranquilla/",
+        "titular": "Motociclista murió al estrellarse contra las rejas de una vivienda en el barrio Lipaya, en Barranquilla - Diario La Libertad.",
+        "nota": "3d724124ef425e43f3cf7dbe9f9098d48d253392"
       }
     ],
     "estado": "pendiente",
@@ -173,10 +635,12 @@
     "municipio": "Barranquilla",
     "barrio": null,
     "medios": [
+      "Diario La Libertad",
       "Impacto News"
     ],
     "notas": [
-      "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+      "11ac71af61affcd69f505adbe3f1408d17f9fca5",
+      "c85505ba71fc46402c6491cc35fec9010a811ab6"
     ],
     "fuentes": [
       {
@@ -184,10 +648,19 @@
         "url": "https://impactonews.co/un-cobradiario-entre-las-victimas-dos-jovenes-fueron-asesinados-a-tiros-en-el-corregimiento-de-juan-mina/",
         "titular": "“Un cobradiario entre las víctimas”: dos jóvenes fueron asesinados a tiros en el corregimiento de Juan Mina",
         "nota": "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/27/doble-homicidio-en-juan-mina-asesinan-a-dos-hombres-uno-de-ellos-cobradiario/",
+        "titular": "Doble homicidio en Juan Mina: asesinan a dos hombres, uno de ellos cobradiario - Diario La Libertad.",
+        "nota": "c85505ba71fc46402c6491cc35fec9010a811ab6"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "f1b29676c29c",
+      "6db8fc58c027"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
@@ -5709,7 +6182,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Barranquilla",
+    "municipio": "Soledad",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -5756,9 +6229,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": 10.96504,
-    "lon": -74.82776,
-    "confianza_ubicacion": "alta"
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "4aefe6d7200f",
