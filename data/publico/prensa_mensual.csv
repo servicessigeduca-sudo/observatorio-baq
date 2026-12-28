@@ -71,12 +71,12 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-11,Soledad,Villa Soledad,hom,Arma de fuego,1,08758,08758-villa-soledad
 2026-12,,,ext,Sin dato,1,,
 2026-12,,,hom,Arma blanca,1,,
-2026-12,,,hom,Arma de fuego,8,,
+2026-12,,,hom,Arma de fuego,9,,
 2026-12,,,hom,Sin dato,22,,
 2026-12,,,hur,Arma de fuego,3,,
 2026-12,,,hur,Sin dato,6,,
 2026-12,,,les,Arma de fuego,2,,
-2026-12,,,les,Sin dato,6,,
+2026-12,,,les,Sin dato,7,,
 2026-12,,,otr,Sin dato,5,,
 2026-12,,Alameda,hom,Sin dato,1,,
 2026-12,,Fátima,hom,Sin dato,1,,
@@ -91,7 +91,6 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,,otr,Sin dato,5,08001,
 2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
 2026-12,Barranquilla,Chiquinquirá,les,Sin dato,1,08001,08001-chiquinquira
-2026-12,Barranquilla,Ciudad Modesto,hom,Arma de fuego,1,08001,08001-ciudad-modesto
 2026-12,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Bosque,hom,Sin dato,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Ferry,hom,Arma de fuego,1,08001,08001-el-ferry
@@ -104,6 +103,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,La Pradera,hur,Sin dato,1,08001,08001-la-pradera
 2026-12,Barranquilla,La Sierrita,hom,Arma de fuego,2,08001,08001-la-sierrita
 2026-12,Barranquilla,La Sierrita,les,Arma de fuego,1,08001,08001-la-sierrita
+2026-12,Barranquilla,Las Cayenas,hom,Sin dato,1,08001,08001-las-cayenas
 2026-12,Barranquilla,Las Nieves,hom,Arma de fuego,1,08001,08001-las-nieves
 2026-12,Barranquilla,Las Nieves,hom,Sin dato,1,08001,08001-las-nieves
 2026-12,Barranquilla,Lipaya,hom,Sin dato,1,08001,08001-lipaya
@@ -118,11 +118,14 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,Santo Domingo,hom,Arma de fuego,1,08001,08001-santo-domingo-de-guzman
 2026-12,Barranquilla,Santo Domingo,hom,Sin dato,1,08001,08001-santo-domingo-de-guzman
 2026-12,Galapa,,hur,Sin dato,1,08296,
+2026-12,Galapa,,les,Arma de fuego,1,08296,
 2026-12,Malambo,,hom,Arma de fuego,1,08433,
-2026-12,Malambo,,hom,Sin dato,6,08433,
+2026-12,Malambo,,hom,Sin dato,7,08433,
 2026-12,Malambo,,otr,Arma de fuego,1,08433,
+2026-12,Malambo,Bellavista,hom,Sin dato,1,08433,08433-bellavista
 2026-12,Malambo,El Carmen,ext,Arma de fuego,1,08433,
 2026-12,Malambo,El Carmen,hom,Arma de fuego,1,08433,
+2026-12,Malambo,El Concord,hom,Arma de fuego,1,08433,08433-el-concord
 2026-12,Malambo,El Tesoro,hom,Arma de fuego,1,08433,
 2026-12,Malambo,Juan XXIII,hom,Arma de fuego,1,08433,08433-juan-xxiii
 2026-12,Malambo,Manuela Beltrán,les,Sin dato,1,08433,
@@ -131,11 +134,15 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Malambo,Villa Esperanza,hom,Arma de fuego,1,08433,08433-villa-esperanza
 2026-12,Puerto Colombia,,hom,Arma de fuego,2,08573,
 2026-12,Puerto Colombia,,hur,Sin dato,1,08573,
+2026-12,Puerto Colombia,Solimar,hom,Sin dato,1,08573,
 2026-12,Soledad,,hom,Arma blanca,1,08758,
 2026-12,Soledad,,hom,Arma de fuego,5,08758,
 2026-12,Soledad,,hom,Sin dato,6,08758,
+2026-12,Soledad,,les,Arma de fuego,1,08758,
 2026-12,Soledad,Bello Horizonte,hom,Arma de fuego,1,08758,08758-bello-horizonte
 2026-12,Soledad,Cachimbero,hom,Arma de fuego,1,08758,
+2026-12,Soledad,Ciudad Bolívar,hom,Arma de fuego,1,08758,08758-ciudad-bolivar
+2026-12,Soledad,Ciudad Modesto,hom,Arma de fuego,1,08758,
 2026-12,Soledad,Ciudadela Metropolitana,hom,Arma de fuego,1,08758,08758-metropolitana
 2026-12,Soledad,El Bosque,hom,Arma de fuego,1,08758,
 2026-12,Soledad,El Esfuerzo,hom,Arma de fuego,1,08758,08758-el-esfuerzo
@@ -144,6 +151,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Soledad,Los Almendros,hom,Arma de fuego,1,08758,08758-los-almendros
 2026-12,Soledad,Los Cusules,hom,Sin dato,1,08758,08758-los-cusules
 2026-12,Soledad,Manuela Beltrán,hom,Arma de fuego,1,08758,08758-manuela-beltran
+2026-12,Soledad,Normandía,hom,Sin dato,1,08758,08758-normandia
 2026-12,Soledad,Nuevo Éxito,hom,Arma de fuego,1,08758,08758-nuevo-exito
 2026-12,Soledad,Paraíso,hur,Sin dato,1,08758,
 2026-12,Soledad,Portal de Las Moras,hom,Arma de fuego,1,08758,08758-portal-de-las-moras

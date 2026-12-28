@@ -15,6 +15,11 @@
     "nombre_osm": "Alto Prado, 59-59, Localidad Riomar, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
   "barrio prado|Barranquilla": null,
+  "bellavista|Malambo": {
+    "lat": 10.87228,
+    "lon": -74.7724,
+    "nombre_osm": "Parque Industrial Bellavista, El Concorde, Malambo, Atlántico, RAP Caribe, Colombia"
+  },
   "bello horizonte|Soledad": {
     "lat": 10.90033,
     "lon": -74.79521,
@@ -44,6 +49,11 @@
     "lat": 10.976,
     "lon": -74.78683,
     "nombre_osm": "Chiquinquirá, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080012, Colombia"
+  },
+  "ciudad bolivar|Soledad": {
+    "lat": 10.90388,
+    "lon": -74.78399,
+    "nombre_osm": "Ciudad Bolívar, Soledad, Atlántico, RAP Caribe, 083004, Colombia"
   },
   "ciudad caribe|Barranquilla": {
     "lat": 10.9523,
@@ -92,6 +102,7 @@
     "lon": -74.79057,
     "nombre_osm": "Vereda El Carmen, Malambo, Atlántico, RAP Caribe, Colombia"
   },
+  "el concord|Malambo": null,
   "el esfuerzo|Soledad": {
     "lat": 10.88187,
     "lon": -74.77038,
@@ -201,6 +212,11 @@
     "lon": -74.81146,
     "nombre_osm": "La Sierrita, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "las cayenas|Barranquilla": {
+    "lat": 10.9242,
+    "lon": -74.8096,
+    "nombre_osm": "Las Cayenas, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "las estrellas|Barranquilla": {
     "lat": 10.98151,
     "lon": -74.83403,
@@ -302,6 +318,11 @@
     "lon": -74.8354,
     "nombre_osm": "Miramar, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080020,"
   },
+  "normandia|Soledad": {
+    "lat": 10.91544,
+    "lon": -74.78506,
+    "nombre_osm": "Urbanización Normandía, Soledad, Atlántico, RAP Caribe, Colombia"
+  },
   "nueva colombia|Barranquilla": {
     "lat": 10.97094,
     "lon": -74.81759,
@@ -393,6 +414,7 @@
     "lon": -74.77722,
     "nombre_osm": "Simón Bolívar, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 083002, Colombi"
   },
+  "solimar|Puerto Colombia": null,
   "terranova ii|Soledad": {
     "lat": 10.90306,
     "lon": -74.80025,
