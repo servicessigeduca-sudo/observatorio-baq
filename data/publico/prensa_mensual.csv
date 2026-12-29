@@ -72,7 +72,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,,,ext,Sin dato,1,,
 2026-12,,,hom,Arma blanca,1,,
 2026-12,,,hom,Arma de fuego,9,,
-2026-12,,,hom,Sin dato,22,,
+2026-12,,,hom,Sin dato,23,,
 2026-12,,,hur,Arma de fuego,3,,
 2026-12,,,hur,Sin dato,6,,
 2026-12,,,les,Arma de fuego,2,,
@@ -83,13 +83,13 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,,La Chuscada,hom,Arma de fuego,1,,
 2026-12,Barranquilla,,ext,Arma de fuego,1,08001,
 2026-12,Barranquilla,,hom,Arma de fuego,7,08001,
-2026-12,Barranquilla,,hom,Sin dato,6,08001,
+2026-12,Barranquilla,,hom,Sin dato,8,08001,
 2026-12,Barranquilla,,hur,Arma de fuego,2,08001,
 2026-12,Barranquilla,,hur,Sin dato,6,08001,
 2026-12,Barranquilla,,les,Arma de fuego,2,08001,
 2026-12,Barranquilla,,les,Sin dato,4,08001,
 2026-12,Barranquilla,,otr,Sin dato,5,08001,
-2026-12,Barranquilla,Carrizal,hom,Arma de fuego,1,08001,08001-carrizal
+2026-12,Barranquilla,Carrizal,hom,Arma de fuego,2,08001,08001-carrizal
 2026-12,Barranquilla,Chiquinquirá,les,Sin dato,1,08001,08001-chiquinquira
 2026-12,Barranquilla,El Bosque,hom,Arma de fuego,1,08001,08001-el-bosque
 2026-12,Barranquilla,El Bosque,hom,Sin dato,1,08001,08001-el-bosque
@@ -119,7 +119,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Barranquilla,Santo Domingo,hom,Sin dato,1,08001,08001-santo-domingo-de-guzman
 2026-12,Galapa,,hur,Sin dato,1,08296,
 2026-12,Galapa,,les,Arma de fuego,1,08296,
-2026-12,Malambo,,hom,Arma de fuego,1,08433,
+2026-12,Malambo,,hom,Arma de fuego,2,08433,
 2026-12,Malambo,,hom,Sin dato,7,08433,
 2026-12,Malambo,,otr,Arma de fuego,1,08433,
 2026-12,Malambo,Bellavista,hom,Sin dato,1,08433,08433-bellavista
@@ -150,7 +150,7 @@ mes,municipio,barrio,delito,modalidad,casos,cod_municipio,cod_barrio
 2026-12,Soledad,La Floresta,hom,Arma de fuego,1,08758,
 2026-12,Soledad,Los Almendros,hom,Arma de fuego,1,08758,08758-los-almendros
 2026-12,Soledad,Los Cusules,hom,Sin dato,1,08758,08758-los-cusules
-2026-12,Soledad,Manuela Beltrán,hom,Arma de fuego,1,08758,08758-manuela-beltran
+2026-12,Soledad,Manuela Beltrán,hom,Arma de fuego,2,08758,08758-manuela-beltran
 2026-12,Soledad,Normandía,hom,Sin dato,1,08758,08758-normandia
 2026-12,Soledad,Nuevo Éxito,hom,Arma de fuego,1,08758,08758-nuevo-exito
 2026-12,Soledad,Paraíso,hur,Sin dato,1,08758,
