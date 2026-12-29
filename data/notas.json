@@ -1,5 +1,309 @@
 [
   {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/dos-ataques-a-bala-en-menos-de-cuatro-dias-dejan-un-muerto-y-un-herido-en-luruaco-atlantico/",
+    "titular": "Dos ataques a bala en menos de cuatro días dejan un muerto y un herido en Luruaco, Atlántico",
+    "fecha_publicacion": "2026-12-29T13:22:31-05:00",
+    "resumen": "La violencia volvió a golpear al municipio de Luruaco, Atlántico, donde dos ataques con arma de fuego registrados en menos de cuatro días dejaron como saldo un joven muerto y otro herido. El primer caso ocurrió durante la madrugada del 25 de diciembre, en el establecimiento comercial La Mojosa,…",
+    "fecha_captura": "2026-12-29T13:32:14-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4003b23484f0598891bd38f9bd4a1de54dba26c6"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tragico-accidente-a-la-altura-de-caribe-verde-barranquilla-motociclista-perecio-tras-chocar-con-volqueta/",
+    "titular": "¡Trágico accidente a la altura de Caribe Verde, en Barranquilla! Motociclista pereció tras chocar con volqueta",
+    "fecha_publicacion": "2026-12-29T13:17:58-05:00",
+    "resumen": "Las autoridades reiteran el llamado a conducir con prudencia durante esta época del año, cuando aumenta la agitación en las diferentes vías de la ciudad. Un accidente mortal se registró hacia el mediodía de este martes 29 de diciembre en el ingreso del sector de Caribe Verde, en el suroccidente de…",
+    "fecha_captura": "2026-12-29T13:32:14-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "008a403d47ee1980830dc307ca6f60430d0f737e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/apartamento-se-incendio-en-el-barrio-el-prado-otros-seis-inmuebles-fueron-evacuados",
+    "titular": "Apartamento se incendió en el barrio El Prado: otros seis inmuebles fueron evacuados",
+    "fecha_publicacion": "2026-12-29T12:19:00-05:00",
+    "resumen": "Un corto circuito en el aire acondicionado habría originado la conflagración.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "El Prado",
+    "estado": "pendiente",
+    "id": "b49ffd39e4ab9eaf3093ff9acc540102c7084983"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/era-un-perro-policia-de-barranquilla-desmiente-que-restos-hallados-este-martes-correspondan-a-una-persona/",
+    "titular": "“Era un perro”: Policía de Barranquilla desmiente que restos hallados este martes correspondan a una persona",
+    "fecha_publicacion": "2026-12-29T11:41:49-05:00",
+    "resumen": "La autoridad señaló que los restos encontrados en una bolsa plástica cerca del barrio Siete de Abril correspondían a un canino. Desde la Policía Metropolitana de Barranquilla hicieron un llamado a no generar falsas alarmas tras la divulgación de información que indicaba que a la altura del barrio…",
+    "fecha_captura": "2026-12-29T13:32:14-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": "Siete de Abril",
+    "estado": "pendiente",
+    "id": "70a5aec25987886768c71b91158073f24f65481a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/luruaco-bajo-fuego-un-hombre-muerto-y-otro-herido-bala-en-menos-de-4-dias",
+    "titular": "Luruaco bajo fuego: un hombre muerto y otro herido a bala en menos de 4 días",
+    "fecha_publicacion": "2026-12-29T11:40:00-05:00",
+    "resumen": "Entre la madrugada del 25 de diciembre y la noche de este lunes 28.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c96c67ad052e6a5faffbed5edb2ca5d39812ebe2"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-joven-mototaxista-cuando-regresaba-de-comprar-un-pollo-asado-para-su-tio-en-carrizal/",
+    "titular": "Asesinan a joven mototaxista cuando regresaba de comprar un pollo asado para su tío en Carrizal",
+    "fecha_publicacion": "2026-12-29T11:24:24-05:00",
+    "resumen": "Un joven mototaxista fue asesinado a bala durante la noche de este lunes en el barrio Carrizal, en el suroccidente de Barranquilla, cuando regresaba de comprar un pollo asado para llevarle a un tío. La víctima fue identificada como Andrés Camilo Cassiani Paternina, de 22 años, quien desde hacía…",
+    "fecha_captura": "2026-12-29T13:32:14-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "096b8e5b67e3b1ade9fddc93c8f47ae444daf4f1"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/joven-mototaxista-lo-mataron-cuando-llevaba-un-pollo-asado-un-tio-en-carrizal",
+    "titular": "A joven mototaxista lo mataron cuando llevaba un pollo asado a un tío en Carrizal",
+    "fecha_publicacion": "2026-12-29T10:14:00-05:00",
+    "resumen": "Sicarios en moto lo interceptaron y le dispararon.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Carrizal",
+    "estado": "pendiente",
+    "id": "76ba3ef9769ad1371d662c7c19d3084d4bc7fae6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentado-bala-contra-periodista-en-arauca-uno-de-sus-escoltas-murio",
+    "titular": "Atentado a bala contra periodista en Arauca: uno de sus escoltas murió",
+    "fecha_publicacion": "2026-12-29T09:39:06-05:00",
+    "resumen": "El periodista José Antonio Hurtado Zocadagüi y otro de sus escoltas permanecen en cuidados intensivos.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "87bb0001a7e1f8fe69fede5aad198a2690da9019"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/seis-sicarios-irrumpieron-en-pelea-de-gallos-y-asesinaron-un-hombre-en-malambo",
+    "titular": "Seis sicarios irrumpieron en pelea de gallos y asesinaron a un hombre en Malambo",
+    "fecha_publicacion": "2026-12-29T09:22:58-05:00",
+    "resumen": "Otra persona resultó herida.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4c9e353ee50696d19e36e5475553a9f035526c64"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/cae-banda-senalada-de-estafa-millonaria-con-creditos-de-libranza-falsos-en-medellin-y-barranquilla-hay-un-policia-implicado/",
+    "titular": "Cae banda señalada de estafa millonaria con créditos de libranza falsos en Medellín y Barranquilla: hay un policía implicado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T09:03:00-05:00",
+    "resumen": "La Fiscalía documentó 908 solicitudes fraudulentas por más de $2.700 millones. Cinco presuntos integrantes de la red fueron enviados a la cárcel. Varias",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ccaa1cf2746aa234acedc921ef4361efd89dd49d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/una-menor-y-tres-adultos-quedaron-a-la-deriva-en-santa-marta-armada-los-rescato-antes-de-que-fueran-arrastrados-mar-adentro/",
+    "titular": "Una menor y tres adultos quedaron a la deriva en Santa Marta: Armada los rescató antes de que fueran arrastrados mar adentro - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T08:54:51-05:00",
+    "resumen": "Momentos de angustia vivieron cuatro personas, entre ellas una menor de edad, que quedaron en una embarcación artesanal a merced de las corrientes marinas, en",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "265f197fe161dfb5f4847c160f844094c8a21428"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/transportadores-proponen-congelar-en-3-700-el-pasaje-de-buses-urbanos-en-barranquilla/",
+    "titular": "Transportadores proponen congelar en $3.700 el pasaje de buses urbanos en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T08:43:05-05:00",
+    "resumen": "El sector transportador del área metropolitana de Barranquilla puso sobre la mesa una propuesta para mantener congelado en $3.700 el precio del pasaje de los",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "132df160a33bb3d1e3645d06e70cbde982254cdd"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/china-condena-el-ataque-de-estados-unidos-contra-cuba-y-respalda-la-soberania-de-la-isla/",
+    "titular": "China condena el ataque de Estados Unidos contra Cuba y respalda la soberanía de la isla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T08:08:52-05:00",
+    "resumen": "El pronunciamiento fue realizado este martes por el ministro de Relaciones Exteriores chino, Wang Yi, durante el Simposio sobre la Situación Internacional y",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5f7cf58a2b4a6f551aa0da0ece4c193054c3dc0a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/capturan-en-el-centro-historico-de-santa-marta-a-hombre-requerido-por-homicidio-agravado-2/",
+    "titular": "Capturan en el Centro Histórico de Santa Marta a hombre requerido por homicidio agravado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T06:20:54-05:00",
+    "resumen": "El procedimiento fue realizado por uniformados del Modelo del Servicio de Policía, quienes adelantaban labores de patrullaje y verificación de antecedentes en",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [
+      "captura",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8c1a12bb63c5933e3017fe07f64c4afebfe7811a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/cancilleria-mantiene-atencion-consular-para-colombianos-en-cuba-tras-los-recientes-acontecimientos-en-la-isla/",
+    "titular": "Cancillería mantiene atención consular para colombianos en Cuba tras los recientes acontecimientos en la isla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T06:12:31-05:00",
+    "resumen": "El Ministerio de Relaciones Exteriores de Colombia informó que, a través del Consulado en La Habana, mantiene activos sus mecanismos de atención para recibir",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "9813d6211facd5df62667db59036f998d32cde6c"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/murio-ana-gabriela-amato-esposa-del-futbolista-colombiano-julian-quinones-esto-se-sabe-del-fallecimiento/",
+    "titular": "Murió Ana Gabriela Amato, esposa del futbolista colombiano Julián Quiñones: esto se sabe del fallecimiento - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T21:06:07-05:00",
+    "resumen": "La muerte de Ana Gabriela Amato fue confirmada el lunes 28 de diciembre de 2026 por el Al-Qadsiah, equipo saudí donde juega Julián Quiñones. La noticia generó",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "81344c3a5e8a4aa0ae7d85a56fe0221a193543c5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/imputan-banda-que-habria-obtenido-creditos-de-libranza-ilegales-por-mas-de-2700-millones",
+    "titular": "Imputan a banda que habría obtenido créditos de libranza ilegales por más de $2.700 millones",
+    "fecha_publicacion": "2026-12-28T21:06:06-05:00",
+    "resumen": "Tramitados con documentos falsos.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e4fa66a7067c16ae775b2316a860b6396b14eacd"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicario-ingreso-vivienda-y-mato-hombre-en-el-barrio-manuela-beltran",
+    "titular": "Sicario ingresó a vivienda y mató a hombre en el barrio Manuela Beltrán",
+    "fecha_publicacion": "2026-12-28T17:35:00-05:00",
+    "resumen": "Le propinaron cinco balazos.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Manuela Beltrán",
+    "estado": "pendiente",
+    "id": "f688c06db7342cd4a7a6b9ea73a2a19496708834"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/asesinan-a-luis-meza-conocido-como-dj-el-boqui-dentro-de-una-vivienda-en-soledad/",
+    "titular": "Asesinan a Luis Meza, conocido como DJ El Boqui, dentro de una vivienda en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T16:48:57-05:00",
+    "resumen": "Un nuevo hecho de sangre sacudió la tarde de este lunes al municipio de Soledad, Atlántico, donde fue asesinado Luis Meza, conocido popularmente como DJ El",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b80816fe543edea89de84fe813bd5f6e52b9d44d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ante-racha-criminal-subdirector-de-la-policia-se-reune-en-barranquilla-con-directores-de",
+    "titular": "Ante racha criminal, subdirector de la Policía se reúne en Barranquilla con directores de Dijin y Gaula",
+    "fecha_publicacion": "2026-12-28T16:48:00-05:00",
+    "resumen": "Para focalizar las capacidades institucionales contra el homicidio y las estructuras criminales.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a0942ebfad81f76322a30ffb5a8b8bc66d153d6a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/28/cupula-de-la-policia-nacional-llega-a-barranquilla-para-enfrentar-la-ola-de-homicidios-y-golpear-a-las-estructuras-criminales/",
+    "titular": "Cúpula de la Policía Nacional llega a Barranquilla para enfrentar la ola de homicidios y golpear a las estructuras criminales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-28T16:25:23-05:00",
+    "resumen": "La reciente escalada de violencia y los hechos de sangre registrados en Barranquilla y los municipios de su área metropolitana motivaron el despliegue de la",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "60a6be5db309eb51fe1049d7016d7e2a3e80d621"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/sicarios-asesinaron-a-joven-cotero-e-hirieron-a-un-nino-de-10-anos-en-ciudad-bolivar-soledad/",
     "titular": "Sicarios asesinaron a joven cotero e hirieron a un niño de 10 años en Ciudad Bolívar, Soledad",
@@ -762,6 +1066,21 @@
   },
   {
     "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-dos-hombres-en-juan-mina-uno-era-cobradiario",
+    "titular": "Asesinan a dos hombres en Juan Mina: uno era cobradiario",
+    "fecha_publicacion": "2026-12-27T12:52:03-05:00",
+    "resumen": "Los cuerpos fueron encontrados en la vía pública.",
+    "fecha_captura": "2026-12-29T13:29:45-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "99b3527c70d5b667b07aa1cf4bbf7628436234f3"
+  },
+  {
+    "medio": "Zona Cero",
     "url": "https://zonacero.com/judiciales/gaula-rescato-en-cesar-adolescente-secuestrado-el-sabado-en-ocana",
     "titular": "Gaula rescató en Cesar a adolescente secuestrado el sábado en Ocaña",
     "fecha_publicacion": "2026-12-27T12:46:00-05:00",
@@ -774,6 +1093,21 @@
     "barrio": null,
     "estado": "pendiente",
     "id": "96e0b52daf7173047e1de07d56e0db41eb10a6ac"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/27/capturan-en-sabanalarga-a-la-pareja-de-alias-maduro-hallaron-explosivos-armas-y-libros-contables-del-clan-del-golfo/",
+    "titular": "Capturan en Sabanalarga a la pareja de alias ‘Maduro’: hallaron explosivos, armas y libros contables del Clan del Golfo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-27T12:23:57-05:00",
+    "resumen": "El procedimiento se realizó mediante una diligencia de registro y allanamiento en una vivienda de la vereda El Encanto, ubicada sobre el cañón del río Cauca.",
+    "fecha_captura": "2026-12-29T13:30:31-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b7d6a51323c9a0d48e857e207b5576fda14aa6aa"
   },
   {
     "medio": "Diario La Libertad",

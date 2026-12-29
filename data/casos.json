@@ -1,5 +1,72 @@
 [
   {
+    "caso_id": "c12067fcf287",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-29",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "4c9e353ee50696d19e36e5475553a9f035526c64"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/seis-sicarios-irrumpieron-en-pelea-de-gallos-y-asesinaron-un-hombre-en-malambo",
+        "titular": "Seis sicarios irrumpieron en pelea de gallos y asesinaron a un hombre en Malambo",
+        "nota": "4c9e353ee50696d19e36e5475553a9f035526c64"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "3a2257f70b16",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-29",
+    "municipio": "Barranquilla",
+    "barrio": "Carrizal",
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "096b8e5b67e3b1ade9fddc93c8f47ae444daf4f1",
+      "76ba3ef9769ad1371d662c7c19d3084d4bc7fae6"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/joven-mototaxista-lo-mataron-cuando-llevaba-un-pollo-asado-un-tio-en-carrizal",
+        "titular": "A joven mototaxista lo mataron cuando llevaba un pollo asado a un tío en Carrizal",
+        "nota": "76ba3ef9769ad1371d662c7c19d3084d4bc7fae6"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-joven-mototaxista-cuando-regresaba-de-comprar-un-pollo-asado-para-su-tio-en-carrizal/",
+        "titular": "Asesinan a joven mototaxista cuando regresaba de comprar un pollo asado para su tío en Carrizal",
+        "nota": "096b8e5b67e3b1ade9fddc93c8f47ae444daf4f1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.93627,
+    "lon": -74.80766,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "f33d05100e96",
     "tipo": "homicidio",
     "tipos": [
@@ -134,6 +201,36 @@
     "confianza_ubicacion": "municipio"
   },
   {
+    "caso_id": "d0877b167634",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Soledad",
+    "barrio": "Manuela Beltrán",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "f688c06db7342cd4a7a6b9ea73a2a19496708834"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicario-ingreso-vivienda-y-mato-hombre-en-el-barrio-manuela-beltran",
+        "titular": "Sicario ingresó a vivienda y mató a hombre en el barrio Manuela Beltrán",
+        "nota": "f688c06db7342cd4a7a6b9ea73a2a19496708834"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": 10.90531,
+    "lon": -74.77951,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "bc9de5983135",
     "tipo": "lesiones",
     "tipos": [
@@ -154,6 +251,35 @@
         "url": "https://diariolalibertad.com/2026/12/28/ataque-a-bala-cerca-de-villa-adela-en-soledad-una-persona-habria-resultado-herida/",
         "titular": "Ataque a bala cerca de Villa Adela, en Soledad: una persona habría resultado herida - Diario La Libertad.",
         "nota": "a5c09dd68d58bb57a0bfb9ebe13a631825123bc1"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a6b50f75d158",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "60a6be5db309eb51fe1049d7016d7e2a3e80d621"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/cupula-de-la-policia-nacional-llega-a-barranquilla-para-enfrentar-la-ola-de-homicidios-y-golpear-a-las-estructuras-criminales/",
+        "titular": "Cúpula de la Policía Nacional llega a Barranquilla para enfrentar la ola de homicidios y golpear a las estructuras criminales - Diario La Libertad.",
+        "nota": "60a6be5db309eb51fe1049d7016d7e2a3e80d621"
       }
     ],
     "estado": "pendiente",
@@ -454,6 +580,95 @@
     "confianza_ubicacion": "municipio"
   },
   {
+    "caso_id": "11da07ed0eda",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "b80816fe543edea89de84fe813bd5f6e52b9d44d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/asesinan-a-luis-meza-conocido-como-dj-el-boqui-dentro-de-una-vivienda-en-soledad/",
+        "titular": "Asesinan a Luis Meza, conocido como DJ El Boqui, dentro de una vivienda en Soledad - Diario La Libertad.",
+        "nota": "b80816fe543edea89de84fe813bd5f6e52b9d44d"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "d9da40356724"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "10d92f8a7721",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "81344c3a5e8a4aa0ae7d85a56fe0221a193543c5"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/28/murio-ana-gabriela-amato-esposa-del-futbolista-colombiano-julian-quinones-esto-se-sabe-del-fallecimiento/",
+        "titular": "Murió Ana Gabriela Amato, esposa del futbolista colombiano Julián Quiñones: esto se sabe del fallecimiento - Diario La Libertad.",
+        "nota": "81344c3a5e8a4aa0ae7d85a56fe0221a193543c5"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "096aa28bf824",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-28",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "a0942ebfad81f76322a30ffb5a8b8bc66d153d6a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/ante-racha-criminal-subdirector-de-la-policia-se-reune-en-barranquilla-con-directores-de",
+        "titular": "Ante racha criminal, subdirector de la Policía se reúne en Barranquilla con directores de Dijin y Gaula",
+        "nota": "a0942ebfad81f76322a30ffb5a8b8bc66d153d6a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
     "caso_id": "dfe2fa7ff8fb",
     "tipo": "homicidio",
     "tipos": [
@@ -636,10 +851,12 @@
     "barrio": null,
     "medios": [
       "Diario La Libertad",
-      "Impacto News"
+      "Impacto News",
+      "Zona Cero"
     ],
     "notas": [
       "11ac71af61affcd69f505adbe3f1408d17f9fca5",
+      "99b3527c70d5b667b07aa1cf4bbf7628436234f3",
       "c85505ba71fc46402c6491cc35fec9010a811ab6"
     ],
     "fuentes": [
@@ -648,6 +865,12 @@
         "url": "https://impactonews.co/un-cobradiario-entre-las-victimas-dos-jovenes-fueron-asesinados-a-tiros-en-el-corregimiento-de-juan-mina/",
         "titular": "“Un cobradiario entre las víctimas”: dos jóvenes fueron asesinados a tiros en el corregimiento de Juan Mina",
         "nota": "11ac71af61affcd69f505adbe3f1408d17f9fca5"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-dos-hombres-en-juan-mina-uno-era-cobradiario",
+        "titular": "Asesinan a dos hombres en Juan Mina: uno era cobradiario",
+        "nota": "99b3527c70d5b667b07aa1cf4bbf7628436234f3"
       },
       {
         "medio": "Diario La Libertad",
@@ -696,8 +919,10 @@
         "nota": "10f2c2ab2acef1782e3e0b73ed06f2e7f8f90429"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "11da07ed0eda"
+    ],
     "lat": 10.92686,
     "lon": -74.76264,
     "confianza_ubicacion": "alta"
