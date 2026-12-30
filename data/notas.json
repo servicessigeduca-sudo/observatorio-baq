@@ -1,6 +1,518 @@
 [
   {
     "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/confirman-muerte-por-linchamiento-de-sicario-tras-ataque-a-bala-contra-llantero-en-avenida-las-torres/",
+    "titular": "Confirman muerte por linchamiento de sicario tras ataque a bala contra llantero en avenida Las Torres",
+    "fecha_publicacion": "2026-12-30T18:13:21-05:00",
+    "resumen": "Dos hombres que, según los primeros reportes, atacaron a tiros a un llantero en la avenida Las Torres, en Soledad, murieron tras ser golpeados por la comunidad. Los hechos ocurrieron en la tarde del miércoles 30 de diciembre, en el sector del barrio El Parque, en la zona conocida como la Torre del…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "El Parque",
+    "estado": "pendiente",
+    "id": "091a6c379a5e61c13b3f7dd472840b70a14bedd7"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicarios-que-asesinaron-al-llantero-el-chicho-habrian-sido-linchados-por-la-comunidad-en-la-avenida-las-torres-en-soledad/",
+    "titular": "Sicarios que asesinaron al llantero el Chicho habrían sido linchados por la comunidad en la avenida Las Torres, en Soledad",
+    "fecha_publicacion": "2026-12-30T17:51:47-05:00",
+    "resumen": "Gritos y gente corriendo despavorida hacia todos lados retrataron las escenas de terror que se vivieron en la popular zona donde se comercializa pescado. Se está a la espera del informe oficial que dirija a los medios de comunicación locales la Policía Nacional, en torno a un hecho de alteración…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "29ee30ceaacac754710f3c381a4a6b5a9c9b259b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/accidente-entre-furgon-y-motocicleta-cobro-la-vida-de-dos-hombres-en-el-sur-del-atlantico/",
+    "titular": "Accidente entre furgón y motocicleta cobró la vida de dos hombres en el sur del Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T17:36:30-05:00",
+    "resumen": "Un fatal accidente de tránsito ocurrido este miércoles 30 de diciembre dejó dos hombres muertos en la vía que comunica a Sabanalarga con Manatí, en el sur del",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5310b28d1995f1d2c419aabaf41d7ca68c052e59"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/mujer-asesinada-en-primero-de-mayo-fue-baleada-delante-de-su-mama/",
+    "titular": "Mujer asesinada en Primero de Mayo fue baleada delante de su mamá",
+    "fecha_publicacion": "2026-12-30T17:26:57-05:00",
+    "resumen": "Linda Estela Chamorro Martínez, de 24 años, fue asesinada a tiros al mediodía del martes 29 de diciembre en el barrio Primero de Mayo, en Soledad. El ataque ocurrió delante de su mamá, cuando la joven caminaba hacia una tienda cercana. Gravemente herida, fue trasladada al Camino Simón Bolívar,…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Primero de Mayo",
+    "estado": "pendiente",
+    "id": "d00e0dbf25c852094faec3b27045f83c3868adf5"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-muertos-dejo-accidente-de-transito-en-la-sabanalarga-manati",
+    "titular": "Dos muertos dejó accidente de tránsito en la vía Sabanalarga - Manatí",
+    "fecha_publicacion": "2026-12-30T17:18:09-05:00",
+    "resumen": "Chocaron un camión furgón con una motocicleta.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c9ff5fbe456b93a0a86f4f59f2a9e55e874b9a34"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/que-la-celebracion-no-termine-en-tragedia-policia-alerta-sibre-los-riesgos-del-licor-adulterado/",
+    "titular": "¡Que la celebración no termine en tragedia! Policía alerta sibre los riesgos del licor adulterado. - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T17:15:52-05:00",
+    "resumen": "Una celebración puede convertirse en una tragedia por el consumo de licor adulterado. Ante los graves riesgos que estas bebidas representan para la salud, la",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c8ee24e8804141b8e2c10a383efb501401477665"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/autoridades-invitan-a-celebrar-el-fin-de-ano-con-responsabilidad/",
+    "titular": "Autoridades invitan a celebrar el fin de año con responsabilidad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T17:08:24-05:00",
+    "resumen": "Barranquilla, Atlántico. Una celebración puede terminar en tragedia cuando el consumo excesivo de alcohol desencadena riñas, accidentes de tránsito y hechos",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "794fc71228ea5b833cd7e6d2ed45cce38f0a5331"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/asesinan-en-soledad-a-joven-que-regreso-de-panama-hace-seis-dias/",
+    "titular": "Asesinan en Soledad a joven que regresó de Panamá hace seis días",
+    "fecha_publicacion": "2026-12-30T16:31:38-05:00",
+    "resumen": "Sebastián Alberto Barrios Cabello, de 21 años, fue asesinado a tiros en la noche del martes 29 de diciembre en el barrio San Antonio, en Soledad. Según su familia, había regresado de Panamá seis días antes. De acuerdo con el reporte policial, el joven estaba en la terraza de su casa cuando dos…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "San Antonio",
+    "estado": "pendiente",
+    "id": "7cc0e29798b1c9fe94d0d66c06493db9b3c0f7e0"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/capturan-a-tres-personas-armadas-y-les-incautan-dos-armas-de-fuego-en-soledad/",
+    "titular": "Capturan a tres personas armadas y les incautan dos armas de fuego en Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T16:23:34-05:00",
+    "resumen": "Tres personas fueron capturadas durante un procedimiento policial realizado en el barrio Manuela Beltrán, jurisdicción del municipio de Soledad, Atlántico,",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Manuela Beltrán",
+    "estado": "pendiente",
+    "id": "a9e6006af66509c9fb373b5feeb8d4685d921d58"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/hospitales-renovados-menos-desnutricion-y-mejores-servicios-la-recuperacion-de-la-salud-del-magdalena-tras-la-gestion-de-margarita-guerra-en-2026/",
+    "titular": "Hospitales renovados, menos desnutrición y mejores servicios: la recuperación de la salud del Magdalena tras la gestión de Margarita Guerra en 2026 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T16:17:46-05:00",
+    "resumen": "El fortalecimiento de la infraestructura de salud es uno de los principales avances de la gestión departamental durante 2026. Con una inversión de $46.943",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "13f9d3e86a77b529e9dc4e308ce276a9b79ecaac"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tragedia-en-la-via-sabanalarga-manati-choque-entre-una-motocicleta-y-un-furgon-dejo-dos-hombres-muertos/",
+    "titular": "Tragedia en la vía Sabanalarga-Manatí: choque entre una motocicleta y un furgón dejó dos hombres muertos",
+    "fecha_publicacion": "2026-12-30T16:14:16-05:00",
+    "resumen": "Las autoridades adelantan las indagaciones para establecer los factores que provocaron la colisión de los vehículos. Un nuevo siniestro vial enluta al departamento del Atlántico al cierre de este año 2026. Dos hombres perdieron la vida este miércoles 30 de diciembre, luego de que la motocicleta en…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "53b5127d9419fb6f79000d49aab56961cb3e4df0"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-adulto-mayor-en-malambo-su-nieto-murio-en-septiembre/",
+    "titular": "Asesinan a adulto mayor en Malambo; su nieto murió en septiembre",
+    "fecha_publicacion": "2026-12-30T16:14:06-05:00",
+    "resumen": "Fernando Miguel Castro Ríos, de 76 años, fue asesinado a tiros dentro de una vivienda en el barrio La Milagrosa, en Malambo. En el mismo ataque, ocurrido el martes 29 de diciembre, resultó herida una joven de 20 años. Según el reporte preliminar de la Policía, ambos estaban dentro de la casa…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": "La Milagrosa",
+    "estado": "pendiente",
+    "id": "aa01b194fea7d0fccca55948f8d0f0afc4fc8d45"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/sentencias-laborales-de-la-corte-suprema-las-23-clave-de-2026/",
+    "titular": "Sentencias laborales de la Corte Suprema: las 23 clave de 2026",
+    "fecha_publicacion": "2026-12-30T15:56:45-05:00",
+    "resumen": "La Sala de Casación Laboral de la Corte Suprema de Justicia seleccionó 23 sentencias de especial relevancia jurídica y social de 2026. Todas tuvieron como ponente a la magistrada Marjorie Zúñiga Romero. Los fallos tocan temas que afectan a trabajadores, pensionados, empleadores, fondos de…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8880b2f843777151790a2688fe76924903c236e3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/influencer-jose-pareja-sufrio-aparatoso-accidente-de-transito-en-cartagena-su-vehiculo-termino-volcado/",
+    "titular": "Influencer José Pareja sufrió aparatoso accidente de tránsito en Cartagena: su vehículo terminó volcado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T14:53:43-05:00",
+    "resumen": "Momentos de preocupación se vivieron durante la madrugada de este miércoles en Cartagena, luego de que el creador de contenido José Alberto Pareja Sotomayor,",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5453a34859332bf7c2ed35cac86b07755ad5014c"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tecnico-de-llaneros-fue-victima-de-atracadores-en-villavicencio-lo-sometieron-con-arma-de-fuego/",
+    "titular": "Técnico de Llaneros fue víctima de atracadores en Villavicencio: lo sometieron con arma de fuego",
+    "fecha_publicacion": "2026-12-30T14:50:54-05:00",
+    "resumen": "Gracias a que no opuso resistencia, el entrenador, de 45 años, pudo salir bien librado del atraco, aunque los delincuentes le quitaron un reloj, su billetera y su celular. Por: Iván Peña Ropaín. Un nuevo hecho de inseguridad se reportó en el entorno del fútbol profesional colombiano, una vez se…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "hurto_personas"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "084528c5c7c08932bd1fc573c1259f16ba37517e"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/con-los-recientes-crimenes-el-numero-de-mujeres-asesinadas-en-el-atlantico-durante-2026-esta-mas-cerca-de-los-100/",
+    "titular": "Con los recientes crímenes, el número de mujeres asesinadas en el Atlántico durante 2026 está más cerca de los 100",
+    "fecha_publicacion": "2026-12-30T14:10:13-05:00",
+    "resumen": "De la alarmante cifra, que contrasta con las medidas que, según las autoridades, se han tomado para frenar los crímenes contra las mujeres, 17 corresponden a menores de edad. Por: Iván Peña. Documentándose esta triste contabilidad, la que sin duda deja una honda preocupación en la comunidad…",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "c78471a57429f3300dd5b3088c57a7522e7911f3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/gobierno-ofrece-10-000-millones-por-informacion-para-capturar-a-alias-ivan-marquez/",
+    "titular": "Gobierno ofrece $10.000 millones por información para capturar a alias Iván Márquez - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T11:53:14-05:00",
+    "resumen": "El anuncio fue divulgado por el presidente Abelardo De La Espriella, quien invitó a la ciudadanía a colaborar con las autoridades y suministrar datos que",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0a6cfe8429de6784d5cac13c3c84dc14ed7377c3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/gobernacion-del-magdalena-rechaza-casos-de-maltrato-animal-en-plato-y-tasajera-hay-un-capturado/",
+    "titular": "Gobernación del Magdalena rechaza casos de maltrato animal en Plato y Tasajera: hay un capturado - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T11:39:48-05:00",
+    "resumen": "De acuerdo con el pronunciamiento de la administración departamental, en Tasajera se produjo una captura y se formularon cargos por el delito de muerte animal",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "captura",
+      "violencia_intrafamiliar"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "25a313792b8bfdbca5ffd06785a887e7bb59d5e4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mujer-asesinada-en-primero-de-mayo-fue-baleada-delante-de-su-mama",
+    "titular": "Mujer asesinada en Primero de Mayo fue baleada delante de su mamá",
+    "fecha_publicacion": "2026-12-30T11:24:22-05:00",
+    "resumen": "La progenitora vio como se desplomó su hija. El crimen ocurrió al mediodía de este martes",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "bc491a39d88a8375e2d92c76c93034ff4d84ad19"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-mataron-adulto-mayor-en-malambo-un-nieto-habia-sido-asesinado-en-septiembre",
+    "titular": "Sicarios mataron a adulto mayor en Malambo: un nieto había sido asesinado en septiembre",
+    "fecha_publicacion": "2026-12-30T10:22:00-05:00",
+    "resumen": "En el ataque de este martes resultó herida una joven de 20 años.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5b65232fd97cfea3feefc7ddb6dfe0ef5ee083c4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-en-soledad-un-joven-que-habia-regresado-al-pais-hace-6-dias",
+    "titular": "Asesinan en Soledad a un joven que había regresado al país hace 6 días",
+    "fecha_publicacion": "2026-12-30T09:44:16-05:00",
+    "resumen": "La víctima llegó procedente de Panamá. Sicarios le propinaron seis disparos.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "febb1359fe6f2569c072a189a531d8e6469dd6a3"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/barranquilla-y-su-rea-metropolitana-reciben-180-nuevos-polic-as-para-reforzar-la-seguridad",
+    "titular": "Barranquilla y su Ã¡rea metropolitana reciben 180 nuevos policÃ­as para reforzar la seguridad",
+    "fecha_publicacion": "2026-12-30T09:29:00-05:00",
+    "resumen": "La PolicÃ­a Nacional incorporÃ³ 180 nuevos uniformados a las labores de seguridad en Barranquilla y los municipios de su Ã¡rea metropolitana, con el objetivo de fortalecer la capacidad operativa y enfrentar delitos como el homicidio, la extorsiÃ³n y el hurto.",
+    "fecha_captura": "2026-12-30T18:19:58-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion",
+      "hurto_personas"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "94d9f77e21af67befa911a3a1c9a389f17cdaf65"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-militares-muertos-dejo-atentado-con-drones-en-zona-rural-de-ocana",
+    "titular": "Dos militares muertos dejó atentado con drones en zona rural de Ocaña",
+    "fecha_publicacion": "2026-12-30T08:48:36-05:00",
+    "resumen": "Los fallecidos fueron identificados como Osvaldo Enrique Morelo Fuentes y Johan Sebastian Cardoso Cuenca.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cd858680a4e8c263f0642579658ff54917a4d707"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/impactante-choque-en-la-madrugada-vehiculo-perdio-el-control-y-se-estrello-contra-una-vivienda-en-curinca-santa-marta/",
+    "titular": "¡Impactante choque en la madrugada! Vehículo perdió el control y se estrelló contra una vivienda en Curinca, Santa Marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T07:59:21-05:00",
+    "resumen": "La tranquilidad de los residentes del sector de Curinca, en Santa Marta, se vio abruptamente interrumpida en la madrugada de este martes 29 de diciembre por",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "273e529849b91aa8a93f1c045ff3f6b5d642ea9d"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/ataque-del-eln-con-drones-en-amalfi-antioquia-un-soldado-muerto-y-dos-heridos",
+    "titular": "Ataque del ELN con drones en Amalfi, Antioquia: un soldado muerto y dos heridos",
+    "fecha_publicacion": "2026-12-30T06:53:47-05:00",
+    "resumen": "Las tropas fueron atacadas con granadas.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1b9a6b42818328589ee92b4797c26fcc8f324a54"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/gobierno-ofrece-10000-millones-de-recompensa-por-alias-ivan-marquez",
+    "titular": "Gobierno ofrece $10.000 millones de recompensa por alias 'Iván Márquez'",
+    "fecha_publicacion": "2026-12-30T06:51:50-05:00",
+    "resumen": "Cabecilla de la disidencia de las FARC, 'Segunda Marquetalia'.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ebb4e13925611f0015eed0c7a0ec10a938b443d9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/acaban-con-la-vida-de-joven-que-habia-dado-a-luz-recientemente-en-el-barrio-primero-de-mayo/",
+    "titular": "Acaban con la vida de joven que había dado a luz recientemente en el barrio Primero de Mayo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T06:23:55-05:00",
+    "resumen": "Un ataque con arma de fuego cobró la vida de Linda Estela Chamorro Martínez al mediodía de este martes 29 de diciembre en el barrio Primero de Mayo, en el",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Primero de Mayo",
+    "estado": "pendiente",
+    "id": "ca8f4225b65f66ba9b50e1fd6ba266560c389043"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/incorporan-180-policias-para-combatir-la-criminalidad-en-barranquilla-y-area",
+    "titular": "Incorporan 180 policías para combatir la criminalidad en Barranquilla y Área Metropolitana",
+    "fecha_publicacion": "2026-12-29T20:28:00-05:00",
+    "resumen": "Son 70 investigadores criminales, 30 integrantes de inteligencia y 80 uniformados para el patrullaje.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7b8f22e3b0adede1697d8496ef9e259be491c0bf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/francisco-barbosa-reasigno-en-2020-el-expediente-de-papa-pitufo-cuando-un-fiscal-reportaba-pruebas-para-imputar-a-dos-presuntos-socios/",
+    "titular": "Francisco Barbosa reasignó en 2020 el expediente de Papá Pitufo cuando un fiscal reportaba pruebas para imputar a dos presuntos socios - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T20:02:07-05:00",
+    "resumen": "Una decisión administrativa adoptada en noviembre de 2020 por el entonces fiscal general Francisco Barbosa volvió al centro de la atención pública por sus",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e6ab6221dc778c8d8b4cae94a0c85b3dab44b3d8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-una-joven-que-iba-una-tienda-comprar-alimentos",
+    "titular": "Asesinan a una joven que iba a una tienda a comprar alimentos",
+    "fecha_publicacion": "2026-12-29T17:59:00-05:00",
+    "resumen": "Contaba con 24 años de edad.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "12b866b774f2e7f71a6393b7345fe8e073d5fe99"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/integrantes-de-segunda-marquetalia-seran-procesados-como-personas-ausentes-por",
+    "titular": "Integrantes de 'Segunda Marquetalia' serán procesados como personas ausentes por magnicidio de Miguel Uribe",
+    "fecha_publicacion": "2026-12-29T17:06:00-05:00",
+    "resumen": "La decisión judicial también afecta a Kendry Téllez Álvarez, señalado de coordinar el crimen.",
+    "fecha_captura": "2026-12-30T18:16:33-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "63750e3c904a62a755d6982e905c64e4405cf9df"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/espana-fija-para-el-12-y-13-de-enero-el-debate-de-investidura-de-alberto-nunez-feijoo/",
+    "titular": "España fija para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T16:55:00-05:00",
+    "resumen": "El Congreso de los Diputados de España celebrará los próximos 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo, dirigente del Partido Popular",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "26fd2e762db8e206a37d18bfc9be1f072cfdf01a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/capturado-por-orden-judicial-por-feminicidio-en-grado-de-tentativa-en-santa-marta/",
+    "titular": "Capturado por orden judicial por feminicidio en grado de tentativa en santa marta - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T15:43:30-05:00",
+    "resumen": "La Policía Nacional, a través de la Seccional de Investigación Criminal (SIJIN) y en coordinación con la Fiscalía General de la Nación, logró la captura por",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "captura",
+      "feminicidio",
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "d76188884a1aafd8dabc527536a3a7a2938c6baf"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/muneca-y-mocho-olmedo-los-siguientes-objetivos-de-extradicion-a-estados-unidos-tras-la-entrega-de-alias-arana/",
+    "titular": "‘Muñeca’ y ‘Mocho Olmedo’, los siguientes objetivos de extradición a Estados Unidos tras la entrega de alias ‘Araña’ - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T14:11:55-05:00",
+    "resumen": "La extradición de alias ‘Araña’ a Estados Unidos marca un nuevo avance en la ruta de entregas de ciudadanos colombianos solicitados por la justicia de ese",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "70248e6f85d0dc2c72da2e8cc160987463176b59"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/29/organizaciones-de-mujeres-rechazan-declaraciones-de-verano-sobre-asesinatos-de-mujeres-en-el-atlantico/",
+    "titular": "Organizaciones de mujeres rechazan declaraciones de Verano sobre asesinatos de mujeres en el Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-29T13:40:19-05:00",
+    "resumen": "Un llamado de atención a las autoridades departamentales realizó el Observatorio Realidad y Justicia, integrante del Movimiento Amplio Social de Mujeres del",
+    "fecha_captura": "2026-12-30T18:17:24-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4a2a550e87e4497366fc14fefeb2ec3bd1fd8e00"
+  },
+  {
+    "medio": "Emisora Atlántico",
     "url": "https://emisoraatlantico.com.co/judiciales/dos-ataques-a-bala-en-menos-de-cuatro-dias-dejan-un-muerto-y-un-herido-en-luruaco-atlantico/",
     "titular": "Dos ataques a bala en menos de cuatro días dejan un muerto y un herido en Luruaco, Atlántico",
     "fecha_publicacion": "2026-12-29T13:22:31-05:00",

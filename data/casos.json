@@ -1,5 +1,262 @@
 [
   {
+    "caso_id": "f9d346c73da7",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": "El Parque",
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "091a6c379a5e61c13b3f7dd472840b70a14bedd7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/confirman-muerte-por-linchamiento-de-sicario-tras-ataque-a-bala-contra-llantero-en-avenida-las-torres/",
+        "titular": "Confirman muerte por linchamiento de sicario tras ataque a bala contra llantero en avenida Las Torres",
+        "nota": "091a6c379a5e61c13b3f7dd472840b70a14bedd7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.93202,
+    "lon": -74.77603,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "a06dc5208d5c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Malambo",
+    "barrio": "La Milagrosa",
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "5b65232fd97cfea3feefc7ddb6dfe0ef5ee083c4",
+      "aa01b194fea7d0fccca55948f8d0f0afc4fc8d45"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicarios-mataron-adulto-mayor-en-malambo-un-nieto-habia-sido-asesinado-en-septiembre",
+        "titular": "Sicarios mataron a adulto mayor en Malambo: un nieto había sido asesinado en septiembre",
+        "nota": "5b65232fd97cfea3feefc7ddb6dfe0ef5ee083c4"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/asesinan-a-adulto-mayor-en-malambo-su-nieto-murio-en-septiembre/",
+        "titular": "Asesinan a adulto mayor en Malambo; su nieto murió en septiembre",
+        "nota": "aa01b194fea7d0fccca55948f8d0f0afc4fc8d45"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "76deb30b1393",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": "San Antonio",
+    "medios": [
+      "Emisora Atlántico"
+    ],
+    "notas": [
+      "7cc0e29798b1c9fe94d0d66c06493db9b3c0f7e0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/asesinan-en-soledad-a-joven-que-regreso-de-panama-hace-seis-dias/",
+        "titular": "Asesinan en Soledad a joven que regresó de Panamá hace seis días",
+        "nota": "7cc0e29798b1c9fe94d0d66c06493db9b3c0f7e0"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "69ef8ab14cb1"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "72e56d4e5968",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion",
+      "hurto_personas"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "CTV Barranquilla"
+    ],
+    "notas": [
+      "94d9f77e21af67befa911a3a1c9a389f17cdaf65"
+    ],
+    "fuentes": [
+      {
+        "medio": "CTV Barranquilla",
+        "url": "https://ctvbarranquilla.com/article/barranquilla-y-su-rea-metropolitana-reciben-180-nuevos-polic-as-para-reforzar-la-seguridad",
+        "titular": "Barranquilla y su Ã¡rea metropolitana reciben 180 nuevos policÃ­as para reforzar la seguridad",
+        "nota": "94d9f77e21af67befa911a3a1c9a389f17cdaf65"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "69ef8ab14cb1",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "febb1359fe6f2569c072a189a531d8e6469dd6a3"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-en-soledad-un-joven-que-habia-regresado-al-pais-hace-6-dias",
+        "titular": "Asesinan en Soledad a un joven que había regresado al país hace 6 días",
+        "nota": "febb1359fe6f2569c072a189a531d8e6469dd6a3"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "76deb30b1393"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4b4ded0528ce",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": "Primero de Mayo",
+    "medios": [
+      "Emisora Atlántico",
+      "Zona Cero"
+    ],
+    "notas": [
+      "bc491a39d88a8375e2d92c76c93034ff4d84ad19",
+      "d00e0dbf25c852094faec3b27045f83c3868adf5"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/mujer-asesinada-en-primero-de-mayo-fue-baleada-delante-de-su-mama",
+        "titular": "Mujer asesinada en Primero de Mayo fue baleada delante de su mamá",
+        "nota": "bc491a39d88a8375e2d92c76c93034ff4d84ad19"
+      },
+      {
+        "medio": "Emisora Atlántico",
+        "url": "https://emisoraatlantico.com.co/judiciales/mujer-asesinada-en-primero-de-mayo-fue-baleada-delante-de-su-mama/",
+        "titular": "Mujer asesinada en Primero de Mayo fue baleada delante de su mamá",
+        "nota": "d00e0dbf25c852094faec3b27045f83c3868adf5"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "43b86163e4d8",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "29ee30ceaacac754710f3c381a4a6b5a9c9b259b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicarios-que-asesinaron-al-llantero-el-chicho-habrian-sido-linchados-por-la-comunidad-en-la-avenida-las-torres-en-soledad/",
+        "titular": "Sicarios que asesinaron al llantero el Chicho habrían sido linchados por la comunidad en la avenida Las Torres, en Soledad",
+        "nota": "29ee30ceaacac754710f3c381a4a6b5a9c9b259b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "138d61c0fbab",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "cd858680a4e8c263f0642579658ff54917a4d707"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/dos-militares-muertos-dejo-atentado-con-drones-en-zona-rural-de-ocana",
+        "titular": "Dos militares muertos dejó atentado con drones en zona rural de Ocaña",
+        "nota": "cd858680a4e8c263f0642579658ff54917a4d707"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
     "caso_id": "c12067fcf287",
     "tipo": "homicidio",
     "tipos": [
@@ -28,6 +285,35 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "599d1ef497ea",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-29",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "4a2a550e87e4497366fc14fefeb2ec3bd1fd8e00"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/29/organizaciones-de-mujeres-rechazan-declaraciones-de-verano-sobre-asesinatos-de-mujeres-en-el-atlantico/",
+        "titular": "Organizaciones de mujeres rechazan declaraciones de Verano sobre asesinatos de mujeres en el Atlántico - Diario La Libertad.",
+        "nota": "4a2a550e87e4497366fc14fefeb2ec3bd1fd8e00"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "3a2257f70b16",
@@ -65,6 +351,35 @@
     "lat": 10.93627,
     "lon": -74.80766,
     "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "2712c241fc1c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-29",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "12b866b774f2e7f71a6393b7345fe8e073d5fe99"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/asesinan-una-joven-que-iba-una-tienda-comprar-alimentos",
+        "titular": "Asesinan a una joven que iba a una tienda a comprar alimentos",
+        "nota": "12b866b774f2e7f71a6393b7345fe8e073d5fe99"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "f33d05100e96",
@@ -6407,7 +6722,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Soledad",
+    "municipio": "Barranquilla",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -6454,9 +6769,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.96504,
+    "lon": -74.82776,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "4aefe6d7200f",
@@ -6660,6 +6975,7 @@
       "105813212cb8046f4cd0c9e864e00608a13811f6",
       "4397c88f7d80d39cd8e28e40dcca3fb23075e7b7",
       "719556126457c147ebb1eaf6bb01cdbaf2cca045",
+      "c78471a57429f3300dd5b3088c57a7522e7911f3",
       "f1f6ebae140b926ff271baf71553c25df066edfa"
     ],
     "fuentes": [
@@ -6686,6 +7002,12 @@
         "url": "https://impactonews.co/con-los-dos-recientes-crimenes-la-cifra-de-mujeres-asesinadas-en-el-atlantico-en-2026-se-acerca-a-las-100/",
         "titular": "Con los dos recientes crímenes, la cifra de mujeres asesinadas en el Atlántico en 2026 se acerca a las 100",
         "nota": "105813212cb8046f4cd0c9e864e00608a13811f6"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/con-los-recientes-crimenes-el-numero-de-mujeres-asesinadas-en-el-atlantico-durante-2026-esta-mas-cerca-de-los-100/",
+        "titular": "Con los recientes crímenes, el número de mujeres asesinadas en el Atlántico durante 2026 está más cerca de los 100",
+        "nota": "c78471a57429f3300dd5b3088c57a7522e7911f3"
       }
     ],
     "estado": "pendiente",
