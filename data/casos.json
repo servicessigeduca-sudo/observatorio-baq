@@ -62,9 +62,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.84985,
+    "lon": -74.79179,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "76deb30b1393",
@@ -93,9 +93,9 @@
     "posible_duplicado_de": [
       "69ef8ab14cb1"
     ],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.91437,
+    "lon": -74.76977,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "72e56d4e5968",
@@ -193,9 +193,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.94331,
+    "lon": -74.76472,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "43b86163e4d8",
@@ -6722,7 +6722,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Barranquilla",
+    "municipio": "Soledad",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -6769,9 +6769,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": 10.96504,
-    "lon": -74.82776,
-    "confianza_ubicacion": "alta"
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
   },
   {
     "caso_id": "4aefe6d7200f",
