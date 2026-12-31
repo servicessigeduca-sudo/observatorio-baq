@@ -6722,7 +6722,7 @@
       "lesiones"
     ],
     "fecha": "2026-12-04",
-    "municipio": "Soledad",
+    "municipio": "Barranquilla",
     "barrio": "Ciudad Modesto",
     "medios": [
       "Diario La Libertad",
@@ -6769,9 +6769,9 @@
     ],
     "estado": "pendiente",
     "posible_duplicado_de": [],
-    "lat": null,
-    "lon": null,
-    "confianza_ubicacion": "municipio"
+    "lat": 10.96504,
+    "lon": -74.82776,
+    "confianza_ubicacion": "alta"
   },
   {
     "caso_id": "4aefe6d7200f",
