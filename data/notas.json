@@ -1,5 +1,363 @@
 [
   {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/autoridades-indagan-caso-de-menor-de-12-anos-remitido-a-una-clinica-de-soledad-tras-resultar-herido-en-hechos-confusos/",
+    "titular": "Autoridades indagan caso de menor de 12 años remitido a una clínica de Soledad tras resultar herido en hechos confusos",
+    "fecha_publicacion": "2026-12-31T12:55:22-05:00",
+    "resumen": "Momentos de tensión y angustia se vivieron en las afueras de la Clínica El Porvenir, hasta donde fue remitido de urgencia el niño. Ya es materia de investigación por parte de las autoridades competentes en el municipio de Soledad un suceso hostil acaecido la noche del miércoles anterior en un…",
+    "fecha_captura": "2026-12-31T13:25:55-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2f0d150b52dc64bd6abf95f57719a3d69639cd1d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/ataque-sicarial-dejo-dos-muertos-en-el-barrio-villa-sol-de-soledad-mototaxista-habria-sido-victima-inocente/",
+    "titular": "Ataque sicarial dejó dos muertos en el barrio Villa Sol de Soledad: mototaxista habría sido víctima inocente - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T12:48:13-05:00",
+    "resumen": "Un nuevo hecho de violencia sacudió al municipio de Soledad durante la noche del miércoles 30 de diciembre. Un ataque a bala contra dos hombres que se",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Villa Sol",
+    "estado": "pendiente",
+    "id": "43a8b823f1d79de6b0bf445d7b973b384afe01d3"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/murio-tendero-que-fue-baleado-dentro-de-su-negocio-en-el-barrio-los-rosales-de-barranquilla/",
+    "titular": "Murió tendero que fue baleado dentro de su negocio en el barrio Los Rosales de Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T12:36:16-05:00",
+    "resumen": "Un comerciante de 39 años perdió la vida luego de ser víctima de un ataque armado dentro de su establecimiento comercial en el barrio Los Rosales, en",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Los Rosales",
+    "estado": "pendiente",
+    "id": "07ecfef1d1329ca276c771d518b836d5919369a8"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/agente-de-la-policia-resulto-herido-en-un-triple-choque-en-la-calle-murillo",
+    "titular": "Agente de la Policía resultó herido en un triple choque en la calle Murillo",
+    "fecha_publicacion": "2026-12-31T12:21:00-05:00",
+    "resumen": "A la altura de la carrera 33.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "0d0040d3ec5410aea719487d15b758398566bc9e"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/otro-ataque-con-drones-y-fusiles-contra-base-del-ejercito-en-cauca-deja-3-militares",
+    "titular": "Otro ataque con drones y fusiles contra base del Ejército en Cauca deja 3 militares heridos",
+    "fecha_publicacion": "2026-12-31T12:00:00-05:00",
+    "resumen": "La instalación militar está ubicada en el casco urbano de Miranda.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "cba503a48117e2d59d34666817a8cdfdebf9534d"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/menores-lanzaron-varios-cachorros-a-una-cienaga-en-cartagena-y-ahora-deberan-responder-por-presunto-maltrato-animal/",
+    "titular": "Menores lanzaron varios cachorros a una ciénaga en Cartagena y ahora deberán responder por presunto maltrato animal",
+    "fecha_publicacion": "2026-12-31T11:50:44-05:00",
+    "resumen": "Las autoridades los identificaron gracias a varios videos en los que se les observaba ejecutando la acción y en horas de la noche los ubicaron y aprehendieron. Un video difundido el 30 de diciembre mostró a varios jóvenes lanzando cachorros vivos hacia las aguas de la Ciénaga de la Virgen desde la…",
+    "fecha_captura": "2026-12-31T13:25:55-05:00",
+    "tipos_delito": [
+      "violencia_intrafamiliar"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "53db15e7b8ea698b464c1587cac10aae503a223e"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/murio-el-cachaco-tendero-baleado-por-un-sicario-en-los-rosales-barranquilla-hecho-tendria-relacion-con-extorsion/",
+    "titular": "Murió el Cachaco, tendero baleado por un sicario en Los Rosales, Barranquilla: hecho tendría relación con extorsión",
+    "fecha_publicacion": "2026-12-31T11:05:41-05:00",
+    "resumen": "La víctima estuvo en UCI por tres días, pero en la madrugada de este último día del año sus signos vitales dejaron de funcionar. La violencia contra el comercio cobró una nueva víctima en Barranquilla. Víctor Alfonso Guerrero Carrascal, de 39 años, conocido cariñosamente como el Cachaco, falleció…",
+    "fecha_captura": "2026-12-31T13:25:55-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5f0552ce28ad34db7ac4444630a48d3148815906"
+  },
+  {
+    "medio": "CTV Barranquilla",
+    "url": "https://ctvbarranquilla.com/article/ataque-con-explosivos-contra-sede-de-la-fiscal-a-en-putumayo-obliga-a-trasladar-despacho-a-mocoa",
+    "titular": "Ataque con explosivos contra sede de la FiscalÃ­a en Putumayo obliga a trasladar despacho a Mocoa",
+    "fecha_publicacion": "2026-12-31T10:33:00-05:00",
+    "resumen": "Un atentado con explosivos contra la sede de la FiscalÃ­a General de la NaciÃ³n en el municipio de VillagarzÃ³n, Putumayo, se registrÃ³ durante la madrugada de este jueves 31 de diciembre de 2026, dejando importantes daÃ±os materiales en la infraestructura de la entidad.",
+    "fecha_captura": "2026-12-31T13:25:56-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5998a3fda871b36f836e32db58f1d85901bf710f"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/sicarios-asesinaron-a-joven-y-tambien-al-mototaxista-que-al-parecer-solo-le-hacia-una-carrera-en-villa-sol-soledad/",
+    "titular": "Sicarios asesinaron a joven y también al mototaxista que, al parecer, solo le hacía una carrera en Villa Sol, Soledad",
+    "fecha_publicacion": "2026-12-31T09:59:15-05:00",
+    "resumen": "El ataque habría sido dirigido contra el parrillero, pero las balas también alcanzaron al mototaxista que lo transportaba en ese momento. Un nuevo ataque sicarial sacudió al municipio de Soledad durante la noche del miércoles 30 de diciembre. Dos hombres perdieron la vida en el barrio Villa Sol,…",
+    "fecha_captura": "2026-12-31T13:25:55-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Villa Sol",
+    "estado": "pendiente",
+    "id": "41831f89acb5052a0a345825be4909b9f1259c97"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/denuncia-ciudadana-lector-busca-a-elias-gonzales-por-una-deuda-pendiente-desde-hace-mas-de-un-ano/",
+    "titular": "Denuncia ciudadana: lector busca a Elías Gonzales por una deuda pendiente desde hace más de un año - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T09:37:31-05:00",
+    "resumen": "Un ciudadano se comunicó con nuestra redacción para denunciar que una persona identificada como Elías Gonzales tendría una deuda pendiente desde hace más de",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "839c4917a0f1d95a7607cdc87baf43f0e2ec3f11"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/dos-muertos-y-cuatro-heridos-dejan-nuevos-ataques-contra-militares",
+    "titular": "Dos muertos y cuatro heridos dejan nuevos ataques contra militares",
+    "fecha_publicacion": "2026-12-31T09:28:11-05:00",
+    "resumen": "Además de estos hechos contra el Ejército, las autoridades reportaron que la sede de la Fiscalía en el municipio de Villagarzón, en el departamento sureño de Putumayo, fue atacada con explosivos.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "a9ac9cb82f5e164620777f8c7484631156060c4b"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/tendero-fue-asesinado-en-el-barrio-los-rosales-un-sicario-llego-al-negocio-y-lo-baleo",
+    "titular": "Tendero fue asesinado en el barrio Los Rosales: un sicario llegó al negocio y lo baleó",
+    "fecha_publicacion": "2026-12-31T09:23:26-05:00",
+    "resumen": "Al parecer, los hechos estarían relacionados con el delito de extorsión.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": null,
+    "barrio": "Los Rosales",
+    "estado": "pendiente",
+    "id": "25d9a1ffaa178a77713c539754ed967bbfe0c4c2"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/expresidente-martinelli-condenado-por-odebrecht-en-panama-asegura-que-es-inocente",
+    "titular": "Expresidente Martinelli, condenado por Odebrecht en Panamá, asegura que es \"inocente\"",
+    "fecha_publicacion": "2026-12-31T09:11:22-05:00",
+    "resumen": "Señaló una supuesta manipulación de la Justicia para inculparlo.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "35d1ed6403c846d3c381cc195a75bd6533d03a00"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/doble-crimen-en-villa-sol-mataron-mototaxista-y-su-pasajero",
+    "titular": "Doble crimen en Villa Sol: mataron a mototaxista y a su pasajero",
+    "fecha_publicacion": "2026-12-31T08:58:54-05:00",
+    "resumen": "Según las autoridades, el objetivo de los sicarios era el parrillero.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "5c6c09ec4debc2b3dc798722d5ecad492821a66a"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/atacan-con-explosivos-la-sede-de-la-fiscalia-en-villagarzon-putumayo/",
+    "titular": "Atacan con explosivos la sede de la Fiscalía en Villagarzón, Putumayo - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T08:38:28-05:00",
+    "resumen": "El hecho se registró hacia las 3:25 a. m. y provocó la movilización de unidades de la Policía Nacional y del Ejército, que desplegaron operativos de seguridad",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "12b4b2ff541d67ba6e07afe663df89e8f40156a4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/asesinan-en-zarzal-al-excontralor-de-cali-pedro-antonio-ordonez",
+    "titular": "Asesinan en Zarzal al excontralor de Cali, Pedro Antonio Ordóñez",
+    "fecha_publicacion": "2026-12-31T08:02:54-05:00",
+    "resumen": "El funcionario, que actualmente se desempeñaba como contralor provincial de la Contraloría General, había sobrevivido a un atentado sicarial en junio.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ecc6e6b1fadd9282b4a9fc87c1f01e4dc3b7cb40"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/terror-en-ataco-atacan-con-cilindros-bomba-una-base-del-ejercito-y-dejan-dos-heridos/",
+    "titular": "Terror en Ataco: atacan con cilindros bomba una base del Ejército y dejan dos heridos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T06:51:57-05:00",
+    "resumen": "La gobernadora del Tolima, Adriana Matiz, confirmó el atentado a través de sus redes sociales y advirtió sobre la gravedad de lo ocurrido.",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "1a3e25b3bec87abcefae50755fb7b8d20f5b74f7"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-asesinan-mototaxista-venezolano-en-el-portal-de-los-manantiales-en-soledad",
+    "titular": "Sicarios asesinan a mototaxista venezolano en el Portal de los Manantiales, en Soledad",
+    "fecha_publicacion": "2026-12-31T06:39:40-05:00",
+    "resumen": "La víctima tenía 50 años.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "dfb97e4d38d00d189d37423dd5039e1ae816648a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/fuerza-publica-ingreso-la-universidad-nacional-tras-denuncia-de-disturbios",
+    "titular": "Fuerza Pública ingresó a la Universidad Nacional tras denuncia de disturbios",
+    "fecha_publicacion": "2026-12-31T06:01:53-05:00",
+    "resumen": "Los directivos solicitaron la presencia del escuadrón antidisturbios.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "27d81113c59cbd13b4058217284b4e37e4dbb7c9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/presidente-de-la-espriella-renuncia-a-compra-de-equipos-antidrones-para-su-seguridad-y-prioriza-a-fuerza-publica/",
+    "titular": "Presidente De La Espriella renuncia a compra de equipos antidrones para su seguridad y prioriza a Fuerza Pública - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T21:59:18-05:00",
+    "resumen": "El presidente Abelardo de la Espriella anunció que no será ejecutado el convenio mediante el cual se contemplaba la adquisición de equipos antidrones para su",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f4f6744472f871b48e88306e58b0d39edb159257"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/atlantico-cerraria-2026-con-97-mujeres-asesinadas-segun-registro-de-casos-reportados/",
+    "titular": "Atlántico cerraría 2026 con 97 mujeres asesinadas, según registro de casos reportados - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T21:09:27-05:00",
+    "resumen": "El departamento del Atlántico contabiliza 97 mujeres asesinadas en lo que va de 2026, una cifra que genera preocupación entre la comunidad y pone nuevamente",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "b3228a41464a7b39a705d9b466c89e5375a57186"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/sicarios-en-moto-asesinaron-a-un-joven-en-el-barrio-los-robles-de-soledad/",
+    "titular": "Sicarios en moto asesinaron a un joven en el barrio Los Robles de Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T21:03:06-05:00",
+    "resumen": "Un nuevo hecho de violencia fue reportado en el municipio de Soledad, Atlántico, luego de que un joven fuera asesinado en la tarde del miércoles 30 de",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": "Los Robles",
+    "estado": "pendiente",
+    "id": "c127f1a328e0a2e74c634af89e7694fff08169b7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/30/video-ataque-sicarial-en-soledad-habria-terminado-con-la-muerte-de-dos-presuntos-responsables-tras-persecucion/",
+    "titular": "Video: Ataque sicarial en Soledad habría terminado con la muerte de dos presuntos responsables tras persecución - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-30T20:59:23-05:00",
+    "resumen": "Las autoridades adelantan las investigaciones sobre un hecho de alteración del orden público registrado en Soledad, Atlántico, durante la tarde del miércoles",
+    "fecha_captura": "2026-12-31T13:24:18-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "99df14e5713e41e47e3f1d351bad4b4ee4afbae6"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/muere-joven-al-recibir-golpiza-tras-atentar-contra-un-hombre-en-la-urbanizacion-el",
+    "titular": "Muere joven al recibir golpiza tras atentar contra un hombre en la Urbanización El Parque",
+    "fecha_publicacion": "2026-12-30T18:18:37-05:00",
+    "resumen": "El hombre contra quien se cometió el atentado era el papá de una mujer asesinada el pasado 11 de noviembre.",
+    "fecha_captura": "2026-12-31T13:23:27-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "259da4faa4b3ccd7bfd81fc116079121f365e59c"
+  },
+  {
     "medio": "Emisora Atlántico",
     "url": "https://emisoraatlantico.com.co/judiciales/confirman-muerte-por-linchamiento-de-sicario-tras-ataque-a-bala-contra-llantero-en-avenida-las-torres/",
     "titular": "Confirman muerte por linchamiento de sicario tras ataque a bala contra llantero en avenida Las Torres",

@@ -1,18 +1,172 @@
 [
   {
-    "caso_id": "f9d346c73da7",
+    "caso_id": "ea4244db928f",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "dfb97e4d38d00d189d37423dd5039e1ae816648a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/sicarios-asesinan-mototaxista-venezolano-en-el-portal-de-los-manantiales-en-soledad",
+        "titular": "Sicarios asesinan a mototaxista venezolano en el Portal de los Manantiales, en Soledad",
+        "nota": "dfb97e4d38d00d189d37423dd5039e1ae816648a"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "e6af49fba9e4",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Soledad",
+    "barrio": "Villa Sol",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "41831f89acb5052a0a345825be4909b9f1259c97",
+      "43a8b823f1d79de6b0bf445d7b973b384afe01d3",
+      "5c6c09ec4debc2b3dc798722d5ecad492821a66a"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/doble-crimen-en-villa-sol-mataron-mototaxista-y-su-pasajero",
+        "titular": "Doble crimen en Villa Sol: mataron a mototaxista y a su pasajero",
+        "nota": "5c6c09ec4debc2b3dc798722d5ecad492821a66a"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/sicarios-asesinaron-a-joven-y-tambien-al-mototaxista-que-al-parecer-solo-le-hacia-una-carrera-en-villa-sol-soledad/",
+        "titular": "Sicarios asesinaron a joven y también al mototaxista que, al parecer, solo le hacía una carrera en Villa Sol, Soledad",
+        "nota": "41831f89acb5052a0a345825be4909b9f1259c97"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/31/ataque-sicarial-dejo-dos-muertos-en-el-barrio-villa-sol-de-soledad-mototaxista-habria-sido-victima-inocente/",
+        "titular": "Ataque sicarial dejó dos muertos en el barrio Villa Sol de Soledad: mototaxista habría sido víctima inocente - Diario La Libertad.",
+        "nota": "43a8b823f1d79de6b0bf445d7b973b384afe01d3"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "a431d46f9701",
     "tipo": "lesiones",
     "tipos": [
       "lesiones"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Soledad",
+    "barrio": null,
+    "medios": [
+      "Impacto News"
+    ],
+    "notas": [
+      "2f0d150b52dc64bd6abf95f57719a3d69639cd1d"
+    ],
+    "fuentes": [
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/autoridades-indagan-caso-de-menor-de-12-anos-remitido-a-una-clinica-de-soledad-tras-resultar-herido-en-hechos-confusos/",
+        "titular": "Autoridades indagan caso de menor de 12 años remitido a una clínica de Soledad tras resultar herido en hechos confusos",
+        "nota": "2f0d150b52dc64bd6abf95f57719a3d69639cd1d"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "1769e0f722ca",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "extorsion",
+      "lesiones"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Barranquilla",
+    "barrio": "Los Rosales",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "07ecfef1d1329ca276c771d518b836d5919369a8",
+      "25d9a1ffaa178a77713c539754ed967bbfe0c4c2",
+      "5f0552ce28ad34db7ac4444630a48d3148815906"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/tendero-fue-asesinado-en-el-barrio-los-rosales-un-sicario-llego-al-negocio-y-lo-baleo",
+        "titular": "Tendero fue asesinado en el barrio Los Rosales: un sicario llegó al negocio y lo baleó",
+        "nota": "25d9a1ffaa178a77713c539754ed967bbfe0c4c2"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/murio-el-cachaco-tendero-baleado-por-un-sicario-en-los-rosales-barranquilla-hecho-tendria-relacion-con-extorsion/",
+        "titular": "Murió el Cachaco, tendero baleado por un sicario en Los Rosales, Barranquilla: hecho tendría relación con extorsión",
+        "nota": "5f0552ce28ad34db7ac4444630a48d3148815906"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/31/murio-tendero-que-fue-baleado-dentro-de-su-negocio-en-el-barrio-los-rosales-de-barranquilla/",
+        "titular": "Murió tendero que fue baleado dentro de su negocio en el barrio Los Rosales de Barranquilla - Diario La Libertad.",
+        "nota": "07ecfef1d1329ca276c771d518b836d5919369a8"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "f9d346c73da7",
+    "tipo": "homicidio",
+    "tipos": [
+      "lesiones",
+      "homicidio"
     ],
     "fecha": "2026-12-30",
     "municipio": "Soledad",
     "barrio": "El Parque",
     "medios": [
-      "Emisora Atlántico"
+      "Emisora Atlántico",
+      "Zona Cero"
     ],
     "notas": [
-      "091a6c379a5e61c13b3f7dd472840b70a14bedd7"
+      "091a6c379a5e61c13b3f7dd472840b70a14bedd7",
+      "259da4faa4b3ccd7bfd81fc116079121f365e59c"
     ],
     "fuentes": [
       {
@@ -20,6 +174,12 @@
         "url": "https://emisoraatlantico.com.co/judiciales/confirman-muerte-por-linchamiento-de-sicario-tras-ataque-a-bala-contra-llantero-en-avenida-las-torres/",
         "titular": "Confirman muerte por linchamiento de sicario tras ataque a bala contra llantero en avenida Las Torres",
         "nota": "091a6c379a5e61c13b3f7dd472840b70a14bedd7"
+      },
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/muere-joven-al-recibir-golpiza-tras-atentar-contra-un-hombre-en-la-urbanizacion-el",
+        "titular": "Muere joven al recibir golpiza tras atentar contra un hombre en la Urbanización El Parque",
+        "nota": "259da4faa4b3ccd7bfd81fc116079121f365e59c"
       }
     ],
     "estado": "pendiente",
@@ -227,6 +387,37 @@
     "confianza_ubicacion": "municipio"
   },
   {
+    "caso_id": "1c602869df58",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-30",
+    "municipio": "Soledad",
+    "barrio": "Los Robles",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "c127f1a328e0a2e74c634af89e7694fff08169b7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/30/sicarios-en-moto-asesinaron-a-un-joven-en-el-barrio-los-robles-de-soledad/",
+        "titular": "Sicarios en moto asesinaron a un joven en el barrio Los Robles de Soledad - Diario La Libertad.",
+        "nota": "c127f1a328e0a2e74c634af89e7694fff08169b7"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "f33d05100e96"
+    ],
+    "lat": 10.92033,
+    "lon": -74.81161,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "138d61c0fbab",
     "tipo": "homicidio",
     "tipos": [
@@ -404,8 +595,10 @@
         "nota": "525ff96c743bfb0bd87bd289877906b5404d4c20"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "1c602869df58"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
