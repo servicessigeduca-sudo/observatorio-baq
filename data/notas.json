@@ -1,5 +1,583 @@
 [
   {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/polvora-habria-provocado-incendio-en-edificio-residencial-de-puerto-colombia-durante-ano-nuevo/",
+    "titular": "Pólvora habría provocado incendio en edificio residencial de Puerto Colombia durante Año Nuevo - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T12:13:36-05:00",
+    "resumen": "La emergencia ocurrió 18 minutos después de la medianoche en el conjunto Palmar de la Ciénaga. Bomberos de Puerto Colombia y Barranquilla lograron controlar",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": "Puerto Colombia",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8eb8138dd062114bebc98183a513725dfcb8f18d"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/terror-en-el-comercio-de-barranquilla-murio-victor-guerrero-el-tendero-baleado-en-el-barrio-7-de-agosto-tras-negarse-a-pagar-una-extorsion/",
+    "titular": "Terror en el comercio de Barranquilla: murió Víctor Guerrero, el tendero baleado en el barrio 7 de Agosto tras negarse a pagar una extorsión - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T11:52:40-05:00",
+    "resumen": "De acuerdo con la información preliminar conocida en torno al crimen, el atentado respondería a un presunto caso de extorsión. Al parecer, el comerciante",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones",
+      "extorsion"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "7 de Agosto",
+    "estado": "pendiente",
+    "id": "61a1df691fa98dc4d1dde7ad910ccbaee34ffb45"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/celebracion-de-ano-nuevo-en-municipios-del-atlantico-un-muerto-17-rinas-y-14-comparendos",
+    "titular": "Celebración de Año Nuevo en municipios del Atlántico: un muerto, 17 riñas y 14 comparendos",
+    "fecha_publicacion": "2027-01-01T11:49:00-05:00",
+    "resumen": "El homicidio se presentó en el municipio de Santa Lucía.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2ca0a16ffdedd14599c7838821382472a4a945ca"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/incendio-en-ciudad-mallorquin-polvora-habria-alcanzado-un-apartamento/",
+    "titular": "Incendio en Ciudad Mallorquín: pólvora habría alcanzado un apartamento",
+    "fecha_publicacion": "2027-01-01T11:45:43-05:00",
+    "resumen": "Un incendio en Ciudad Mallorquín, en el área metropolitana de Barranquilla, consumió una habitación de un apartamento del conjunto residencial Palmar de la Ciénaga. Ocurrió hacia las 12:18 de la madrugada de este 1 de enero, en medio de la quema de pólvora por la llegada del Año Nuevo. El fuego se…",
+    "fecha_captura": "2027-01-01T13:47:13-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8aee6f8066bd6952fe671fe0668a82fa019b6ebd"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/un-homicidio-133-armas-incautadas-y-63-conducidos-la-ucj-balance-de-barranquilla-en-fin",
+    "titular": "Un homicidio, 133 armas incautadas y 63 conducidos a la UCJ, balance de Barranquilla en fin de año",
+    "fecha_publicacion": "2027-01-01T11:20:00-05:00",
+    "resumen": "El Centro Automático de Despacho (CAD) recibió 1.462 llamadas, entre ellas 88 reportes por alteración a la tranquilidad, 76 por riñas y 38 por violencia intrafamiliar.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "violencia_intrafamiliar"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2b0dcc489666ab09141210f2f26f2081a38af761"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/sin-control-politico-y-con-la-violencia-disparada-asi-quedo-al-descubierto-el-manejo-de-la-millonaria-tasa-de-seguridad-en-el-atlantico/",
+    "titular": "¡Sin control político y con la violencia disparada! Así quedó al descubierto el manejo de la millonaria Tasa de Seguridad en el Atlántico - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T11:09:46-05:00",
+    "resumen": "Mientras los habitantes de Barranquilla, Soledad y el resto del Área Metropolitana siguen atrapados en una espiral de homicidios, extorsiones y ataques",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "extorsion"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "426bb022a2ef035532b6872a32d8a227523dd1d5"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/video-revela-como-habria-comenzado-el-incendio-en-conjunto-residencial-de-ciudad-mallorquin/",
+    "titular": "Video revela cómo habría comenzado el incendio en conjunto residencial de Ciudad Mallorquín - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T10:37:39-05:00",
+    "resumen": "Una grabación muestra el momento en que varios elementos pirotécnicos son accionados frente a los edificios. Uno de ellos habría ingresado por una ventana",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "ae9656f7782752870587cad6d34c8752e17d1297"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/dos-motociclistas-mueren-en-accidentes-de-transito-en-barranquilla-y-soledad/",
+    "titular": "Dos motociclistas mueren en accidentes de tránsito en Barranquilla y Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T10:25:25-05:00",
+    "resumen": "Uno de los siniestros ocurrió en Caribe Verde, donde un hombre chocó contra un poste de energía. El segundo caso se registró en el sector de El Manantial, en",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "deb35e04b40ecb08edbf57fa213048501034d735"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/hombre-murio-electrocutado-al-tocar-un-enfriador-en-una-tienda-de-malambo/",
+    "titular": "Hombre murió electrocutado al tocar un enfriador en una tienda de Malambo - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T10:23:41-05:00",
+    "resumen": "Un hombre perdió la vida luego de recibir una descarga eléctrica mientras se encontraba en una tienda del barrio Los Ciruelos, en el municipio de Malambo,",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": "Los Ciruelos",
+    "estado": "pendiente",
+    "id": "239b63602b08cb5ba17663b41005cf2c4ae5c0ac"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/pudo-haber-sido-por-la-polvora-que-estaban-tirando-incendio-en-apartamento-de-ciudad-de-mallorquin/",
+    "titular": "“Pudo haber sido por la pólvora que estaban tirando”: incendio en apartamento de Ciudad de Mallorquín",
+    "fecha_publicacion": "2027-01-01T10:13:39-05:00",
+    "resumen": "El siniestro ocurrió en medio del recibimiento del año 2027 y el evidente uso irresponsable de juegos pirotécnicos. Cuando apenas transcurrían 18 minutos del nuevo año 2027, las luces de decenas de fuegos artificiales y el estridente sonido de la pólvora generó alarma entre los residentes del…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "6bbc7099bd2a489455857126c739d8b594efa247"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/murio-dailyn-melisa-alvarez-la-universitaria-baleada-durante-un-ataque-sicarial-en-rebolo/",
+    "titular": "Murió Dailyn Melisa Álvarez, la universitaria baleada durante un ataque sicarial en Rebolo - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T09:58:47-05:00",
+    "resumen": "La violencia dejó una nueva víctima en Barranquilla. Dailyn Melisa Álvarez Blanquicet, una estudiante universitaria de 20 años, murió la noche del jueves 31",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "estado": "pendiente",
+    "id": "af8c1e6e0e6f867d22acc1113e276f540a6758d7"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/accidente-de-transito-deja-una-persona-muerta-en-el-sector-de-los-manantiales-soledad/",
+    "titular": "Accidente de tránsito deja una persona muerta en el sector de Los Manantiales, Soledad - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T09:57:03-05:00",
+    "resumen": "De acuerdo con la información preliminar, la víctima se movilizaba en una motocicleta cuando ocurrió el siniestro. Por ahora, se desconocen las circunstancias",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "01383ff1004a8071759c126163a3fa0f230bcd9a"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/mujer-fue-asesinada-bala-en-su-vivienda-en-el-barrio-montes",
+    "titular": "Mujer fue asesinada a bala en su vivienda en el barrio Montes",
+    "fecha_publicacion": "2027-01-01T09:47:00-05:00",
+    "resumen": "La víctima fue identificada como Karla Marcela Martínez Martínez, de 36 años.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": "Montes",
+    "estado": "pendiente",
+    "id": "ee7bc53447f3751e435bed785ef6eac64feefe9b"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/dos-civiles-muertos-y-cuatro-heridos-deja-carro-bomba-contra-batallon-militar-en-pamplona/",
+    "titular": "Dos civiles muertos y cuatro heridos deja carro bomba contra batallón militar en Pamplona - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T09:45:01-05:00",
+    "resumen": "La violencia volvió a golpear a Norte de Santander en el primer día de 2027. Un atentado con un carro cargado de explosivos contra el Batallón de Infantería",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "80a75fa97e4b3dbc21d772b3e0f241d9e4e2abef"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/atentado-contra-batallon-del-ejercito-en-norte-de-santander-dejo-dos-civiles-muertos",
+    "titular": "Atentado contra Batallón del Ejército en Norte de Santander dejó dos civiles muertos",
+    "fecha_publicacion": "2027-01-01T09:30:05-05:00",
+    "resumen": "Tres civiles y un militar resultaron heridos. El ataque terrorista fue perpetrado con un carro bomba.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "afac2ab85737e0213f68512f02b0ffccbc98469e"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/asesinan-a-carla-martinez-minutos-antes-de-terminar-el-2026-santa-marta-cerro-el-ano-con-98-mujeres-asesinadas/",
+    "titular": "Asesinan a Carla Martínez minutos antes de terminar el 2026: Santa Marta cerró el año con 98 mujeres asesinadas - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T09:10:02-05:00",
+    "resumen": "La violencia volvió a golpear a Santa Marta en las últimas horas de 2026. Carla Martínez fue asesinada a tiros cuando faltaban pocos minutos para recibir el",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "8529203c5f15ecd829f66d52942abe9f64a18c40"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/atentado-contra-batallon-del-ejercito-en-pamplona-deja-dos-muertos-y-cuatro-heridos-en-ano-nuevo/",
+    "titular": "Atentado contra batallón del Ejército en Pamplona deja dos muertos y cuatro heridos en Año Nuevo - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T09:05:29-05:00",
+    "resumen": "Colombia comenzó el 2027 con un nuevo episodio de violencia contra la Fuerza Pública. Un atentado terrorista contra las instalaciones del Batallón de",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio",
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7b9b156c612d9b1321ec55215e950500458d1022"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/hombre-murio-tras-recibir-descarga-electrica-de-un-enfriador-en-una-tienda-en-malambo",
+    "titular": "Hombre murió tras recibir descarga eléctrica de un enfriador en una tienda en Malambo",
+    "fecha_publicacion": "2027-01-01T08:50:00-05:00",
+    "resumen": "El fatal accidente ocurrió en la tarde del 31 de diciembre.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": "Malambo",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "167a8dc1b657a7b51120ddd4425ee45be73e90ea"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/motociclista-perdio-la-vida-en-accidente-de-transito-en-caribe-verde",
+    "titular": "Motociclista perdió la vida en accidente de tránsito en Caribe Verde",
+    "fecha_publicacion": "2027-01-01T08:30:00-05:00",
+    "resumen": "Colisionó contra un poste de energía.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "02b0f83c37ebd403bd38e3fb1f5e020a4f1a96f9"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/terror-en-norte-de-santander-atentado-con-explosivos-contra-batallon-del-ejercito",
+    "titular": "¡Terror en Norte de Santander!: atentado con explosivos contra Batallón del Ejército",
+    "fecha_publicacion": "2027-01-01T07:40:12-05:00",
+    "resumen": "De manera preliminar se registra un militar con herida leve y afectaciones a la población civil, de acuerdo con el Ejército.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7404a2ddbb345093204246e119d146e43c73e376"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2027/01/01/gasolina-sube-108-en-colombia-asi-quedan-los-precios-por-galon-desde-enero-de-2027/",
+    "titular": "Gasolina sube 10,8 % en Colombia: así quedan los precios por galón desde enero de 2027 - Diario La Libertad.",
+    "fecha_publicacion": "2027-01-01T06:16:26-05:00",
+    "resumen": "El incremento comenzó a regir este 1 de enero. La gasolina corriente aumenta $1.770 por galón y el ACPM sube $329. El Gobierno atribuye la mayor parte del",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4e5b8dee1ce64e07f5e3c498a31669de44066703"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/juez-declara-ilegales-las-capturas-de-13-estudiantes-de-la-universidad-nacional-y-ordena-su-libertad/",
+    "titular": "Juez declara ilegales las capturas de 13 estudiantes de la Universidad Nacional y ordena su libertad - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T21:07:10-05:00",
+    "resumen": "La situación judicial de los 13 estudiantes de la Universidad Nacional terminó con una decisión favorable a su libertad. El Juzgado 28 de Bogotá declaró",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "captura"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "4d4323bb4ced5624095894fb1a7592474e4bba07"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/contraloria-intensificara-vigilancia-sobre-los-recursos-del-fomag-investigara-pagos-por-176-795-millones-en-hallazgos-fiscales/",
+    "titular": "Contraloría intensificará vigilancia sobre los recursos del FOMAG: investigará pagos por $176.795 millones en hallazgos fiscales - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T20:37:59-05:00",
+    "resumen": "La Contraloría General de la República anunció que intensificará la vigilancia fiscal sobre los recursos del Fondo Nacional de Prestaciones Sociales del",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "2b1077e1c8f88818c31174552dfc2742aef324ea"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/sandra-ortiz-volvera-a-audiencia-por-el-caso-ungrd-fijan-fecha-para-el-25-de-enero-de-2027/",
+    "titular": "Sandra Ortiz volverá a audiencia por el caso UNGRD: fijan fecha para el 25 de enero de 2027 - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T20:06:57-05:00",
+    "resumen": "El proceso penal contra Sandra Liliana Ortiz, exconsejera presidencial para las Regiones durante el gobierno de Gustavo Petro, retomará su curso luego de",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f3323030bedadd3417953eaeb8b4c1e57674003f"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/colombia-cierra-el-ano-con-una-ola-de-violencia-que-dejo-cinco-militares-muertos",
+    "titular": "Colombia cierra el año con una ola de violencia que dejó cinco militares muertos",
+    "fecha_publicacion": "2026-12-31T18:31:11-05:00",
+    "resumen": "Tras ataques perpetrados con explosivos por grupos armados ilegales en diferentes partes del país.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "7fd1419b1338ccb1aa8dbe92c1445dd137c557d9"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/explosion-de-vehiculo-cargado-con-explosivos-deja-cuatro-muertos-en-la-via-cucuta-tibu/",
+    "titular": "Explosión de vehículo cargado con explosivos deja cuatro muertos en la vía Cúcuta-Tibú - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T17:21:16-05:00",
+    "resumen": "Una nueva acción violenta alteró el orden público en la región del Catatumbo, Norte de Santander. Cuatro personas murieron tras la detonación de una carga",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "homicidio"
+    ],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "709d6a06d89d49143a3312630245af586c976274"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-en-moto-abrieron-fuego-en-luruaco-dos-hombres-heridos",
+    "titular": "Sicarios en moto abrieron fuego en Luruaco: dos hombres heridos",
+    "fecha_publicacion": "2026-12-31T17:12:14-05:00",
+    "resumen": "Los afectados fueron trasladados a centros asistenciales de Sabanalarga.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "042a09171c99a0e5aa6e7c90d3d13961cf446f62"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/un-uniformado-de-la-policia-resulto-herido-tras-triple-choque-registrado-en-la-avenida-murillo-en-el-barrio-chiquinquira/",
+    "titular": "Un uniformado de la Policía resultó herido tras triple choque registrado en la avenida Murillo, en el barrio Chiquinquirá",
+    "fecha_publicacion": "2026-12-31T17:02:17-05:00",
+    "resumen": "Por fortuna, el uniformado sobrevivió a este aparatoso accidente, pese a que quedó bastante aprisionado tras el impacto entre los vehículos. Por: Iván Peña. Un agente de la Policía Metropolitana de Barranquilla resultó fuertemente golpeado tras verse involucrado en un accidente de tránsito en el…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "estado": "pendiente",
+    "id": "907a543bd7df4d7470555ca3ea7d66c8de51e750"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/cero-alcohol-menos-velocidad-y-maxima-prudencia-el-llamado-de-la-policia-a-los-conductores-en-barranquilla/",
+    "titular": "“Cero alcohol, menos velocidad y máxima prudencia”: el llamado de la Policía a los conductores en Barranquilla",
+    "fecha_publicacion": "2026-12-31T16:41:59-05:00",
+    "resumen": "Con campañas de prevención, vigilancia y control, la institución invita a conductores, motociclistas y peatones a movilizarse con responsabilidad durante las festividades de Año Nuevo. En el marco de la festividad de fin de año, la Policía Nacional fortalece las acciones de prevención, vigilancia…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "39639648624828c7c6456d6c33a8154ed95b0967"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/reportan-el-hallazgo-de-un-cadaver-en-un-lote-enmontado-de-soledad-atlantico/",
+    "titular": "Reportan el hallazgo de un cadáver en un lote enmontado de Soledad, Atlántico",
+    "fecha_publicacion": "2026-12-31T16:29:45-05:00",
+    "resumen": "El caso movilizó al CTI y a la Policía Nacional. En un lote o potrero situado en la parte posterior de la nevada de los buses de Coolitoral, en el municipio de Soledad, habría sido encontrado un cadáver que, presuntamente correspondería a una persona. Según los primeros reportes, el cuerpo…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [],
+    "municipio": "Soledad",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "e26f81d1920a1031a79f4885f88183b202708361"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/se-aplazo-la-decision-alcalde-de-sincelejo-yahir-acuna-pasara-ano-nuevo-sin-conocer-si-sera-enviado-a-prision/",
+    "titular": "¡Se aplazó la decisión! Alcalde de Sincelejo, Yahir Acuña, pasará Año Nuevo sin conocer si será enviado a prisión",
+    "fecha_publicacion": "2026-12-31T16:16:41-05:00",
+    "resumen": "La jueza del caso aplazó la decisión sobre la medida de aseguramiento para los primeros días de enero. La jueza Primera Penal Municipal de Sincelejo suspendió este jueves 31 de diciembre la audiencia de solicitud de medida de aseguramiento contra el alcalde de la capital sucreña, Yahir Acuña…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [],
+    "municipio": "fuera_del_area",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "907a3652cacc4caf39f158096131f9eaefd01ce4"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/asaltan-supermercado-ara-en-el-bulevar-de-san-martin-en-el-barrio-el-bosque/",
+    "titular": "Asaltan supermercado Ara en el bulevar de San Martín, en el barrio El Bosque - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T15:56:41-05:00",
+    "resumen": "Un nuevo episodio de inseguridad se registró durante la mañana de este jueves 31 de diciembre en el suroccidente de Barranquilla. Esta vez, el blanco de los",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "hurto_comercio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "e0efcd12fcf38c37de1ca0462f0368c05bb32176"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/investigan-ataque-a-bala-contra-un-hombre-en-el-barrio-las-flores-en-barranquilla/",
+    "titular": "Investigan ataque a bala contra un hombre en el barrio Las Flores, en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T15:22:15-05:00",
+    "resumen": "Unidades de la Policía Metropolitana de Barranquilla adelantan las primeras investigaciones tras un ataque con arma de fuego registrado en el barrio Las",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Las Flores",
+    "estado": "pendiente",
+    "id": "900080e43810b38d6fa1db2db33cf07b5ba98ef0"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/hombres-armados-se-hicieron-a-un-botin-millonario-tras-asaltar-almacen-de-cadena-situado-en-el-barrio-el-bosque-barranquilla/",
+    "titular": "Hombres armados se hicieron a un botín millonario tras asaltar almacén de cadena situado en el barrio El Bosque, Barranquilla",
+    "fecha_publicacion": "2026-12-31T14:42:00-05:00",
+    "resumen": "Este tipo de situaciones sigue dejando en evidencia que la guerra contra la delincuencia común en Barranquilla parece estar perdiéndose, mientras los hechos de inseguridad se repiten y la ciudadanía continúa esperando respuestas contundentes. La delincuencia volvió a hacer de las suyas en…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [
+      "hurto_comercio"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "c03244e77a92a65732e66d0d6e5129137311f03f"
+  },
+  {
+    "medio": "Impacto News",
+    "url": "https://impactonews.co/tenga-cuidado-el-exceso-de-alcohol-podria-convertir-las-celebraciones-en-tragedias-policia-lanza-alerta-para-ano-nuevo/",
+    "titular": "“Tenga cuidado, el exceso de alcohol podría convertir las celebraciones en tragedias”: Policía lanza alerta para Año Nuevo",
+    "fecha_publicacion": "2026-12-31T14:36:58-05:00",
+    "resumen": "La institución invita a prevenir riñas, accidentes y hechos de violencia durante las celebraciones de Año Nuevo. Una celebración puede terminar en tragedia cuando el consumo excesivo de alcohol desencadena riñas, accidentes de tránsito y hechos de intolerancia. Por esta razón, la Policía Nacional…",
+    "fecha_captura": "2027-01-01T13:47:14-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "f3156ae15bd5ebb8e311765018968e12d2172d89"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/policia-resulto-herido-en-triple-choque-entre-una-moto-oficial-una-camioneta-y-un-camion-en-barranquilla/",
+    "titular": "Policía resultó herido en triple choque entre una moto oficial, una camioneta y un camión en Barranquilla - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T14:24:33-05:00",
+    "resumen": "Un integrante de la Policía Metropolitana de Barranquilla resultó lesionado tras verse involucrado en un accidente de tránsito en el que estuvieron",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "974314eb0f4d7918820168cb70e3a8a3553b9d36"
+  },
+  {
+    "medio": "Diario La Libertad",
+    "url": "https://diariolalibertad.com/2026/12/31/tres-guardianes-del-inpec-iran-a-juicio-por-facilitar-salidas-irregulares-del-empresario-carlos-mattos/",
+    "titular": "Tres guardianes del Inpec irán a juicio por facilitar salidas irregulares del empresario Carlos Mattos - Diario La Libertad.",
+    "fecha_publicacion": "2026-12-31T14:06:30-05:00",
+    "resumen": "El proceso judicial contra tres guardianes del Instituto Nacional Penitenciario y Carcelario (Inpec), investigados por facilitar las salidas irregulares del",
+    "fecha_captura": "2027-01-01T13:43:48-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": null,
+    "estado": "pendiente",
+    "id": "998c3accf90d4a63229bfacba21ff0f8ced1e2b4"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/delincuentes-asaltaron-supermercado-en-el-bulevar-de-san-martin-en-el-bosque",
+    "titular": "Delincuentes asaltaron supermercado en el bulevar de San Martín, en El Bosque",
+    "fecha_publicacion": "2026-12-31T13:36:00-05:00",
+    "resumen": "Este 31 de diciembre.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [
+      "hurto_comercio"
+    ],
+    "municipio": null,
+    "barrio": "El Bosque",
+    "estado": "pendiente",
+    "id": "00e3ff49b8088c46320a4c0c25ad03609bcbd594"
+  },
+  {
+    "medio": "Emisora Atlántico",
+    "url": "https://emisoraatlantico.com.co/judiciales/policia-resulta-herido-en-triple-choque-entre-motocicleta-camioneta-y-camion-en-barranquilla/",
+    "titular": "Policía resulta herido en triple choque entre motocicleta, camioneta y camión en Barranquilla",
+    "fecha_publicacion": "2026-12-31T13:25:28-05:00",
+    "resumen": "Un agente de la Policía Metropolitana de Barranquilla resultó herido en un accidente de tránsito registrado en la mañana de este jueves en la calle Murillo con carrera 33, a la altura del barrio Chiquinquirá. De acuerdo con la información confirmada por la institución policial, el uniformado se…",
+    "fecha_captura": "2027-01-01T13:47:13-05:00",
+    "tipos_delito": [
+      "lesiones"
+    ],
+    "municipio": "Barranquilla",
+    "barrio": "Chiquinquirá",
+    "estado": "pendiente",
+    "id": "8ca0a10e188da8f30fddf2a93a5b8cb238928f90"
+  },
+  {
+    "medio": "Zona Cero",
+    "url": "https://zonacero.com/judiciales/sicarios-persiguieron-hombre-y-lo-ultimaron-bala-en-el-barrio-las-flores",
+    "titular": "Sicarios persiguieron a hombre y lo ultimaron a bala en el barrio Las Flores",
+    "fecha_publicacion": "2026-12-31T13:22:00-05:00",
+    "resumen": "El hecho criminal ocurrió al mediodía de este jueves.",
+    "fecha_captura": "2027-01-01T13:42:52-05:00",
+    "tipos_delito": [],
+    "municipio": null,
+    "barrio": "Las Flores",
+    "estado": "pendiente",
+    "id": "7e1f26a378dee81d4235e61fd76f2e12005ee93c"
+  },
+  {
     "medio": "Impacto News",
     "url": "https://impactonews.co/autoridades-indagan-caso-de-menor-de-12-anos-remitido-a-una-clinica-de-soledad-tras-resultar-herido-en-hechos-confusos/",
     "titular": "Autoridades indagan caso de menor de 12 años remitido a una clínica de Soledad tras resultar herido en hechos confusos",

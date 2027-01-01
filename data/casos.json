@@ -1,5 +1,187 @@
 [
   {
+    "caso_id": "7dae49801717",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones",
+      "extorsion"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": "Barranquilla",
+    "barrio": "7 de Agosto",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "61a1df691fa98dc4d1dde7ad910ccbaee34ffb45"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2027/01/01/terror-en-el-comercio-de-barranquilla-murio-victor-guerrero-el-tendero-baleado-en-el-barrio-7-de-agosto-tras-negarse-a-pagar-una-extorsion/",
+        "titular": "Terror en el comercio de Barranquilla: murió Víctor Guerrero, el tendero baleado en el barrio 7 de Agosto tras negarse a pagar una extorsión - Diario La Libertad.",
+        "nota": "61a1df691fa98dc4d1dde7ad910ccbaee34ffb45"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "1769e0f722ca"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "731cf97c0afa",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": "Malambo",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "167a8dc1b657a7b51120ddd4425ee45be73e90ea"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/hombre-murio-tras-recibir-descarga-electrica-de-un-enfriador-en-una-tienda-en-malambo",
+        "titular": "Hombre murió tras recibir descarga eléctrica de un enfriador en una tienda en Malambo",
+        "nota": "167a8dc1b657a7b51120ddd4425ee45be73e90ea"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "654f4ac81ef4",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "7b9b156c612d9b1321ec55215e950500458d1022"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2027/01/01/atentado-contra-batallon-del-ejercito-en-pamplona-deja-dos-muertos-y-cuatro-heridos-en-ano-nuevo/",
+        "titular": "Atentado contra batallón del Ejército en Pamplona deja dos muertos y cuatro heridos en Año Nuevo - Diario La Libertad.",
+        "nota": "7b9b156c612d9b1321ec55215e950500458d1022"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
+  },
+  {
+    "caso_id": "6504c429ca1c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": "Barranquilla",
+    "barrio": "Montes",
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "ee7bc53447f3751e435bed785ef6eac64feefe9b"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/mujer-fue-asesinada-bala-en-su-vivienda-en-el-barrio-montes",
+        "titular": "Mujer fue asesinada a bala en su vivienda en el barrio Montes",
+        "nota": "ee7bc53447f3751e435bed785ef6eac64feefe9b"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "municipio_deducido": true,
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "4ca714ef299c",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "violencia_intrafamiliar"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": "Barranquilla",
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "2b0dcc489666ab09141210f2f26f2081a38af761"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/un-homicidio-133-armas-incautadas-y-63-conducidos-la-ucj-balance-de-barranquilla-en-fin",
+        "titular": "Un homicidio, 133 armas incautadas y 63 conducidos a la UCJ, balance de Barranquilla en fin de año",
+        "nota": "2b0dcc489666ab09141210f2f26f2081a38af761"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "262198e17066",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio",
+      "lesiones"
+    ],
+    "fecha": "2027-01-01",
+    "municipio": "Barranquilla",
+    "barrio": "Rebolo",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "af8c1e6e0e6f867d22acc1113e276f540a6758d7"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2027/01/01/murio-dailyn-melisa-alvarez-la-universitaria-baleada-durante-un-ataque-sicarial-en-rebolo/",
+        "titular": "Murió Dailyn Melisa Álvarez, la universitaria baleada durante un ataque sicarial en Rebolo - Diario La Libertad.",
+        "nota": "af8c1e6e0e6f867d22acc1113e276f540a6758d7"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.96307,
+    "lon": -74.77469,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "ea4244db928f",
     "tipo": "homicidio",
     "tipos": [
@@ -75,6 +257,80 @@
     "confianza_ubicacion": "alta"
   },
   {
+    "caso_id": "cb6ee537c4b3",
+    "tipo": "lesiones",
+    "tipos": [
+      "lesiones"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Barranquilla",
+    "barrio": "Las Flores",
+    "medios": [
+      "Diario La Libertad"
+    ],
+    "notas": [
+      "900080e43810b38d6fa1db2db33cf07b5ba98ef0"
+    ],
+    "fuentes": [
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/31/investigan-ataque-a-bala-contra-un-hombre-en-el-barrio-las-flores-en-barranquilla/",
+        "titular": "Investigan ataque a bala contra un hombre en el barrio Las Flores, en Barranquilla - Diario La Libertad.",
+        "nota": "900080e43810b38d6fa1db2db33cf07b5ba98ef0"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 11.04154,
+    "lon": -74.82663,
+    "confianza_ubicacion": "alta"
+  },
+  {
+    "caso_id": "b84b2f20b8c1",
+    "tipo": "hurto_comercio",
+    "tipos": [
+      "hurto_comercio"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": "Barranquilla",
+    "barrio": "El Bosque",
+    "medios": [
+      "Diario La Libertad",
+      "Impacto News",
+      "Zona Cero"
+    ],
+    "notas": [
+      "00e3ff49b8088c46320a4c0c25ad03609bcbd594",
+      "c03244e77a92a65732e66d0d6e5129137311f03f",
+      "e0efcd12fcf38c37de1ca0462f0368c05bb32176"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/delincuentes-asaltaron-supermercado-en-el-bulevar-de-san-martin-en-el-bosque",
+        "titular": "Delincuentes asaltaron supermercado en el bulevar de San Martín, en El Bosque",
+        "nota": "00e3ff49b8088c46320a4c0c25ad03609bcbd594"
+      },
+      {
+        "medio": "Impacto News",
+        "url": "https://impactonews.co/hombres-armados-se-hicieron-a-un-botin-millonario-tras-asaltar-almacen-de-cadena-situado-en-el-barrio-el-bosque-barranquilla/",
+        "titular": "Hombres armados se hicieron a un botín millonario tras asaltar almacén de cadena situado en el barrio El Bosque, Barranquilla",
+        "nota": "c03244e77a92a65732e66d0d6e5129137311f03f"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2026/12/31/asaltan-supermercado-ara-en-el-bulevar-de-san-martin-en-el-barrio-el-bosque/",
+        "titular": "Asaltan supermercado Ara en el bulevar de San Martín, en el barrio El Bosque - Diario La Libertad.",
+        "nota": "e0efcd12fcf38c37de1ca0462f0368c05bb32176"
+      }
+    ],
+    "estado": "pendiente",
+    "posible_duplicado_de": [],
+    "lat": 10.95276,
+    "lon": -74.81664,
+    "confianza_ubicacion": "alta"
+  },
+  {
     "caso_id": "a431d46f9701",
     "tipo": "lesiones",
     "tipos": [
@@ -102,6 +358,37 @@
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "municipio"
+  },
+  {
+    "caso_id": "92ed7ce9d977",
+    "tipo": "homicidio",
+    "tipos": [
+      "homicidio"
+    ],
+    "fecha": "2026-12-31",
+    "municipio": null,
+    "barrio": null,
+    "medios": [
+      "Zona Cero"
+    ],
+    "notas": [
+      "7fd1419b1338ccb1aa8dbe92c1445dd137c557d9"
+    ],
+    "fuentes": [
+      {
+        "medio": "Zona Cero",
+        "url": "https://zonacero.com/judiciales/colombia-cierra-el-ano-con-una-ola-de-violencia-que-dejo-cinco-militares-muertos",
+        "titular": "Colombia cierra el año con una ola de violencia que dejó cinco militares muertos",
+        "nota": "7fd1419b1338ccb1aa8dbe92c1445dd137c557d9"
+      }
+    ],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "138d61c0fbab"
+    ],
+    "lat": null,
+    "lon": null,
+    "confianza_ubicacion": "baja"
   },
   {
     "caso_id": "1769e0f722ca",
@@ -144,8 +431,10 @@
         "nota": "07ecfef1d1329ca276c771d518b836d5919369a8"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "7dae49801717"
+    ],
     "lat": 10.95861,
     "lon": -74.83108,
     "confianza_ubicacion": "alta"
@@ -441,8 +730,10 @@
         "nota": "cd858680a4e8c263f0642579658ff54917a4d707"
       }
     ],
-    "estado": "pendiente",
-    "posible_duplicado_de": [],
+    "estado": "posible_duplicado",
+    "posible_duplicado_de": [
+      "92ed7ce9d977"
+    ],
     "lat": null,
     "lon": null,
     "confianza_ubicacion": "baja"
@@ -5518,16 +5809,19 @@
     "caso_id": "4b54eb3eec49",
     "tipo": "homicidio",
     "tipos": [
-      "homicidio"
+      "homicidio",
+      "extorsion"
     ],
     "fecha": "2026-12-09",
     "municipio": "Soledad",
     "barrio": "Manuela Beltrán",
     "medios": [
+      "Diario La Libertad",
       "Impacto News"
     ],
     "notas": [
-      "33d6c86e1f0f6832bc2a79d49877139d421513ba"
+      "33d6c86e1f0f6832bc2a79d49877139d421513ba",
+      "426bb022a2ef035532b6872a32d8a227523dd1d5"
     ],
     "fuentes": [
       {
@@ -5535,6 +5829,12 @@
         "url": "https://impactonews.co/ciudadano-extranjero-fue-ultimado-a-bala-en-horas-de-la-madrugada-en-una-calle-del-barrio-manuela-beltran-soledad/",
         "titular": "Ciudadano extranjero fue ultimado a bala en horas de la madrugada en una calle del barrio Manuela Beltrán, Soledad",
         "nota": "33d6c86e1f0f6832bc2a79d49877139d421513ba"
+      },
+      {
+        "medio": "Diario La Libertad",
+        "url": "https://diariolalibertad.com/2027/01/01/sin-control-politico-y-con-la-violencia-disparada-asi-quedo-al-descubierto-el-manejo-de-la-millonaria-tasa-de-seguridad-en-el-atlantico/",
+        "titular": "¡Sin control político y con la violencia disparada! Así quedó al descubierto el manejo de la millonaria Tasa de Seguridad en el Atlántico - Diario La Libertad.",
+        "nota": "426bb022a2ef035532b6872a32d8a227523dd1d5"
       }
     ],
     "estado": "pendiente",
