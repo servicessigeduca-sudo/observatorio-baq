@@ -4,6 +4,11 @@
     "lon": -74.81595,
     "nombre_osm": "7 de Abril, Localidad Metropolitana, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
   },
+  "7 de agosto|Barranquilla": {
+    "lat": 10.9612,
+    "lon": -74.83089,
+    "nombre_osm": "7 de Agosto, Localidad Suroccidente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, Colombia"
+  },
   "alfonso lopez|Barranquilla": {
     "lat": 10.96659,
     "lon": -74.79222,
@@ -327,6 +332,11 @@
     "lat": 11.00452,
     "lon": -74.8354,
     "nombre_osm": "Miramar, Localidad Norte - Centro Histórico, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 080020,"
+  },
+  "montes|Barranquilla": {
+    "lat": 10.96484,
+    "lon": -74.78327,
+    "nombre_osm": "Montes, Localidad Suroriente, Perímetro Urbano Barranquilla, Barranquilla, Atlántico, RAP Caribe, 083002, Colombia"
   },
   "normandia|Soledad": {
     "lat": 10.91544,
